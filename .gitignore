@@ -1,0 +1,21 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+.local/
+.DS_Store
+dist/
+worker-configuration.d.ts
+
+# Local deployment bindings and unpublished pilot assessments
+/wrangler.jsonc
+/wrangler.dev.jsonc
+/curriculum/faculty/
+
+# Internal planning, production runbooks and generated distribution archives
+/pitch/
+/docs/business-*.md
+/docs/operations.md
+/docs/portfolio-*.md
+/docs/**/*.zip
+/docs/**/*.zip.tmp

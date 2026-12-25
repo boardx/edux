@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    7,
+    8
+  ],
+  "problem": "卡顿与重启排序都可试错，复盘却要求定位缺失凭据。",
+  "source": "https://sre.google/workbook/postmortem-culture/",
+  "finding": "Google SRE 强调无责复盘。将错误反馈聚焦流程。",
+  "change": "两段重试核对记录。",
+  "check": "能找到缺失凭据。",
+  "next": "公告怎样转成交班记录？",
+  "patch": {
+    "rescue": [
+      [
+        "Trace the last verified event. Underline a denominator or timestamp. Which next event is undocumented?",
+        "回查最后一项已核实事件，标出分母或时间戳。下一件事有记录吗？"
+      ],
+      [
+        "Treat actions as handoffs. Who can act and which record must already exist?",
+        "把操作读成交接。谁有权限？先要有什么记录？"
+      ]
+    ]
+  }
+}

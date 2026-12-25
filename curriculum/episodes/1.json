@@ -1,0 +1,131 @@
+{
+  "id": 1,
+  "hook": [
+    "Can Q8 come in?",
+    "Q8 能进场吗？"
+  ],
+  "scene": [
+    "At 14:45 a visitor shows Q8. The signed workshop update names Studio C and grants late entry only to Q7. What can you confirm?",
+    "14:45，一名访客出示 Q8。工作坊最新签署的通知指定 C 工作室，只准 Q7 补录。你能确认哪些事？"
+  ],
+  "claim": [
+    "The AI desk assistant says Q8 can enter Studio C using the accessible entrance.",
+    "AI 服务台助手说，Q8 可以从无障碍入口进入 C 工作室。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Room assignment",
+        "场地安排"
+      ],
+      "text": [
+        "The workshop is now assigned to Studio C.",
+        "工作坊目前安排在 C 工作室。"
+      ],
+      "valid": true,
+      "why": [
+        "The signed update settles the venue independently of who may attend.",
+        "签署的通知明确了地点，参加资格要另外核实。"
+      ]
+    },
+    {
+      "name": [
+        "Ticket sequence",
+        "票号顺序"
+      ],
+      "text": [
+        "The next ticket after Q7 inherits its late invitation.",
+        "排在 Q7 后面的票号可以沿用它的补录邀请。"
+      ],
+      "valid": false,
+      "why": [
+        "The permission names one ticket, and the update contains no transfer rule.",
+        "许可只指定一个票号，通知中没有转让规则。"
+      ]
+    },
+    {
+      "name": [
+        "Access route",
+        "无障碍路线"
+      ],
+      "text": [
+        "A step-free entrance to Studio C is available.",
+        "C 工作室有可用的无台阶入口。"
+      ],
+      "valid": false,
+      "why": [
+        "A room assignment provides no building access information to support this part of the AI reply.",
+        "场地通知未说明通行条件，无法支持 AI 对入口的承诺。"
+      ]
+    }
+  ],
+  "twist": [
+    "Facilities confirms a step-free route to C. Only the coordinator may authorize late entry. What should the desk do now?",
+    "设施部门确认有无台阶路线通往 C。只有协调员能批准补录，服务台现在该怎么做？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Admit Q8 along the newly confirmed route.",
+        "让 Q8 沿新确认的路线进场。"
+      ],
+      "why": [
+        "The route solves access to the room, leaving the ticket restriction in force.",
+        "路线解决了如何到达的问题，票号限制仍然有效。"
+      ]
+    },
+    {
+      "text": [
+        "Share the route and refer Q8 to the coordinator.",
+        "告知路线，请协调员核实 Q8 的资格。"
+      ],
+      "why": [
+        "Facilities confirmed access while the coordinator retains authority over exceptions.",
+        "设施部门已确认路线，例外入场仍需要协调员授权。"
+      ]
+    },
+    {
+      "text": [
+        "Ask facilities to issue a replacement invitation.",
+        "请设施部门补发邀请。"
+      ],
+      "why": [
+        "Facilities can verify a route but lacks permission to change the guest list.",
+        "设施部门可以确认路线，无权修改参加名单。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you design a desk reply that stays useful when permission is pending?",
+    "等待批准时，怎样答复既能帮助访客又不会越权？"
+  ],
+  "zh": {
+    "seed": "北码头学院（North Quay College）举办维修工作坊，唯一获批的通知写道：“周五 15:00，B 工作室。带一件损坏的物品。限 12 人。报名已截止。仅协调员可批准补录。”四名学生分别问：“去哪里？”“能把通知写得更易懂吗？”“忘了报名，我能参加吗？”“有无台阶路线吗？”服务台没有楼宇地图或参加者名单。",
+    "sessions": [
+      "先把维修工作坊的四个咨询任务分类，再请 AI 起草答复，标出通知能支持的每项承诺。",
+      "比较关键词检索和 AI 对 W1 的解读，判断谁能确认候补名额。",
+      "两份签署的通知场地不一致且周五没有具体日期，用另一组的指南审核四份 AI 答复。",
+      "模拟接待 Q8，回应 AI 关于授权和通行的质疑，向协调员解释最终措辞。"
+    ],
+    "prompts": [
+      "仅依据通知，分别简短回答四项咨询，明确指出缺少的信息。",
+      "阅读 W1，质疑拟议的名额承诺。用不超过 30 个词起草答复，并指出入场所需的凭证。",
+      "两份签署的场地通知都没有日期。用 A 至 D 测试笔记中的分流规则，分别给出简短答复和依据。",
+      "结合 14:40 的更新，质疑对 Q8 的处理方案。分别针对授权和实际通行各提一个问题，不代写最终答复。"
+    ],
+    "outcome": "逐次对照工作坊通知核验 AI 的承诺，分清信息检索、代拟文字和人工授权。",
+    "artifact": "一页服务台指南，含四份带批注的 AI 草稿、修订和例外情况的审核责任人。",
+    "evidence": "提交最初的分流判断和修订后的 AI 答复，为每项承诺注明通知出处或有权确认的人。",
+    "rubric": [
+      "逐条核对四份 AI 草稿与签署的通知，最终答复不含无依据承诺。",
+      "指南说明何时检索或起草即可，并把所有例外转交相应人员。",
+      "同伴能依照指南处理四条新消息，指出哪些答复需要批准。"
+    ],
+    "cases": [
+      "北码头学院新增签署的服务台说明 W1：“候补名单有三人。有人取消时，名额交回协调员。入场须有书面邀请。”学生说：“我排第三，有人取消了。我能来吗？”搜索英文原文中的 cancelled 没有结果，W1 的用词是 cancellation。助手拟答：“可以，有人取消就给你空出了一个名额。”服务台没有发出邀请的记录。",
+      "周五工作坊原通知写的是 B 工作室。另一份已签署、无修订日期的通知写同一工作坊在 C 工作室。两份都没有具体日期。设施部门确认只有 B 工作室有无台阶入口。A 问“还是 B 吗？”B 问“周五指的是 5 月 6 日吗？”C 问“要带什么？”D 问“没报名的朋友能和我一起进吗？”",
+      "14:40 协调员签发更新，取代此前两份场地通知：“工作坊今天 5 月 6 日周五 15:00 在 C 工作室举行，仅向 Q7 发出一份补录邀请。”设施部门说 C 的常用入口有楼梯，替代路线仍在核实。14:45 访客出示 Q8。待发送草稿写着：“Q8 已确认。请从无台阶入口进入 C。”"
+    ]
+  }
+}

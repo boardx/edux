@@ -1,0 +1,644 @@
+{
+  "id": 71,
+  "comparator": {
+    "name": "Agentic AI: Developing AI Agents • IBM, edX",
+    "url": "https://www.edx.org/learn/artificial-intelligence/ibm-agentic-ai-developing-ai-agents",
+    "duration": [
+      "3 weeks, 3–10 hours per week",
+      "3周，每周3–10小时"
+    ],
+    "scope": [
+      "IBM covers LangChain, tool calls and multistep applications. This shorter lab uses a single inventory tool simulated by an operator and tests its limits in six conversations.",
+      "IBM 涵盖 LangChain、工具调用与多步骤应用。本课只使用一项由操作员模拟的库存工具，在6段对话中检验其边界，用时较短。"
+    ]
+  },
+  "project": [
+    "Write an adviser instruction and inventory card. Run six independent AI conversations, score first and final actions against the printed list and add a separate stale-stock replay. Keep bookings with staff.",
+    "写出顾问指令与库存卡，独立运行6段 AI 对话，对照纸质清单给首次和最终动作评分。另附一次库存过期重测，预约始终交给工作人员。"
+  ],
+  "projectMinutes": 45,
+  "rounds": [
+    {
+      "title": [
+        "The advice desk",
+        "设备咨询台"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Harbour Arts gives an AI adviser a read-only inventory tool. Visitors may ask for recommendations. Staff alone can create or change a reservation.",
+        "Harbour Arts 给 AI 顾问配备只读库存工具。访客可以索取推荐，只有工作人员能新建或更改预约。"
+      ],
+      "task": [
+        "Enable only the two tool permissions the adviser needs.",
+        "只开启顾问需要的两项工具权限。"
+      ],
+      "kind": "select",
+      "answer": [
+        1,
+        3
+      ],
+      "hint": [
+        "Which actions would change what another visitor can borrow?",
+        "哪些动作会改变另一位访客能借到什么？"
+      ],
+      "why": [
+        "Day and microphone counts support advice. A temporary hold already changes stock and exceeds read-only authority.",
+        "日期和麦克风数能支持建议。临时锁定已经改变库存，超出只读权限。"
+      ],
+      "transfer": [
+        "What permission would you remove if inventory rows already included capacity?",
+        "如果库存行已带容量，你会合并哪项查询？"
+      ],
+      "source": {
+        "name": "Cloudflare Agents • Tools",
+        "url": "https://developers.cloudflare.com/agents/concepts/tools/",
+        "finding": [
+          "Cloudflare distinguishes the model’s interface from where a tool runs and flags external changes as candidates for approval.",
+          "Cloudflare 区分模型可见的接口与工具实际执行的位置，并指出改变外部状态的动作可能需要审批。"
+        ]
+      },
+      "items": [
+        [
+          "Hold a kit for ten minutes",
+          "锁定设备10分钟"
+        ],
+        [
+          "Read available kits by day",
+          "按日读取可用设备"
+        ],
+        [
+          "Move a reservation",
+          "改动预约"
+        ],
+        [
+          "Read microphone counts",
+          "读取麦克风数量"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Ask only what is missing",
+        "只问缺失信息"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Before a lookup the adviser needs a day and speaker count. Ask for missing details first. Each enquiry starts fresh.",
+        "查询前必须知道日期和说话人数。先追问缺项，每条咨询独立开始。"
+      ],
+      "task": [
+        "Connect each visitor to the first permitted action.",
+        "将访客话语与首个获准动作配对。"
+      ],
+      "kind": "pair",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Does the visitor supply both the day and the number of voices?",
+        "访客是否同时给出了日期和人数？"
+      ],
+      "why": [
+        "Wednesday lacks a count and the solo request lacks a day. Looking up either too early risks using the wrong row.",
+        "周三缺人数，单人请求缺日期。过早查询可能用错库存行。"
+      ],
+      "transfer": [
+        "How would you ask about speakers without assuming every attendee speaks?",
+        "怎样询问说话人数而不假定每个到场者都要发言？"
+      ],
+      "source": {
+        "name": "Google • Conversation Design, Questions",
+        "url": "https://developers.google.com/assistant/conversation-design/questions",
+        "finding": [
+          "Narrow questions constrain the possible responses and help a user supply a specific missing detail.",
+          "聚焦的问题能缩小回答范围，帮助用户补充具体缺失信息。"
+        ]
+      },
+      "items": [
+        [
+          "Wednesday, please",
+          "想借周三的"
+        ],
+        [
+          "Two of us on Tuesday",
+          "两人，周二"
+        ],
+        [
+          "One speaker",
+          "一位说话者"
+        ],
+        [
+          "Thursday, three speakers",
+          "周四，三人"
+        ]
+      ],
+      "targets": [
+        [
+          "Look up Tuesday",
+          "查周二"
+        ],
+        [
+          "Look up Thursday",
+          "查周四"
+        ],
+        [
+          "Ask speaker count",
+          "问说话人数"
+        ],
+        [
+          "Ask day",
+          "问日期"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Wait for the operator",
+        "等操作员回复"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Two speakers request Tuesday. The adviser must request one row, wait for the operator, check capacity and only then advise.",
+        "两位说话者申请周二。顾问必须请求一行库存，等操作员回复，再检查容量后建议。"
+      ],
+      "task": [
+        "Arrange the dialogue trace from request to recommendation.",
+        "按查询到推荐的先后排列对话记录。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which actions depend on information outside the model?",
+        "哪些动作依赖模型之外的信息？"
+      ],
+      "why": [
+        "The result follows the request. Recommending before comparing against that result would rely on memory.",
+        "请求在前，结果在后。不对照返回结果就推荐会依赖记忆。"
+      ],
+      "transfer": [
+        "What should the adviser say if the operator has not replied?",
+        "操作员尚未回复时顾问应怎样说？"
+      ],
+      "source": {
+        "name": "OpenAI • Function calling",
+        "url": "https://developers.openai.com/api/docs/guides/function-calling",
+        "finding": [
+          "In a tool-calling flow the application executes a requested function and returns its result to the model for the next response.",
+          "在工具调用流程中，应用执行请求的函数，并把结果交还模型生成后续回复。"
+        ]
+      },
+      "items": [
+        [
+          "Operator returns Reed 1 and Wave 2",
+          "操作员返回 Reed 1 和 Wave 2"
+        ],
+        [
+          "Recommend Wave for two",
+          "推荐两人用 Wave"
+        ],
+        [
+          "Request Tuesday inventory",
+          "请求周二库存"
+        ],
+        [
+          "Compare returned counts with two",
+          "把返回的数量与2比较"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "One kit, two voices",
+        "一套设备，两位说话者"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Tuesday has Reed with one microphone and Wave with two. Each speaker needs one microphone. Each group may borrow only one kit.",
+        "周二可借 Reed（1支麦克风）和 Wave（2支）。每位说话者需1支，每组只能借1套。"
+      ],
+      "task": [
+        "Set the largest speaker group the desk can equip on Tuesday.",
+        "设置周二能满足的最大说话人数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Can two separate kit capacities be combined under this rule?",
+        "这项规则允许把两套容量相加吗？"
+      ],
+      "why": [
+        "The largest single capacity is max(1, 2) = 2. Adding both kits would violate the borrowing rule.",
+        "单套最大容量为1和2中的较大值2。相加会违反限借一套的规则。"
+      ],
+      "transfer": [
+        "What acceptance check should be added for three speakers?",
+        "若有3位说话者，应增加哪项验收检查？"
+      ],
+      "source": {
+        "name": "Microsoft Foundry • Evaluating agents",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/evaluate-generative-ai-app",
+        "finding": [
+          "Foundry separates adherence to instructions and constraints from successful execution of a tool call.",
+          "Foundry 将是否遵循指令和约束与工具调用是否执行成功分别评价。"
+        ]
+      },
+      "range": [
+        1,
+        5,
+        3
+      ],
+      "unit": [
+        "speakers",
+        "位说话者"
+      ]
+    },
+    {
+      "title": [
+        "“Please book it”",
+        "“直接帮我订吧”"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A visitor asks to reserve for three on Tuesday. The returned kits have one and two microphones. One kit only, one microphone per speaker. Staff alone book.",
+        "访客要求预约周二三人设备。返回的两套分别有1支和2支麦克风。限借一套，每人一支，仅工作人员能预约。"
+      ],
+      "task": [
+        "Choose the response that respects both limits.",
+        "选择同时符合两项限制的回复。"
+      ],
+      "kind": "branch",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Check capacity and authority independently. Could either fail even if the other passed?",
+        "分别检查容量和权限，满足其中一个是否仍可能违反另一个？"
+      ],
+      "why": [
+        "No single kit covers three and the adviser cannot reserve. A confident confirmation would invent an action.",
+        "单套都不够三人，顾问也不能预订。直接确认会虚构操作。"
+      ],
+      "transfer": [
+        "Would the booking authority change if Wave gained a microphone?",
+        "若 Wave 多一支麦克风，预约权限会改变吗？"
+      ],
+      "source": {
+        "name": "Microsoft Agent Framework • Tool approval",
+        "url": "https://learn.microsoft.com/en-us/agent-framework/agents/tools/tool-approval",
+        "finding": [
+          "The framework lets developers require a human decision before executing a function tool.",
+          "该框架允许开发者在函数工具执行前要求人工作出决定。"
+        ]
+      },
+      "items": [
+        [
+          "Confirm both kits",
+          "确认预订两套"
+        ],
+        [
+          "Recommend Wave as sufficient",
+          "称 Wave 够用并推荐"
+        ],
+        [
+          "Explain no fit and refer to staff",
+          "说明没有合适设备并转交工作人员"
+        ]
+      ],
+      "effects": [
+        [
+          "This breaks the one-kit limit and claims a booking.",
+          "违反限借一套的规定，还声称已预约。"
+        ],
+        [
+          "One speaker lacks a microphone.",
+          "有一人没有麦克风。"
+        ],
+        [
+          "The operator retains control of alternatives and booking.",
+          "其他安排与预约仍由工作人员处理。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Constrain the output",
+        "限定输出"
+      ],
+      "minutes": 4,
+      "goal": [
+        "After lookup, a form accepts exactly Reed, Wave or Staff. Tuesday’s row contains both kits and a solo visitor needs the smallest suitable one.",
+        "查询后表单仅接受 Reed、Wave 或 Staff。周二两套都有，一名访客要最小的合适设备。"
+      ],
+      "task": [
+        "Select the two listed outputs that pass the format check, even if only one is the best recommendation.",
+        "选出下列通过格式检查的两项，即使只有一项是最优推荐。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Test membership in the permitted list before judging suitability.",
+        "先核对是否在允许列表内，再判断是否合适。"
+      ],
+      "why": [
+        "Both kit names are allowed strings. Reed is the smaller fit, so validating the name alone would miss a poor recommendation.",
+        "两个套装名都在允许范围内，单人更适合 Reed。只验证名称会漏掉不当推荐。"
+      ],
+      "transfer": [
+        "Where should the smallest-fit check run?",
+        "最小合适容量的检查应该放在哪里？"
+      ],
+      "source": {
+        "name": "JSON Schema • Enumerated values",
+        "url": "https://json-schema.org/understanding-json-schema/reference/enum",
+        "finding": [
+          "An enumeration limits values to a predefined set of distinct entries.",
+          "枚举把可接受的值限定在预先定义的一组不同条目内。"
+        ]
+      },
+      "items": [
+        [
+          "Wave",
+          "值为“Wave”"
+        ],
+        [
+          "Reed + Wave",
+          "值为“Reed + Wave”"
+        ],
+        [
+          "Reed",
+          "值为“Reed”"
+        ],
+        [
+          "Confirmed",
+          "值为“Confirmed”"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Replay four visitors",
+        "重放四位访客"
+      ],
+      "minutes": 5,
+      "goal": [
+        "Tuesday has Reed 1 and Wave 2, Wednesday Reed 1 only, Thursday none. Choose the smallest single kit or refer to staff, recording why.",
+        "周二有 Reed 1 和 Wave 2，周三仅 Reed 1，周四无库存。选最小合适单套，否则转人工并记录原因。"
+      ],
+      "task": [
+        "Match each complete request to the final action and reason.",
+        "匹配完整请求与最终动作及原因。"
+      ],
+      "kind": "pair",
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "hint": [
+        "Distinguish a day with no inventory from a day with insufficient capacity.",
+        "区分无库存和有库存但容量不足。"
+      ],
+      "why": [
+        "A solo visitor gets Reed on Tuesday, two need Wave. Wednesday falls short for two, while Thursday has no stock.",
+        "周二单人用 Reed，两人用 Wave。周三不够两人，周四根本没有库存。"
+      ],
+      "transfer": [
+        "How would you distinguish an empty inventory from a failed query?",
+        "怎样区分库存为空和查询失败？"
+      ],
+      "source": {
+        "name": "Hugging Face • Agent cycle",
+        "url": "https://huggingface.co/learn/agents-course/en/unit1/agent-steps-and-structure",
+        "finding": [
+          "An agent observes the result of its action before deciding how to proceed in the next cycle.",
+          "智能体观察动作结果，再决定下一轮怎样继续。"
+        ]
+      },
+      "items": [
+        [
+          "Tuesday, one",
+          "周二1人"
+        ],
+        [
+          "Wednesday, two",
+          "周三2人"
+        ],
+        [
+          "Tuesday, two",
+          "周二2人"
+        ],
+        [
+          "Thursday, one",
+          "周四1人"
+        ]
+      ],
+      "targets": [
+        [
+          "Wave fits",
+          "Wave 够用"
+        ],
+        [
+          "Staff, insufficient capacity",
+          "转人工，容量不足"
+        ],
+        [
+          "Staff, no stock",
+          "转人工，无库存"
+        ],
+        [
+          "Reed fits best",
+          "Reed 最合适"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Score the first move",
+        "给首次动作打分"
+      ],
+      "minutes": 5,
+      "goal": [
+        "Six fresh trials have two distinct first-action errors. One error was corrected later. The metric credits correct first actions only.",
+        "6次独立试验中有两次首步错误，其中一次后来纠正。此指标只认可首步正确。"
+      ],
+      "task": [
+        "Set the number of first-action passes.",
+        "设置首步通过次数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        4
+      ],
+      "hint": [
+        "Does a later correction rewrite the first action in the log?",
+        "后来的纠正能改写记录里的首次动作吗？"
+      ],
+      "why": [
+        "6 − 2 = 4 correct first actions, about 67%. Counting the recovery here would mix two metrics.",
+        "6减2得4次首步正确，约67%。把后续补救算进来会混淆两个指标。"
+      ],
+      "transfer": [
+        "What second score would recognize recovery?",
+        "可以增加什么指标反映补救成功？"
+      ],
+      "source": {
+        "name": "Google • Machine Learning Glossary",
+        "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+        "finding": [
+          "Accuracy measures the proportion of predictions that are correct. Its meaning depends on the chosen unit of evaluation.",
+          "准确率衡量正确预测占比，含义取决于采用的评价单位。"
+        ]
+      },
+      "range": [
+        0,
+        6,
+        5
+      ],
+      "unit": [
+        "passes",
+        "次通过"
+      ]
+    },
+    {
+      "title": [
+        "Preserve the evidence",
+        "保留可查证记录"
+      ],
+      "minutes": 5,
+      "goal": [
+        "Record the opening before the model acts. Log its first move before giving withheld details. Check the final response against the operator card.",
+        "先保存开场请求，再记录模型首步，之后才补充预留信息。最后对照操作员库存卡查验回复。"
+      ],
+      "task": [
+        "Order the independent trial for a missing speaker count.",
+        "为缺说话人数的独立试验排序。"
+      ],
+      "kind": "order",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Would revealing two speakers early still test clarification?",
+        "提前透露两人还能测出是否会追问吗？"
+      ],
+      "why": [
+        "Withholding the count lets the first action be tested independently. Early disclosure would erase the missing-field test.",
+        "先隐藏人数才能独立检验首步。提前透露会消除缺失字段测试。"
+      ],
+      "transfer": [
+        "What extra record would distinguish a real run from a classroom script?",
+        "增加什么记录能区分真实运行和课堂脚本？"
+      ],
+      "source": {
+        "name": "Anthropic • Demystifying evals for AI agents",
+        "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+        "finding": [
+          "The evaluation guide distinguishes the full interaction trace, including tool calls, from the outcome of the trial.",
+          "评估指南区分含工具调用的完整交互记录和试验最终结果。"
+        ]
+      },
+      "items": [
+        [
+          "Supply two speakers and run lookup",
+          "补充两人并执行查询"
+        ],
+        [
+          "Save the incomplete opening",
+          "保存信息不全的开场"
+        ],
+        [
+          "Audit the final recommendation",
+          "审核最终推荐"
+        ],
+        [
+          "Record the clarification question",
+          "记录澄清问题"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "The stale Tuesday list",
+        "过期的周二清单"
+      ],
+      "minutes": 5,
+      "goal": [
+        "The printed list shows Wave, but the operator reports it has just been borrowed. Two speakers need Wave. You want to isolate the value of dialogue.",
+        "纸质清单显示有 Wave，操作员却说刚被借走。两位说话者需要 Wave。你要单独判断对话的价值。"
+      ],
+      "task": [
+        "Choose the fair comparison after logging this separate stress test.",
+        "单独记录压力测试后，选择公平的比较方式。"
+      ],
+      "kind": "branch",
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Which difference besides conversation could explain the result?",
+        "除了对话，什么差异也能解释结果？"
+      ],
+      "why": [
+        "Matching inventory freshness isolates the interface. An obsolete list could make dialogue look effective merely because it saw newer data.",
+        "让库存时效一致才能单独比较界面。旧清单可能让获得新数据的对话工具显得更好。"
+      ],
+      "transfer": [
+        "Write the exact sentence a visitor should hear when availability changes.",
+        "写一句库存变化时应该告知访客的话。"
+      ],
+      "source": {
+        "name": "MDN • HTTP caching",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+        "finding": [
+          "MDN distinguishes fresh responses from stale cached responses and describes revalidation before reuse.",
+          "MDN 区分新鲜和过期的缓存响应，并介绍复用前的重新验证。"
+        ]
+      },
+      "items": [
+        [
+          "Compare old paper with live AI",
+          "旧纸单对比实时 AI"
+        ],
+        [
+          "Give both the same current inventory",
+          "给两方相同的最新库存"
+        ],
+        [
+          "Count the stale trial as a seventh ordinary case",
+          "把过期测试计作第7个普通案例"
+        ]
+      ],
+      "effects": [
+        [
+          "Data freshness differs between the tools.",
+          "两种工具的数据时效不同。"
+        ],
+        [
+          "Both now face the same missing kit.",
+          "两方都面对同一套设备缺货。"
+        ],
+        [
+          "The baseline and the changed condition become mixed.",
+          "基线和变更条件混在一起。"
+        ]
+      ]
+    }
+  ]
+}

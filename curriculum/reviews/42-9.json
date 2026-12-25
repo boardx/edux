@@ -1,0 +1,47 @@
+{
+  "scores": [
+    9,
+    9,
+    8,
+    8.5,
+    8.5
+  ],
+  "problem": "活动采购最怕把入口合格当成整晚都能同行。第 4 项核验位置约 1.88 屏，第 5 项提到散场，却没明确电梯停运后的决定。",
+  "source": "https://www.accessiblecampus.ca/wp-content/uploads/2016/12/A-Checklist-for-Planning-Accessible-Events-1.pdf#page=3",
+  "finding": "院校无障碍会议清单将入口、大厅、电梯和会议室分别核对。案例将这些点串成完整路线。",
+  "change": "缩短场地对照，补入晚间路线失败的决策条件和可核查的采购自检。",
+  "check": "学生能说出只给入口证据时不能放行，且报价变化要分时记录。",
+  "next": "人数与费用恰好合格、通行路线失效时能否坚持底线？",
+  "patch": {
+    "edits": [
+      {
+        "step": 4,
+        "goal": [
+          "Step-free access is mandatory. AI picks River ($140, stairs only) over Cedar ($170, step-free) to save money.",
+          "全程无台阶是硬条件。AI 为省钱选 River（140 美元，仅楼梯），放弃 Cedar（170 美元，无台阶）。"
+        ]
+      },
+      {
+        "step": 5,
+        "transfer": [
+          "The lift shuts before the event ends. What route evidence would let you keep this room? What if none exists?",
+          "电梯在散场前停运。需要哪条替代路线证据才能保留预订？若没有呢？"
+        ]
+      }
+    ],
+    "criteria": [
+      [
+        "Each decision uses only written quotes available at that time.",
+        "每次决定只用当时已收到的书面报价。"
+      ],
+      [
+        "I checked capacity, all-in price and step-free travel through departure.",
+        "我核对了容量、全包价和直到散场的无台阶往返。"
+      ],
+      [
+        "I gave the first invalid count and price, plus a route failure that cancels approval.",
+        "我给出首次越界的人数、价格及取消批准的路线条件。"
+      ]
+    ]
+  }
+}

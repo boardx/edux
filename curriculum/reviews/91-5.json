@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7.5,
+    7,
+    7
+  ],
+  "problem": "第3题“涨幅之差”条像自动计算结果，第6题的五段颜色没说明哪段受控。",
+  "source": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+  "finding": "IES 建议同时使用图形与语言描述。让调节变量、读数和固定条件逐一对应。",
+  "change": "指出待验证猜想和课堂可变时段。",
+  "check": "能先读两组变化，再移动数值配平15分钟。",
+  "next": "如何在新题区分参与和实际掌握？",
+  "patch": {
+    "lens": [
+      [
+        "Calculate each row’s end minus start. The right box shows your proposed difference of those changes. Try the final-score gap and ask what baseline it ignores.",
+        "各行先算终点减起点。右框显示你提出的涨幅差。试填末分差，检查它遗漏了多少初始差距。"
+      ],
+      [
+        "The middle block is your comparison table. The two blocks before and after it stay fixed. Change only the middle until all five durations add to 15.",
+        "中间一段是比较表，左右各两段保持固定。只改中间一段，使五段时长合计15分钟。"
+      ]
+    ]
+  }
+}

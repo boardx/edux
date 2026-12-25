@@ -1,0 +1,131 @@
+{
+  "id": 12,
+  "hook": [
+    "Did two studies disappear?",
+    "两篇研究消失了吗？"
+  ],
+  "scene": [
+    "A query returns IDs 01–12 in both runs, ten per page. The first run sorts ascending and the second descending. Which records changed?",
+    "两次检索都返回 01 至 12 号记录，每页十条。首次升序，第二次降序。哪些记录改变了？"
+  ],
+  "claim": [
+    "AI says the database removed studies 01 and 02 because they left page one.",
+    "AI 说 01 和 02 从首页消失，说明数据库删除了这两项研究。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "First page",
+        "第一页"
+      ],
+      "text": [
+        "The descending page ends at ID 03.",
+        "降序排列的首页最后一条为 03。"
+      ],
+      "valid": true,
+      "why": [
+        "Ten entries counted backward from 12 end at 03.",
+        "从 12 倒着数十条，最后是 03。"
+      ]
+    },
+    {
+      "name": [
+        "Missing records",
+        "缺失记录"
+      ],
+      "text": [
+        "IDs 01 and 02 have been removed from the index.",
+        "01 和 02 已从索引中删除。"
+      ],
+      "valid": false,
+      "why": [
+        "Both runs still contain every ID from 01 to 12.",
+        "两次结果都含有从 01 至 12 的全部编号。"
+      ]
+    },
+    {
+      "name": [
+        "New arrivals",
+        "新出现记录"
+      ],
+      "text": [
+        "IDs 11 and 12 entered the first page.",
+        "11 和 12 进入了首页。"
+      ],
+      "valid": true,
+      "why": [
+        "They moved from the ascending second page to the top of the descending results.",
+        "两条记录由升序第二页移到了降序结果的顶部。"
+      ]
+    }
+  ],
+  "twist": [
+    "Seven of the old first ten were eligible, including 01 and 02. Only 11 qualifies among the two newcomers. How many qualify now on page one?",
+    "原首页七条合格，其中包括 01 和 02。新进首页的两条中仅 11 合格。现在首页几条合格？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Seven, since the total match count stayed constant.",
+        "七条，因匹配总数未变。"
+      ],
+      "why": [
+        "Constant total matches can mask a shift in first-page eligibility.",
+        "匹配总数不变，首页合格数量仍会变化。"
+      ]
+    },
+    {
+      "text": [
+        "Five, after removing both displaced titles.",
+        "五条，减掉两条移出的记录。"
+      ],
+      "why": [
+        "This loses track of newly visible eligible record 11.",
+        "这种算法漏掉了新进入首页且合格的 11 号。"
+      ]
+    },
+    {
+      "text": [
+        "Six, after two leave and one qualifies.",
+        "六条，移出两条，新增一条合格记录。"
+      ],
+      "why": [
+        "The first page retains five eligible records and gains one, even with identical overall coverage.",
+        "原来合格的保留五条，新增一条，总覆盖范围不变。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What would you save to tell a ranking change from a true change in coverage?",
+    "你会保留哪些数据来区分排名变化与真实覆盖变化？"
+  ],
+  "zh": {
+    "seed": "查找有关大学一年级学生写作同伴反馈的研究。本次模拟假设所有记录都是研究，标题已提供完整的资格判断信息。保留英文原题以便检索。A ‘Peer feedback on writing in first-year university’, B ‘Peer review of essays by university freshmen’, C ‘Peer feedback on writing in secondary school’, D ‘Teacher feedback on first-year university writing’, E ‘Peer feedback on first-year university presentations’, F ‘Classmate comments on essays by first-year undergraduates’. 短语可在任何位置匹配，忽略大小写。",
+    "sessions": [
+      "先手动分类六篇研究标题，再用人工答案检验 AI 的窄检索式与扩展式。",
+      "在纸上模拟 13 篇标题的索引，按精确词组、每页条数和排序核查 AI 检索结果。",
+      "独立筛选前十条记录，对照模型质疑核查关于大一新生和研究生的争议决定。",
+      "请另一组按两种排序复跑检索并说明覆盖数，回应 AI 对排名的质疑。"
+    ],
+    "prompts": [
+      "给出匹配精确短语“peer feedback” AND “writing”的窄检索式，再给出涵盖这些标题各概念同义词的宽布尔检索式。只输出检索式。",
+      "模拟标题检索 (‘peer feedback’ OR ‘peer review’ OR ‘classmate comments’) AND (‘writing’ OR ‘essays’) AND (‘university’ OR ‘undergraduates’)。按顺序列出所有命中编号，每十条分页，解释未匹配的词。",
+      "针对 02“Peer review of essays by university freshmen”和 05“Peer review of university essays by postgraduate writers”质疑评审者的决定。分别依据研究人群规则说明理由，追问缺少年级信息时会有什么变化。",
+      "01 至 12 号匹配结果改用降序排列且每页十条，质疑“两项研究消失”的说法。追问如何区分换页和丢失的记录，不给最终计数。"
+    ],
+    "outcome": "测量 AI 检索式扩展和排序对结果的影响，区分漏检和位置变化。",
+    "artifact": "检索日志，含两版 AI 检索式、手工标出的命中项、筛选争议和带日期的复跑结果。",
+    "evidence": "保存 AI 原始与扩展检索式、人工筛选答案和两次带日期的复跑日志，标明位置或资格改变的编号。",
+    "rubric": [
+      "日志包含完整检索式、服务名称、过滤条件和日期。",
+      "独立核验两个 AI 检索式的合格命中数、合格漏检数和无关命中数。",
+      "有争议的筛选决定均按资格规则给出书面理由。"
+    ],
+    "cases": [
+      "使用虚构的码头学术索引快照 1。只检索标题，精确匹配短语，不区分大小写，不设过滤条件，按编号升序排列，每页十条。所有记录均为研究。以下为供匹配的英文原题。01 Peer feedback on first-year university writing. 02 Peer review of essays by university freshmen. 03 Peer feedback on final-year university writing. 04 Classmate comments on essays by first-year undergraduates. 05 Peer review of university essays by postgraduate writers. 06 Peer feedback on essays by first-year university students. 07 Peer feedback on writing by second-year undergraduates. 08 Classmate comments on first-year university writing. 09 Peer review of writing by first-year undergraduates. 10 Peer feedback on essays by university freshmen. 11 Peer feedback on university writing by first-year students. 12 Classmate comments on essays by second-year undergraduates. 13 Teacher feedback on university essays by freshmen.",
+      "筛选快照 1 的 01 至 10 号。纳入大学一年级写作者，包括大学新生和本科一年级学生。接受同伴或同学评阅的文章或写作。排除更高年级和研究生。一名评审以没有原词“first-year”为由排除 02，另一名因含“peer review”和“essays”而纳入 05。假设各标题已给出完整信息。",
+      "第二组拿到快照 2，13 条记录均未改变，默认排序改为按编号降序。用默认排序和恢复升序各运行一次原检索式。对照快照 1 日志比较两个首页，再检查所有匹配的标题。主管声称服务方删除了两项相关研究。"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7.5,
+    7.5,
+    7,
+    7
+  ],
+  "problem": "第二项一对一连线使我误以为 C 只能有一个成因，导致证据表漏掉“不再需要服务”。",
+  "source": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
+  "finding": "GOV.UK 建议每条观察单独记录。这里将一句虚构话中的两件事拆开记录，另保留共同事件编号。",
+  "change": "重写第二项提示与解释，明确映射依据和计数单位。",
+  "check": "反馈中可同时看到两项编码、一次缺席。",
+  "next": "能否在接触 AI 之前明确最终报告的证据边界？",
+  "patch": {
+    "edits": [
+      {
+        "step": 2,
+        "task": [
+          "Match the four proposed labels to their sources. This list need not cover every observation.",
+          "把四个候选标签配回来源。这些标签未必覆盖所有观察。"
+        ],
+        "why": [
+          "C1 supports a cancellation barrier. Its first clause separately says the need ended. Keep both notes under C1, counting one absence. Anxiety has no supporting excerpt.",
+          "C1 后半句支持取消困难，前半句另记需求消失。两条观察同属 C1，只计一次缺席。焦虑没有引文支持。"
+        ]
+      }
+    ]
+  }
+}

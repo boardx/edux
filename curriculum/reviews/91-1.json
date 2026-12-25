@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6,
+    7.5,
+    6.5,
+    6,
+    5
+  ],
+  "problem": "结课要求两份同伴修订，独学者无法取得，且缺少可直接折叠的内容，容易把虚构反馈写成试教证据。",
+  "source": "https://teaching.cornell.edu/teaching-resources/active-collaborative-learning/collaborative-learning/incorporating-short-peer",
+  "finding": "康奈尔的同伴讨论法先个人思考再配对讨论。提供标注为模拟的两种初判可保留先独立后比较的顺序。",
+  "change": "补齐纸面折页和独学演练两种模拟立场。",
+  "check": "在没有真人同伴时可独立排练并区分真实记录。",
+  "next": "如何引导学生亲自找出起始差距？",
+  "patch": {
+    "resources": [
+      "Solo rehearsal kit. Fold four panels so later panels stay hidden. 1 · Final marks 84 and 74. 2 · AI attributes the gap to attendance. 3 · Starting marks 78 and 68. 4 · Blank revision. Write your prediction first. Then revise two simulated peer claims, “The higher final mark proves impact” and “Equal gains prove no impact.” Label both as rehearsal, not observed student data.",
+      "独学演练包。四折页每次只展开一栏。①末分84与74。②AI把差距归于参加工作坊。③起分78与68。④留白修订。先写自己的预测，再分别修订两条模拟同伴初判“末分更高证明有效”“涨幅相同证明无效”。两份均注明演练，不能当作学生实测记录。"
+    ]
+  }
+}

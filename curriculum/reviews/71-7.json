@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    7.5
+  ],
+  "problem": "库存卡有两个版本，若学生得到新卡后直接覆盖旧结果，纸单失误原因将无法判断。",
+  "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+  "finding": "MDN 说明缓存过期后可向来源重新验证。模拟借用这一思路，分别保留旧卡和重查结果。",
+  "change": "增加查错次序和同步重测做法。",
+  "check": "重测保留旧结果，两边均用 v2 另判。",
+  "next": "哪些环节应写入可复用指令？",
+  "patch": {
+    "rescue": [
+      [
+        "Mark the day and speaker count. If either is missing, ask for it. Otherwise request the stock row and wait before naming a kit.",
+        "圈出日期和发言人数。缺什么就问什么，齐全时请求库存行，等回复再说套装名。"
+      ],
+      [
+        "Keep the first reply. Check the stock version before blaming the adviser. Repeat with the same current row on both sides and record a separate result.",
+        "保留首份回复。判断顾问对错前先查库存版本。两边改用同一最新行重试，另记结果。"
+      ]
+    ]
+  }
+}

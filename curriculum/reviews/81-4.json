@@ -1,0 +1,33 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    6.5,
+    7.5
+  ],
+  "problem": "第2题看到B受阻、D求助就容易认为两人都没提交，第4题又以查阅报告收尾。",
+  "source": "https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem",
+  "finding": "英国服务标准强调跨团队解决完整用户问题。求助、受阻、提交必须分别取证。",
+  "change": "改写两题反馈，把查收与办结证据串联。",
+  "check": "能说清记录能证明的最后状态。",
+  "next": "时钟图怎样对应实际求助窗口？",
+  "patch": {
+    "edits": [
+      {
+        "step": 2,
+        "hint": [
+          "Read the last verb in each record. Does it show contact, a blocked screen or a finished submission? Silence is not an outcome.",
+          "读每条记录的最后一个动作。是接触、界面受阻，还是已提交？沉默不是结果。"
+        ]
+      },
+      {
+        "step": 4,
+        "why": [
+          "Open → freeze → timestamp → adviser review. The last event proves a report was read. Only a separate success receipt would let you record completion. A later submission would not erase the earlier block.",
+          "打开→卡住→时间戳→顾问查阅。末项只证明读过报告。还需独立的成功回执才能记作办结。事后成功也不能抹去先前受阻。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Convert minutes to hours and use a calculator to compare a monthly bill with total costs.",
+    "会把分钟换算为小时，能用计算器比较月账单和总成本。"
+  ],
+  "outcomes": [
+    [
+      "Compute per-clip contribution at 3, 6 and 12 review minutes, including transcription and labor.",
+      "计入转写和人工，计算复核 3、6、12 分钟时每段的边际贡献。"
+    ],
+    [
+      "Check both feasible break-even volumes against the preceding whole clip and explain why the third scenario fails.",
+      "对两个可行保本点分别验算少一段时的结果，解释第三种情境为何无法保本。"
+    ],
+    [
+      "Price a 120-clip package within $700, specify advance notice and an overage rate, then stress-test seven-minute reviews.",
+      "在 700 美元内给 120 段视频报价，写明超额单价和预先通知方式，再测试复核 7 分钟的情境。"
+    ]
+  ],
+  "standard": [
+    "Show the $5 plan at 99/100 and 157/158 clips. Compare B at 100 and 101. For 120 clips, cover $678 without exceeding $700 and state the loss against $726 at seven minutes.",
+    "验算 5 美元方案在 99/100 段及 157/158 段的盈亏，对照 B 在 100 和 101 段的账单。120 段报价须覆盖 678 美元且不超 700 美元，并算出 7 分钟时相对 726 美元成本的亏损。"
+  ],
+  "boundary": [
+    "AI may propose pricing formulas. You check units, rounding, the sign of contribution and every term of the buyer offer.",
+    "AI 可建议定价公式。你须核查单位、取整、边际贡献正负及报价条款。"
+  ],
+  "transfer": [
+    "In a week, review wages rise to $30 per hour. At six minutes per clip and 120 clips, can the original ceiling still cover cost? Show your calculation.",
+    "一周后，复核时薪升至 30 美元。每段 6 分钟、共 120 段，原预算上限还能覆盖成本吗？列出算式。"
+  ],
+  "evidence": {
+    "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/acca/f5/examinersreports/MJ25%20PM%20examiner%27s%20report.pdf#page=5",
+    "title": "ACCA · Performance Management Examiner’s Report, March/June 2025, p. 5",
+    "finding": [
+      "ACCA calculates break-even units by dividing fixed costs by unit contribution. Check that each sale contributes toward fixed costs before dividing.",
+      "ACCA 用固定成本除以单位边际贡献计算保本量。代入前先检查每笔销售能否分担固定成本。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "Each clip earns USD 5, costs USD 0.50 to transcribe and takes three minutes of review at USD 24 per hour. Choose the amount left toward monthly overhead per clip.",
+        "每段收入5美元、转写0.50美元，复核用3分钟，时薪24美元。 选出每段可用于抵扣月固定成本的金额。"
+      ],
+      "options": [
+        [
+          "USD 4.50",
+          "4.50美元"
+        ],
+        [
+          "USD 3.80",
+          "3.80美元"
+        ],
+        [
+          "USD 3.30",
+          "3.30美元"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "5 − 0.50 − 24 × 3/60 = 3.30. Omitting either variable expense overstates contribution.",
+        "5减0.50再减24乘3除60，得3.30美元。遗漏任一变动费用都会高估贡献。"
+      ]
+    },
+    {
+      "stem": [
+        "Review slows to twelve minutes at USD 24 per hour. Transcription costs USD 0.50, price remains USD 5 and monthly overhead is USD 330. Choose a correct interpretation of the AI break-even formula.",
+        "复核延长至12分钟，时薪24美元，转写0.50美元，售价仍为5美元，月固定成本330美元。 选择对 AI 保本公式的正确解读。"
+      ],
+      "options": [
+        [
+          "No positive volume breaks even",
+          "任何正业务量都不能保本"
+        ],
+        [
+          "Break-even at 1,100 clips",
+          "1100段保本"
+        ],
+        [
+          "Break-even at 66 clips",
+          "66段保本"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Labor costs 4.80 and transcription 0.50, so each clip loses 0.30 before overhead. Taking an absolute value hides that loss.",
+        "人工4.80加转写0.50，每段扣固定成本前已亏0.30美元。取绝对值会掩盖亏损。"
+      ]
+    },
+    {
+      "stem": [
+        "A trial has $300 overhead and $3 contribution per clip. AI always adds one after division and recommends 101.",
+        "试点固定费300美元，每段贡献3美元。AI 说除完总要加一，建议101段。"
+      ],
+      "options": [
+        [
+          "100 covers the full amount.",
+          "100段已足额覆盖。"
+        ],
+        [
+          "101 is the minimum.",
+          "最少101段。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "99 covers $297, 100 covers $300. Round up only when a fractional clip remains.",
+        "99段仅297，100段正好300。只有出现不足一段的余数才需要进位。"
+      ]
+    },
+    {
+      "stem": [
+        "A buyer permits fewer clips at a $700 cap. Seven-minute reviews stay. Overhead $330, variable cost $3.30 per clip. Which batch fits?",
+        "买方同意缩量，预算700美元。保留七分钟复核，固定费330，每段变动成本3.30。哪批能覆盖成本？"
+      ],
+      "options": [
+        [
+          "115 clips.",
+          "115段。"
+        ],
+        [
+          "110 clips.",
+          "110段。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "110 costs $693. 115 costs $709.50. Confirm the new terms first.",
+        "110段成本693美元，115段成本709.50美元。签约前仍须确认新数量和总价。"
+      ]
+    }
+  ]
+}

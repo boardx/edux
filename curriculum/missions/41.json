@@ -1,0 +1,644 @@
+{
+  "id": 41,
+  "comparator": {
+    "name": "Learning How to Learn · Coursera",
+    "url": "https://www.coursera.org/learn/learning-how-to-learn/",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The online course ranges from memory to procrastination. Here you run one focused reading experiment and check how AI previews affect recall.",
+      "线上课涵盖记忆和拖延等主题。本课集中做一次阅读实验，检验 AI 提示如何影响回忆，所需时间较短。"
+    ]
+  },
+  "project": [
+    "Generate two matched AI previews, run both timing orders with a peer, attach four-field recall scores and revise a one-page deadline protocol.",
+    "生成两条条件匹配的 AI 提示，与同伴测试两种顺序，附四项回忆评分并修订一页截止时间核对规程。"
+  ],
+  "projectMinutes": 30,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        0,
+        3
+      ],
+      "title": [
+        "What did you miss?",
+        "漏掉了什么？"
+      ],
+      "goal": [
+        "The notice gives Lab 4, Thursday 14:00, a paper sketch and registration by Tuesday noon. AI says “Lab 4, Thursday 14:00, bring a sketch.”",
+        "原通知为 4 号实验室、周四 14:00、纸质草图、周二中午前报名。AI 写“4 号实验室，周四 14:00，带草图”。"
+      ],
+      "task": [
+        "Mark every field fully recoverable from the preview alone.",
+        "选出仅凭提示就能完整还原的所有字段。"
+      ],
+      "items": [
+        [
+          "Location",
+          "地点"
+        ],
+        [
+          "Registration cutoff",
+          "报名期限"
+        ],
+        [
+          "Item and format",
+          "物品及形式"
+        ],
+        [
+          "Day and time",
+          "日期与时刻"
+        ]
+      ],
+      "hint": [
+        "Would a digital copy satisfy the original?",
+        "电子版是否符合原要求？"
+      ],
+      "why": [
+        "The preview keeps two complete fields. Counting the sketch as complete hides the lost paper requirement.",
+        "提示只完整保留两项，把草图算作完整信息会掩盖纸质要求的遗漏。"
+      ],
+      "transfer": [
+        "Which missing field would stop someone from attending?",
+        "漏掉哪项可能让人无法参加？"
+      ],
+      "source": {
+        "name": "Simons & Chabris · Inattentional blindness",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10694957/",
+        "finding": [
+          "In a visual monitoring study, task difficulty affected detection of an unexpected object. This motivates checking omissions separately in reading.",
+          "视觉监测实验发现，任务难度影响意外物体的发现率。阅读中的遗漏值得另行检验。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "Separate the cues",
+        "分清提示作用"
+      ],
+      "goal": [
+        "An app flashes a message, asks a question before reading, shows the source and later tests memory with the source hidden.",
+        "应用依次弹出消息、提出阅读前问题、展示原文，最后遮住原文测试记忆。"
+      ],
+      "task": [
+        "Match each event to its role in the experiment.",
+        "将每个事件与实验中的作用配对。"
+      ],
+      "items": [
+        [
+          "Silent banner",
+          "静音横幅"
+        ],
+        [
+          "Where is the lab?",
+          "实验室在哪？"
+        ],
+        [
+          "Full notice",
+          "完整通知"
+        ],
+        [
+          "Closed-book answer",
+          "闭卷作答"
+        ]
+      ],
+      "targets": [
+        [
+          "Advance question",
+          "前置问题"
+        ],
+        [
+          "Recall measure",
+          "回忆指标"
+        ],
+        [
+          "Possible interruption",
+          "潜在干扰"
+        ],
+        [
+          "Reference text",
+          "核对原文"
+        ]
+      ],
+      "hint": [
+        "Can a message distract you without a reply?",
+        "不回复的消息也能分心吗？"
+      ],
+      "why": [
+        "The banner may interrupt even without interaction. Only the closed-book response measures unaided recall.",
+        "即使不点开，横幅也可能造成干扰。只有闭卷回答能测独立回忆。"
+      ],
+      "transfer": [
+        "How would you isolate the effect of a vibration?",
+        "怎样单独测试振动的影响？"
+      ],
+      "source": {
+        "name": "Stothart et al. · Notification cost",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26121498/",
+        "finding": [
+          "Receiving a phone notification disrupted performance on an attention task even when participants did not interact with the device.",
+          "在一项注意力任务中，即使参与者没操作设备，收到手机通知也会干扰表现。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "answer": [
+        1
+      ],
+      "title": [
+        "A question before reading",
+        "阅读前的一问"
+      ],
+      "goal": [
+        "An AI asks about location before a test. Location recall rises. The team claims the entire notice is easier to remember.",
+        "AI 在测试前询问地点，地点回忆率上升。团队称整份通知都更容易记住了。"
+      ],
+      "task": [
+        "Choose a test of improvement beyond the prompted field.",
+        "选择能检验未提示字段是否也有进步的测试。"
+      ],
+      "items": [
+        [
+          "Repeat only the location question",
+          "只重复地点题"
+        ],
+        [
+          "Compare unprompted deadlines with a control group",
+          "与对照组比较未提示的期限记忆"
+        ],
+        [
+          "Ask for confidence about the whole text",
+          "询问对整篇文章的信心"
+        ]
+      ],
+      "effects": [
+        [
+          "This measures the targeted fact again.",
+          "再次测量的只是目标事实。"
+        ],
+        [
+          "This tests recall of a different fact against a baseline.",
+          "这会对照基准测量另一项事实的回忆。"
+        ],
+        [
+          "Confidence supplies no deadline score.",
+          "信心不能提供期限回忆成绩。"
+        ]
+      ],
+      "hint": [
+        "Which measure requires remembering a different fact?",
+        "哪项测量要求记住另一条事实？"
+      ],
+      "why": [
+        "Only the deadline comparison checks transfer directly. Better location scores alone cannot establish it.",
+        "只有期限对照能直接检验迁移，地点分数提高不能证明迁移。"
+      ],
+      "transfer": [
+        "What extra field would matter in a safety briefing?",
+        "安全说明中还需检验哪个字段？"
+      ],
+      "source": {
+        "name": "Guessing as a learning intervention · Meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37640836/",
+        "finding": [
+          "The reported effect size was 0.54 for prequestioned material and 0.04 for generalization to other material.",
+          "综述报告，预先提问内容的效应量为 0.54，迁移到其他内容的效应量为 0.04。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        15
+      ],
+      "title": [
+        "Keep exposure equal",
+        "控制阅读时长"
+      ],
+      "goal": [
+        "Each trial allows 60 seconds before recall. Reading the notice requires exactly 45 seconds. The AI preview occupies the rest.",
+        "每轮回忆前共有 60 秒，原文固定读 45 秒，剩余时间看 AI 提示。"
+      ],
+      "task": [
+        "Set the preview duration to use the full allowance.",
+        "调节提示时长，恰好用完总时间。"
+      ],
+      "range": [
+        0,
+        30,
+        10
+      ],
+      "unit": [
+        "seconds",
+        "秒"
+      ],
+      "hint": [
+        "Which interval stays fixed?",
+        "哪段时长固定？"
+      ],
+      "why": [
+        "60 − 45 = 15 seconds. A longer preview changes total exposure and confounds the timing test.",
+        "60 减 45 等于 15 秒。提示再长就会改变总接触时间，干扰时机检验。"
+      ],
+      "transfer": [
+        "How would you vary the delay before recall while holding reading time fixed?",
+        "阅读时长固定时，怎样调整回忆前的延迟？"
+      ],
+      "source": {
+        "name": "Glanzer & Cunitz · Free recall",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022537166800440",
+        "finding": [
+          "Separate experiments varied presentation rate and the delay before recall to study different portions of the serial position curve.",
+          "研究分别改变呈现速度和回忆前的延迟，以研究系列位置曲线的不同部分。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "title": [
+        "Reverse the second trial",
+        "第二轮倒序"
+      ],
+      "goal": [
+        "Reader 2 sees the full B notice before its preview. Reader 2 then sees the A preview before its full notice. Each pair stays together.",
+        "读者 2 先看 B 原文再看 B 提示，随后先看 A 提示再看 A 原文，每组材料连续展示。"
+      ],
+      "task": [
+        "Arrange the four screens for this reader.",
+        "为该读者排列四个画面。"
+      ],
+      "items": [
+        [
+          "A preview",
+          "A 提示"
+        ],
+        [
+          "A notice",
+          "A 原文"
+        ],
+        [
+          "B notice",
+          "B 原文"
+        ],
+        [
+          "B preview",
+          "B 提示"
+        ]
+      ],
+      "hint": [
+        "Which packet opens the trial?",
+        "哪份材料先打开？"
+      ],
+      "why": [
+        "B runs source first and A runs preview first. Opening both with the preview would remove the timing contrast.",
+        "B 先原文，A 先提示。如果都先提示，就失去了时机对照。"
+      ],
+      "transfer": [
+        "What order should a colleague run to balance practice effects?",
+        "同事应采用什么顺序来平衡练习效应？"
+      ],
+      "source": {
+        "name": "Portland State University · Counterbalancing",
+        "url": "https://web.pdx.edu/~newsomj/uvclass/ho_counterbalancing.pdf",
+        "finding": [
+          "Using a single order can confound practice with treatment. Reversing order for half the participants helps separate these effects.",
+          "统一顺序可能混淆练习与处理效果。让半数参与者反转顺序有助于区分二者。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "answer": [
+        1,
+        2
+      ],
+      "title": [
+        "Test next week",
+        "下周再测"
+      ],
+      "goal": [
+        "You want a one-week measure of independent retention. A test qualifies only if it occurs seven days later without visible answers.",
+        "要测一周后的独立保持效果，必须七天后测试且看不到答案。"
+      ],
+      "task": [
+        "Select all eligible observations.",
+        "选择全部符合要求的观察。"
+      ],
+      "items": [
+        [
+          "Day 7 with the notice open",
+          "第七天看原文回答"
+        ],
+        [
+          "Day 7 fill an empty calendar from memory",
+          "第七天凭记忆填写空白日历"
+        ],
+        [
+          "Day 7 spoken recall from memory",
+          "第七天凭记忆口述"
+        ],
+        [
+          "Immediate closed-book quiz",
+          "立即闭卷测试"
+        ]
+      ],
+      "hint": [
+        "Check both when and how the answer is produced.",
+        "同时检查何时作答以及如何作答。"
+      ],
+      "why": [
+        "Both delayed retrieval tasks qualify. Reopening the notice turns recall into lookup.",
+        "两种延后提取任务都合格，重新打开通知会把回忆变成查找。"
+      ],
+      "transfer": [
+        "How could you compare retrieval with rereading in a staff workshop?",
+        "如何在员工培训中比较提取练习和重读？"
+      ],
+      "source": {
+        "name": "Roediger & Karpicke · Test-enhanced learning",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "finding": [
+          "Restudy had an advantage at five minutes, while prior testing improved recall on delayed tests at two days or one week.",
+          "重读在五分钟测试时占优，而先前测试在两天或一周后的延迟测验中更有利于回忆。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "title": [
+        "Build a reminder",
+        "设计提醒"
+      ],
+      "goal": [
+        "Exhibitors register by Sunday 18:00 and meet Tuesday at 11:30 carrying a printed photo. Public entry is at noon.",
+        "参展人周日 18:00 前报名，周二 11:30 带纸质照片集合，公众中午入场。"
+      ],
+      "task": [
+        "Match each cue to the action it should trigger.",
+        "把每条线索与应触发的行动配对。"
+      ],
+      "items": [
+        [
+          "Sunday 17:00 alert",
+          "周日 17:00 提醒"
+        ],
+        [
+          "Packing checklist",
+          "装包清单"
+        ],
+        [
+          "Tuesday 11:30",
+          "周二 11:30"
+        ],
+        [
+          "Tuesday noon",
+          "周二正午"
+        ]
+      ],
+      "targets": [
+        [
+          "Exhibitor gathering",
+          "参展人集合"
+        ],
+        [
+          "Submit registration",
+          "提交报名"
+        ],
+        [
+          "Admit visitors",
+          "观众入场"
+        ],
+        [
+          "Pack photo print",
+          "放入纸质照片"
+        ]
+      ],
+      "hint": [
+        "Who is each time meant for?",
+        "每个时刻分别针对谁？"
+      ],
+      "why": [
+        "Sunday’s alert precedes the cutoff by an hour. Following the public entry time would make an exhibitor 30 minutes late.",
+        "周日提醒比截止早一小时，若按公众入场时间走，参展人会迟到半小时。"
+      ],
+      "transfer": [
+        "What cue would work if a phone notification failed?",
+        "手机通知失效时还可以用什么线索？"
+      ],
+      "source": {
+        "name": "Implementation intention and prospective memory · Review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25639373/",
+        "finding": [
+          "A review of 36 comparisons examined plans linking a future situation to a specific action and found benefits for healthy young adults.",
+          "一项纳入 36 组比较的综述发现，把未来情境与具体行动挂钩对健康青年有益。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 4,
+      "answer": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "title": [
+        "Return after a call",
+        "来电后继续"
+      ],
+      "goal": [
+        "A call interrupts your deadline audit. Save a resumption note before switching, then reopen it after the call and verify the outstanding date.",
+        "电话打断了期限核查。切换前留下续办记录，通话后重开记录，核对待查日期。"
+      ],
+      "task": [
+        "Sequence the interruption and recovery.",
+        "排列中断和恢复的步骤。"
+      ],
+      "items": [
+        [
+          "Verify cutoff against source",
+          "对照来源核实期限"
+        ],
+        [
+          "Handle call",
+          "接听电话"
+        ],
+        [
+          "Reopen saved note",
+          "重开记录"
+        ],
+        [
+          "Save pending field and source",
+          "保存待查字段与来源"
+        ]
+      ],
+      "hint": [
+        "What must be ready before the switch?",
+        "切换前必须准备好什么？"
+      ],
+      "why": [
+        "Saving the pending field first makes a precise return possible. Skipping it risks treating an unchecked date as settled.",
+        "先记待查字段，返回时才有准确落点。跳过这步可能误把未核实的日期当成定论。"
+      ],
+      "transfer": [
+        "What would your note contain before handing the audit to a colleague?",
+        "交给同事继续核查前，你的记录应包含哪些内容？"
+      ],
+      "source": {
+        "name": "University of Washington · Interrupted tasks",
+        "url": "https://www.washington.edu/news/2018/01/16/task-interrupted-a-plan-for-returning-helps-you-move-on/",
+        "finding": [
+          "Four studies examined interruption under time pressure and how a short resumption plan helps people shift attention.",
+          "四项研究考察时间压力下的中断，以及简短续办计划怎样帮助转移注意力。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "answer": [
+        75
+      ],
+      "title": [
+        "Score factual coverage",
+        "计算事实覆盖率"
+      ],
+      "goal": [
+        "A preview preserves the room, exact start and paper format but omits the deadline. Four fields carry equal weight.",
+        "提示保留房间、准确开始时间和纸质形式，漏掉期限。四个字段权重相同。"
+      ],
+      "task": [
+        "Report the percentage of fully supported fields.",
+        "报告完整保留的字段百分比。"
+      ],
+      "range": [
+        0,
+        100,
+        50
+      ],
+      "unit": [
+        "%",
+        "%"
+      ],
+      "hint": [
+        "What fraction of the four fields survived?",
+        "四项中有几项得到保留？"
+      ],
+      "why": [
+        "3 ÷ 4 × 100 = 75%. A high coverage score can still hide a deadline omission that blocks attendance.",
+        "3 除以 4 再乘 100 等于 75%。高覆盖率也可能漏掉影响出席的报名期限。"
+      ],
+      "transfer": [
+        "How would you separately flag any invented date?",
+        "怎样另行标记捏造的日期？"
+      ],
+      "source": {
+        "name": "Maynez et al. · Faithfulness in summarization",
+        "url": "https://aclanthology.org/2020.acl-main.173/",
+        "finding": [
+          "Human evaluation found unsupported content in summaries from the systems studied, motivating checks against the input document.",
+          "人工评估在受测系统的摘要中发现无依据的内容，因此需要对照输入原文核查。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "answer": [
+        2
+      ],
+      "title": [
+        "From survey to policy",
+        "从调查到规则"
+      ],
+      "goal": [
+        "A survey collected 936 AI work examples from 319 workers. Your department wants proof that delaying AI improves recall of deadlines.",
+        "调查从 319 位工作者收集了 936 个 AI 工作实例。院系想验证延后使用 AI 是否能改善期限记忆。"
+      ],
+      "task": [
+        "Choose the strongest local evidence plan.",
+        "选出最有力的本地取证方案。"
+      ],
+      "items": [
+        [
+          "Count each story as a controlled trial",
+          "把每个事例都视为对照试验"
+        ],
+        [
+          "Ask which timing feels easier",
+          "询问哪种时机感觉更轻松"
+        ],
+        [
+          "Compare timing orders and score missed deadlines",
+          "比较两种顺序并统计漏记期限次数"
+        ]
+      ],
+      "effects": [
+        [
+          "Stories describe experience without assigning timing.",
+          "事例描述经历，未分配提示时机。"
+        ],
+        [
+          "Ease is a perception measure.",
+          "轻松程度是主观感受指标。"
+        ],
+        [
+          "This directly records the intended outcome.",
+          "这会直接记录目标结果。"
+        ]
+      ],
+      "hint": [
+        "What would a missed deadline look like in your data?",
+        "如何在数据里识别一次期限遗漏？"
+      ],
+      "why": [
+        "A balanced trial can compare actual misses. The survey sampled work experiences and cannot by itself establish a timing effect.",
+        "平衡顺序的试验可对比实际遗漏，工作经验调查本身无法证明提示时机的影响。"
+      ],
+      "transfer": [
+        "What result would justify abandoning your initial reading rule?",
+        "什么结果会让你放弃最初的阅读规则？"
+      ],
+      "source": {
+        "name": "Lee et al. · GenAI and critical thinking, CHI 2025",
+        "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/",
+        "finding": [
+          "The study gathered 936 reported uses from 319 knowledge workers to investigate their perceptions of critical thinking with generative AI.",
+          "研究从 319 位知识工作者收集 936 个自述实例，探讨他们对生成式 AI 使用中批判性思考的感受。"
+        ]
+      }
+    }
+  ]
+}

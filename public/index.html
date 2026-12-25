@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education X — Interactive AI lessons for universities</title>
+<meta name="description" content="Run a ten-minute AI challenge, collect anonymous responses and spot what to discuss next. 100 bilingual cases for university classrooms.">
+<meta property="og:title" content="Education X — Teach students to question AI">
+<meta property="og:image" content="https://edux.us/art/hero.webp">
+<link rel="icon" href="/mark.svg?v=3" type="image/svg+xml">
+<link rel="preload" href="/dm.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/art/hero.webp" as="image">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/play.css">
+<link rel="stylesheet" href="/learn.css">
+<link rel="stylesheet" href="/pilot-learner.css">
+<link rel="stylesheet" href="/sketch.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a href="/" class="brand" aria-label="Education X">Education<img width="38" height="34" alt="X" src="/mark.svg?v=3"></a>
+<nav id="nav">
+<a class="navactive" href="#courses" data-zh="课程库">Courses</a>
+<a href="#study" data-zh="我的学习">My learning</a>
+<a href="#paths" data-zh="学习路径">Learning paths</a>
+<a href="#universities" data-zh="院校合作">For universities</a>
+<a href="#classes" data-zh="我的课堂">My classes</a>
+</nav>
+<div class="actions">
+<button id="language" aria-label="Switch language · 切换语言"><span data-i="globe"></span><span data-zh="中文">EN</span><span data-i="down"></span></button>
+<a href="#saved" class="savednav"><span data-i="bookmark"></span><span data-zh="收藏">Saved</span><span id="number"></span></a>
+<button id="menu" aria-expanded="false" aria-label="Menu" data-i="menu"></button>
+</div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<h1>Teach students to<br><em>question AI.</em></h1>
+<p data-zh="用 10 分钟，让学生找证据、检验 AI 的判断。扫码加入，看看全班最容易在哪一步出错。">Run a 10-minute case in class. Students check an AI claim against the evidence. See where they got stuck.</p>
+<div class="buttons">
+<a class="btn primary" id="teach" href="#teach-21"><span data-zh="发起一节课">Start a class</span><span data-i="right"></span></a>
+<a class="btn cream" id="start" href="#play-21"><span data-i="play"></span><span data-zh="学生视角体验">Try as a student</span></a>
+</div>
+<a class="plan-shortcut" href="#planner"><span data-i="spark"></span><span data-zh="用 AI 设计教学计划">Plan a syllabus with AI</span></a>
+</div></section>
+<section class="wrap library" id="courses">
+<a class="faculty-call" href="/faculty"><span data-i="bookmark"></span><span><strong data-zh="招募高校教师评审">University instructors wanted</strong><span data-zh="查阅 20 门双语大纲，申请独立评审。">Read 20 bilingual outlines and apply to review.</span></span><span data-i="right"></span></a>
+<div class="study-invite" id="continueStudy"></div>
+<div class="toolbar">
+<div><h2 data-zh="课程库">Course library</h2><div id="mastery"></div></div>
+<div class="searchbox"><label class="search"><span data-i="search"></span><input type="search" placeholder="Search courses" aria-label="Search courses" id="search" maxlength="100"></label>
+<button class="filters" id="filters" aria-expanded="false"><span data-i="sliders"></span><span data-zh="筛选">Filters</span><span id="activecount"></span></button></div>
+</div>
+<div class="jobbar">
+<div id="scope"></div>
+<label class="job-select"><span data-zh="目标岗位">Target role</span><select id="job"></select></label>
+<span id="match" role="status"></span>
+</div>
+<div id="job-brief"></div>
+<div class="chips" id="chips" aria-label="Topics"></div>
+<div id="filterbox" hidden></div>
+<div class="grid" id="grid"></div>
+<div class="endlist" id="more"></div>
+<noscript>JavaScript is required for search and planning. <a href="/Education-X.zip">Download all teaching materials.</a></noscript>
+</section>
+</main>
+<footer><div class="wrap foot"><a href="/" class="brand" aria-label="Education X">Education<img width="38" height="34" alt="X" src="/mark.svg?v=3"></a><a href="#about" data-zh="研究与方法">Our approach</a><a href="#universities" data-zh="院校合作与价格">Plans & pilots</a><a href="#privacy" data-zh="隐私">Privacy</a><span>© 2026 Education X</span></div></footer>
+<dialog id="panel" aria-labelledby="subject"><div class="bar"><button id="back" data-i="left" aria-label="Back"></button><div id="playbar"></div><button data-i="close" aria-label="Close" id="close"></button></div><div id="body"></div></dialog>
+</body></html>

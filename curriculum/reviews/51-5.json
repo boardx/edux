@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7.5,
+    8
+  ],
+  "problem": "第 8 项出现显然不同的 A 与 B 稿，但学生还没遇到相同版本标签掩盖错误正文的情况。",
+  "source": "https://sre.google/sre-book/release-engineering/",
+  "finding": "Google 发布工程强调版本识别和从构建到发布的一致性，这里转化为实际待发正文的复验。",
+  "change": "用标签相同而时刻不同的邮件迫使学生核对发布实物。",
+  "check": "回复能定位 14:00 和 15:00 冲突，并给出暂停动作。",
+  "next": "怎样把这次错误反查到具体责任节点？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "Both queues say B. The email body still says 14:00. AI calls this a harmless cache delay. Should Ren release?",
+        "两条队列都标 B，但邮件正文仍是 14:00。AI 说只是缓存延迟。Ren 应该发布吗？"
+      ],
+      "choices": [
+        [
+          "Release because the labels match.",
+          "标签相同，放行。"
+        ],
+        [
+          "Freeze both and inspect the messages actually queued.",
+          "冻结两条队列，核查真实待发内容。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "P2 says 15:00. A label cannot prove the payload matches. Replace the body, compare both previews with the signed copy and keep the discrepancy log.",
+        "P2 是 15:00。标签不足以证明正文一致。替换正文，把两份预览与签核版逐一核对并记录差异。"
+      ]
+    }
+  }
+}

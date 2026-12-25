@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7.5,
+    8
+  ],
+  "problem": "我会计算临界点，也知道订金已付，但当 AI 把不可退订金当成省钱依据时，没练过同时检查价格与容量。",
+  "source": "https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making",
+  "finding": "OpenStax 指出沉没成本不会因当前选择而改变。历史成本和当下可行性应分别判断。",
+  "change": "让候选人反驳一条同时涉及沉没成本与人数超限的推介。",
+  "check": "反驳能指出订金两案均不退，而且容量有一席缺口。",
+  "next": "怎样避免重算价差后漏查非价格条件？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "A separate fund paid a $30 deposit that cannot be recovered. Attendance rises to 61. AI says to keep 60-seat Cedar to save the deposit. Your move?",
+        "另一笔经费支付了不可退的 30 美元订金。人数升到 61，AI 建议保留 60 座的 Cedar 来挽回订金。怎么办？"
+      ],
+      "choices": [
+        [
+          "Keep Cedar because switching loses $30.",
+          "保留 Cedar，换场会损失 30 美元。"
+        ],
+        [
+          "Reject Cedar and check the next eligible room.",
+          "排除 Cedar，核查下一个合格场地。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "The deposit is gone either way. Cedar is one seat short. Record the loss separately and repeat the route and all-in price checks.",
+        "无论怎样选择，订金都收不回。Cedar 少一个座位。损失单列，重新核查路线和全包价。"
+      ]
+    }
+  }
+}

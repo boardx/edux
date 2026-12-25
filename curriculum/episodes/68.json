@@ -1,0 +1,127 @@
+{
+  "id": 68,
+  "hook": [
+    "Tomorrow’s bread, yesterday’s numbers",
+    "明天的面包，昨天的数据"
+  ],
+  "scene": [
+    "Demand on days one through five was 40, 44, 42, 50 and 46 loaves. Audit a three-day average forecast made before day four opened.",
+    "前五天需求依次为 40、44、42、50 和 46 个面包。请核查第四天开门前所做的三日均值预测。"
+  ],
+  "claim": [
+    "AI forecasts 45⅓ loaves from days two, three and four.",
+    "AI 用第二、三、四天的数据预测需求为 45 又 1/3 个。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Available data",
+        "可用数据"
+      ],
+      "text": [
+        "The three eligible counts are 40, 44 and 42.",
+        "当时可用的三个数量是 40、44 和 42。"
+      ],
+      "valid": true,
+      "why": [
+        "Only the first three days had finished when the fourth order was placed.",
+        "下第四天的订单时，只有前三天已经结束。"
+      ]
+    },
+    {
+      "name": [
+        "Forecast error",
+        "预测误差"
+      ],
+      "text": [
+        "The valid forecast falls eight loaves short.",
+        "有效预测少了八个面包。"
+      ],
+      "valid": true,
+      "why": [
+        "The sum of 126 gives a mean of 42, against actual demand of 50.",
+        "总数 126，平均 42，实际需求为 50。"
+      ]
+    },
+    {
+      "name": [
+        "Later count",
+        "事后数据"
+      ],
+      "text": [
+        "Day four’s 50 improves the forecast fairly.",
+        "加入第四天的 50 能公平地提高预测表现。"
+      ],
+      "valid": false,
+      "why": [
+        "That count became available after ordering, giving the estimate information the baker lacked.",
+        "这个数量在下单后才知道，预测因此得到了面包师当时没有的信息。"
+      ]
+    }
+  ],
+  "twist": [
+    "For day five a shortage costs two per loaf and a surplus costs one. How do yesterday’s count and the prior three-day mean compare?",
+    "第五天每少一个损失两点，每多一个损失一点。昨日数与前三日均值相比，哪种损失更小？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Choose yesterday’s 50 because it avoids a shortage.",
+        "选择昨日的 50，避免短缺。"
+      ],
+      "why": [
+        "Four leftover loaves cost four units, more than the small shortage from averaging.",
+        "剩余四个损失四点，比均值法造成的少量短缺更贵。"
+      ]
+    },
+    {
+      "text": [
+        "Treat both methods as equally costly.",
+        "两种方法损失相同。"
+      ],
+      "why": [
+        "The actual count of 46 lies closer to the moving average even after doubling shortage cost.",
+        "即使短缺成本翻倍，实际的 46 仍让均值法损失更小。"
+      ]
+    },
+    {
+      "text": [
+        "Choose the mean of 45⅓ with a loss of 1⅓.",
+        "选择均值 45 又 1/3，损失 1 又 1/3 点。"
+      ],
+      "why": [
+        "The mean of 44, 42 and 50 falls two-thirds short, costing twice that amount.",
+        "44、42、50 的均值比需求少 2/3 个，损失是缺口的两倍。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How would rounding to whole loaves change the comparison before an actual order?",
+    "实际下单前若把数量取整，两种方法的比较会有什么变化？"
+  ],
+  "zh": {
+    "seed": "一家虚构面包店第 1 至第 8 天早上的需求依次为 40、44、42、50、46、54、48 和 52 个面包。用前一天的需求或前三天的均值分别预测第 4 至第 8 天。先比较平均绝对误差，再令短缺的权重为剩余的两倍。",
+    "sessions": [
+      "手算第四天的预测，核查 AI 预测员为各预测窗口采用的观测值。",
+      "遮住未来数据，分别复算模型用两种方法做出的五次滚动预测。",
+      "将短缺代价加倍后，检查 AI 的损失对比并检验排序是否变化。",
+      "回应模型提出的停课情境，在明确经营假设的前提下说明第九天烘焙量如何取整。"
+    ],
+    "prompts": [
+      "请列出第 4 至第 8 天各预测窗口允许使用的日期编号。解释使用当天数据会怎样影响比较，不要计算订单量。",
+      "请构建两组滚动预测，保留分数。展示第 4 天和第 8 天的输入计算过程，以及每次预测的绝对误差。",
+      "请按每缺一个损失两点、每剩一个损失一点重算误差成本。展示第六天需求激增对各方法累计损失的贡献，不要选出优胜者。",
+      "假设校园关闭令平日来访量减少一半，请质疑学习者对第九天的推理。追问取整方式及一项缺失的需求假设，不要决定订单量。"
+    ],
+    "outcome": "严格限定可用时间范围，回测 AI 生成的两张预测表，核算短缺代价后选择烘焙量。",
+    "artifact": "修正后的 AI 预测表，附带日期的输入窗口、手写误差核算和第九天生产订单。",
+    "evidence": "附初始 AI 表格、独立核验的修订版和一行体现短缺定价改变损失的数据，再独立论证订单量。",
+    "rubric": [
+      "全部十个 AI 预测均核对了对应日期窗口，每种方法至少手算复核一次。",
+      "工作表展示每次预测的绝对误差和加权损失。",
+      "最终订单说明取整规则及一种可能导致方法失效的条件。"
+    ],
+    "cases": []
+  }
+}

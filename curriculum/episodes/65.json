@@ -1,0 +1,127 @@
+{
+  "id": 65,
+  "hook": [
+    "Seven or 007?",
+    "7 还是 007？"
+  ],
+  "scene": [
+    "The archive requires ART-, exactly three ASCII digits from 0 to 9 and a lowercase .jpg ending. Which entries should the checker accept?",
+    "档案馆要求以 ART- 开头，接恰好三个 ASCII 数字 0 至 9，再以小写 .jpg 结尾。检查程序应接受哪些文件名？"
+  ],
+  "claim": [
+    "AI converts each digit string into an integer and accepts any value below 1000.",
+    "AI 把数字串转成整数，小于 1000 就通过。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Short number",
+        "位数不足"
+      ],
+      "text": [
+        "ART-7.jpg qualifies because its numeric value equals 007.",
+        "ART-7.jpg 的数值和 007 相同，所以合格。"
+      ],
+      "valid": false,
+      "why": [
+        "The archive specifies three characters and conversion hides the two missing zeros.",
+        "档案馆规定了三个字符，转成数值会掩盖缺失的两个零。"
+      ]
+    },
+    {
+      "name": [
+        "Backup",
+        "备份文件"
+      ],
+      "text": [
+        "ART-001.jpg.bak has the required ending.",
+        "ART-001.jpg.bak 的结尾符合要求。"
+      ],
+      "valid": false,
+      "why": [
+        "The name contains .jpg but ends in .bak, outside the permitted suffix.",
+        "文件名包含 .jpg，但实际以 .bak 结尾，不符合规定。"
+      ]
+    },
+    {
+      "name": [
+        "Leading zeros",
+        "前导零"
+      ],
+      "text": [
+        "ART-007.jpg satisfies the exact naming policy.",
+        "ART-007.jpg 完全符合命名规范。"
+      ],
+      "valid": true,
+      "why": [
+        "All three digits are present and both the prefix and final extension match.",
+        "三个数字齐全，前缀和最终扩展名也匹配。"
+      ]
+    }
+  ],
+  "twist": [
+    "A library function recognises both ASCII and full-width digits. Which test isolates the archive’s narrower rule?",
+    "一个函数同时认可 ASCII 数字与全角数字。哪项测试能单独检验档案馆更严格的字符要求？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Compare ART-12.jpg with ART-１２３.jpg.",
+        "比较 ART-12.jpg 和 ART-１２３.jpg。"
+      ],
+      "why": [
+        "The number of digits changes as well as the alphabet, leaving two competing explanations.",
+        "数字位数与字符类型同时发生变化，无法排除另一种解释。"
+      ]
+    },
+    {
+      "text": [
+        "Compare ART-123.jpg with ART-123.JPG.",
+        "比较 ART-123.jpg 和 ART-123.JPG。"
+      ],
+      "why": [
+        "The two strings isolate extension case and contain exactly the same digits.",
+        "这两个字符串只改变扩展名大小写，数字完全相同。"
+      ]
+    },
+    {
+      "text": [
+        "Compare ART-123.jpg with ART-１２３.jpg.",
+        "比较 ART-123.jpg 和 ART-１２３.jpg。"
+      ],
+      "why": [
+        "Width is the only change, so accepting both reveals an overly broad digit test.",
+        "只有数字宽度发生变化，若两者都通过，说明数字检查过宽。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How could you isolate the effect of one trailing space in a filename test?",
+    "怎样单独检验文件名末尾多出一个空格的影响？"
+  ],
+  "zh": {
+    "seed": "档案馆要求先写 ART-，紧跟恰好三个 ASCII 数字 0 至 9，再加小写扩展名 .jpg。前导零必须保留。先测试 ART-007.jpg、ART-7.jpg 和 ART-001.jpg.bak。只检查字符串，不访问文件。另留 ART-１２３.jpg、ART-007.JPG 和空字符串用于挑战。",
+    "sessions": [
+      "预先写下包含三个挑战字符串在内的六个判断，对照自己和模型对档案馆字符范围的理解。",
+      "先阅读 AI 生成的函数，再跟踪前三个字符串的执行过程，记录各次判定所在位置。",
+      "用全角数字、大写扩展名和空字符串挑战模型，与自己的六个预期结果比较。",
+      "回应 AI 审查员的反例，在不打开文件的前提下向馆员说明修订后的程序。"
+    ],
+    "prompts": [
+      "请把馆员的规则分解为前缀、数字和后缀三项测试，并指出程序员可能对“数字”一词作出的一项假设。",
+      "请编写一个纯 Python 函数，针对输入字符串返回判定与理由，不导入库或访问文件。解释 ART-007.jpg 会走哪条分支。",
+      "请跟踪草稿处理 ART-１２３.jpg、ART-007.JPG 和空字符串的过程。指出决定各结果的条件，不要修改函数。",
+      "请检查学习者的规则能否处理多余的点或末尾空格。针对其中一个条件要求举出反例，不要改写代码或馆员说明。"
+    ],
+    "outcome": "依据事先独立作出的六个判断，测试并修订模型生成的函数，把馆员规范落实为 Python 检查程序。",
+    "artifact": "AI 草稿、修订后的只读 Python 函数、六条执行记录和解释每处规则修改的馆员说明。",
+    "evidence": "并列提交 AI 草稿和最终函数，附六条人工执行记录，指出接受或拒绝各字符串的具体条件。",
+    "rubric": [
+      "六次测试均对照人工预判与 AI 函数的执行结果，并记录分歧如何解决。",
+      "函数保留前导零，拒绝多余后缀。",
+      "馆员说明解释怎样在不更改任何原始文件的前提下处理两类错误。"
+    ],
+    "cases": []
+  }
+}

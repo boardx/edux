@@ -1,0 +1,41 @@
+{
+  "scores": [
+    9,
+    9,
+    9,
+    9,
+    8.5
+  ],
+  "problem": "双分母模板减少了误算，但如果答辩时言之凿凿地引用第 8 页，仍可能让未经核实的原题重新出现。",
+  "source": "https://ori.hhs.gov/28-guidelines-glance-avoiding-plagiarism",
+  "finding": "ORI 建议引用信息直接回查原文并核对文内标注与来源条目是否一致。课堂将未取得页面标注与更正记录一并核验。",
+  "change": "将来源可得性、双分母和因果边界变成三条验收标准及两次复盘。",
+  "check": "可从成品指出哪项尚无来源、哪两行需更新以及哪些结论应撤回。",
+  "next": "拿到真实新来源后，能否独立识别研究有效范围？",
+  "patch": {
+    "bridge": [
+      [
+        "Save the headline unchanged. Mark which phrase requires page 8 and which numbers you can already check from A and B.",
+        "原样保存标题。标出哪段说法必须核对第 8 页，哪些数字已经能从 A 和 B 复核。"
+      ],
+      [
+        "Read your slide aloud. For each percentage, name the denominator and source row. Remove any promise of exam improvement.",
+        "朗读幻灯片。逐个百分比说出分母和来源行，去除任何保证考试成绩提高的说法。"
+      ]
+    ],
+    "criteria": [
+      [
+        "I archived the exact headline and distinguished missing evidence from a disproved claim across four audit lines.",
+        "原题已保留，四项核验区分了证据未取得和主张已证伪。"
+      ],
+      [
+        "My calculations show B before and after C. Each rate has counts, a denominator and a source row.",
+        "展示按 C 修正 B 前后的计算。每项比例附人数、分母和来源行。"
+      ],
+      [
+        "The two sentences describe replies and confidence. My defense explains why no exam or causal effect follows.",
+        "两句话只描述回复和信心，答辩能说明为何推不出考试成效或因果关系。"
+      ]
+    ]
+  }
+}

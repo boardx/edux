@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>AI 原生时代的 30 项技能 · Education X</title>
+<!--CSS-->
+<body>
+<header><div class="wrap">
+ <div class="bar"><b>EDUCATION X　/　JOBX　　　 生活与工作</b><button id="print">打印当前页</button></div>
+ <h1>AI 原生时代的 30 项技能</h1>
+ <p>先用一件日常小事练习，再做一份可以交给同事复核的作品。第一次来，建议从设计思维开始。</p>
+ <div class="summary" id="summary"></div>
+</div></header>
+<main class="wrap">
+ <noscript>请启用 JavaScript 查看课程与逐轮修订。外部原文需联网。</noscript>
+ <nav class="tabs" aria-label="选择视图">
+  <button data-tab="list" aria-pressed="true">30 门课</button><button data-tab="matrix">十维评分</button>
+  <button data-tab="rounds">逐课 100 轮</button><button data-tab="axes">评分依据</button>
+ </nav>
+ <div id="filters" class="controls">
+ <input type="search" id="q" aria-label="搜索课程与练习" placeholder="设计思维、数据、EX022…">
+ <select id="role" aria-label="目标岗位"></select><select id="sort" aria-label="课程顺序"><option value="path">建议学习顺序</option><option value="low">先看缺口较多的课</option><option value="high">按设计评分从高到低</option></select>
+ <button id="reset">重置</button><span id="match" aria-live="polite"></span></div>
+ <section id="list"><div id="catalogue"></div></section>
+ <section id="matrix" hidden>
+ <p class="soft">点击课程查看十项判断和证据。十分制衡量任务设计，未测学员进步、录用率或课程热度。</p>
+ <div class="legend"><span class="grade">1</span> 可核查　<span class="grade half">0.5</span> 有缺口　<span class="grade none">0</span> 缺项　·　各维度等权。窄屏可左右滑动。</div>
+ <div class="table" tabindex="0"><table><thead id="cols"></thead><tbody id="rows"></tbody></table></div></section>
+ <section id="rounds" hidden>
+ <h2>每门独立的 100 轮修订</h2>
+ <div class="controls"><select id="which" aria-label="选择课程"></select><button id="prev">上一轮</button><select id="round" aria-label="选择轮次"></select><button id="next">下一轮</button></div>
+ <div id="changes"></div>
+ <div class="controls"><button id="handout">导出这版练习单</button><button id="key">导出这版评审单</button></div>
+ <p class="soft">版本 0 是原有的十步工作样本。每次将一项具体变更加入当前课程，再生成学员与评审视图，核对增量、此前内容及参考答案的显隐。版本号用于复原编辑顺序。教学质量在第 100 版按十维复核。</p></section>
+ <section id="axes" hidden><h2>哪些环节仍需补强？</h2>
+ <p class="soft">每维满分 1 分。材料齐备且能区分通过和退回得 1 分，缺少关键材料或核验方法得 0.5 分，缺项得 0 分。点开任一维度，直接查看相关课程。</p>
+ <div id="standards"></div></section>
+ <p class="soft report-note">课堂案例、数据和门槛是教学设定。只用虚构材料，实测结果与模拟结果分开记录。30 门按能力互补和先修关系编排，均保留原岗位课号。每课另选一门原课作辅助练习。来源原文和 JobX 七天作品需联网。</p>
+</main>
+<dialog aria-labelledby="name" id="course">
+ <div class="sticky"><div class="bar"><h2 id="name"></h2><button id="close">关闭</button></div>
+ <div class="tabs"><button data-view="life">生活练习</button><button data-view="job">岗位实战</button><button data-view="review">十维评审</button><button data-view="exam">独立答辩</button></div></div>
+ <div id="detail"></div>
+</dialog>
+<!--JS-->
+</body></html>

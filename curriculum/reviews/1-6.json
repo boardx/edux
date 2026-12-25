@@ -1,0 +1,21 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8,
+    8,
+    7.5
+  ],
+  "problem": "我把答复写对却忘了签署时间，下一班不能知道旧地点何时失效。",
+  "source": "https://www.nist.gov/itl/ai-risk-management-framework/nist-ai-rmf-playbook",
+  "finding": "NIST Playbook 以治理、情境、评估和管理组织行动。本课把记录来源与移交责任转为模拟工作单。",
+  "change": "提供带时间、核验人及申诉的交班空表。",
+  "check": "插入模板后能录入四类原答和 Q8 转交链。",
+  "next": "确认交班时是否多收集了私人数据？",
+  "patch": {
+    "template": [
+      "North Quay · shift at ___ · simulated or live draft ___\nFill each line with draft → correction → dated source → reviewer.\nLocation ___\nPlain version ___\nLate admission ___\nStep-free route ___\nQ8 · pause ___ / discrepancy ___ / owner ___ / decision and appeal ___\nPending check and callback ___",
+      "北码头交班时间 ___，标明模拟或真实生成 ___\n每行填写原稿 → 修正 → 带时点的来源 → 审核人。\n地点 ___\n简版 ___\n补录 ___\n无台阶路线 ___\nQ8 暂停 ___ / 差异 ___ / 复核人 ___ / 决定与异议途径 ___\n待核事项及回访 ___"
+    ]
+  }
+}

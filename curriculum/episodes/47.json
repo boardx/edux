@@ -1,0 +1,127 @@
+{
+  "id": 47,
+  "hook": [
+    "A job title from one trial?",
+    "一次试做就定职业？"
+  ],
+  "scene": [
+    "You write a fair notice in eight minutes and plan shifts in twelve. Your peer finds two errors in the notice and none in the roster.",
+    "你花 8 分钟写完市集通知，12 分钟排好班，同伴发现通知有两处错误，排班表无误。"
+  ],
+  "claim": [
+    "AI recommends communications because you wrote faster.",
+    "AI 因为你写得更快，推荐你从事传播工作。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Interest",
+        "兴趣"
+      ],
+      "text": [
+        "You enjoyed writing more than scheduling.",
+        "你更喜欢写作而非排班。"
+      ],
+      "valid": false,
+      "why": [
+        "Time spent does not reveal which activity you would choose to repeat.",
+        "完成时间无法表明你更想再做哪项工作。"
+      ]
+    },
+    {
+      "name": [
+        "Time difference",
+        "时间差"
+      ],
+      "text": [
+        "The notice took four fewer minutes.",
+        "写通知少用了 4 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "Subtracting eight minutes from twelve establishes the difference in this trial.",
+        "12 分钟减去 8 分钟，就是这次试做的时间差。"
+      ]
+    },
+    {
+      "name": [
+        "Peer review",
+        "同伴检查"
+      ],
+      "text": [
+        "The reviewer found fewer errors in the roster.",
+        "检查者在排班表里发现的错误更少。"
+      ],
+      "valid": true,
+      "why": [
+        "The stated review found zero scheduling errors and two writing errors.",
+        "给出的检查结果是排班零错误、写作两处错误。"
+      ]
+    }
+  ],
+  "twist": [
+    "A volunteer withdraws just before 11:00 and a reserve can cover that hour. How should you retest your career hunch?",
+    "一名志愿者临近 11 点退出，替补可接这一小时。怎样复测你的职业判断？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Time the roster again and infer your interest from speed.",
+        "只重测排班用时，按速度推断兴趣。"
+      ],
+      "why": [
+        "This repeats the assumption that speed measures interest and leaves writing untested.",
+        "这仍然假定速度代表兴趣，也没有重测写作。"
+      ]
+    },
+    {
+      "text": [
+        "Retest both tasks equally, logging errors and willingness to repeat.",
+        "等时重测两项任务，记录错误及重做意愿。"
+      ],
+      "why": [
+        "The second comparison separates performance from interest under the same staffing change.",
+        "第二次比较在同一人手变化下分别考察表现和兴趣。"
+      ]
+    },
+    {
+      "text": [
+        "Have AI complete the roster and time your own writing.",
+        "让 AI 完成排班，只计自己写作用时。"
+      ],
+      "why": [
+        "This compares different performers, so the result says little about your own two skills.",
+        "执行者不同，结果很难用来比较你本人的两项技能。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What four-week pattern would persuade you to change your initial career preference?",
+    "连续四周出现怎样的表现，会让你改变最初的职业偏好？"
+  ],
+  "zh": {
+    "seed": "校园市集从 10:00 持续到 12:00，有艺术、美食、图书三个摊位。志愿者 A 到 F 每人能值守一小时，F 固定在 11:00 开始的班次。每个摊位每时段需要一人。访客需要一份 40 个英文单词的公告，组织者需要一份排班表。每项试做限时 12 分钟。",
+    "sessions": [
+      "先预测自己更愿意再做哪项市集任务，再看 AI 如何安排两份试做。",
+      "独立写公告和排班表，再核查 AI 职业建议背后的假设。",
+      "应对 AI 给出的排班变故，请同伴在相同限时下试用更新后的公告和排班表。",
+      "回应模型对混淆兴趣与速度的质疑，说明未来四周为何这样练习。"
+    ],
+    "prompts": [
+      "为这场市集设计两项各 12 分钟的写作和排班挑战。每项列两条可观察的成功标准，不要代做样本。",
+      "只依据已有的工作观察，在传播和活动运营之间给出暂定职业建议。指出一项缺失观察，证据有限时补充另一种解释。",
+      "志愿者 F 在 11:00 班次前临时退出，替补 G 只可接替这一小时。沿用原时限安排排班表和访客公告的复测，修订工作由学习者完成。",
+      "追问首次尝试很快却兴趣不高的可能原因，以及四周内什么证据足以支持转向。不要替人选择职业。"
+    ],
+    "outcome": "用两次独立工作试做、观察到的投入和同伴体验检验 AI 职业建议。",
+    "artifact": "两份市集工作样本，附 AI 建议核查和四周职业实验计划。",
+    "evidence": "附上预测、AI 建议和人手变化前后的计时样本，核对各摊位值守情况和一条同伴观察是否支持该建议。",
+    "rubric": [
+      "两份样本都满足市集的既定要求。",
+      "用事先预测、计时样本和同伴遇到的一处困难检验 AI 建议。",
+      "计划包含四个里程碑和一项切换任务的标准。"
+    ],
+    "cases": []
+  }
+}

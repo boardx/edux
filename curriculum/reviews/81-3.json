@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7.5,
+    8,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "第8题用尽十个复核名额，但第10题排序会让人误解签字等于永远安全。",
+  "source": "https://www.gov.uk/service-manual/service-standard/point-14-operate-a-reliable-service",
+  "finding": "英国政府服务手册要求服务团队监督定期质量测试。将错答后的暂停与后续监控分开。",
+  "change": "在测量到处置间引入值班角色和交班判断。",
+  "check": "开场能说出保留的服务及签字后仍要做的检查。",
+  "next": "如何帮助学生理解系统记录的证据强度？",
+  "patch": {
+    "brief": [
+      "You own tonight’s release. A wrong date could cost an applicant a place. Decide which replies to pause, how the desk stays reachable and what you will monitor after sign-off. Hand the next shift one defensible notice.",
+      "你负责今晚的上线决定。日期答错可能让申请人失去机会。选定暂停哪些答复、值班台如何保持可达、签字后还要监测什么。向下一班交付一则有依据的公告。"
+    ]
+  }
+}

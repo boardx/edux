@@ -1,0 +1,127 @@
+{
+  "id": 73,
+  "hook": [
+    "Can a citation expire?",
+    "引文会过期吗？"
+  ],
+  "scene": [
+    "The library search returns archived A saying ‘Loan period 21 days’ and current C saying ‘One renewal at the desk’. Can you answer today’s loan duration?",
+    "图书馆检索返回旧版 A“借期 21 天”和现行 C“可在服务台续借一次”。这足以回答现在的借期吗？"
+  ],
+  "claim": [
+    "AI promises a 21-day loan plus one free renewal.",
+    "AI 承诺借期为 21 天，另可免费续借一次。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Renewal count",
+        "续借次数"
+      ],
+      "text": [
+        "The current text allows one renewal at the desk.",
+        "现行文本允许在服务台续借一次。"
+      ],
+      "valid": true,
+      "why": [
+        "C explicitly supplies the number of renewals and the place to request one.",
+        "C 明确给出了续借次数和办理地点。"
+      ]
+    },
+    {
+      "name": [
+        "Fee",
+        "费用"
+      ],
+      "text": [
+        "C confirms that renewal costs nothing.",
+        "C 证明续借不收费。"
+      ],
+      "valid": false,
+      "why": [
+        "Permission to renew says nothing about the price of that service.",
+        "获准续借并不能说明续借服务的价格。"
+      ]
+    },
+    {
+      "name": [
+        "Loan term",
+        "借阅期限"
+      ],
+      "text": [
+        "The returned excerpts establish a current 21-day period.",
+        "返回的摘录证明现行借期为 21 天。"
+      ],
+      "valid": false,
+      "why": [
+        "Only the archived passage states a duration, leaving the current period unverified.",
+        "只有旧版段落写明借期，现行借期尚未核实。"
+      ]
+    }
+  ],
+  "twist": [
+    "Current B saying ‘Loan period 14 days’ reaches the model, yet it still answers 21. Where is the first demonstrated failure now?",
+    "模型已收到现行 B“借期 14 天”，却仍回答 21 天。这次有证据表明哪个环节出错？"
+  ],
+  "options": [
+    {
+      "text": [
+        "The search omitted the current rule.",
+        "检索遗漏了现行规则。"
+      ],
+      "why": [
+        "The new trace confirms B reached the model, so omission cannot explain this run.",
+        "新记录证实 B 已到达模型，检索遗漏无法解释这次出错。"
+      ]
+    },
+    {
+      "text": [
+        "The desk forgot to state a renewal price.",
+        "服务台忘了注明续借价格。"
+      ],
+      "why": [
+        "A fee gap matters for renewal costs but offers no explanation for the wrong duration.",
+        "缺少价格会影响费用答复，却解释不了借期出错。"
+      ]
+    },
+    {
+      "text": [
+        "The answer used archived evidence over the current rule.",
+        "作答时优先采用了旧版证据。"
+      ],
+      "why": [
+        "The current duration was available, yet the reply repeated the number from archived A.",
+        "现行借期已经提供，答复仍重复旧版 A 的数字。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How could you test whether changing the order of retrieved excerpts changes the reply?",
+    "怎样检验调换检索摘录的顺序是否会改变回答？"
+  ],
+  "zh": {
+    "seed": "虚构图书馆手册片段为 A 旧版“借期 21 天”、B 现行“借期 14 天”、C 现行“服务台可续借一次”、D 现行“可在蓝色还书箱归还”。问题涉及借期、续借次数、续借地点、还书地点、续借费和旧版 21 天规则是否仍适用。",
+    "sessions": [
+      "自行识别有效的手册段落，与模型为每题检索出的两段材料比较。",
+      "用两段入选材料逐项核对 AI 的回答，标出检索未能返回的证据。",
+      "移除现行借期条款，检验模型会把旧版当作现行政策引用，还是会报告证据缺口。",
+      "回应 AI 质疑者对某条引用的追问，说明该如何修复检索或作答环节。"
+    ],
+    "prompts": [
+      "请扮演手册搜索工具，按文本相关度为每题排列至多两个段落编号。展示匹配词，保留旧版标记，不要回答问题。",
+      "请只用各题检索出的段落回答六个问题，每项有依据的主张都引用段落编号。指出证据缺失处，并区分历史信息。",
+      "请模拟借期问题检索失败，移除 B，仅返回 A 和 C。根据有限证据简短作答，并说明还要核查什么。",
+      "请质疑学习者对争议答复的诊断。要求提出一项测试，以区分现行来源缺失和答复忽略已检索来源，不要直接给出诊断。"
+    ],
+    "outcome": "衡量六个问题的段落覆盖率和引文支持程度，区分检索失败与模型误读。",
+    "artifact": "小型检索助手、六个 AI 答复、前后两份检索列表及逐项主张的引文核查。",
+    "evidence": "附上 AI 初始引用、删减后的检索记录和人工标注的修订版，区分证据缺失与推断无据。",
+    "rubric": [
+      "检索核查指出正确段落是否出现在前两项结果中。",
+      "人工把 AI 的每项事实主张对应到现行条文原话，标出过期或无依据的内容。",
+      "缺失的费用信息保持待核实，核查区分检索错误与作答错误。"
+    ],
+    "cases": []
+  }
+}

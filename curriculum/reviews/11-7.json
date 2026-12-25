@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    7.5,
+    8
+  ],
+  "problem": "知道算式后，仍会误用未回复的 22 人作为未接受 AI 的对照。",
+  "source": "https://www.povertyactionlab.org/why-randomize",
+  "finding": "J-PAL 的反事实说明强调需考虑没有项目时会发生什么，可比性需证据支持。",
+  "change": "在两段错后反馈中拆开元数据核实与对照判断，明确第七题沉默者身份。",
+  "check": "能指出未回复者也参加了演示，并提出可比性核查。",
+  "next": "新样本下能否独立修正分母？",
+  "patch": {
+    "rescue": [
+      [
+        "Separate two checks. Can you identify the source? Can you open the exact passage that measures the claim? A yes to the first does not imply the second.",
+        "分两步查。能定位来源吗？能打开实际测量该主张的段落吗？第一步成功不代表第二步已完成。"
+      ],
+      [
+        "Label the people first. All 40 attended. Silence tells you nothing about what would have happened without the demonstration.",
+        "先标明人群。40 人都参加过演示。沉默无法回答没参加演示时会怎样。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 7,
+        "transfer": [
+          "Before comparing two campuses, which baseline difference would threaten your interpretation, and how could you measure it?",
+          "若比较两个校区，哪项基线差异会干扰判断？如何测量？"
+        ]
+      }
+    ]
+  }
+}

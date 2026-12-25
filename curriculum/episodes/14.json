@@ -1,0 +1,127 @@
+{
+  "id": 14,
+  "hook": [
+    "Three reports, how many learners?",
+    "三份报告，究竟多少人？"
+  ],
+  "scene": [
+    "Port’s May abstract A reports 21 finishes among 30. Correction B revises A to 20 finishes. Hill’s separate May cohort C reports 21 of 30. What totals hold?",
+    "港口校区五月摘要 A 说 30 人中 21 人完成，更正 B 将 A 改为 20 人完成。山丘校区的独立组 C 报告 30 人中 21 人完成。怎样合计？"
+  ],
+  "claim": [
+    "AI counts three cohorts and 90 enrollments.",
+    "AI 数出三组，共 90 人报名。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Correction link",
+        "更正关联"
+      ],
+      "text": [
+        "B represents a second group at Port.",
+        "B 代表港口校区的第二组。"
+      ],
+      "valid": false,
+      "why": [
+        "B explicitly corrects A, leaving only one Port cohort.",
+        "B 明确更正 A，港口校区仍只有一组。"
+      ]
+    },
+    {
+      "name": [
+        "Campus totals",
+        "校区合计"
+      ],
+      "text": [
+        "The two campuses enrolled 60 learners altogether.",
+        "两校区合计报名 60 人。"
+      ],
+      "valid": true,
+      "why": [
+        "Port and Hill enrolled 30 each and the correction affects only completions.",
+        "两校区各报 30 人，更正只影响完成人数。"
+      ]
+    },
+    {
+      "name": [
+        "Completions",
+        "完成人数"
+      ],
+      "text": [
+        "The corrected total is 42 completed learners.",
+        "更正后共有 42 人完成。"
+      ],
+      "valid": false,
+      "why": [
+        "Port contributes 20 after correction, and Hill contributes 21 for a total of 41.",
+        "更正后港口 20 人，山丘 21 人，合计 41 人。"
+      ]
+    }
+  ],
+  "twist": [
+    "A fourth clipping says ‘May, 30 enrolled, 21 completed’ without a campus or source. How should it enter the tally?",
+    "第四份剪报只写“五月，30 人报名，21 人完成”，未注明校区或来源。该怎样纳入统计？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Merge it with Hill because the counts match.",
+        "数字相同，合入山丘校区。"
+      ],
+      "why": [
+        "Identical numbers also appear in Port’s original abstract, making the match ambiguous.",
+        "港口校区原摘要也有相同数字，无法唯一匹配。"
+      ]
+    },
+    {
+      "text": [
+        "Flag it for verification and retain the two confirmed cohorts.",
+        "标记待核验，暂保留已确认的两组。"
+      ],
+      "why": [
+        "A campus identifier or report reference could establish whether it describes an existing cohort.",
+        "校区标识或报告引用可以帮助确认它是否描述已有群体。"
+      ]
+    },
+    {
+      "text": [
+        "Add a third cohort because it appears separately.",
+        "剪报单独出现，计为第三组。"
+      ],
+      "why": [
+        "A separate publication could repeat an earlier cohort.",
+        "单独刊发的材料也可能重复报道原来的组。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "Which fields would you collect to match future corrections to their original reports?",
+    "为了日后能把更正与原始报告匹配，你会收集哪些字段？"
+  ],
+  "zh": {
+    "seed": "记录 A 是港口校区（Port）五月的摘要，30 名报名者中 21 人完成试点。记录 B 为完整报告，附有明确指向 A 的更正。港口校区五月报名 30 人，删除重复的完成记录后有 20 人完成，报名人数不变。",
+    "sessions": [
+      "确定提取字段，再与 AI 转录的摘要和更正报告比较。",
+      "对照来源中的明确措辞检查模型建议的关联，独立确定港口校区完成人数。",
+      "加入山丘校区，检验 AI 粗略归组是否会合并各有 30 人的独立群体。",
+      "请同伴按图重建两组数据，回应模型对重复计数的质疑。"
+    ],
+    "prompts": [
+      "分别提取 A 和 B 的地点、日期、报名人数、完成人数、报告类型和更正状态，先别合计人数。",
+      "为 A、B 提出归组方案，标出更正改变的具体字段，指出支持关联的措辞。",
+      "加入山丘校区（Hill）五月报告 C，30 人报名、21 人完成。先只按月份和报名人数匹配，再结合校区和更正引用重新判断。",
+      "质疑学员的研究关系图，询问独立读者如何追溯港口校区的计数并区分 C 与重复记录，不给最终总数。"
+    ],
+    "outcome": "依据明确的更正关联和校区信息区分报告与实际群体，识别 AI 归组错误。",
+    "artifact": "研究关系图，含 AI 初始归组、修订的校区关联和逐份报告的差异日志。",
+    "evidence": "展示加入山丘校区前后的 AI 关联结果，将采用的报名数和完成数与三份报告编号核对。",
+    "rubric": [
+      "图中保留三份报告编号并识别两个不同群体。",
+      "每个提取数字均可追溯到原始报告。",
+      "依据更正和校区名核验 AI 归组，港口只计一次并保留更正后的完成数。"
+    ],
+    "cases": []
+  }
+}

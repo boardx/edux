@@ -1,0 +1,43 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    7.5,
+    8
+  ],
+  "problem": "第 7 项复述配对后提示只说哪个字段不变。错把时间当人数和漏核稿件版本都缺少纠错动作。",
+  "source": "https://sre.google/workbook/postmortem-culture/",
+  "finding": "Google SRE 的复盘比较强调把问题落实为可执行的预防与缓解措施。这里让接手者留下可复测记录。",
+  "change": "错后分清证据来源与权限，第 7 项按同一字段连接，第 10 项指定可复现的反例。",
+  "check": "已给出独立于正确答案的纠错路径与测试责任人。",
+  "next": "学员如何将这些核验结果串进一个台账？",
+  "patch": {
+    "rescue": [
+      [
+        "Write one line per claim with its source and authorised checker. A draft cannot verify itself.",
+        "每条说法单列来源和有权核查的人。草稿本身不能当核实依据。"
+      ],
+      [
+        "Trace the handoff. Mark what changed, who owns the next action and how a second team would detect a repeat.",
+        "沿交接顺序回查。标明改变了什么、下一步由谁负责、另一组如何发现重演。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 7,
+        "hint": [
+          "Pair time with time, location with location and capacity with capacity. Which weekday survives unchanged?",
+          "时间只对时间、地点只对地点、容量只对容量。哪一个星期信息原样保留？"
+        ]
+      },
+      {
+        "step": 10,
+        "transfer": [
+          "Pick one stale field for a second team to inject. Name the owner and the exact sign that release was stopped.",
+          "选一个旧字段让另一组刻意注入。写出责任人，以及什么现象能证明发布确被拦下。"
+        ]
+      }
+    ]
+  }
+}

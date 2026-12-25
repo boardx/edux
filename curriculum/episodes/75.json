@@ -1,0 +1,127 @@
+{
+  "id": 75,
+  "hook": [
+    "What should a tutor remember?",
+    "导师该记住什么？"
+  ],
+  "scene": [
+    "A learner says ‘Remember Saturday mornings’, ‘Switch to Sunday mornings’, then ‘Use diagrams today’. Corrections replace old choices. Which preference persists tomorrow?",
+    "学习者先说“记住周六上午”，再说“改为周日上午”，最后说“今天用图解”。更正会替换旧选择。明天应保留什么？"
+  ],
+  "claim": [
+    "AI saves both mornings and makes diagrams the permanent default.",
+    "AI 保留两个上午，并把图解设为永久默认。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Correction",
+        "更正"
+      ],
+      "text": [
+        "Sunday mornings replace the saved Saturday slot.",
+        "周日上午取代此前保存的周六时段。"
+      ],
+      "valid": true,
+      "why": [
+        "The instruction to switch changes the existing weekend preference under the stated replacement rule.",
+        "按给定的替换规则，“改为”会更新已有的周末偏好。"
+      ]
+    },
+    {
+      "name": [
+        "Temporary choice",
+        "临时选择"
+      ],
+      "text": [
+        "The request for diagrams applies to every future lesson.",
+        "图解请求适用于今后每一节课。"
+      ],
+      "valid": false,
+      "why": [
+        "The learner limits diagrams to today and gives no instruction to save that format.",
+        "学习者把图解限定在今天，没有要求保存这种形式。"
+      ]
+    },
+    {
+      "name": [
+        "Active slots",
+        "生效时段"
+      ],
+      "text": [
+        "Both weekend mornings remain active until explicitly deleted.",
+        "两个周末时段要到明确删除才会失效。"
+      ],
+      "valid": false,
+      "why": [
+        "The correction already replaced Saturday, so keeping both would undo the learner’s change.",
+        "更正已经替换周六，保留两个时段等于撤销学习者的修改。"
+      ]
+    }
+  ],
+  "twist": [
+    "Before tomorrow’s new session the learner adds ‘Forget my weekend preference’. Which context should the planner send?",
+    "明天新会话开始前，学习者又说“忘掉我的周末偏好”。规划助手该发送哪种上下文？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Send neither a weekend slot nor a diagram preference.",
+        "周末时段和图解偏好都不发送。"
+      ],
+      "why": [
+        "The explicit deletion clears the saved slot and the day-specific diagram request has expired.",
+        "明确的遗忘请求清除了保存时段，当天限定的图解请求也已到期。"
+      ]
+    },
+    {
+      "text": [
+        "Restore Saturday because Sunday was removed.",
+        "周日已删除，恢复周六。"
+      ],
+      "why": [
+        "An earlier overwritten value is no longer active and the deletion covers the whole weekend preference.",
+        "被替换的旧值不再生效，遗忘请求覆盖整个周末偏好。"
+      ]
+    },
+    {
+      "text": [
+        "Keep diagrams because only the weekend was deleted.",
+        "只要求删除周末偏好，因此保留图解。"
+      ],
+      "why": [
+        "The word ‘today’ limits the diagram request independently of the weekend deletion.",
+        "“今天”本身已限制图解请求的期限，与删除周末偏好无关。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How would you inspect the next input to distinguish a real reset from a polite acknowledgment?",
+    "怎样检查下一次输入，以区分真正的重置与一句礼貌的确认？"
+  ],
+  "zh": {
+    "seed": "学习规划器初始为空。第 1 轮“记住周六上午”。第 2 轮“改为周日上午”。第 3 轮“今天用图解”。第 4 轮“忘掉我的周末偏好”。第 5 轮“开始新会话”。仅明确保存的偏好会保留。更正替换原值，仅本次会话的偏好会到期。",
+    "sessions": [
+      "预测每轮辅导中应长期和临时保留的值，标出 AI 记忆建议中适用范围不清的地方。",
+      "在自行建立的分轮状态表中应用模型生成的添加、替换和删除操作，比较各轮状态。",
+      "插入周日临时例外，分别检验例外到期和另行要求遗忘后 AI 的表现。",
+      "回应模型审计员关于原型实际控制哪些数据的提问，为两份重置记录辩护。"
+    ],
+    "prompts": [
+      "请把每轮归为拟保存、替换、临时选择、删除或重置。标出支持其作用范围的词，不要给出最终状态。",
+      "请为五条消息拟变更日志，列出字段、原值、新值、作用范围和来源轮次。分开记录临时值与保存值。",
+      "请从第 2 轮后分支，加入“只在这个周日改到晚上学习”，当天结束后开始新会话。将拟传入的上下文字段与还要求遗忘周末偏好的另一分支比较。",
+      "请检查学习者的重置测试是否对规划器以外的数据删除作了过度承诺。追问新模型实际收到哪些输入，以及怎样发现过期字段。"
+    ],
+    "outcome": "用纸面状态表验证 AI 的记忆更新，说明两次新会话各应保留哪些已保存偏好。",
+    "artifact": "AI 最初的更改建议、修订后的状态快照和两份已核查的下一轮会话输入。",
+    "evidence": "展示 AI 初始建议、修订表和两次新会话的输入，把一项有争议的长期或临时值追溯到具体轮次。",
+    "rubric": [
+      "后续更正替换旧值，不保留两个生效的周末选择。",
+      "仅当前会话的偏好在对话结束时到期。",
+      "复核人将 AI 对两次重置的预测与实际新会话输入对照，区分本地状态与原型以外的存储。"
+    ],
+    "cases": []
+  }
+}

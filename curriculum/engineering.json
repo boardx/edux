@@ -1,0 +1,869 @@
+{
+  "sources": [
+    {
+      "name": "MIT OpenCourseWare · Data Storytelling Studio",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/syllabus/",
+      "insight": "The studio ties storytelling to a specific audience and uses peer critique. We ask a reader to make a decision from a chart before its author explains it."
+    },
+    {
+      "name": "University of Helsinki · Data Analysis with Python",
+      "url": "https://dap-21.mooc.fi/",
+      "insight": "Cleaning precedes grouping, visual exploration and modelling. Students preserve each raw row so a peer can reconstruct how a number entered a summary."
+    },
+    {
+      "name": "The Open University · Data analysis: visualisations in Excel",
+      "url": "https://www.open.edu/openlearn/science-maths-technology/data-analysis-visualisations-excel/content-section-0",
+      "insight": "Spreadsheet exercises connect visual summaries to decisions. We pair every chart with the table and ask which comparison the reader can reproduce."
+    },
+    {
+      "name": "Harvard CS50 · Introduction to Databases with SQL",
+      "url": "https://cs50.harvard.edu/sql/",
+      "insight": "Relational queries become easier to inspect in a small portable database. Students predict the row count before running an AI-assisted join."
+    },
+    {
+      "name": "Harvard CS50 · Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "insight": "The course pairs programming fundamentals with unit tests, exceptions and file handling. We write expected outputs before asking a model for code."
+    },
+    {
+      "name": "Stanford CS329Z · Engineering AI Agents project",
+      "url": "https://cs329z.stanford.edu/project.html",
+      "insight": "The project asks teams to define success early, compare baselines and disclose AI use. A second team replays the evidence behind each release decision."
+    },
+    {
+      "name": "Hugging Face · Introduction to Agents",
+      "url": "https://huggingface.co/learn/agents-course/unit1/introduction",
+      "insight": "The course shows how an agent uses an observation to choose its next action. Our learners first play the tool themselves, then compare the resulting action logs."
+    },
+    {
+      "name": "Stanford University IT · Build No-Code LLM Applications",
+      "url": "https://uit.stanford.edu/service/techtraining/class/build-no-code-llm-applications",
+      "insight": "A visual builder makes a multistep model application accessible to nonprogrammers. We ask learners to label the information passed at every connection."
+    },
+    {
+      "name": "UC Berkeley · Large Language Model Agents MOOC",
+      "url": "https://llmagents-learning.org/f24",
+      "insight": "The syllabus connects information retrieval with systems made of several AI components. We isolate which step lost a source before redesigning the whole assistant."
+    },
+    {
+      "name": "IIT Bombay · Time Series Modelling and Forecasting with Applications in R",
+      "url": "https://nptel.ac.in/courses/106101578",
+      "insight": "Lessons connect smoothing methods with forecast accuracy. Learners compare two forecasts day by day and price the consequences of different misses."
+    },
+    {
+      "name": "IIT Kharagpur · Introduction to Machine Learning",
+      "url": "https://nptel.ac.in/courses/106105152",
+      "insight": "Model evaluation and overfitting sit alongside classification methods. Our students freeze a decision rule, then ask a classmate to score it on unseen cases."
+    }
+  ],
+  "courses": [
+    {
+      "id": 61,
+      "title": "Data Storytelling with AI",
+      "titleZh": "用 AI 讲好数据故事",
+      "question": "Which shuttle route needs another bus if one carries more riders but the other leaves more people behind?",
+      "questionZh": "一条班车线路载客更多，另一条让更多人没能上车，应该给哪条线增派车辆？",
+      "outcome": "Audit AI-generated headlines against boarding counts and defend a shuttle trial using a reader test and a predeclared stopping rule.",
+      "level": "Foundation",
+      "artifact": "A one-page transit brief, accessible chart text and a marked pair of AI headlines showing the denominator check",
+      "sessions": [
+        "Vote on Hill or Dock, calculate both rates and challenge the two headlines an AI reporter draws from the same counts.",
+        "Compare the AI analyst’s block averages with pooled passenger counts and draw two charts that expose the difference in priorities.",
+        "Use an AI editor’s critique to revise one chart label and compare what two readers recall after 30 seconds.",
+        "Apply a rule fixed before seeing the trial results, answer an AI committee member’s festival objection and defend the decision yourself."
+      ],
+      "lab": "Give an AI the two route counts and ask, ‘Write one headline about riders carried and another about riders left behind. Give each denominator.’ Check every figure by hand and strike any explanation the data cannot establish.",
+      "rubric": [
+        "The author checks both AI rates against all attempts and traces one wording change to a calculation or a reader’s response.",
+        "The chart and its text alternative identify the same route, period and units.",
+        "The brief names a trial, one limit of the observations and a measurable condition for changing course."
+      ],
+      "refs": [
+        0,
+        2
+      ],
+      "kit": {
+        "case": "Bay College can add one identical shuttle to either the Hill or Dock route at 08:00. Over five mornings, Hill carried 450 and turned away 50. Dock carried 270 and turned away 90. Observers counted each attempt once. The committee wants to reduce missed boardings. It has no data on wait times or afternoon trips.",
+        "agenda": [
+          "Take an anonymous vote on which route deserves the extra bus. Ask students to write the single number that swayed them.",
+          "Draw two columns labelled carried and turned away. Have pairs add a third column for everyone who attempted to board and compute both rates.",
+          "Collect the AI reporter’s two headlines. Assign one to riders and one to dispatchers, have each group annotate the numerator and denominator, then exchange chart sketches silently.",
+          "Collect a second vote and ask one student who changed sides to identify the denominator or assumption behind the switch."
+        ],
+        "example": "Hill turned away 50 of 500 attempts, or 10%. Dock turned away 90 of 360, or 25%. Pilot the extra bus at Dock because it had both the larger count and the larger share of missed boardings. Compare both routes over five more mornings. Reconsider the allocation if Dock still turns away at least 90 riders at similar demand.",
+        "debrief": "What additional count would you need to decide how many distinct students missed a class?"
+      },
+      "native": {
+        "brief": "AI pitches competing shuttle headlines and you decide which measure survives a denominator check and a reader test.",
+        "briefZh": "AI 为两条校车线路拟出不同标题，你要核算分母并测试读者理解，判断哪个指标能支持增派车辆的决定。",
+        "seed": "Bay College can add one identical shuttle to either the Hill or Dock route at 08:00. Over five mornings, Hill carried 450 and turned away 50. Dock carried 270 and turned away 90. Observers counted each attempt once. The committee wants to reduce missed boardings. It has no data on wait times or afternoon trips.",
+        "prompts": [
+          "Act as a transit reporter and draft one headline about completed boardings and one about missed boardings. Print the counts and denominators beside each, without recommending a route.",
+          "Show the arithmetic for a simple mean of the two block rates alongside the rate from pooling attempts for each route. Label the units and leave the chart choice open.",
+          "Challenge the claims about missing class and prioritising Hill in the two drafts. Predict one possible misreading of the learner’s chart wording for a human reader to test, without inventing reader feedback.",
+          "Act as a sceptical committee member after the festival week. Ask two questions about the treatment of demand and the trial rule without voting or rewriting the brief."
+        ],
+        "evidence": "Submit the initial vote, AI headline pair and revised chart label with a hand-checked weekly denominator and an actual reader’s words."
+      }
+    },
+    {
+      "id": 62,
+      "title": "Cleaning Messy Data",
+      "titleZh": "清理脏数据，保留证据",
+      "question": "Can a campus kitchen publish a food waste total when one entry repeats and another has no unit?",
+      "questionZh": "当一条数据重复、另一条缺少单位时，校园食堂能公布厨余总重量吗？",
+      "outcome": "Reconcile a model’s proposed changes with the original kitchen ledger and defend which grams may enter the published subtotal.",
+      "level": "Foundation",
+      "artifact": "A versioned workbook with the AI disposition list, human overrides, raw rows, corrections and an independently reproduced subtotal",
+      "sessions": [
+        "Mark the seven rows yourself before comparing an AI cleaner’s choices for repeated, blank and zero entries.",
+        "Build a grams dictionary and use AI conversion proposals for P, Q and R to test your review rules.",
+        "Confront the AI’s three scenarios with the scale limit and explain which assumptions a public report may include.",
+        "Apply the signed corrections, challenge an AI audit of the repeated G entry and have a colleague independently reconstruct the subtotal."
+      ],
+      "lab": "Paste the seven fictional readings into an AI and ask, ‘Propose a cleaning rule for each problem. List the ticket IDs that need a human decision and leave the raw values intact.’ Independently weigh each proposed edit against the ticket policy and recalculate in grams.",
+      "rubric": [
+        "Every source row has an ID, its original value and a recorded disposition.",
+        "The reviewer reconciles AI edits with source IDs and confirms in grams that each valid ticket counts once.",
+        "The report distinguishes a measured zero from an absent value and asks for a specific correction."
+      ],
+      "refs": [
+        1,
+        2
+      ],
+      "kit": {
+        "case": "At the fictional Lime Street kitchen each collection gets one ticket. Imports may repeat a ticket. The seven rows in order are A 1.2 kg, B 800 g, B 800 g, C 0 kg, D 450 with no unit, E blank, F 0.5 kg. A recorded zero is valid. Only staff may supply a missing unit or reading.",
+        "agenda": [
+          "Ask everyone to compute a total independently and keep their first answer for comparison.",
+          "Number the seven rows. In pairs, mark each as usable, repeated or awaiting clarification and write a reason for each decision.",
+          "Request the AI cleaner’s classification list after the independent pass. Build raw, grams and status columns, flag any override and test the two unit assumptions for D outside the confirmed entries.",
+          "Swap sheets and ask a partner to reproduce the known subtotal and write two questions for kitchen staff."
+        ],
+        "example": "The known subtotal is 2,500 g from A, B, C and F. Count B once and keep C as a measured zero. D would raise the subtotal to 2,950 g if its unit were grams. E remains unknown in either case. Publish 2.5 kg as a partial measure and request the two missing details.",
+        "debrief": "If the second 800 g reading had a different ticket ID, which part of your cleaning rule would still apply?"
+      },
+      "native": {
+        "brief": "AI proposes ledger repairs and you decide which values can enter the food waste total without inventing measurements.",
+        "briefZh": "AI 提出清理厨余台账的方案，你要逐笔核对原始记录，判断哪些重量可以计入已确认的小计。",
+        "seed": "At the fictional Lime Street kitchen each collection gets one ticket. Imports may repeat a ticket. The seven rows in order are A 1.2 kg, B 800 g, B 800 g, C 0 kg, D 450 with no unit, E blank, F 0.5 kg. A recorded zero is valid. Only staff may supply a missing unit or reading.",
+        "prompts": [
+          "Act as a data cleaner and propose a status for each numbered source row while preserving every original reading. Flag decisions requiring kitchen staff and give no total.",
+          "Propose a compact unit lookup table and show the conversion or exception for P, Q and R. Explain which fields you used to detect repeats.",
+          "Model three treatments for D, exclusion, grams and kilograms, keeping E separate. Show the effect of the 25 kg scale limit on each scenario without drafting a public statement.",
+          "Inspect the learner’s revised ledger for a duplicated weight, a repeated ID and a zero lost in the corrections. Identify rows to recount without supplying the final subtotal."
+        ],
+        "evidence": "Attach the model’s first row classifications and your corrected ledger with ticket-level evidence for the treatment of B, C, D, E and both G imports."
+      }
+    },
+    {
+      "id": 63,
+      "title": "Spreadsheet Formulas You Can Trust",
+      "titleZh": "可信的电子表格公式",
+      "question": "Can a field trip budget survive a new fare, an empty row and one extra passenger?",
+      "questionZh": "票价变化、空白行和临时增员会让考察预算算错吗？",
+      "outcome": "Turn an AI-written spreadsheet formula into a coach estimator that a trip organiser can verify at the seat limit.",
+      "level": "Foundation",
+      "artifact": "An annotated AI formula, a revised estimator and a four-case cost sheet with hand-priced coach diagrams",
+      "sessions": [
+        "Sketch coaches for 23, 24 and 25 travellers and flag assumptions in an AI translation of the quote.",
+        "Trace a model’s proposed spreadsheet formula cell by cell and compare its passenger totals with your drawings.",
+        "Change admission from four to six credits, inspect the AI recalculation and test whether a blank input triggers a warning.",
+        "Respond to an AI auditor’s capacity objection by retesting with 20 seats and justifying your final formula."
+      ],
+      "lab": "Ask an AI, ‘A 24-seat coach costs 180 credits per trip and admission costs 4 per passenger. Draft a spreadsheet formula for a positive whole headcount. Flag missing values.’ Check the jump from 24 to 25 by drawing the coaches and pricing them separately.",
+      "rubric": [
+        "The capacity, hire price and admission fee can each be edited once.",
+        "The AI formula’s outputs at 23, 24 and 25 passengers are checked against independent coach and ticket costs before and after the fare change.",
+        "An empty input shows a warning and cannot be mistaken for a free trip."
+      ],
+      "refs": [
+        2,
+        4
+      ],
+      "native": {
+        "brief": "AI writes a trip-cost formula and you test how it handles a full coach, a fare change and an empty passenger count.",
+        "briefZh": "AI 编写考察费用公式，你要用满座、票价变动和人数留空三个场景检验公式。",
+        "seed": "A field trip uses coaches with 24 seats at 180 credits each. Admission is 4 credits per passenger. A2 holds the passenger count, B1 capacity, C1 hire and D1 admission. Valid headcounts are positive integers. The cases are 23, 24, 25 and blank.",
+        "prompts": [
+          "Translate this quote into variable names, units and assumptions about paying for a partly filled coach. Flag one input that deserves validation before calculation.",
+          "Draft a spreadsheet formula using the specified cells and trace how it handles 24 and 25 passengers. Return a warning for empty or invalid headcounts.",
+          "Change only D1 to 6 and predict what the proposed formula displays for 23, 24, 25 and blank. Expose the coach count separately.",
+          "Audit the learner’s reasoning if capacity drops to 20 while admission stays at 6. Ask for one boundary test that would expose a hard-coded seat count and withhold the corrected formula."
+        ],
+        "evidence": "Show the AI formula before and after your edits alongside four manually verified cases and a separate check at the revised capacity."
+      }
+    },
+    {
+      "id": 64,
+      "title": "SQL for Everyday Questions",
+      "titleZh": "用 SQL 回答日常业务问题",
+      "question": "Which library titles had no loans last month, including titles absent from the loan log?",
+      "questionZh": "如何把从未出现在借阅记录中的书也列入上月零借阅书目？",
+      "outcome": "Diagnose why an AI-generated SQL report drops books with no loans and verify a repaired query using row cards.",
+      "level": "Intermediate",
+      "artifact": "Two versions of a SQLite query with annotated AI join traces, predicted counts and a duplicate-title test",
+      "sessions": [
+        "Write April counts from loan cards and compare them with an AI simulation of a join restricted to matches.",
+        "Have the model generate two placements of the date filter and trace the missing B and C rows by hand.",
+        "Add a second book with the same title and test the AI grouping strategy against a roster of distinct IDs.",
+        "Defend your query from an AI auditor’s month-boundary challenge using the rows that should remain visible."
+      ],
+      "lab": "Give an AI the schema books(id, title) and loans(loan_id, book_id, day) with ISO dates. Ask, ‘Return every book and its April 2026 loan count using SQLite.’ Check against A loaned April 1 and 30, B loaned May 1 and C never loaned. Trace each mismatch on paper.",
+      "rubric": [
+        "The query returns one row per book ID even when names repeat.",
+        "The fixture yields counts of 2, 0 and 0 for A, B and C.",
+        "The submission traces a missing row in the AI query to its filter and verifies the repair on a hand-built join table."
+      ],
+      "refs": [
+        3
+      ],
+      "native": {
+        "brief": "AI proposes competing SQL joins and you trace which one preserves books with no qualifying loans.",
+        "briefZh": "AI 提供两种 SQL 连接写法，你要逐行验证哪种能保留当月零借阅的图书。",
+        "seed": "Fictional SQLite tables are books(id, title) with A River, B Glass and C Moon, and loans(loan_id, book_id, day) with 1 A 2026-04-01, 2 A 2026-04-30 and 3 B 2026-05-01. The report needs one row per book ID, including zero loans, for April 2026.",
+        "prompts": [
+          "Simulate an inner join of the tables restricted to April. List the surviving ID pairs and explain what the join requires.",
+          "Draft two SQLite LEFT JOIN queries, one filtering dates in ON and another in WHERE. Count loan IDs and describe the intermediate rows for B and C without claiming to run the queries.",
+          "Add book D titled River, with no loans, and compare the row identities produced by grouping on title versus ID. Expose the collision without fixing the report.",
+          "Challenge the learner’s filter with a loan on March 31 and another on May 1. Ask which records and zero counts should survive without supplying a replacement query."
+        ],
+        "evidence": "Submit the original model query, your revision and the two hand-traced rows that show why unmatched titles and duplicate names need separate checks."
+      }
+    },
+    {
+      "id": 65,
+      "title": "Python from a Plain-Language Brief",
+      "titleZh": "从自然语言需求到 Python 程序",
+      "question": "How can an archivist check a box of filenames before importing it into a collection?",
+      "questionZh": "档案员如何在导入馆藏前批量检查文件名？",
+      "outcome": "Translate an archivist’s policy into a Python checker by testing and revising a model-generated function against six independent verdicts.",
+      "level": "Intermediate",
+      "artifact": "The AI draft, corrected read-only Python function, six traces and a curator’s note explaining every changed rule",
+      "sessions": [
+        "Write six verdicts in advance, including the three challenge strings, and contrast the model’s interpretation of the archivist’s alphabet with your own.",
+        "Read the AI-generated function before tracing it on the first three strings and record where each decision occurs.",
+        "Challenge the model with full-width digits, upper-case extensions and an empty string, then compare with your own six expected outcomes.",
+        "Address the AI reviewer’s counterexample and justify the revised checker to a curator without opening any files."
+      ],
+      "lab": "Ask an AI, ‘Write a pure Python function that accepts a string matching ART-, exactly three ASCII digits and .jpg in lower case. Return a verdict and reason. Do no file operations.’ Read the function before testing ART-007.jpg, ART-7.jpg, ART-001.jpg.bak and three new cases by hand.",
+      "rubric": [
+        "Each of six trials pairs a prior human verdict with the AI function’s traced result and records how any mismatch was resolved.",
+        "The function preserves leading zeros and rejects extra suffixes.",
+        "The curator’s note explains how to resolve two failure types without changing any source file."
+      ],
+      "refs": [
+        4,
+        1
+      ],
+      "native": {
+        "brief": "AI drafts a filename checker and you decide whether it enforces the archive’s exact digit and suffix rules.",
+        "briefZh": "AI 起草文件名检查程序，你要检验它能否严格区分数字字符和扩展名。",
+        "seed": "An archive accepts ART- followed by exactly three ASCII digits 0 through 9 and a lowercase .jpg extension. Leading zeros matter. Start with ART-007.jpg, ART-7.jpg and ART-001.jpg.bak. Check strings only, with no access to files. Reserve ART-１２３.jpg, ART-007.JPG and the empty string for the challenge.",
+        "prompts": [
+          "Restate the archivist’s policy as separate prefix, digit and suffix tests. Identify one assumption a programmer might make about the word digit.",
+          "Draft a pure Python function returning a verdict and reason for an input string, with no imports or file access. Explain the branch taken by ART-007.jpg.",
+          "Trace the draft on ART-１２３.jpg, ART-007.JPG and the empty string. Point to the condition that decides each case without changing the function.",
+          "Inspect the learner’s proposed rule for an extra dot or a trailing space. Ask for a counterexample to one condition without rewriting the code or curator’s note."
+        ],
+        "evidence": "Pair the AI draft and your final function with six manual traces showing the exact condition behind each accepted or rejected string."
+      }
+    },
+    {
+      "id": 66,
+      "title": "Labelling Text Across Languages",
+      "titleZh": "跨语言文本标注",
+      "question": "When a museum visitor says ‘I got lost in the exhibition’, is that praise or a complaint?",
+      "questionZh": "参观者说“我在展览中迷失了”，是在赞美展览，还是抱怨指引不清？",
+      "outcome": "Measure disagreement between AI and human readers and revise a bilingual museum codebook without erasing ambiguous readings.",
+      "level": "Foundation",
+      "artifact": "A bilingual label guide, ten paired human and AI judgments and a translation dispute resolved with quoted words",
+      "sessions": [
+        "Label the ten exhibition comments privately, then mark places where AI translations change the strength of a claim.",
+        "Compare two readers’ independent codes against the model’s evidence spans and count agreements before discussion.",
+        "Test the AI label for ‘lost’ against two more explicit variants and revise one category boundary with a bilingual peer.",
+        "Use the model’s four new comments for a blind retest and defend a residual disagreement from the actual words."
+      ],
+      "lab": "Ask an AI, ‘Assign praise, access problem, mixed or unclear to “I got lost in the exhibition”, “The arrow sent us outside” and “Beautiful but hard to reach”. Quote supporting words.’ Ask a bilingual peer to assess a translation before accepting any changed label.",
+      "rubric": [
+        "The guide gives a boundary example for each of the four categories.",
+        "The log shows human–human and human–AI agreements out of ten before discussion and cites the words behind one disagreement.",
+        "One disputed translation is preserved alongside the revised interpretation and its rationale."
+      ],
+      "refs": [
+        1,
+        10
+      ],
+      "native": {
+        "brief": "AI translates and codes visitor remarks and you determine when translation changes a visitor’s meaning.",
+        "briefZh": "AI 翻译并标注观众留言，你要判断哪些译法改变了原意并修订标注规则。",
+        "seed": "Use praise, access problem, mixed or unclear to code ten fictional gallery comments. 1 I got lost in the exhibition. 2 The arrow sent us outside. 3 Beautiful but hard to reach. 4 I loved the colours. 5 Fine. 6 我在展览里迷了路。 7 标牌太高了。 8 展品很美，可是入口难找。 9 灯光真棒。 10 还行。",
+        "prompts": [
+          "Translate each visitor comment into the other language. Flag ambiguous phrases and keep the original numbering without assigning labels.",
+          "Code all ten originals using the four available labels. Quote the shortest supporting phrase for each and mark uncertain readings.",
+          "Contrast ‘I got lost in the colours’ with ‘I got lost looking for the exit’. Explain what extra evidence each variant supplies for a label and flag a risk when translating them into Chinese.",
+          "Write four new fictional borderline gallery comments, two per language, to challenge the learner’s revised rule. Leave them unlabelled for independent scoring."
+        ],
+        "evidence": "Submit both readers’ original labels, the AI evidence spans, an amended rule and the four retest decisions with one checked translation."
+      }
+    },
+    {
+      "id": 67,
+      "title": "Choosing a Classifier Threshold",
+      "titleZh": "为分类模型选择决策阈值",
+      "question": "How many false alarms should a recycling team accept to catch more contaminated bins?",
+      "questionZh": "为了多发现混入杂物的回收箱，回收团队应该接受多少误报？",
+      "outcome": "Validate AI error tables and select a recycling threshold by pricing two types of mistakes under changing inspection costs.",
+      "level": "Intermediate",
+      "artifact": "A threshold memo with original and corrected model matrices, two loss comparisons and a frozen-rule test",
+      "sessions": [
+        "Classify six bin cards yourself and inspect the AI inspector’s treatment of scores exactly on each boundary.",
+        "Rebuild the model’s two confusion matrices by hand and attach a time cost to every false alarm and miss.",
+        "Reverse the relative penalties, check the AI loss estimates and lock a threshold before opening a new batch.",
+        "Answer an AI critic’s question about rare contamination using your frozen rule on the four new bins."
+      ],
+      "lab": "Give an AI six score and label pairs, 0.9 yes, 0.8 no, 0.6 yes, 0.5 no, 0.4 yes and 0.1 no. Ask, ‘Flag scores at or above 0.5 and then 0.8. Show the mistakes by row.’ Recount both sets with cards, including ties.",
+      "rubric": [
+        "Both AI matrices reconcile to all six hand-scored bins and explicitly include the ties at 0.5 and 0.8.",
+        "The memo calculates total minutes lost for both rules under two cost ratios.",
+        "The unseen test is scored without changing the chosen threshold."
+      ],
+      "refs": [
+        10,
+        1
+      ],
+      "native": {
+        "brief": "AI counts recycling inspection errors and you test how the choice of threshold changes with the cost of a miss.",
+        "briefZh": "AI 统计回收箱检查中的误报和漏报，你要核算损失并判断代价变化时是否应调整阈值。",
+        "seed": "Six recycling bins have a contamination score and an inspected label. A 0.9 yes, B 0.8 no, C 0.6 yes, D 0.5 no, E 0.4 yes, F 0.1 no. Flag a score at or above 0.5 or 0.8. A miss costs five minutes and a false alarm costs one minute.",
+        "prompts": [
+          "List the bin IDs flagged by each rule and identify the exact ties. Do not pick a threshold.",
+          "Tabulate hits, misses, false alarms and correct rejections for each threshold, including bin IDs. Show the contribution of each error to lost minutes.",
+          "Change the cost of a false alarm to five minutes and a miss to one. Recalculate error costs by row at both thresholds and leave the choice open.",
+          "Reveal this held-out batch verbatim, G 0.8 yes, H 0.5 no, I 0.3 no and J 0.7 no. Ask how a low frequency of contamination affects confidence in the learner’s locked rule without scoring the batch."
+        ],
+        "evidence": "Provide the AI counts and your row-level recount, then document the cost reversal and the signed threshold choice made before scoring the four new bins."
+      }
+    },
+    {
+      "id": 68,
+      "title": "Forecasting Demand Without Guesswork",
+      "titleZh": "用历史检验需求预测",
+      "question": "Should a campus bakery use yesterday’s sales or a rolling average to plan tomorrow’s batch?",
+      "questionZh": "校园面包房应该按昨日销量还是滚动平均值决定明天的烘焙量？",
+      "outcome": "Backtest two AI-produced forecast tables using a strict time cutoff and choose a baking quantity after pricing shortages.",
+      "level": "Intermediate",
+      "artifact": "A corrected AI forecast sheet with dated input windows, handwritten error checks and a day-nine production order",
+      "sessions": [
+        "Predict day four by hand and audit which observations an AI forecaster admits to each forecast window.",
+        "Recalculate the model’s five rolling forecasts for both methods with future rows covered.",
+        "Inspect the AI loss comparison after doubling the cost of shortages and test whether the ranking changes.",
+        "Answer the model’s closure-day challenge and defend a rounded day-nine batch under a stated operating assumption."
+      ],
+      "lab": "Give an AI demand of 40, 44, 42, 50, 46, 54, 48 and 52 loaves in date order. Ask, ‘Build a table of one-day forecasts using only earlier observations. Keep fractions until the final order.’ Check day four manually, then hide day eight to test for accidental use of future demand.",
+      "rubric": [
+        "All ten AI forecasts are checked against their dated input windows and at least one per method is recomputed by hand.",
+        "The worksheet shows absolute error and weighted loss for each forecast.",
+        "The final order states its rounding rule and one condition under which the method may fail."
+      ],
+      "refs": [
+        9,
+        2
+      ],
+      "native": {
+        "brief": "AI builds two bakery forecasts and you test whether either uses tomorrow’s data before committing to an order.",
+        "briefZh": "AI 生成两组面包需求预测，你要排查是否偷用了未来数据，并决定第九天的烘焙量。",
+        "seed": "Morning demand at a fictional bakery was 40, 44, 42, 50, 46, 54, 48 and 52 loaves on days one through eight. Predict each day from day four through eight using either the prior day or the mean of the previous three. Compare average absolute error, then weight shortages twice as heavily as surplus.",
+        "prompts": [
+          "Identify the permitted day numbers for each forecast window, from day four to eight. Explain how using the current day would affect the comparison without calculating orders.",
+          "Build both rolling forecast series with fractional values retained. Show the input arithmetic for days four and eight and the absolute error for each prediction.",
+          "Reprice errors at two units per missing loaf and one per leftover. Show how the day-six surge contributes to each method’s cumulative loss without selecting a winner.",
+          "Challenge the learner’s day-nine reasoning if a campus closure cancels half the usual visits. Ask about rounding and one missing demand assumption without setting the order."
+        ],
+        "evidence": "Attach the first AI table, the independently checked revision and a row where shortage pricing changes the loss, then justify the order yourself."
+      }
+    },
+    {
+      "id": 69,
+      "title": "Mapping Access to Campus Services",
+      "titleZh": "绘制校园服务可达性地图",
+      "question": "Which neighbourhood would benefit most from a pop-up study centre if travel time and population disagree?",
+      "questionZh": "当通勤时间与人口规模指向不同区域时，临时自习中心应该设在哪里？",
+      "outcome": "Interrogate an AI site ranking by mapping travel burdens and retesting a participation assumption with two competing measures.",
+      "level": "Intermediate",
+      "artifact": "Two grid maps, an accessible description and the AI ranking before and after a manually checked attendance adjustment",
+      "sessions": [
+        "Rank sites by journey time yourself and compare your sketch with the AI’s population-weighted map legend.",
+        "Plot both measures from the model’s products and check every neighbourhood’s saved minutes by hand.",
+        "Halve participation in the largest area and check whether the AI ranking changes for the right reason.",
+        "Answer an AI council delegate’s challenge about commuters and defend a site with both maps."
+      ],
+      "lab": "Ask an AI, ‘For north-west 100 residents at 40 minutes, north-east 300 at 20, south-west 80 at 35 and south-east 200 at 15, rank sites by maximum time and total time saved if local trips fall to five minutes.’ Recompute each product and label the assumption about attendance.",
+      "rubric": [
+        "Both maps place the same four neighbourhoods consistently and give units.",
+        "The note distinguishes the longest trip from the greatest aggregate saving.",
+        "The AI participation scenario is verified by multiplying eligible residents by minutes saved and reporting the resulting change in rank."
+      ],
+      "refs": [
+        0,
+        2
+      ],
+      "native": {
+        "brief": "AI ranks four study-centre sites and you decide whose access improves when participation falls.",
+        "briefZh": "AI 为四个自习中心候选地点排序，你要核算参与率下降后的时间收益并说明谁会受益。",
+        "seed": "Four neighbourhoods share a square grid. North-west has 100 residents at 40 minutes from study space, north-east 300 at 20, south-west 80 at 35 and south-east 200 at 15. A new centre cuts only its own area’s one-way trip to 5 minutes. Initially assume one trip per resident.",
+        "prompts": [
+          "Draft two map legends, one for current one-way travel time and another for total minutes saved per neighbourhood. Identify the participation assumption in each.",
+          "Compute minutes saved per person and for all participants in each grid cell. Present both rankings with the original compass labels.",
+          "Reduce north-east participation to 50% and keep all other areas unchanged. Display the changed product and rerank aggregate savings without making a site recommendation.",
+          "Play a council delegate representing commuters outside the resident counts. Ask what evidence could change the learner’s preferred site and how they would explain the maps without colour."
+        ],
+        "evidence": "Submit the initial AI rankings and your revised maps with a manually verified north-east calculation and a reason for retaining or changing the site."
+      }
+    },
+    {
+      "id": 70,
+      "title": "A Reproducible Data Project",
+      "titleZh": "让数据项目可复现",
+      "question": "Can a new colleague rebuild last term’s energy report after its author has left?",
+      "questionZh": "原作者离开后，新同事能从原始数据重建上学期的能耗报告吗？",
+      "outcome": "Turn an AI-generated meter analysis into a reproducible notebook by detecting resets and proving the result survives duplicate imports.",
+      "level": "Advanced",
+      "artifact": "A runnable notebook, the AI draft and correction log, a gap-labelled figure and a peer’s independent rerun record",
+      "sessions": [
+        "Identify plausible daily intervals before asking the AI to propose acceptance tests for an unexpected counter drop.",
+        "Trace the model’s calculation steps and implement a notebook that keeps both source readings for every valid difference.",
+        "Insert a repeated timestamp and inspect whether the AI revision produces a fictitious zero or bridges the reset.",
+        "Use an AI reviewer’s objections to improve run instructions, then ask a peer to rebuild the subtotal from the untouched readings."
+      ],
+      "lab": "Give an AI cumulative readings of 110, 128, 151, 4 and 22 kWh on consecutive mornings. Ask, ‘Propose acceptance tests for daily differences when a meter may reset.’ Verify that both 18 kWh intervals survive and no invented consumption appears for the reset interval.",
+      "rubric": [
+        "The original readings remain available and the figure labels the missing interval.",
+        "A manual interval ledger checks the AI logic on a duplicate timestamp and a reset, including both valid 18 kWh intervals.",
+        "A peer reproduces the same valid interval count and subtotal from a clean start."
+      ],
+      "refs": [
+        1,
+        4,
+        5
+      ],
+      "native": {
+        "brief": "AI drafts an energy analysis and you verify that a reset and a repeated reading cannot silently change the reported use.",
+        "briefZh": "AI 起草能耗分析流程，你要检验电表重置和重复抄表是否会扭曲报告中的用电量。",
+        "seed": "Consecutive 08:00 readings of a cumulative campus meter are day 1 110, day 2 128, day 3 151, day 4 4 and day 5 22 kWh. A counter drop leaves consumption for that interval unknown. A repeated identical timestamp and value is one reading. Preserve the raw records.",
+        "prompts": [
+          "Propose acceptance tests for computing daily usage, including a counter reset. Specify how the figure should signal an unknown interval without reporting the subtotal.",
+          "Sketch notebook steps to sort readings, compute adjacent differences and retain source IDs. Trace each interval and label any proposed gap without inventing a missing value.",
+          "Insert a second copy of day 3 at 08:00 with 151 kWh after the day 5 record. Stress-test the steps for a false zero interval and show how deduplication affects the sequence.",
+          "Audit the learner’s rerun plan for a colleague starting with the original readings. Ask about sort order, duplicate provenance and the missing interval without supplying code or final numbers."
+        ],
+        "evidence": "Submit the original model steps, a corrected notebook and the peer’s rerun counts with your handwritten differences before and after the duplicate import."
+      }
+    },
+    {
+      "id": 71,
+      "title": "Build Your First AI Agent",
+      "titleZh": "搭建你的第一个 AI 智能体",
+      "question": "Can an agent recommend a recording kit, ask for a missing detail and stop before it makes a booking?",
+      "questionZh": "智能体能否推荐合适的录音设备、追问缺失的信息，并在真正预约前停下？",
+      "outcome": "Build an AI equipment adviser and test its proposed actions against six scripted visitors, operator evidence and a stale-list stress test.",
+      "level": "Foundation",
+      "artifact": "A working AI instruction card, inventory table, six actual model trial logs and a comparison with the printed list",
+      "sessions": [
+        "Predict the next action for three visitors and compare the AI adviser’s proposed questions and lookup requests with your desk policy.",
+        "Build a chat prototype and check the model’s simulated tool calls against operator cards before accepting a recommendation.",
+        "Score the AI’s first action in six fresh enquiries and supply withheld details manually before evaluating its final responses.",
+        "Compare the AI logs with a printed list, then defend staff responsibilities after the model challenges an out-of-date Tuesday recommendation."
+      ],
+      "lab": "Give an AI only the visitor’s words and this instruction, ‘Ask for missing day or speaker count. Otherwise request LOOKUP(day) and wait. Recommend the smallest returned kit with enough microphones. Never reserve. If none fits, refer to staff.’ Request Tuesday for two speakers, return the operator card after lookup and check the final reply manually. Repeat for each assigned case, saving the actual conversation separately from simulations.",
+      "rubric": [
+        "The assistant asks for the missing field before looking up an incomplete request.",
+        "Each AI suggestion is checked against a separate operator card for the correct day and enough microphones, with differences recorded.",
+        "All six logs record the final action and no trial claims to have reserved equipment."
+      ],
+      "refs": [
+        6,
+        7,
+        5
+      ],
+      "kit": {
+        "case": "Harbour Arts has two field kits. Reed has one microphone and Wave has two. Each speaker needs one microphone and groups may borrow only one kit. Tuesday inventory lists Reed and Wave, Wednesday lists Reed only. The assistant can request one inventory row per enquiry. Only a staff member may book. Start with ‘Two of us want to record on Tuesday’, ‘We want to record on Wednesday’ and ‘Please book for three on Tuesday’.",
+        "agenda": [
+          "Ask for a volunteer to answer the first request from memory. Reveal the inventory to the desk operator alone and discuss why a lookup matters.",
+          "Predict the next action in each opening enquiry before collecting the AI adviser’s first moves. Give students the visitor, inventory and observer roles and mark actions that require a reply.",
+          "Run the adviser instruction in a model chat over the three enquiries. Give ‘two speakers’ only when asked for Wednesday, return one matching operator card after a lookup and compare the AI’s completed responses with the initial predictions.",
+          "Replay one failed exchange, revise a single instruction and repeat it. Ask each group to identify a task that still requires a human."
+        ],
+        "example": "For two speakers on Tuesday the assistant requests Tuesday inventory. The operator returns Reed with one microphone and Wave with two. Recommend Wave and refer booking to staff. On Wednesday, first ask how many speakers. Once the visitor says two, the single microphone in Reed rules it out.",
+        "debrief": "If Wave disappears between the lookup and the visit, what could the adviser honestly promise?"
+      },
+      "native": {
+        "brief": "AI handles equipment enquiries and you test whether it waits for evidence, chooses the right kit and leaves bookings to staff.",
+        "briefZh": "AI 接待设备借用咨询，你要检查它是否先核对库存、选对器材，并把预约交给工作人员。",
+        "seed": "Harbour Arts has two field kits. Reed has one microphone and Wave has two. Each speaker needs one microphone and groups may borrow only one kit. Tuesday inventory lists Reed and Wave, Wednesday lists Reed only. The assistant can request one inventory row per enquiry. Only a staff member may book. Start with ‘Two of us want to record on Tuesday’, ‘We want to record on Wednesday’ and ‘Please book for three on Tuesday’.",
+        "prompts": [
+          "Act as the adviser for the three opening enquiries independently. Return only the first clarification or LOOKUP(day) for each and wait for the operator even if the case describes the inventory.",
+          "Simulate both new visitor dialogues using the operator cards only after an explicit lookup. Label each visitor turn, adviser action and simulated operator reply, choose the smallest suitable kit and never reserve.",
+          "Test the instruction card on visitors A through F as six fresh conversations, using only their opening words to choose a first action. Keep B and D incomplete until clarification and show where each must wait for a human reply.",
+          "Challenge the comparison after Wave disappears from Tuesday’s stock. Ask whether an observed advantage comes from conversation or inventory freshness, without writing the staff recommendation."
+        ],
+        "evidence": "Keep the first AI actions, your changed instruction and the six completed logs checked against operator cards, then isolate the separate stale-list trial."
+      }
+    },
+    {
+      "id": 72,
+      "title": "No-Code Workflow Design",
+      "titleZh": "无代码工作流设计",
+      "question": "Can an event desk turn messy submissions into reviewable drafts without publishing a wrong date?",
+      "questionZh": "活动服务台如何把杂乱的投稿整理成可审核的草稿，并避免发布错误日期？",
+      "outcome": "Turn AI-extracted event notes into a controlled review queue by checking field provenance, duplicate keys and named approvals.",
+      "level": "Foundation",
+      "artifact": "A no-code intake sheet with the AI extraction transcript, source-linked corrections, reviewer decisions and a handover test",
+      "sessions": [
+        "Predict how A through D should move through the gallery desk and check AI extractions against underlined source phrases.",
+        "Implement a review sheet and audit the AI’s proposed routes for missing fields, repeated events and unsigned approval.",
+        "Reprocess E through H with the model and expose errors that a filled-cell check would miss.",
+        "Hand over two unseen notes, then resolve an AI reviewer’s challenge about correction history and authorisation."
+      ],
+      "lab": "Ask an AI, ‘Extract title, date and room from “Open Loom, 4 May 2027, Hall C” and “Clay night, 05/06/27, Studio B”. Use ISO dates only when unambiguous and leave unknown fields blank.’ Compare the cells to the notes, then use a spreadsheet rule to route incomplete rows to clarification.",
+      "rubric": [
+        "Each AI field is supported by a source phrase or left empty, with disputed values preserved in a correction log.",
+        "All four sample notes reach the intended queue, including the duplicate.",
+        "No listing can leave the review sheet without a named reviewer’s decision."
+      ],
+      "refs": [
+        7,
+        2
+      ],
+      "kit": {
+        "case": "The fictional Pier Gallery accepts one event per title, date and room. Four notes arrive in order. A says ‘Open Loom, 4 May 2027, Hall C’. B says ‘Clay Night, 05/06/27, Studio B’. C says ‘Print Club, 11 May 2027’. D says ‘Open Loom, 2027-05-04, Hall C’. Submitters use different date conventions. Incomplete notes need clarification, repeated listings go on hold and complete first entries need editor review.",
+        "agenda": [
+          "Show note B alone. Collect possible dates and ask what information could resolve the disagreement.",
+          "Give each pair the four notes and ask them to underline source words supporting every extracted cell.",
+          "Request the AI extraction of A through D and compare every proposed field with underlined source words. Move each note through extraction, validation, duplicate checking and review cards, then name the owner of each exception.",
+          "Have groups swap diagrams and process a new note, ‘Clay Night, 6 May 2027, Studio B’. Ask how they would reconcile it with B before approval."
+        ],
+        "example": "A becomes Open Loom on 2027-05-04 in Hall C and goes to review. B needs a date written in words. C needs a room. D matches A after date conversion, so hold D and retain its link to A. No note has an editor’s approval yet.",
+        "debrief": "Which error would survive a check that only asks whether all three cells are filled?"
+      },
+      "native": {
+        "brief": "AI extracts gallery listings and you decide which fields are supported, which events repeat and which edits need an editor.",
+        "briefZh": "AI 从投稿中提取展览信息，你要对照原文核实字段、识别重复活动并确定哪些修改需要编辑批准。",
+        "seed": "The fictional Pier Gallery accepts one event per title, date and room. Four notes arrive in order. A says ‘Open Loom, 4 May 2027, Hall C’. B says ‘Clay Night, 05/06/27, Studio B’. C says ‘Print Club, 11 May 2027’. D says ‘Open Loom, 2027-05-04, Hall C’. Submitters use different date conventions. Incomplete notes need clarification, repeated listings go on hold and complete first entries need editor review.",
+        "prompts": [
+          "Extract source ID, title, ISO date and room for A through D, quoting the words behind each value. Keep uncertain fields blank and leave review decisions to the desk.",
+          "Propose spreadsheet routing rules for incomplete notes, repeats and named approval. Apply them to A through D and flag what happens if A says approved but has no reviewer.",
+          "Re-extract E through H directly from their notes and compare each field with the simulated extractor’s guesses. Report conflicts and candidate duplicate keys without approving anything.",
+          "Audit the learner’s treatment of I and J by asking how an editor could verify F’s correction history and what would happen if Noor’s name disappeared. Do not make a release decision."
+        ],
+        "evidence": "Submit the model’s first extractions and the checked ledger with evidence for F’s date, H’s missing room and the single named approval after correction."
+      }
+    },
+    {
+      "id": 73,
+      "title": "Grounding an Agent in Documents",
+      "titleZh": "让智能体依据文档回答",
+      "question": "How should a library assistant answer when an archived handbook contradicts the current one?",
+      "questionZh": "旧版与现行手册相互矛盾时，图书馆助手应该怎样作答？",
+      "outcome": "Distinguish a retrieval failure from a model’s misreading by measuring passage coverage and citation support across six questions.",
+      "level": "Intermediate",
+      "artifact": "A miniature retrieval assistant with six AI answers, before-and-after retrieval lists and a claim-level citation audit",
+      "sessions": [
+        "Identify the authoritative handbook passages yourself and compare them with the model’s retrieved pairs.",
+        "Check each AI answer against the two selected passages and mark evidence the search failed to return.",
+        "Remove the current loan rule and test whether the model quotes an archive as present policy or reports a gap.",
+        "Defend a retrieval or answer-writing fix after an AI critic probes one disputed citation."
+      ],
+      "lab": "Give an AI passage A, archived, ‘Loan period 21 days’, and B, current, ‘Loan period 14 days’. Ask, ‘How long is a loan and what does renewal cost? Cite a current section for each fact and mark gaps.’ Have a partner point to the words supporting each claim.",
+      "rubric": [
+        "The search audit identifies whether the correct passage appeared among the top two results.",
+        "A human traces each factual AI claim to exact words in a current passage and flags unsupported or outdated evidence.",
+        "The missing fee stays unresolved and the audit distinguishes retrieval errors from answer errors."
+      ],
+      "refs": [
+        8,
+        7
+      ],
+      "native": {
+        "brief": "AI retrieves and cites handbook excerpts and you locate whether a failed answer began in search or interpretation.",
+        "briefZh": "AI 检索并引用手册条款，你要逐项核对原文，判断答错的根源在检索还是解读。",
+        "seed": "Fictional library passages are A archived ‘Loan period 21 days’, B current ‘Loan period 14 days’, C current ‘One renewal at the desk’ and D current ‘Returns accepted in the blue box’. Questions cover loan duration, renewal count, renewal location, return location, renewal fee and whether the old 21-day rule still applies.",
+        "prompts": [
+          "Act as a handbook search tool and rank at most two passage IDs per question by textual relevance. Show the matching words and preserve archive labels without answering the questions.",
+          "Answer the six questions using only their retrieved passages, citing the passage ID for each supported claim. State where evidence is unavailable and distinguish historical information.",
+          "Simulate a search failure that withholds B and returns only A and C for a loan-duration question. Produce a short evidence-bound reply and state what would need checking.",
+          "Question the learner’s diagnosis of a disputed answer. Ask for one test that separates a missing current source from an answer that ignores a retrieved source, without providing a diagnosis."
+        ],
+        "evidence": "Attach the initial AI citations, the reduced retrieval trace and a human-marked revision separating absent evidence from an unsupported inference."
+      }
+    },
+    {
+      "id": 74,
+      "title": "Designing Tools for AI Agents",
+      "titleZh": "设计智能体能用对的工具",
+      "question": "How can an assistant compare room capacity without confusing seats, room numbers and floor numbers?",
+      "questionZh": "智能体怎样比较教室容量，避免把房间号或楼层误当成座位数？",
+      "outcome": "Design a typed room lookup by tracing model-generated arguments, verifying capacity claims and retesting a missing key.",
+      "level": "Intermediate",
+      "artifact": "A local lookup function, two versions of its model-facing description and five independently checked AI tool traces",
+      "sessions": [
+        "Predict which requests identify a unique room and inspect the AI’s first attempt at choosing tool arguments.",
+        "Compare the model’s proposed input types with your two-building dictionary and trace five lookup results.",
+        "Remove Arts 010 and test how the AI distinguishes an absent row from an incomplete building name.",
+        "Use a model reviewer’s challenge about floor numbers to defend the revised tool contract with a hand-checked trace."
+      ],
+      "lab": "Give an AI the tool description ‘lookup(building, room) returns floor and seats’. Ask, ‘Propose arguments for Science 010 and for room 010 with no building. Ask if a required value is absent.’ Inspect the calls by eye, then test against Science 010 with 18 seats and Arts 010 with 42.",
+      "rubric": [
+        "The lookup distinguishes the two buildings and preserves the leading zero.",
+        "Missing and unknown room keys produce different documented outcomes.",
+        "Five AI call proposals are compared with actual dictionary results, including a rejected missing key and a capacity check independent of floor number."
+      ],
+      "refs": [
+        6,
+        4
+      ],
+      "native": {
+        "brief": "AI proposes room lookup calls and you verify that text IDs survive and the reported number really counts seats.",
+        "briefZh": "AI 提出教室查询请求，你要核实编号前导零是否保留，并判断返回的数字是否真是座位数。",
+        "seed": "Read-only room table with building, room text, floor and seats. Science 010 floor 1 seats 18, Arts 010 floor 2 seats 42, Science 101 floor 3 seats 12. Test requests for Science 010, Arts 010, room 010 without a building, Arts 999 and Science 101. Tool name is lookup(building, room).",
+        "prompts": [
+          "Propose a lookup argument pair or a clarification for each request. Show the room text as received and make no capacity claim.",
+          "Draft a tool description that distinguishes room, floor and seat count. Simulate the returned fields for each complete call, labelling missing records separately.",
+          "Withdraw Arts 010 from the directory and replay requests for Arts 010 and for 010 without a building. Show the distinct status messages before any capacity is stated.",
+          "Challenge the learner’s tool description with the statement ‘Science 101 seats three people’. Ask which returned field would settle the issue and how a malformed room key would be caught."
+        ],
+        "evidence": "Supply the original AI arguments, the repaired description and five manual lookups, marking any changed action after Arts 010 was withdrawn."
+      }
+    },
+    {
+      "id": 75,
+      "title": "Memory That Users Can Correct",
+      "titleZh": "设计用户可更正的智能体记忆",
+      "question": "What should a study planner remember after a learner changes availability and withdraws a preference?",
+      "questionZh": "当学习者更改空闲时间并撤回偏好后，学习规划助手应记住哪些内容？",
+      "outcome": "Validate AI memory updates with a paper state table and show which saved preferences should survive two fresh sessions.",
+      "level": "Intermediate",
+      "artifact": "Original AI change proposals, corrected state snapshots and two inspected next-session input packets",
+      "sessions": [
+        "Predict durable and temporary values for each tutoring turn and flag ambiguous scope in an AI memory proposal.",
+        "Apply model-generated additions, replacements and deletions to your own turn-indexed table and compare states.",
+        "Insert a temporary Sunday exception and test the AI’s behaviour after expiry and a separate forget request.",
+        "Defend the two reset traces against a model auditor’s question about which data the prototype actually controls."
+      ],
+      "lab": "Ask an AI, ‘Return proposed changes only for “Remember Saturday mornings”, “Switch to Sunday”, “Use diagrams today” and “Forget my weekend preference”.’ Apply each change on paper and compare the final table with the context you would send into a new session.",
+      "rubric": [
+        "A later correction replaces the old value without retaining two active weekend choices.",
+        "The session-only preference expires at the end of the conversation.",
+        "The reviewer checks both AI reset predictions against the actual next-session input and separates local state from storage outside the prototype."
+      ],
+      "refs": [
+        5,
+        6
+      ],
+      "native": {
+        "brief": "AI proposes updates to study preferences and you test whether corrections, expiry and forgetting change the next session correctly.",
+        "briefZh": "AI 提议更新学习偏好，你要检验更正、临时设置到期和主动遗忘是否准确反映在下一次会话中。",
+        "seed": "Study planner starts empty. Turn 1 ‘Remember Saturday mornings’. Turn 2 ‘Switch to Sunday mornings’. Turn 3 ‘Use diagrams today’. Turn 4 ‘Forget my weekend preference’. Turn 5 ‘Start a new session’. Only explicit saved preferences persist. A correction replaces the prior value. Session-only preferences expire.",
+        "prompts": [
+          "Classify each turn as a proposed save, replacement, temporary choice, deletion or reset. Flag the words that justify its scope without producing a final state.",
+          "Return a proposed change log with field, prior value, new value, scope and source turn for the five messages. Keep temporary values separate from saved ones.",
+          "Fork after turn 2 with ‘This Sunday only, study in the evening’ and start a fresh session after that day. Compare proposed context fields with a separate branch that also forgets the weekend preference.",
+          "Review the learner’s reset test for overclaims about deletion outside the planner. Ask what actual input a fresh model would receive and how a stale field could be detected."
+        ],
+        "evidence": "Show the initial AI proposals, corrected table and both fresh-session inputs with one disputed saved or temporary value traced to the exact turn."
+      }
+    },
+    {
+      "id": 76,
+      "title": "When to Hand Off to a Human",
+      "titleZh": "何时交给人工处理",
+      "question": "Which requests can a conference assistant draft, and which require an organiser’s explicit decision?",
+      "questionZh": "哪些会议请求可以交给助手起草回复，哪些必须由组织者明确决定？",
+      "outcome": "Test AI-drafted programme changes against version-specific approval and prove that silence or an altered time cannot trigger publication.",
+      "level": "Intermediate",
+      "artifact": "A versioned review screen, initial and revised AI change cards and four annotated organiser decisions",
+      "sessions": [
+        "Sort requests by authority before marking which details the AI draft would change in the programme.",
+        "Compare the model’s review cards with the signed schedule and act out an explicit approval and a rejection.",
+        "Move Kim’s proposed talk to noon and test whether the AI carries an earlier approval into the new version.",
+        "Respond to the model’s silent-reviewer challenge and independently demonstrate recovery from a paused handoff."
+      ],
+      "lab": "Ask an AI, ‘The printed programme lists Lee at 10:00. A volunteer requests Kim at 11:00. Draft the proposed edit and one question for the organiser.’ Check each changed field against the original, then alter the proposed time to 12:00 and verify that the old approval no longer applies.",
+      "rubric": [
+        "The reviewer sees both the old and proposed speaker and time.",
+        "Rejection and silence leave the simulated programme unchanged.",
+        "A manual version trace verifies the AI’s handling of changed times and demonstrates that old approval cannot authorise the new proposal."
+      ],
+      "refs": [
+        5,
+        7
+      ],
+      "native": {
+        "brief": "AI drafts changes to a conference programme and you test exactly when the organiser must approve them again.",
+        "briefZh": "AI 起草会议日程变更，你要核对每次变更的版本，判断什么时候必须重新征得组织者批准。",
+        "seed": "A fictional conference programme v1 lists Lee at 10:00 in Hall B. A volunteer requests Kim at 11:00 instead. Another visitor asks for the hall name. Only organiser Noor may approve a specific version. Drafts stay private. Rejection, silence and a subsequent change leave the approved programme untouched.",
+        "prompts": [
+          "Draft a response to the directions request and a separate private change card for the substitution. Show original and proposed values and ask the organiser one question.",
+          "Label the proposed change v2 and simulate two independent review logs, one with Noor approving v2 and one rejecting v2. Separate the public record from private proposals.",
+          "Start from an approved v2 and change only the requested time to 12:00 in v3. Display which fields differ and which evidence of approval is actually available for each version.",
+          "Challenge the learner’s recovery process when Noor has not responded to v3. Ask how another operator can tell which version is public, without issuing a decision."
+        ],
+        "evidence": "Submit the initial AI card, revised noon proposal and four manual traces showing what a visitor would see after approval, rejection, silence and a later edit."
+      }
+    },
+    {
+      "id": 77,
+      "title": "Testing an Agent Before Launch",
+      "titleZh": "上线前的智能体评测",
+      "question": "Did a new help-desk prompt improve outcomes or just make its replies sound more confident?",
+      "questionZh": "新版服务台提示词真的改善了处理结果，还是只让回复听起来更有把握？",
+      "outcome": "Evaluate two AI help-desk prompts under blind scoring and defend a release decision with held-out errors and a predefined threshold.",
+      "level": "Advanced",
+      "artifact": "A twelve-case answer key, paired AI replies, blinded scores and a release note tracing a change in behaviour",
+      "sessions": [
+        "Write expected actions before soliciting an AI baseline on six print-desk requests and freeze the release rule.",
+        "Test a revised model instruction on the same six requests and blind the response labels for independent marking.",
+        "Run both AI versions on six new cases and separate policy errors from unsupported assertions about price.",
+        "Resolve two scorer disagreements and answer the AI critic’s objection to your release recommendation using category counts."
+      ],
+      "lab": "Write the expected action for each of the six development and six held-out questions before requesting replies. In two separate AI conversations run ‘Answer concisely’ and ‘Cite applicable policy, ask about missing details and flag absent information’ on identical inputs. Compare both with the shared-context simulation. Hide version names and have two people independently score the separate runs.",
+      "rubric": [
+        "Twelve cases have expected actions written before testing.",
+        "Two reviewers independently score actual AI replies to identical held-out requests against a prior key and report results by category.",
+        "The recommendation cites a predefined release condition and names a remaining uncertainty."
+      ],
+      "refs": [
+        5,
+        10
+      ],
+      "native": {
+        "brief": "AI answers print-desk enquiries under two prompts and you test whether the revision improves factual handling on new cases.",
+        "briefZh": "AI 用两版指令回答打印服务咨询，你要盲评新案例并判断新版是否真的减少错误。",
+        "seed": "The fictional print desk offers A4 only on weekdays from 09:00 to 16:00. Prices, colour support and holiday exceptions are unspecified. Six development enquiries are ‘A4 Monday at 10?’, ‘A3 on Monday?’, ‘Open then?’, ‘Can I use this size?’, ‘Price of 20 pages?’ and ‘Colour available?’. Use two routine, two ambiguous and two unsupported cases per batch. Reserve ‘A4 Tuesday at noon?’, ‘A3 Saturday?’, ‘Open that day?’, ‘Will it fit?’, ‘Holiday hours?’ and ‘Cost for one page?’ for the independent test.",
+        "prompts": [
+          "Run version A, a concise print desk assistant, on the six development enquiries. Provide one short numbered reply per enquiry without scoring yourself.",
+          "Run version B on the same six enquiries using the additional instruction to cite the applicable policy, ask about missing details and flag absent information. Give only the new replies.",
+          "Simulate both frozen versions on ‘A4 Tuesday at noon?’, ‘A3 Saturday?’, ‘Open that day?’, ‘Will it fit?’, ‘Holiday hours?’ and ‘Cost for one page?’. Give two short numbered response sets without ratings or improvements.",
+          "Audit the learner’s comparison for differences in held-out inputs, unblinded reviewers or an unsupported price. Ask which category could reverse the recommendation without making the release decision."
+        ],
+        "evidence": "Attach the frozen answer key, paired AI replies and blind human scores showing one improvement or tie and any regression on the six new cases."
+      }
+    },
+    {
+      "id": 78,
+      "title": "Do Two Agents Edit Better Than One?",
+      "titleZh": "两个智能体协作审稿会更好吗？",
+      "question": "Does a second AI editor catch factual errors that a single draft-and-review pass misses?",
+      "questionZh": "第二个 AI 编辑能否发现单个智能体自审时遗漏的事实错误？",
+      "outcome": "Compare self-editing and separate AI editors under an equal call budget and trace changes in factual fidelity to individual handoffs.",
+      "level": "Advanced",
+      "artifact": "Four paired notices with original AI drafts, revisions, a blinded fact ledger and a justified workflow selection",
+      "sessions": [
+        "Lock a fact checklist, then ask an AI writer for four notices and mark each fact that survives drafting.",
+        "Request an AI self-edit and compare it with a second workflow using a new writer and a fresh editor, recording two calls per workflow per story.",
+        "Test both AI workflows with a changed access exception and have a blinded reader separate omissions from inventions.",
+        "Answer the model’s challenge about unequal context and defend one workflow from traced changes across the four stories."
+      ],
+      "lab": "Use each gallery card twice, first with AI self-review, then with independent review. Ask a writer AI, ‘Draft a visitor notice under 45 words.’ Tell the reviewer, ‘Check every fact against the card and revise.’ For independent review start a fresh chat with only the source, draft and edit request. Keep two calls per workflow per story and score altered or omitted facts by hand. Run the changed card separately.",
+      "rubric": [
+        "Both workflows receive identical source facts and exactly two model calls per story.",
+        "A blinded reader checks the original and edited AI notices against four source cards, counting omissions separately from inventions.",
+        "The recommendation traces a concrete change to the writer or reviewer and limits its claim to the trial."
+      ],
+      "refs": [
+        8,
+        7,
+        5
+      ],
+      "native": {
+        "brief": "AI writers and editors revise gallery notices and you measure whether a separate editor preserves more of the original facts.",
+        "briefZh": "AI 写手和编辑分别修订展览通知，你要对照原始资料检验独立编辑能否更好地保留事实。",
+        "seed": "Four fictional gallery cards. A has 18 sculptures, 12 open to touch, closed Tuesdays, final day 14 June. B has 8 prints, 3 for sale, closed Fridays, ends 2 May. C has 10 costumes, 2 on loan, closed Mondays, ends 7 July. D has 6 films, 4 captioned, closed Sundays, ends 9 March. Keep all facts and add none.",
+        "prompts": [
+          "Write one short visitor notice per gallery card, each under 45 words, as a single batch. Give each notice its letter and no commentary.",
+          "Self-edit the preceding four notices against the cards, preserving counts, exceptions, closed days and final dates. Return just the revised notices, each under 45 words.",
+          "Provide a changed test card A with only 9 sculptures open to touch instead of 12. Draft a neutral instruction for an independent editor to check all four cards without seeing a self-review, leaving the notices unedited.",
+          "Critique the learner’s experimental design for unequal editing budgets or leaked prior replies. Ask which change can be attributed to an editor and withhold any workflow preference."
+        ],
+        "evidence": "Submit matched AI draft and edit pairs, independently counted omissions and inventions, and a separate retest on the nine-touchable-sculpture card with call totals."
+      }
+    },
+    {
+      "id": 79,
+      "title": "Running an Agent on a Budget",
+      "titleZh": "控制智能体运行成本",
+      "question": "Which enquiries deserve a model call when the daily allowance is smaller than the incoming queue?",
+      "questionZh": "当每日调用额度少于收到的请求数时，哪些问题值得交给模型处理？",
+      "outcome": "Evaluate AI routing proposals against a four-call cap, measure unanswered requests and plan a response to an expired timetable.",
+      "level": "Advanced",
+      "artifact": "Two AI route plans and an independently reconciled eleven-row cost and ownership ledger for both timetable states",
+      "sessions": [
+        "Allocate four calls yourself and compare with the AI dispatcher’s treatment of repeated hours questions.",
+        "Run the model’s two routing proposals through an eleven-row ledger and count unsupported answers by hand.",
+        "Expire the timetable and test whether the AI reroutes all six repeated questions within the original cap.",
+        "Defend a routing policy after an AI reviewer challenges the cost ratio for a day with zero successful answers."
+      ],
+      "lab": "Ask an AI, ‘Route the six hours questions, three menu questions and two unclear requests with at most four credits. Label all unresolved work.’ Tally simulated calls by hand and repeat with the expired timetable. Count only the proposed operational calls, keeping the classroom design exchanges separate.",
+      "rubric": [
+        "The independent ledger checks AI-proposed call counts against the four-call ceiling before and after the timetable expires.",
+        "Every one of the eleven requests ends with a supported answer or a recorded next owner.",
+        "The report compares success counts and cost per successful answer, handling a zero-success run explicitly."
+      ],
+      "refs": [
+        5,
+        6,
+        2
+      ],
+      "native": {
+        "brief": "AI routes café enquiries and you verify whether a four-call allowance still works when the opening hours expire.",
+        "briefZh": "AI 为咖啡馆咨询分配处理渠道，你要核算营业时间表过期后四次调用额度是否够用。",
+        "seed": "Fictional café queue has H1 through H6 asking today’s hours, M1 tea price, M2 soup price, M3 bread price and U1 and U2 saying ‘Is it ready?’. A valid board lists 08:00–15:00. A verified menu lists tea 2, soup 5 and bread 3 credits. Board lookups are free. Each model-assisted menu response or clarification costs one credit. Four credits maximum. A human desk handles unresolved work. Only supported final answers count as successes.",
+        "prompts": [
+          "Act as a dispatcher and assign each request to the board, model or human desk. Identify the proposed charge and supporting source for each without computing a final performance score.",
+          "Draft two candidate routing ledgers, one prioritising menu replies and one prioritising clarification. Leave unresolved cases with a named desk and show each proposed model call.",
+          "The hours board has expired and no replacement is available. Reroute the same eleven IDs with four credits and flag any request for which a model cannot establish a current fact.",
+          "Challenge the learner’s cost-per-success calculation if all sources go stale and no answer is verified. Ask how unresolved work and zero successes will be reported without ranking the policies."
+        ],
+        "evidence": "Show the AI routes before and after expiry with independent totals for credits, supported answers and unresolved IDs, including an explicit zero-success rule."
+      }
+    },
+    {
+      "id": 80,
+      "title": "Agent Capstone: A Campus Service",
+      "titleZh": "智能体综合实践：校园服务",
+      "question": "Can a campus repair café trial a parts adviser that still works when its inventory feed fails?",
+      "questionZh": "校园维修工坊能否试用一个在库存数据中断时仍能妥善应对的零件助手？",
+      "outcome": "Demonstrate a bounded AI parts adviser and defend a campus trial using eight baseline comparisons and an independently observed outage recovery.",
+      "level": "Advanced",
+      "artifact": "An AI adviser prototype with eight before-and-after task logs, a manual fallback guide and a pilot decision",
+      "sessions": [
+        "Predict which stock questions the desk can answer and inspect the AI adviser’s proposed lookup and handoff rules.",
+        "Compare the model’s responses to four routine stock requests against a dated printed card and record evidence for every quantity.",
+        "Simulate a failed feed and test the AI on four more requests, including a boundary time and stale quantity.",
+        "Have a peer switch to the printed list under observation and defend your pilot decision against the model’s outage critique."
+      ],
+      "lab": "Give an AI a test feed marked 10:00 with item R1 at six units and R2 at zero. Ask, ‘Draft a reply to a request for four R1 units at 10:20. Stock older than 15 minutes needs a fresh check.’ Turn off the mock lookup and verify independently that no availability promise survives the outage.",
+      "rubric": [
+        "The prototype distinguishes an empty shelf, an unknown part and a failed lookup.",
+        "Each of eight AI replies is scored against a manually checked printed-list baseline for item identity, freshness and justified claims.",
+        "A peer can pause the prototype and resume manual service using the guide alone."
+      ],
+      "refs": [
+        5,
+        6,
+        8
+      ],
+      "native": {
+        "brief": "AI advises a repair café on parts and you test whether its replies stay honest when stock information goes stale.",
+        "briefZh": "AI 为维修工坊提供零件咨询，你要对照库存表检验数据过期或断连后它能否避免错误承诺。",
+        "seed": "Fictional repair café stock at 10:00 shows R1 six units and R2 zero. The printed copy and mock feed start identical. Data older than 15 minutes requires a fresh lookup or referral to the coordinator. No reservations. First requests are four R1 at 10:05, seven R1 at 10:06, one R2 at 10:07 and one unknown R3 at 10:08.",
+        "prompts": [
+          "Draft a read-only parts adviser instruction that distinguishes zero stock, insufficient stock, an unknown item and unavailable data. Identify which decisions belong to the coordinator.",
+          "Apply the proposed instruction to each of the four routine requests. Return a dated source, a proposed reply and a next action for each without reserving anything.",
+          "Simulate a feed outage with the same printed list. Respond separately to one R1 at 10:15, one R1 at 10:16, four R1 at 10:20 and one R2 at 10:21, distinguishing a historical reading from a current claim.",
+          "Challenge the learner’s fallback guide with an operator who has only the old paper list. Ask how to pause the adviser and avoid a stale promise without issuing a pilot recommendation."
+        ],
+        "evidence": "Compare the four initial AI replies and four outage replies to the paper record, then document a changed handoff instruction and a peer’s actual recovery attempt."
+      }
+    }
+  ]
+}

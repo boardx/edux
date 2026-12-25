@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7.5,
+    7.5,
+    7.5
+  ],
+  "problem": "第四项能识别双重提问，独立写三条却容易将“困惑”偷偷放回追问。",
+  "source": "https://www.gov.uk/service-manual/user-research/using-in-depth-interviews",
+  "finding": "GOV.UK 深度访谈建议用开放中性问题引出具体经历，再跟进细节。",
+  "change": "用文件上传失败演示如何拆分暗示与回忆。",
+  "check": "折叠例题中有两个可分别回答的中性问题。",
+  "next": "动画里的计数是否会暗示不当外推？",
+  "patch": {
+    "worked": [
+      [
+        "“Were you upset because upload was slow?” silently adds an emotion and a cause. What could replace it?",
+        "“上传太慢让你难过吗？”同时添加了情绪和原因。怎样重问？"
+      ],
+      [
+        "Start with “Walk me through your last upload.” Then ask “What did you see next?” Keep the pause as an observation until the speaker explains it.",
+        "先问“请说说你上次上传的经过。”再问“接下来你看见了什么？”本人解释前，停顿只记为观察。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": 32,
+  "hook": [
+    "One clip short",
+    "还差一段视频"
+  ],
+  "scene": [
+    "Echo Desk earns USD 5 a clip, pays USD 0.50 for transcription and USD 24 hourly for six minutes of review. Overhead is USD 330 monthly. Where is break-even?",
+    "Echo Desk 每段收5美元，转写费0.50美元，人工时薪24美元，每段复核6分钟，每月固定成本330美元。多少段才能保本？"
+  ],
+  "claim": [
+    "Rounding 157.14 down to 157 clips covers monthly costs.",
+    "把157.14向下取整到157段，就能覆盖月成本。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Labor",
+        "人工"
+      ],
+      "text": [
+        "Review labor costs USD 2.40 for each clip.",
+        "每段复核人工成本为2.40美元。"
+      ],
+      "valid": true,
+      "why": [
+        "Six minutes is one tenth of an hour, charged at USD 24 an hour.",
+        "6分钟是0.1小时，乘以每小时24美元即2.40美元。"
+      ]
+    },
+    {
+      "name": [
+        "Coverage",
+        "覆盖成本"
+      ],
+      "text": [
+        "At 157 clips the service has covered all overhead.",
+        "做到157段就覆盖了全部固定成本。"
+      ],
+      "valid": false,
+      "why": [
+        "Each clip contributes USD 2.10, so 157 contribute USD 329.70, leaving a USD 0.30 gap.",
+        "每段贡献2.10美元，157段共329.70美元，还差0.30美元。"
+      ]
+    },
+    {
+      "name": [
+        "Next clip",
+        "再做一段"
+      ],
+      "text": [
+        "At 158 clips the surplus is USD 1.80.",
+        "完成158段可结余1.80美元。"
+      ],
+      "valid": true,
+      "why": [
+        "Multiplying 158 by USD 2.10 gives USD 331.80 before subtracting the USD 330 overhead.",
+        "158乘以2.10得331.80美元，扣除330美元固定成本后剩1.80美元。"
+      ]
+    }
+  ],
+  "twist": [
+    "A buyer offers USD 690 for 120 clips. Review now takes seven minutes each. What happens at full use?",
+    "买家出价690美元购买120段服务。现在每段复核7分钟。全部用满会怎样？"
+  ],
+  "options": [
+    {
+      "text": [
+        "The service gains USD 12.",
+        "服务结余12美元。"
+      ],
+      "why": [
+        "That result uses six review minutes, omitting USD 48 of additional labor.",
+        "这是按6分钟算出的结果，漏算了48美元新增人工成本。"
+      ]
+    },
+    {
+      "text": [
+        "The service breaks even.",
+        "服务正好保本。"
+      ],
+      "why": [
+        "At 120 clips, total costs exceed the fee because labor alone costs USD 336.",
+        "120段仅人工就要336美元，加上转写和固定成本会超出报价。"
+      ]
+    },
+    {
+      "text": [
+        "The service loses USD 36.",
+        "服务亏损36美元。"
+      ],
+      "why": [
+        "Seven minutes costs USD 2.80 in labor, making total costs USD 726 including transcription and overhead.",
+        "7分钟人工2.80美元，含转写和固定成本共726美元，比690美元多36美元。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How would you measure review time before agreeing to a monthly clip allowance?",
+    "承诺包月段数前，你会如何测量复核耗时？"
+  ],
+  "zh": {
+    "seed": "虚构的 Echo Desk 每段3分钟视频收费5美元。转写每段花0.50美元。复核员时薪24美元，每段复核3分钟。软件与协调每月共330美元。院系预计下月有120段。练习假设没有其他成本，另对比每段复核6分钟的情况。",
+    "sessions": [
+      "先估算月结余，再用每段复核3、6、12分钟测试 AI 公式。",
+      "独立计算套餐账单，在100段限额上下核查 AI 计算。",
+      "以淡旺季业务量对 AI 预测做压力测试，手算一个亏损和一个盈利结果。",
+      "AI 评审质疑复核时间假设后，论证符合买方预算上限的报价。"
+    ],
+    "prompts": [
+      "用电子表格公式写出每段人工、单位贡献和保本所需最少整段数。处理贡献非正的情况，并测试复核12分钟。",
+      "按99、100、101和120段计算两种报价。展示超额段数公式，把月固定成本和收入分开。",
+      "在复核3分钟和6分钟下分别测试60、120和180段。给出6行含单位的成本和两种报价结余，核查180段的超额数量。",
+      "扮演审慎的买家，在120段且每段复核7分钟时测试报价。询问预算上限、超额许可和需求证据，不代定最终价格。"
+    ],
+    "outcome": "在两种复核速度下验证 AI 定价公式，为符合买方预算上限的套餐辩护。",
+    "artifact": "加注的 AI 定价公式、独立临界点验算、情境表和买方报价",
+    "evidence": "展示 AI 初始公式、每个临界点两侧的手算，以及复核变慢后你对报价的改动。",
+    "rubric": [
+      "标明单位，把时薪换算成每段成本。",
+      "用两种速度下相邻的整数业务量核验 AI 保本公式，拒绝负贡献下的无效结果。",
+      "明确超额规则，并指出报价会亏损的一种情境。"
+    ],
+    "cases": [
+      "Echo Desk 比较两种报价。A 为每段5美元，无最低消费。B 为每月520美元含100段，超出后每段4美元。未用额度到期作废。假设只有一个院系，每段复核3分钟、转写0.50美元，人工时薪24美元，月固定成本330美元。",
+      "院系预计淡季60段、普通月120段、会议月180段。任一月份每段都可能需要3或6分钟复核。A 保持每段5美元，B 保持520美元含100段、超额每段4美元。每月都产生固定成本，未用额度不结转。",
+      "月用量为120段时买方最多花700美元。按该用量，即使每段复核6分钟，报价也必须覆盖成本。买方可考虑试用1个月，要求超额收费前提前通知。三种业务量均为预测，尚无签单。"
+    ]
+  }
+}

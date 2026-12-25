@@ -1,0 +1,127 @@
+{
+  "id": 26,
+  "hook": [
+    "Two tickets, one projector",
+    "两张工单，一台投影仪"
+  ],
+  "scene": [
+    "Both tickets concern Tuesday’s 10:00 studio, moved from 2A to 3B. R7 says its projector is still in 2A. Two minutes later R8 says 3B has none. How many moves?",
+    "周二 10 点的工作室课从 2A 换到 3B。两张工单都指这堂课，R7 说投影仪还在 2A，两分钟后 R8 说 3B 没有投影仪。该搬几次？"
+  ],
+  "claim": [
+    "Open a separate equipment move for every ticket.",
+    "每张工单都应单独安排一次设备搬运。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Class match",
+        "课程匹配"
+      ],
+      "text": [
+        "Both reports refer to the same class and destination.",
+        "两份报告都涉及同一堂课和目标教室。"
+      ],
+      "valid": true,
+      "why": [
+        "The time, class and 3B destination agree, giving staff a reason to check for duplication.",
+        "时间、课程和3B教室都吻合，有理由核查是否重复。"
+      ]
+    },
+    {
+      "name": [
+        "Inventory",
+        "设备清单"
+      ],
+      "text": [
+        "The reports establish a need for two different projectors.",
+        "两份报告证明需要两台不同的投影仪。"
+      ],
+      "valid": false,
+      "why": [
+        "Two messages can describe opposite ends of one unfinished move.",
+        "两条消息可能分别描述同一次未完成搬运的起点和终点。"
+      ]
+    },
+    {
+      "name": [
+        "Handoff",
+        "交接"
+      ],
+      "text": [
+        "A timetable change confirms equipment delivery to the new room.",
+        "课表已更新就证明设备送到了新教室。"
+      ],
+      "valid": false,
+      "why": [
+        "The room assignment and the physical delivery are separate events.",
+        "教室分配与设备实际送达是两个独立事件。"
+      ]
+    }
+  ],
+  "twist": [
+    "The room task closed, the timetable lead is away, and the projector never arrived. Facilities moves equipment and help desk owns unresolved cases. What now?",
+    "教室任务已关闭，课表负责人缺席，投影仪仍未送达。后勤负责搬运，服务台负责未解决事项。现在怎么办？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Close both tickets because the class location is correct.",
+        "教室信息正确，关闭两张工单。"
+      ],
+      "why": [
+        "The delivery problem remains even after the room record is corrected.",
+        "教室记录已改，设备送达问题仍然存在。"
+      ]
+    },
+    {
+      "text": [
+        "Have help desk reopen one linked case and verify delivery with facilities.",
+        "由服务台重开一条关联工单，向后勤核实送达。"
+      ],
+      "why": [
+        "One owner can track the physical move and report the outcome to both requesters.",
+        "由一个责任人跟进实际搬运，就能向两位请求者反馈结果。"
+      ]
+    },
+    {
+      "text": [
+        "Send two independent moves to facilities for immediate action.",
+        "把两次独立搬运任务都发给后勤立即执行。"
+      ],
+      "why": [
+        "Separate dispatches can consume two crews for the same missing item.",
+        "独立派单可能为同一台设备动用两组人员。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What confirmation would let the help desk safely close both requests?",
+    "服务台拿到什么确认后，才适合关闭两个请求？"
+  ],
+  "zh": {
+    "seed": "虚构的 Cove 大学由课表办公室负责教室、后勤负责设备、服务台负责未解决事项。R7 写道：“工作室课从2A移到3B，但投影仪还在2A。”两分钟后 R8 写道：“同一堂工作室课的3B没有投影仪。”两者都指周二10点。",
+    "sessions": [
+      "先在纸上预测教室变更由谁负责，再与 AI 调度员的路线比较。",
+      "在 AI 工单历史上方画出请求者所见内容，标记每次责任人未确认的交接。",
+      "模拟重复请求、课表负责人缺席以及迟到回复重开事项，演练 AI 修订的派单流程。",
+      "给新流程计时，并针对 AI 关于过早关闭的质疑论证人工交接规则。"
+    ],
+    "prompts": [
+      "把 R7 和 R8 分给已列出的办公室。逐步提出责任人和可见状态，标出重复与否的不确定之处。",
+      "按时间顺序写出这条路线的工单历史，区分内部任务与发给请求者的更新。标注关闭事项时的假设。",
+      "课表负责人缺席，教室任务关闭后才收到投影仪没送达的回复。修订工单历史，展示谁能重开而不重复派搬运任务。",
+      "假设缺少送达确认，质疑最终责任人的安排。要求提供一个演练步骤来证明请求不会悄然遗漏。"
+    ],
+    "outcome": "测试 AI 调度是否重复派单，以单一责任人为核心重建交接流程。",
+    "artifact": "含 AI 派单历史、责任人更正和计时演练记录的服务蓝图",
+    "evidence": "提交 AI 初始路线和修订后的交接，用纸质工单流转记录证明谁负责重复请求和重开事项。",
+    "rubric": [
+      "每个未关闭阶段都要有一位明确责任人。",
+      "比较 AI 分工与角色扮演者的实际动作，演示如何识别重复请求。",
+      "报告调整前后的耗时和未解决步骤。"
+    ],
+    "cases": []
+  }
+}

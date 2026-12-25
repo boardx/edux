@@ -1,0 +1,127 @@
+{
+  "id": 53,
+  "hook": [
+    "When does 8 May end?",
+    "5 月 8 日在哪一天结束？"
+  ],
+  "scene": [
+    "The sender writes “Please consider submitting two sketches by 16:00 UTC on 8 May.” Your team works at UTC+8. Check the translated calendar.",
+    "发件人写“请考虑在 5 月 8 日 16:00 UTC 前提交两张草图”。团队位于 UTC+8，请核对译后的日程。"
+  ],
+  "claim": [
+    "AI marks two mandatory sketches due at 16:00 local time on 8 May.",
+    "AI 将两张草图都标成必交，本地截止时间为 5 月 8 日 16:00。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Request strength",
+        "要求强度"
+      ],
+      "text": [
+        "The sender requires two completed sketches.",
+        "发件人要求必须完成两张草图。"
+      ],
+      "valid": false,
+      "why": [
+        "“Please consider” invites consideration without making submission compulsory.",
+        "“请考虑”是邀请对方考虑，并未规定必须提交。"
+      ]
+    },
+    {
+      "name": [
+        "Clock offset",
+        "时区偏移"
+      ],
+      "text": [
+        "The receiving clock is eight hours ahead of UTC.",
+        "接收方的时钟比 UTC 快八小时。"
+      ],
+      "valid": true,
+      "why": [
+        "The stated UTC+8 offset adds eight hours to the sender’s UTC timestamp.",
+        "给出的 UTC+8 时区要在发件人的 UTC 时刻上加八小时。"
+      ]
+    },
+    {
+      "name": [
+        "Calendar day",
+        "日历日期"
+      ],
+      "text": [
+        "The local deadline falls at the start of 9 May.",
+        "本地截止时刻是 5 月 9 日零点。"
+      ],
+      "valid": true,
+      "why": [
+        "Adding eight hours to 16:00 crosses into the next calendar day at midnight.",
+        "16:00 加上八小时，恰好到次日零点。"
+      ]
+    }
+  ],
+  "twist": [
+    "One sketch is now required and a second is optional. The UTC deadline is unchanged. Which local entry works?",
+    "现在必交一张，第二张自愿提交，UTC 截止时刻不变。哪个本地日程正确？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Two required by 00:00 on 9 May.",
+        "5 月 9 日 00:00 前必交两张。"
+      ],
+      "why": [
+        "The time is correct but the second sketch has become compulsory in translation.",
+        "时间正确，译文却擅自将第二张也设为必交。"
+      ]
+    },
+    {
+      "text": [
+        "One required, one optional by 00:00 on 9 May.",
+        "5 月 9 日 00:00 前必交一张，另一张自愿提交。"
+      ],
+      "why": [
+        "This preserves both the revised obligation and the same instant in local time.",
+        "这保留了修订后的要求，换算后的本地时间也对应同一时刻。"
+      ]
+    },
+    {
+      "text": [
+        "One required, one optional by 16:00 on 8 May.",
+        "5 月 8 日 16:00 前必交一张，另一张自愿提交。"
+      ],
+      "why": [
+        "The quantities are right but the local reminder ends eight hours early.",
+        "数量正确，但本地提醒把截止时刻提前了八小时。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you ask a partner to confirm the deadline without showing them your calendar?",
+    "不展示自己的日历时，你会怎样请同伴确认截止时间？"
+  ],
+  "zh": {
+    "seed": "英文原请求为“Please consider submitting two sketches by 16:00 UTC on 8 May.”（请考虑在 5 月 8 日 16:00 UTC 前提交两张草图。）一个团队按 UTC 工作，另一个按 UTC+8 工作。发件人没有提出强制要求。接收方需要中文版和日历条目。",
+    "sessions": [
+      "先记录草图是否必交，再让 AI 把请求翻译给同伴。",
+      "请第二位读者根据 AI 回译还原日程，标出数量、期限和义务的变化。",
+      "只有一张草图改为必交时，修正模型的译文，按同伴本地时间核对更新后的日程。",
+      "回应 AI 对模糊日期的质疑，独立说明两队应采用的措辞。"
+    ],
+    "prompts": [
+      "把原始请求译成给项目伙伴看的自然中文，只提供译句，不加评论。",
+      "仅依据你的中文译句将它回译成简明英语。标记任何对义务强度可有多种解释的短语。",
+      "发件人现在要求交一张草图，第二张可自愿提交，UTC 期限不变。将修订译成中文，并提出一个 UTC+8 的本地时刻供独立核验。",
+      "请两队澄清午夜对应的日期及第二张草图的义务。仅用提问检验草稿，把最终双语措辞留给团队。"
+    ],
+    "outcome": "对照独立还原的日程，衡量 AI 翻译对项目义务的改变。",
+    "artifact": "双语简报、AI 翻译差异记录及两份确认过的任务日历。",
+    "evidence": "附上初始义务判断和两次 AI 翻译，手工换算 UTC，对比变更前后的两份日程。",
+    "rubric": [
+      "两种文本都明确数量、时区及要求性质。",
+      "差异记录将 AI 翻译与两份独立复述比较，手工核实语气和时间换算。",
+      "同伴确认最终日历或将条目标记为未解决。"
+    ],
+    "cases": []
+  }
+}

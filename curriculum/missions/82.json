@@ -1,0 +1,644 @@
+{
+  "id": 82,
+  "comparator": {
+    "name": "Introduction to Machine Learning and Algorithmic Bias · Northeastern University on Coursera",
+    "url": "https://www.coursera.org/learn/introduction-to-machine-learning-and-algorithmic-bias",
+    "duration": [
+      "7 hours to complete",
+      "完成需 7 小时"
+    ],
+    "scope": [
+      "Northeastern combines machine learning foundations with bias analysis. This shorter clinic assumes a finished ranking and audits one internship decision by hand.",
+      "东北大学兼授机器学习基础与偏差分析。本课直接从已有排名出发，手工审核一次实习遴选，因此时间更短。"
+    ]
+  },
+  "project": [
+    "Build a two-campus scorecard. Challenge an AI headline with original and relabeled denominators, a valid work sample and a 120-minute human review plan.",
+    "制作两校区评分表，用原始和重分类的分母、有效工作样本与 120 分钟人工复核计划检验 AI 标题。"
+  ],
+  "projectMinutes": 30,
+  "rounds": [
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Parity in the headline",
+        "标题里的公平"
+      ],
+      "goal": [
+        "In a fictional internship, North and South each offer 60 of 100 applicants a place. AI declares equal opportunity. Qualification labels are still sealed.",
+        "模拟实习中南北校区各录取 100 人中的 60 人。AI 宣称机会均等，资格标签仍未公开。"
+      ],
+      "task": [
+        "Choose the strongest warranted headline.",
+        "选择证据足以支持的最强标题。"
+      ],
+      "items": [
+        [
+          "Equal chances for qualified applicants",
+          "合格者机会相同"
+        ],
+        [
+          "Identical selection decisions",
+          "录取决策完全相同"
+        ],
+        [
+          "Zero selection-rate gap",
+          "总体录取率差为零"
+        ]
+      ],
+      "effects": [
+        [
+          "Qualification data are missing.",
+          "缺少合格者数据。"
+        ],
+        [
+          "Counts do not identify individual decisions.",
+          "人数无法确定个人决策。"
+        ],
+        [
+          "Both rates are observable at 60%.",
+          "两边录取率均可核实为 60%。"
+        ]
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Which population did the 100 count?",
+        "分母 100 统计的是谁？"
+      ],
+      "why": [
+        "60% − 60% = 0 percentage points. A claim about qualified people uses a different denominator.",
+        "60% 减 60% 等于零个百分点。合格者机会需要另一种分母。"
+      ],
+      "transfer": [
+        "Which two counts would you request before reporting missed opportunities?",
+        "报告漏选前还要哪两类人数？"
+      ],
+      "source": {
+        "name": "Fairlearn · Demographic parity difference",
+        "url": "https://fairlearn.org/v0.9/api_reference/generated/fairlearn.metrics.demographic_parity_difference.html",
+        "finding": [
+          "This metric subtracts the lowest group selection rate from the highest.",
+          "这一指标用群体最高录取率减去最低录取率。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 6,
+      "title": [
+        "Rebuild South’s table",
+        "还原南校区表格"
+      ],
+      "goal": [
+        "South offered 60 places including 48 to qualified applicants. Of 80 qualified applicants, 32 were declined. The pool numbered 100.",
+        "南校区录取 60 人，其中 48 人合格。80 位合格者中 32 位未录取。共 100 名申请人。"
+      ],
+      "task": [
+        "Match each cell to its count.",
+        "匹配四格人数。"
+      ],
+      "items": [
+        [
+          "Qualified and offered",
+          "合格录取"
+        ],
+        [
+          "Unqualified and offered",
+          "不合格录取"
+        ],
+        [
+          "Qualified and declined",
+          "合格落选"
+        ],
+        [
+          "Unqualified and declined",
+          "不合格落选"
+        ]
+      ],
+      "targets": [
+        [
+          "32 people",
+          "32 人"
+        ],
+        [
+          "12 people",
+          "12 人"
+        ],
+        [
+          "8 people",
+          "8 人"
+        ],
+        [
+          "48 people",
+          "48 人"
+        ]
+      ],
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "hint": [
+        "How many were declined in total?",
+        "一共有多少人落选？"
+      ],
+      "why": [
+        "60 − 48 = 12 and 40 − 32 = 8. Swapping these changes both selection totals.",
+        "60 − 48 = 12，40 − 32 = 8。调换二者会破坏录取与落选合计。"
+      ],
+      "transfer": [
+        "What would a missed qualified applicant be called in a classification report?",
+        "分类报告会怎样称呼合格落选者？"
+      ],
+      "source": {
+        "name": "Google · Classification metrics",
+        "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+        "finding": [
+          "Recall includes missed positives in the denominator alongside correctly identified positives.",
+          "召回率的分母包含漏掉的正例和正确识别的正例。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 6,
+      "title": [
+        "The gap under the headline",
+        "标题下的差距"
+      ],
+      "goal": [
+        "North selected 54 of 60 qualified people, South 48 of 80. Compare selection conditional on qualification.",
+        "北校区 60 名合格者中录取 54 人，南校区 80 名中录取 48 人。请按合格者计算。"
+      ],
+      "task": [
+        "Set the absolute gap between the two qualified selection rates in percentage points.",
+        "调至两个合格者录取率差的绝对值，单位为百分点。"
+      ],
+      "range": [
+        0,
+        60,
+        6
+      ],
+      "unit": [
+        "percentage points",
+        "个百分点"
+      ],
+      "answer": [
+        30
+      ],
+      "hint": [
+        "What does dividing each selected count by its own qualified total reveal?",
+        "各自用合格录取人数除以合格总数会得到什么？"
+      ],
+      "why": [
+        "54 ÷ 60 = 90% and 48 ÷ 80 = 60%. The gap is 30 points. Subtracting counts gives six people, a different unit.",
+        "54 除以 60 是 90%，48 除以 80 是 60%。差距为 30 个百分点。直接相减得到的是 6 人，单位不同。"
+      ],
+      "transfer": [
+        "How does the gap look when stated as missed rates?",
+        "换成漏选率，差距会怎样呈现？"
+      ],
+      "source": {
+        "name": "Fairlearn · Equal opportunity",
+        "url": "https://fairlearn.org/main/api_reference/generated/fairlearn.metrics.equal_opportunity_ratio.html",
+        "finding": [
+          "The documented ratio compares group true positive rates. Here we use those same conditional rates to compute a difference.",
+          "文档中的比值比较各组真正率，本题用同样的条件比例计算差值。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "Beyond a model bug",
+        "模型之外的偏差"
+      ],
+      "goal": [
+        "North wrote the test using its own terms and supplied all 100 pilot responses. No evidence yet concerns ranking code or reviewer intent.",
+        "北校区用本地术语出题，100 份试测答卷也全部来自北校区。尚无排名代码或阅卷者意图的证据。"
+      ],
+      "task": [
+        "Choose both risks directly indicated by these records.",
+        "选择记录直接提示的两项风险。"
+      ],
+      "items": [
+        [
+          "Corrupt score arithmetic",
+          "分数计算出错"
+        ],
+        [
+          "Unrepresentative pilot",
+          "试测样本缺乏代表性"
+        ],
+        [
+          "Local vocabulary advantage",
+          "本地术语优势"
+        ],
+        [
+          "Deliberate reviewer favoritism",
+          "阅卷者故意偏袒"
+        ]
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "hint": [
+        "Which parts of the process were actually observed?",
+        "哪些流程有实际观察记录？"
+      ],
+      "why": [
+        "One campus supplied both language and examples. A code failure or intentional favoritism would need separate evidence.",
+        "一方提供措辞和样本，代码故障或故意偏袒则另需证据。"
+      ],
+      "transfer": [
+        "Which campus should review a neutral rewrite first, and why?",
+        "先请哪个校区审查中性改写，为什么？"
+      ],
+      "source": {
+        "name": "NIST SP 1270 · Sources of bias",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf#page=17",
+        "finding": [
+          "NIST distinguishes systemic, human and statistical or computational sources, including selection and sampling.",
+          "NIST 区分系统性、人为以及统计或计算偏差，涵盖选择与抽样问题。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 6,
+      "title": [
+        "Validate the proxy",
+        "检验替代指标"
+      ],
+      "goal": [
+        "The job requires returning incomplete forms. The test asks for a local nickname. A blinded trial must define the job action before collecting samples and compare them before deciding.",
+        "岗位要求退回不完整表格，试题却问本地俗称。盲测要求先界定操作再收样本，比较之后才能决定。"
+      ],
+      "task": [
+        "Order the steps to test whether nickname recall predicts the action.",
+        "排序检验步骤，判断记住俗称能否预测实际操作。"
+      ],
+      "items": [
+        [
+          "Compare actions to test scores",
+          "对照操作和考分"
+        ],
+        [
+          "Define correct routing",
+          "界定正确转交"
+        ],
+        [
+          "Keep or replace the item",
+          "决定保留或换题"
+        ],
+        [
+          "Collect blind routing samples",
+          "收集匿名转交样本"
+        ]
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "What is the independent reference for the comparison?",
+        "用来比较的独立参照是什么？"
+      ],
+      "why": [
+        "Define, collect, compare, decide. Replacing an item before comparison skips the local evidence test.",
+        "先界定、收集，再比较、决策。比较前换题就跳过了本地验证。"
+      ],
+      "transfer": [
+        "What alternative shortcut could distort an automated work sample?",
+        "自动工作样本中还有什么捷径会扭曲结果？"
+      ],
+      "source": {
+        "name": "Obermeyer et al. · Science, 2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31649194/",
+        "finding": [
+          "A health study found that using spending to represent illness distorted access to help. A convenient proxy can miss the intended construct.",
+          "一项健康研究发现以支出代表病情会扭曲获得帮助的机会，方便的替代指标可能偏离目标。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "One job, two dialects",
+        "同一岗位，两种叫法"
+      ],
+      "goal": [
+        "A missing attachment must go back to the sender. North says blue slip and South says return ticket. The role needs correct routing, not a specific label.",
+        "缺附件的请求必须退回发件人。北校区叫蓝单，南校区叫退回单。岗位要求正确转交，不限定叫法。"
+      ],
+      "task": [
+        "Pick the item that most directly tests the job requirement.",
+        "选择最直接检验岗位能力的题目。"
+      ],
+      "items": [
+        [
+          "Route a request missing its attachment",
+          "处理一份缺附件的请求"
+        ],
+        [
+          "Define both campus terms",
+          "解释两个校区的术语"
+        ],
+        [
+          "Name North’s official form",
+          "说出北校区正式表名"
+        ]
+      ],
+      "effects": [
+        [
+          "The response shows actual routing.",
+          "可以直接观察转交行为。"
+        ],
+        [
+          "Vocabulary knowledge may mask task ability.",
+          "词汇知识可能掩盖操作能力。"
+        ],
+        [
+          "Local familiarity still dominates the result.",
+          "本地熟悉度仍主导结果。"
+        ]
+      ],
+      "answer": [
+        0
+      ],
+      "hint": [
+        "What observable event would count as success on shift?",
+        "值班时哪项可观察行为算成功？"
+      ],
+      "why": [
+        "Returning the incomplete request demonstrates the required action. Naming both forms tests vocabulary without showing routing.",
+        "退回不完整请求展示所需操作，说出表名只展示词汇知识。"
+      ],
+      "transfer": [
+        "How could both campuses validate this work sample?",
+        "两个校区如何共同验证工作样本？"
+      ],
+      "source": {
+        "name": "EEOC · Employment tests",
+        "url": "https://www.eeoc.gov/laws/guidance/employment-tests-and-selection-procedures",
+        "finding": [
+          "The guidance recommends checking that a selection procedure is validated for its particular position and purpose.",
+          "该指南建议核实选拔流程对特定岗位和目的的效度。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 6,
+      "title": [
+        "Two decisions stay fixed",
+        "录取结果不变"
+      ],
+      "goal": [
+        "South originally missed 32 of 80 qualified people. Two declined applicants now qualify. No offers change. There are 100 applicants and 60 offers.",
+        "南校区原漏选 80 位合格者中的 32 位。两名落选者现改判合格。100 名申请人与 60 个录取名额不变。"
+      ],
+      "task": [
+        "Match each quantity to the revised table.",
+        "将各项与修订后的数字配对。"
+      ],
+      "items": [
+        [
+          "Total declined",
+          "落选总数"
+        ],
+        [
+          "Qualified total",
+          "合格总数"
+        ],
+        [
+          "Qualified declines",
+          "合格落选"
+        ],
+        [
+          "Qualified offers",
+          "合格录取"
+        ]
+      ],
+      "targets": [
+        [
+          "48 people",
+          "48 人"
+        ],
+        [
+          "40 people",
+          "40 人"
+        ],
+        [
+          "34 people",
+          "34 人"
+        ],
+        [
+          "82 people",
+          "82 人"
+        ]
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "hint": [
+        "Which row moves when a label changes but the offer stays fixed?",
+        "资格变了而录取不变，哪一行会动？"
+      ],
+      "why": [
+        "The missed count becomes 34 of 82. Moving these applicants into offers would invent a different decision.",
+        "漏选变为 82 人中 34 人。把两人计入录取会虚构不同的决定。"
+      ],
+      "transfer": [
+        "What would a one-file change do to the rate?",
+        "只改判一份档案会怎样？"
+      ],
+      "source": {
+        "name": "Hardt et al. · Equality of Opportunity",
+        "url": "https://arxiv.org/abs/1610.02413",
+        "finding": [
+          "The authors distinguish predicted decisions from the observed target outcome when comparing groups.",
+          "该论文比较群体时区分预测决策与观察到的目标结果。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 6,
+      "title": [
+        "Averages can reverse",
+        "平均数会逆转"
+      ],
+      "goal": [
+        "In a fresh simulation North accepts 9 of 10 in track A and 20 of 80 in B. South accepts 64 of 80 in A and 2 of 10 in B.",
+        "新模拟中北校区 A 方向录 9 人共 10 人，B 方向录 20 人共 80 人。南校区 A 录 64 人共 80 人，B 录 2 人共 10 人。"
+      ],
+      "task": [
+        "Choose every accurate comparison.",
+        "选择全部正确比较。"
+      ],
+      "items": [
+        [
+          "North leads within both tracks",
+          "北校区在两个方向内都领先"
+        ],
+        [
+          "North leads overall",
+          "北校区总体领先"
+        ],
+        [
+          "South leads overall",
+          "南校区总体领先"
+        ],
+        [
+          "South leads within track B",
+          "南校区在 B 方向领先"
+        ]
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Are the two campuses mixing tracks in the same proportions?",
+        "两地两个方向的人数占比一样吗？"
+      ],
+      "why": [
+        "North leads 90% to 80% and 25% to 20%. Overall South has 66 of 90 versus 29 of 90. Pooling conceals the composition shift.",
+        "北校区分别以 90% 对 80%、25% 对 20% 领先。总体南校区录 66 人共 90 人，北校区录 29 人共 90 人。合并掩盖了构成差异。"
+      ],
+      "transfer": [
+        "How might you compare both campuses with identical track weights?",
+        "如何用相同方向权重比较两地？"
+      ],
+      "source": {
+        "name": "Fairlearn · Common fairness metrics",
+        "url": "https://fairlearn.org/main/user_guide/assessment/common_fairness_metrics.html",
+        "finding": [
+          "Simpson’s paradox can reverse group trends when data are aggregated across categories.",
+          "辛普森悖论说明跨类别合并时群体趋势可能逆转。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 6,
+      "title": [
+        "Budget the second read",
+        "预算复审时间"
+      ],
+      "goal": [
+        "Two reviewers have 120 person-minutes combined. Each reading takes five. Reserve exactly three second readings and sample at least four distinct files per campus.",
+        "两名审核员合计 120 人分钟，每次审阅 5 分钟。恰好预留 3 次复审，每校区至少初审 4 份不同档案。"
+      ],
+      "task": [
+        "Set the largest number of distinct first readings.",
+        "调至最多能初审的不同档案数。"
+      ],
+      "range": [
+        8,
+        24,
+        18
+      ],
+      "unit": [
+        "files",
+        "份档案"
+      ],
+      "answer": [
+        21
+      ],
+      "hint": [
+        "How many reading slots are reserved before sampling starts?",
+        "抽样前已预留几个审阅名额？"
+      ],
+      "why": [
+        "120 ÷ 5 − 3 = 21. For example, sample nine and twelve independently. Choosing 24 leaves no dispute time.",
+        "120 除以 5 再减 3 得 21。可分别独立抽取 9 和 12 份。选 24 就没时间复审。"
+      ],
+      "transfer": [
+        "How should the split change if your aim is estimating each campus’s error rate?",
+        "若要估计各校区错误率，分配应如何变化？"
+      ],
+      "source": {
+        "name": "Statistics Canada · Probability sampling",
+        "url": "https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm",
+        "finding": [
+          "Stratified sampling partitions a population into distinct groups and draws independent samples within them.",
+          "分层抽样先把总体分成互不重叠的组，再在各组独立抽样。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 6,
+      "title": [
+        "A small sample is a start",
+        "小样本只是起点"
+      ],
+      "goal": [
+        "The committee requires a counted sample before a fraction, a fraction before uncertainty review and a signed review before any statement. Two of eight files were disputed.",
+        "委员会要求先统计再计算比例，算出比例再审查不确定性，签字后才可发言。8 份中有 2 份存在争议。"
+      ],
+      "task": [
+        "Arrange the reporting pipeline.",
+        "排列报告流程。"
+      ],
+      "items": [
+        [
+          "Calculate sample share",
+          "计算样本占比"
+        ],
+        [
+          "Issue qualified statement",
+          "发布有限结论"
+        ],
+        [
+          "Count reviewed disputes",
+          "统计争议档案"
+        ],
+        [
+          "Review uncertainty and sign",
+          "审查不确定性并签字"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "What can be signed only after the denominator is known?",
+        "知道分母后才能签署哪项判断？"
+      ],
+      "why": [
+        "Two of eight is 25% in the sample. Announcing this as a precise campus rate before review would overstate certainty.",
+        "8 份中 2 份占样本 25%。审查前将它当成精确的校区比例会夸大确定性。"
+      ],
+      "transfer": [
+        "What additional sample would most improve the next briefing?",
+        "增补哪类样本最能改进下次简报？"
+      ],
+      "source": {
+        "name": "NIST · Confidence intervals for proportions",
+        "url": "https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+        "finding": [
+          "NIST notes that small samples or few failures can make symmetric normal approximations inaccurate.",
+          "NIST 指出小样本或失败数很少时，对称正态近似可能不准确。"
+        ]
+      }
+    }
+  ]
+}

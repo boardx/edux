@@ -1,0 +1,644 @@
+{
+  "id": 49,
+  "comparator": {
+    "name": "Good with Words: Writing and Editing · Coursera",
+    "url": "https://www.coursera.org/specializations/good-with-words/",
+    "duration": [
+      "2 months to complete at 10 hours a week",
+      "2 个月，每周 10 小时"
+    ],
+    "scope": [
+      "The specialization spans word choice, drafting and feedback. This shorter editing lab follows one field note through three AI revisions and two reader checks.",
+      "对照专项课程涵盖选词、起草与反馈。本课只追踪一则现场笔记的三轮 AI 修改和两次读者核验，用时更短。"
+    ]
+  },
+  "project": [
+    "Request formal, concise and conversational AI edits of Jo’s note. Preserve a phrase-by-phrase audit, two independent reader accounts and your final signed caption.",
+    "让 AI 对 Jo 的笔记做正式、精简及口语化改写，保存逐句核查、两名读者的独立复述及自己签署的最终图注。"
+  ],
+  "projectMinutes": 27,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        1,
+        3
+      ],
+      "title": [
+        "The missing actor",
+        "消失的责任人"
+      ],
+      "goal": [
+        "Jo wrote “I missed two loose joints.” AI writes “Two loose joints were missed.” Read the rewrite on its own.",
+        "Jo 写“我漏看了两个松动接头”。AI 改为“两个松动接头被漏看了”。请单看改写。"
+      ],
+      "task": [
+        "Select details that remain explicit.",
+        "选择仍然明确的信息。"
+      ],
+      "items": [
+        [
+          "Jo’s identity",
+          "Jo 的身份"
+        ],
+        [
+          "The count of two",
+          "数量为二"
+        ],
+        [
+          "The inspector’s job title",
+          "检查者的职务"
+        ],
+        [
+          "The joints were loose",
+          "接头松动"
+        ]
+      ],
+      "hint": [
+        "Can a reader identify the person from the rewrite alone?",
+        "仅凭改写能确定是谁吗？"
+      ],
+      "why": [
+        "The count and condition survive, while the passive sentence omits who missed them. Restoring “I” restores responsibility.",
+        "数量和状态得到保留，被动句省略了谁漏看。恢复“我”即可恢复责任归属。"
+      ],
+      "transfer": [
+        "When might you deliberately leave the actor unnamed?",
+        "什么情况下你会故意不写行动者？"
+      ],
+      "source": {
+        "name": "Purdue OWL · More about passive voice",
+        "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/active_and_passive_voice/more_about_passive_voice.html",
+        "finding": [
+          "Passive constructions can omit a personal pronoun or the name of the person performing an action.",
+          "被动表达可以省略表示行动者的人称代词或姓名。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "Certainty ladder",
+        "确定程度"
+      ],
+      "goal": [
+        "A tilted frame has no confirmed cause. An editor wants separate labels for direct observation, speculation, certainty and explicit uncertainty.",
+        "框架倾斜，原因未确认。编辑要分别标记直接观察、推测、断言和明确未知。"
+      ],
+      "task": [
+        "Match each draft sentence to its stance.",
+        "把草稿句子与表达立场配对。"
+      ],
+      "items": [
+        [
+          "The frame tilted",
+          "框架倾斜了"
+        ],
+        [
+          "The joint might explain it",
+          "接头或许能解释倾斜"
+        ],
+        [
+          "The joint caused it",
+          "接头导致倾斜"
+        ],
+        [
+          "We do not know why",
+          "我们不知道原因"
+        ]
+      ],
+      "targets": [
+        [
+          "Hypothesis",
+          "假设"
+        ],
+        [
+          "Knowledge gap",
+          "知识缺口"
+        ],
+        [
+          "Observation",
+          "观察"
+        ],
+        [
+          "Causal assertion",
+          "因果断言"
+        ]
+      ],
+      "hint": [
+        "Which version names a possible explanation without proving it?",
+        "哪句提出一种可能解释，却没有证明？"
+      ],
+      "why": [
+        "“Might” marks a hypothesis, while “caused” claims certainty. Neither supplies evidence of the mechanism.",
+        "“或许”标示假设，“导致”断言因果。两者本身都没有提供机制证据。"
+      ],
+      "transfer": [
+        "What observation could strengthen a tentative explanation?",
+        "什么观察能增强暂时性解释？"
+      ],
+      "source": {
+        "name": "University of Manchester · Being cautious",
+        "url": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+        "finding": [
+          "The Phrasebank describes how academic writers qualify claims when evidence does not justify absolute certainty.",
+          "学术表达库说明了证据不足以支持绝对确定时如何限定主张。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        7
+      ],
+      "title": [
+        "The word budget",
+        "词数预算"
+      ],
+      "goal": [
+        "The editor caps the English caption at 14 words. “I missed two loose joints” uses five and “Cause unknown” uses two. Count space-separated words.",
+        "英文图注最多 14 个词。“I missed two loose joints”占 5 词，“Cause unknown”占 2 词。按空格分词。"
+      ],
+      "task": [
+        "Set the maximum remaining words for Mina’s observation.",
+        "设置留给 Mina 观察结果的最多词数。"
+      ],
+      "range": [
+        1,
+        12,
+        9
+      ],
+      "unit": [
+        "words",
+        "词"
+      ],
+      "hint": [
+        "Which words are already reserved?",
+        "哪些词数已经预留？"
+      ],
+      "why": [
+        "14 − 5 − 2 = 7. Allowing nine would push the caption two words over budget.",
+        "14 减 5 再减 2 等于 7。若留九词，图注会超出两词。"
+      ],
+      "transfer": [
+        "Which repeated phrase would you cut first?",
+        "你会先删掉哪段重复表达？"
+      ],
+      "source": {
+        "name": "Purdue OWL · Concision",
+        "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/",
+        "finding": [
+          "Purdue suggests checking whether each word contributes something distinct before deleting or replacing weak wording.",
+          "普渡大学建议先核对每个词是否提供独特信息，再删改冗弱的表达。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        2
+      ],
+      "title": [
+        "A tempting explanation",
+        "诱人的解释"
+      ],
+      "goal": [
+        "No test connects the loose joint to the tilt. Jo wants a caption with zero causal speculation.",
+        "没有实验把接头松动与倾斜联系起来。Jo 希望图注不含任何因果猜测。"
+      ],
+      "task": [
+        "Choose a faithful ending.",
+        "选出忠实的结尾。"
+      ],
+      "items": [
+        [
+          "The joint must have caused it",
+          "一定是接头造成的"
+        ],
+        [
+          "A loose joint may explain it",
+          "接头松动可能解释倾斜"
+        ],
+        [
+          "The cause remains unknown",
+          "原因仍不明确"
+        ]
+      ],
+      "effects": [
+        [
+          "This asserts an unsupported cause.",
+          "这断言了无依据的原因。"
+        ],
+        [
+          "This still introduces a hypothesis.",
+          "这仍然引入了猜测。"
+        ],
+        [
+          "The unknown stays visible without adding a theory.",
+          "保留了未知状态，没有新加理论。"
+        ]
+      ],
+      "hint": [
+        "Does a hedge remove the hypothesis entirely?",
+        "弱化语气就等于删去假设吗？"
+      ],
+      "why": [
+        "Only the final wording reports uncertainty alone. “May” softens a hypothesis but keeps it in the caption.",
+        "只有最后一项单纯报告不确定性。“可能”弱化假设，却仍把假设留在图注里。"
+      ],
+      "transfer": [
+        "When would a clearly labeled hypothesis help the reader?",
+        "何时明确标注假设能帮助读者？"
+      ],
+      "source": {
+        "name": "George Mason Writing Center · Modal verbs",
+        "url": "https://writingcenter.gmu.edu/writing-resources/grammar-style/modal-verbs",
+        "finding": [
+          "The guide shows that modal verbs can signal possibility or permission depending on context.",
+          "指南说明情态动词随语境不同，可以表示可能性或许可。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "Outline in reverse",
+        "反向列提纲"
+      ],
+      "goal": [
+        "Start with a finished AI draft. Label each sentence’s job, compare that outline with Jo’s intended emphasis and revise only after comparison.",
+        "从 AI 完稿开始。标出各句作用，用这份提纲对照 Jo 的表达重点，比较后再修改。"
+      ],
+      "task": [
+        "Arrange the reverse-outline workflow.",
+        "排列反向提纲流程。"
+      ],
+      "items": [
+        [
+          "Label each sentence",
+          "标注每句作用"
+        ],
+        [
+          "Revise the draft",
+          "修订稿件"
+        ],
+        [
+          "Read the whole draft",
+          "通读全文"
+        ],
+        [
+          "Compare outline with intent",
+          "对照提纲和原意"
+        ]
+      ],
+      "hint": [
+        "Can you compare an outline before you have made it?",
+        "提纲还没列出时能对照吗？"
+      ],
+      "why": [
+        "The outline follows the draft and precedes revision. Editing first would obscure what the AI emphasized.",
+        "先有稿件，再列提纲，最后修订。先改写会掩盖 AI 原先强调的内容。"
+      ],
+      "transfer": [
+        "Which sentence shifted the focus away from Jo?",
+        "哪句把焦点从 Jo 身上移开了？"
+      ],
+      "source": {
+        "name": "UW–Madison · Using a reverse outline",
+        "url": "https://dept.writing.wisc.edu/wac/using-a-reverse-outline-to-revise/",
+        "finding": [
+          "A reverse outline is drawn from an existing draft to reveal its overall organization before revision.",
+          "反向提纲从现有稿件中提取结构，便于修改前看清全局。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "title": [
+        "Four editing faults",
+        "四种修改问题"
+      ],
+      "goal": [
+        "Jo missed two joints. Mina noticed one. No repair was reported and the cause is unknown.",
+        "Jo 漏看两个接头，Mina 发现一个。没有修复记录，原因未知。"
+      ],
+      "task": [
+        "Classify the primary fault in each AI fragment.",
+        "判断每段 AI 文字的主要问题。"
+      ],
+      "items": [
+        [
+          "Jo missed three",
+          "Jo 漏看三个"
+        ],
+        [
+          "Only Jo spotted the joint",
+          "只有 Jo 发现了那个接头"
+        ],
+        [
+          "Mina replaced the frame",
+          "Mina 更换了框架"
+        ],
+        [
+          "Loose joints caused the tilt",
+          "接头松动导致倾斜"
+        ]
+      ],
+      "targets": [
+        [
+          "Invented repair",
+          "虚构修复"
+        ],
+        [
+          "Changed quantity",
+          "改动数量"
+        ],
+        [
+          "Unsupported cause",
+          "无据归因"
+        ],
+        [
+          "Reassigned observation",
+          "发现者改变"
+        ]
+      ],
+      "hint": [
+        "Which mistake changes the person rather than the number?",
+        "哪项改动了人物而非数量？"
+      ],
+      "why": [
+        "The errors concern quantity, actor, an invented action and causation. A generic factuality score would hide these differences.",
+        "四处错误分别涉及数量、行动者、虚构行为与因果。笼统的事实评分会掩盖差异。"
+      ],
+      "transfer": [
+        "What fifth error type would matter in a lab report?",
+        "实验报告还需关注哪类错误？"
+      ],
+      "source": {
+        "name": "Pagnoni et al. · FRANK benchmark",
+        "url": "https://aclanthology.org/2021.naacl-main.383/",
+        "finding": [
+          "FRANK uses a taxonomy and human annotation to distinguish categories of factual errors in generated summaries.",
+          "FRANK 借助分类体系和人工标注区分自动摘要中的不同事实错误。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        0,
+        2
+      ],
+      "title": [
+        "Two fresh readers",
+        "两名新读者"
+      ],
+      "goal": [
+        "You want independent evidence of how strangers understand the edited note. The original stays hidden until responses are recorded.",
+        "你需要独立证据判断陌生人怎样理解修改后的笔记。记录回答前不得展示原文。"
+      ],
+      "task": [
+        "Select prompts that elicit interpretation without supplying facts.",
+        "选择能让读者复述理解又不透露事实的提问。"
+      ],
+      "items": [
+        [
+          "Who did what in this account?",
+          "文中各人做了什么？"
+        ],
+        [
+          "Did Jo miss two joints?",
+          "Jo 漏看了两个接头吗？"
+        ],
+        [
+          "What remains unknown?",
+          "还有什么未确定？"
+        ],
+        [
+          "Explain why Mina found one",
+          "解释为何 Mina 发现一个"
+        ]
+      ],
+      "hint": [
+        "Which questions reveal the expected response?",
+        "哪些问题会透露预期答案？"
+      ],
+      "why": [
+        "Open questions let readers reconstruct agency and uncertainty. Including the counts would cue their answers.",
+        "开放提问能让读者还原责任与不确定性，给出数量会暗示答案。"
+      ],
+      "transfer": [
+        "How would you reconcile conflicting reader accounts?",
+        "两名读者理解不同时如何处理？"
+      ],
+      "source": {
+        "name": "George Mason Writing Center · Providing feedback",
+        "url": "https://writingcenter.gmu.edu/writing-resources/writing-as-process/providing-feedback-to-writers",
+        "finding": [
+          "The guide encourages readers to explain what they think an author means and ask whether it matches the intention.",
+          "写作指南鼓励读者说明自己读出的意思，并向作者核实是否符合原意。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        6
+      ],
+      "title": [
+        "Count the claims",
+        "逐条计数"
+      ],
+      "goal": [
+        "Three revisions each contain two numerical claims about the inspection. Log every occurrence separately, including repeated values.",
+        "三份修订稿各有两处关于检查的数字陈述。每处单独记录，包括重复数值。"
+      ],
+      "task": [
+        "Set the number of numerical entries in the audit log.",
+        "设定核查表的数字条目数。"
+      ],
+      "range": [
+        1,
+        10,
+        3
+      ],
+      "unit": [
+        "entries",
+        "项"
+      ],
+      "hint": [
+        "How many entries does each version contribute?",
+        "每版贡献几条记录？"
+      ],
+      "why": [
+        "3 × 2 = 6. Counting only distinct numbers would hide which revision changed a value.",
+        "3 乘 2 等于 6。只数不同数字会漏掉具体哪一版改了数值。"
+      ],
+      "transfer": [
+        "What unit would you add if the drafts also reported lengths?",
+        "若稿件还报告长度，需要补充什么单位？"
+      ],
+      "source": {
+        "name": "Google developer documentation · Numbers",
+        "url": "https://developers.google.com/style/numbers",
+        "finding": [
+          "The guide gives explicit conventions for technical quantities such as usage limits, helping editors identify values to inspect.",
+          "该指南为使用上限等技术量规定明确写法，帮助编辑识别需要核查的数值。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 4,
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "title": [
+        "Preserve the trail",
+        "保留修改轨迹"
+      ],
+      "goal": [
+        "The course requires permission before using AI, a saved AI draft before checking claims, and disclosure of accepted edits only after checking.",
+        "课程要求先获得使用 AI 的许可，核查前保存 AI 草稿，核查后才披露采纳的修改。"
+      ],
+      "task": [
+        "Build the evidence trail.",
+        "排列证据留存流程。"
+      ],
+      "items": [
+        [
+          "Check each claim against Jo’s note",
+          "对照 Jo 的笔记核查每项说法"
+        ],
+        [
+          "Save the AI draft",
+          "保存 AI 稿"
+        ],
+        [
+          "Disclose accepted edits",
+          "披露采纳的修改"
+        ],
+        [
+          "Confirm course permission",
+          "确认课程许可"
+        ]
+      ],
+      "hint": [
+        "Which record would be lost if you edited immediately?",
+        "若直接修改会失去哪份记录？"
+      ],
+      "why": [
+        "Permission comes first. Preserve the model output before comparison or you cannot show what changed.",
+        "先确认许可。比较前保留模型输出，否则无法展示具体改动。"
+      ],
+      "transfer": [
+        "What would you record about an edit you rejected?",
+        "被拒绝的修改应留下什么记录？"
+      ],
+      "source": {
+        "name": "Harvard Library · Writing with GenAI",
+        "url": "https://guides.library.harvard.edu/c.php?g=1426096&p=10935612",
+        "finding": [
+          "The guide notes that instructors set expectations and recommends checking AI-generated facts and documenting use.",
+          "指南指出授课教师会设定使用要求，并建议核对生成事实、记录使用情况。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        1
+      ],
+      "title": [
+        "Sign your own sentence",
+        "为自己的句子签字"
+      ],
+      "goal": [
+        "For this assignment, disclose the model’s drafting role and identify who checked the final claims. You verified all claims against Jo’s original.",
+        "本作业须披露模型的起草作用，并注明终稿核验者。你已对照 Jo 的原文核对全部说法。"
+      ],
+      "task": [
+        "Choose the complete process statement.",
+        "选择完整的过程声明。"
+      ],
+      "items": [
+        [
+          "I checked the note myself",
+          "我自己核对了笔记"
+        ],
+        [
+          "AI drafted three edits and I checked each claim",
+          "AI 起草三版，我逐项核实"
+        ],
+        [
+          "AI helped with this text",
+          "AI 协助写作"
+        ]
+      ],
+      "effects": [
+        [
+          "This omits the model’s drafting role.",
+          "遗漏了模型起草作用。"
+        ],
+        [
+          "Both drafting assistance and human verification are visible.",
+          "辅助起草和人工核查都有说明。"
+        ],
+        [
+          "This leaves the verifier unidentified.",
+          "没有指明核验人。"
+        ]
+      ],
+      "hint": [
+        "Who owns the final check?",
+        "谁对最后的核验负责？"
+      ],
+      "why": [
+        "The middle statement identifies the three AI drafts and your review. A generic tool mention omits accountability.",
+        "第二项写明三版 AI 稿和你的审核。只笼统提到工具会漏掉责任人。"
+      ],
+      "transfer": [
+        "How would the statement change if you used just one suggested word?",
+        "如果只采纳模型建议的一个词，声明应如何改写？"
+      ],
+      "source": {
+        "name": "APA · Publishing policies",
+        "url": "https://www.apa.org/pubs/journals/resources/publishing-policies/",
+        "finding": [
+          "APA’s journal policy calls for disclosure and citation when generative AI contributes to drafting a manuscript.",
+          "美国心理学会的期刊政策要求在生成式 AI 参与稿件起草时进行披露和引用。"
+        ]
+      }
+    }
+  ]
+}

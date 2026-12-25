@@ -1,0 +1,127 @@
+{
+  "id": 98,
+  "hook": [
+    "Can style sway a marker?",
+    "文风会影响评分吗？"
+  ],
+  "scene": [
+    "One cafeteria sample contained 18 correctly sorted items out of 30 on Monday. AI writes two versions, rough and polished. How should human markers compare them?",
+    "周一，一家食堂抽取的 30 件物品中有 18 件分类正确。AI 写出粗糙和精练两版。人工评分者该怎样比较？"
+  ],
+  "claim": [
+    "The polished version deserves more evidence points because it sounds convincing.",
+    "精练版听起来更有说服力，证据分应更高。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Sample rate",
+        "样本比例"
+      ],
+      "text": [
+        "Correct sorting reached 60% in this sample.",
+        "本样本的正确分类率为 60%。"
+      ],
+      "valid": true,
+      "why": [
+        "Dividing 18 by 30 establishes a rate for the observed items.",
+        "18 除以 30 得出所观察物品的分类率。"
+      ]
+    },
+    {
+      "name": [
+        "Campus rate",
+        "全校比例"
+      ],
+      "text": [
+        "The whole campus sorted 60% correctly.",
+        "全校的正确分类率是 60%。"
+      ],
+      "valid": false,
+      "why": [
+        "One cafeteria on one day cannot establish a rate for the whole campus.",
+        "一天里一家食堂的样本无法确定全校比例。"
+      ]
+    },
+    {
+      "name": [
+        "Comparison",
+        "比较方法"
+      ],
+      "text": [
+        "A style comparison requires checking that factual claims match.",
+        "比较文风前须检查事实论断是否一致。"
+      ],
+      "valid": true,
+      "why": [
+        "Changing scope or counts alongside style would obscure why the human ratings differed.",
+        "文风和范围或数字同时改变，就无法分清评分为何不同。"
+      ]
+    }
+  ],
+  "twist": [
+    "On four fresh examples, two markers agree on evidence four times and conclusion twice. Which result exposes the weak criterion?",
+    "四份新样例中，两位评分者对证据有 4 次一致，对结论有 2 次一致。哪种报告能揭示薄弱标准？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Report only 6/8 agreement overall.",
+        "只报告总体一致率 6/8。"
+      ],
+      "why": [
+        "The overall rate hides which of the two criteria produced the disagreement.",
+        "总体比例掩盖了分歧出在哪一条标准上。"
+      ]
+    },
+    {
+      "text": [
+        "Report evidence 4/4 and conclusion 2/4 separately.",
+        "分列证据 4/4、结论 2/4。"
+      ],
+      "why": [
+        "The separate counts locate both disagreements in judgments about the conclusion.",
+        "分别计数可以看出，两次分歧都出现在结论评价上。"
+      ]
+    },
+    {
+      "text": [
+        "Report evidence 4/8 and conclusion 2/8.",
+        "报告证据 4/8、结论 2/8。"
+      ],
+      "why": [
+        "Each criterion has four paired ratings, so eight is the wrong denominator for either one.",
+        "每条标准只有四对评分，两项都不该以 8 为分母。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you rewrite the conclusion criterion to separate a sample description from a campus-wide claim?",
+    "怎样改写结论评分标准，才能区分对样本的描述与对全校的推断？"
+  ],
+  "zh": {
+    "seed": "模拟校园团队周一在一家食堂抽取 30 件废弃物，18 件分类正确。量规初稿列出“使用有说服力的证据”和“得出适当结论”，各记 0 或 1 分。数据不能确定全校比例。只允许人工评分。",
+    "sessions": [
+      "先界定有依据的推断，再核查 AI 成对样例对食堂 30 件中 18 件的论断是否相同。",
+      "新增一对过度推论的 AI 样例，逐一核实分母，请两人独立评定全部四份。",
+      "修改有争议的评分描述，用基于宿舍样本的四份新 AI 样例请两人独立测试。",
+      "使用 AI 复核问题检查一致次数，独立论证一项量规改动及其局限。"
+    ],
+    "prompts": [
+      "为食堂样本的同一有限推论分别写一个精练句和一个粗糙句。保留全部事实论断，不评分。",
+      "用相同的物品计数制作第二对样例，把样本结论过度推广到全校废弃物。变换文风，保留相同的无依据论断，不评分。",
+      "周五某宿舍抽取 20 件物品，12 件分类正确。制作四份新的评分复核样例，混合有限推论与过度推广、精练与粗糙文风，不加标签、答案或评分。",
+      "质疑修订描述能否区分证据与文风。询问如何报告完全一致和剩余分歧，不给样例打分。"
+    ],
+    "outcome": "控制 AI 写作样例的文风与证据，测量人工评分者一致性的变化。",
+    "artifact": "核实过的 AI 成对样例、修改前后的评分描述和人工评分一致性表。",
+    "evidence": "提交事实核查前后的 AI 样例对、修改的量规措辞和独立统计的两轮评分一致次数。",
+    "rubric": [
+      "评分前手工检查每组风格对照中的 AI 样例是否事实等效。",
+      "分别报告两轮各项标准中评分一致次数和评分总次数。",
+      "用一个评分分歧实例支持一项量规修改，并以新作品检验。"
+    ],
+    "cases": []
+  }
+}

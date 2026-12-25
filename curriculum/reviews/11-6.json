@@ -1,0 +1,37 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8,
+    7.5,
+    7.5
+  ],
+  "problem": "横向点图可读性提升，但会把刻度间隔当滑块步长。另外我只减了重复票的分子。",
+  "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+  "finding": "Cochrane 建议关联同源报告并保留来源。这里类比到模拟问卷，用原件和更正记录一起追踪两次扣减。",
+  "change": "校准两种刻度，加入去重演算和核查提示。",
+  "check": "能区分 2 分与 0.01 分；可在不同分母间迁移。",
+  "next": "能否不用提示完成第三组更正？",
+  "patch": {
+    "lens": [
+      [
+        "Each circle represents one reply. Compare filled circles with all replies, keeping nonrespondents outside this denominator.",
+        "每个圆代表一份回复。以着色数对照全部回复，未回复者不进入这个分母。"
+      ],
+      [
+        "The horizontal scale spans 70–78 in steps of 2 points. A slider step adds 0.01 point to the control mean. Align the bottom dot with the intervention dot.",
+        "横轴是 70 至 78 分，相邻大刻度相差 2 分。滑块每步在对照均分上增加 0.01 分，使下方复算点对齐干预组点。"
+      ]
+    ],
+    "worked": [
+      [
+        "Eight of 14 replies are positive. One positive submission is a duplicate. What proportion remains?",
+        "14 份回复中 8 份积极，其中一份积极回复重复。去重后比例是多少？"
+      ],
+      [
+        "Remove that same row from both counts. Seven positives among 13 replies give 53.8%. Preserve the first count in the original file.",
+        "两项计数同时扣除同一行。13 份独立回复中有 7 份积极，占 53.8%。原件仍保留初次计数。"
+      ]
+    ]
+  }
+}

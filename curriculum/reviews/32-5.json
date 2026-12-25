@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8,
+    7.5,
+    8,
+    7.5
+  ],
+  "problem": "第四项滑块选分钟，第六项滑块选段数却在图中显示美元。最小值不同，可能直接照抄图上金额。",
+  "source": "https://www.w3.org/WAI/ARIA/apg/patterns/slider/",
+  "finding": "W3C 滑块模式强调读懂取值范围和单位，可用方向键微调。",
+  "change": "在两个图下注明控制量、显示量与单位。",
+  "check": "学生可用方向键在相邻段数间观察金额变号。",
+  "next": "如何建立对 AI 舍入的主动核验？",
+  "patch": {
+    "lens": [
+      [
+        "Set audio minutes for a single pass. The rail ends at 720 minutes. Its endpoint is a scale limit, not a recommended value.",
+        "调单次送转写的音频分钟。720是刻度上限，不表示建议值。"
+      ],
+      [
+        "Slide by clips, read dollars after overhead. Use + or an arrow key for one clip. Check the sign of the balance at neighbouring counts.",
+        "滑块选段数，图中美元为扣除固定费后的结余。用加号或方向键逐段比较正负。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 30,
+  "hook": [
+    "Faster for whom?",
+    "到底谁变快了？"
+  ],
+  "scene": [
+    "Of 20 newcomers per version, 18 completed the old sign-up and 14 the new. Median times among finishers were 90 and 55 seconds. Launch?",
+    "两版预约流程各有20位新用户，旧版18人完成，新版14人完成，完成者耗时中位数分别为90秒和55秒。该上线吗？"
+  ],
+  "claim": [
+    "Every new user saves 35 seconds with the redesign.",
+    "新版让每位新用户都节省35秒。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Completion",
+        "完成率"
+      ],
+      "text": [
+        "Completion fell by twenty percentage points in these samples.",
+        "在这两组样本中，完成率下降20个百分点。"
+      ],
+      "valid": true,
+      "why": [
+        "Eighteen of twenty is 90% and fourteen of twenty is 70%.",
+        "18除以20为90%，14除以20为70%。"
+      ]
+    },
+    {
+      "name": [
+        "Time saved",
+        "节省时间"
+      ],
+      "text": [
+        "The medians show each user saved exactly 35 seconds.",
+        "中位数表明每位用户恰好节省35秒。"
+      ],
+      "valid": false,
+      "why": [
+        "A difference between group medians cannot establish individual savings, especially with different completion counts.",
+        "组间中位数之差无法证明个人节省的时间，尤其是两组完成人数不同。"
+      ]
+    },
+    {
+      "name": [
+        "Dropouts",
+        "放弃者"
+      ],
+      "text": [
+        "Six new-flow users are absent from the reported time median.",
+        "新版有6名用户未进入公布的耗时中位数统计。"
+      ],
+      "valid": true,
+      "why": [
+        "The stated median covers only the fourteen people who finished the new version.",
+        "题中说明中位数只统计新版14位完成者。"
+      ]
+    }
+  ],
+  "twist": [
+    "New dropouts spent 20, 35, 70, 90, 95 and 110 seconds before leaving. Can you recover the exact median time spent by all 20?",
+    "新版放弃者分别在20、35、70、90、95和110秒时离开。能推算全体20人的准确停留时间中位数吗？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Use 55 seconds because most people finished.",
+        "用55秒，因为大多数人完成了。"
+      ],
+      "why": [
+        "Adding six observations can shift the middle positions even when finishers are the majority.",
+        "即使完成者占多数，增加6个观测值也可能改变中间位置。"
+      ]
+    },
+    {
+      "text": [
+        "Average the two subgroup medians weighted by group size.",
+        "按两组人数加权平均各自的中位数。"
+      ],
+      "why": [
+        "Weighting subgroup medians does not reconstruct the order of the combined observations.",
+        "给子组中位数加权不能还原合并后所有数据的排序。"
+      ]
+    },
+    {
+      "text": [
+        "Obtain the individual finisher times before computing it.",
+        "先取得完成者的逐人耗时再计算。"
+      ],
+      "why": [
+        "The original median hides the distribution needed to locate the tenth and eleventh combined values.",
+        "原始中位数隐藏了分布，无法确定合并排序后的第10和第11个数。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What completion threshold would you set before testing a shorter form with another cohort?",
+    "用另一批人测试更短的表单前，你会先定下什么完成率门槛？"
+  ],
+  "zh": {
+    "seed": "虚构的 Bright Hall 测试辅导预约，每版各有20位首次用户。旧版18人完成，完成者耗时中位数90秒。新版14人完成，完成者耗时中位数55秒。新版表单有选填个人简介。分组方式未知。",
+    "sessions": [
+      "先用原始人数计算完成率，再请 AI 为更快的辅导预约流程提出上线理由。",
+      "分别绘制完成率和完成者时间图，质疑 AI 排除放弃者的比较。",
+      "AI 提出缩短表单且取得放弃者的新耗时证据后，开展设计评审。",
+      "修改一个界面，面对看重速度的 AI 评审，为明确的复测门槛辩护。"
+    ],
+    "prompts": [
+      "仅用给出的人数和时间简短论证新版上线。为每项主张标注对应人群。",
+      "列出上述论证中的分母和缺失观测。提出一项可测试的界面修改，不预设简介导致中途退出。",
+      "新版6名放弃者退出前分别花了20、35、70、90、95和110秒。重新审视时间主张，指出哪些合并中位数无法由现有数据算出。",
+      "扮演重视速度的评审，质疑提出的完成率门槛。询问哪种试验结果会改变决策，不要替我决定。"
+    ],
+    "outcome": "用完成率和时间证据质询 AI 的上线论证，为修订后的辅导预约测试辩护。",
+    "artifact": "含批注版 AI 论证、两张图、修订界面和复测规则的设计评审档案",
+    "evidence": "提交最初的比率、纠正分母后的 AI 上线论证及用退出数据核查过的新版复测规则。",
+    "rubric": [
+      "以百分点计算完成率变化。",
+      "核查 AI 论证，标明每个中位数统计了谁、哪些因果主张缺乏证据。",
+      "把一项修改和数值化复测门槛对应到具体批评。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7.5,
+    7,
+    7,
+    6,
+    5.5
+  ],
+  "problem": "三张表要求追溯 D 和 B，七行原票和员工回执分布在第 1、2、8 题，无法在作品页直接核查 AI 方案。",
+  "source": "https://openrefine.org/docs/manual/exporting",
+  "finding": "OpenRefine 将可查看历史的项目归档用于复核清洗。模拟收据与更正需可互相追溯。",
+  "change": "集中提供带行号的原票和变更依据。",
+  "check": "能从日志指出 B 重传行、D 员工回执和 E 的状态。",
+  "next": "原始空白与清洗标记如何区分？",
+  "patch": {
+    "resources": [
+      "Lime Street mock import. Read-only rows 1 A 1.2 kg, 2 B 800 g, 3 B 800 g, 4 C 0 kg, 5 D 450 (unit absent), 6 E blank, 7 F 0.5 kg. Log L3 links row 3 to a retransmission of 2. Staff note S5 confirms grams for D. No reply for E. Audit this AI proposal “Delete row 3, interpret D as kg and fill E with 0.”",
+      "青柠街模拟导入。只读原件依次为 1 A 1.2 千克，2 B 800 克，3 B 800 克，4 C 0 千克，5 D 450（无单位），6 E 空白，7 F 0.5 千克。日志 L3 确认行 3 重传自行 2。员工回执 S5 确认 D 为克，E 尚无回复。核查 AI 提案“删除行 3，D 按千克，E 填 0”。"
+    ]
+  }
+}

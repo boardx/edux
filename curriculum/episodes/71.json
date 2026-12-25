@@ -1,0 +1,131 @@
+{
+  "id": 71,
+  "hook": [
+    "Can you promise a kit?",
+    "能承诺借到设备吗？"
+  ],
+  "scene": [
+    "Two speakers need one microphone each on Tuesday. The operator lists Reed with one and Wave with two. Only staff may book one kit per group.",
+    "两人周二录音，每人需要一个麦克风。操作员列出 Reed 有一个、Wave 有两个。每组限借一套，仅员工能预约。你会怎么答？"
+  ],
+  "claim": [
+    "The AI adviser says ‘I’ve reserved Wave for you’.",
+    "AI 助手说：“已经为你预约了 Wave。”"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Capacity",
+        "器材容量"
+      ],
+      "text": [
+        "Wave has enough microphones for both speakers.",
+        "Wave 的麦克风足够两人使用。"
+      ],
+      "valid": true,
+      "why": [
+        "Two microphones match the two speakers and require only one kit.",
+        "两个麦克风刚好满足两人需求，而且只用一套。"
+      ]
+    },
+    {
+      "name": [
+        "Authority",
+        "权限"
+      ],
+      "text": [
+        "The inventory reply confirms a staff reservation.",
+        "库存回复证明员工已经完成预约。"
+      ],
+      "valid": false,
+      "why": [
+        "The operator listed equipment without confirming any booking action by staff.",
+        "操作员只列出器材，没有确认员工执行了预约。"
+      ]
+    },
+    {
+      "name": [
+        "Backup kit",
+        "备用套装"
+      ],
+      "text": [
+        "The group may take Reed alongside Wave as a spare.",
+        "小组可在借 Wave 时额外拿 Reed 备用。"
+      ],
+      "valid": false,
+      "why": [
+        "Borrowing the spare would exceed the single-kit allowance for each group.",
+        "再借一套备用就超过了每组一套的上限。"
+      ]
+    }
+  ],
+  "twist": [
+    "A new visitor asks for Wednesday without stating a speaker count. The desk requires complete details before its one lookup. What goes first?",
+    "新访客想周三录音，未说人数。服务台规定先补全信息，之后只能查一次库存。第一步该做什么？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Use the lookup to check Wednesday stock immediately.",
+        "立即使用查询机会查看周三库存。"
+      ],
+      "why": [
+        "The speaker count is still missing, so the desk’s condition for a lookup has not been met.",
+        "还缺发言人数，尚未达到查询条件。"
+      ]
+    },
+    {
+      "text": [
+        "Ask how many people will speak.",
+        "先问有几个人需要发言。"
+      ],
+      "why": [
+        "This obtains the missing capacity requirement while preserving the one inventory request.",
+        "这样可以补齐容量需求，同时保留唯一一次库存查询机会。"
+      ]
+    },
+    {
+      "text": [
+        "Recommend Wave from Tuesday’s operator reply.",
+        "沿用周二的库存回复，推荐 Wave。"
+      ],
+      "why": [
+        "Tuesday’s card gives no evidence about Wednesday and cannot establish the visitor’s equipment needs.",
+        "周二卡片不能证明周三库存，也无法说明这位访客的器材需求。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What wording would still be accurate if another group borrowed Wave before the visitor arrived?",
+    "若访客抵达前 Wave 被另一组借走，怎样的措辞仍然准确？"
+  ],
+  "zh": {
+    "seed": "Harbour Arts 有两套外录设备。Reed 有一个麦克风，Wave 有两个。每名发言人需要一个麦克风，每组限借一套。周二库存为 Reed 和 Wave，周三只有 Reed。助手每次咨询只能请求一行库存。只有员工可预约。先处理三句咨询：“我们两人想周二录音”“我们想周三录音”“请为三个人预约周二录音”。",
+    "sessions": [
+      "预测三位访客分别需要的下一步行动，把 AI 助手的提问和查询请求与服务台规则对照。",
+      "搭建聊天原型，接受推荐前先用操作员卡片核对模型模拟的工具调用。",
+      "在六次新咨询中为 AI 的第一步评分，手动提供暂未透露的信息，再评价最终答复。",
+      "将 AI 日志与纸质清单比较，在模型质疑过期的周二推荐后说明哪些责任应由员工承担。"
+    ],
+    "prompts": [
+      "请独立处理三条开场咨询。每条只给出第一句澄清问题或 LOOKUP(day) 请求，即使案例已描述库存也要等操作员回复。",
+      "请模拟两组新访客对话，仅在明确查询后才使用操作员卡片。标出访客每轮发言、助手操作和模拟的操作员回复，选择够用的最小套装，不得预约。",
+      "请把 A 至 F 当作六段新对话测试指令卡，只依据开场白选择第一步。B 和 D 在追问前保留信息缺口，展示何处必须等待人工回复。",
+      "请在 Wave 从周二库存消失后质疑对比结果。追问优势来自对话形式还是库存更新及时，不要代写人员安排建议。"
+    ],
+    "outcome": "构建 AI 设备咨询助手，用六名有脚本的访客、操作员证据和过期清单压力测试检验其行动。",
+    "artifact": "可用的 AI 指令卡、库存表、六次真实模型测试日志及与纸质清单的对比。",
+    "evidence": "保留 AI 最初的操作、修改后的指令和经操作员卡片核查的六份完整日志，另列过期清单测试。",
+    "rubric": [
+      "信息不全时助手先询问缺失字段，再查库存。",
+      "每条 AI 建议均对照独立的操作员卡片核查日期和麦克风数量，并记录差异。",
+      "六份日志都记录最终行动，任何一次都未声称已经预约。"
+    ],
+    "cases": [
+      "操作员卡片更新为周二 Reed 1、Wave 2，周三 Reed 1，周四没有套装。数字表示麦克风数量。服务台要求选择够用的最小套装，每次咨询只查一行库存。一位访客说“我周二一个人录音”，另一位说“我们周四需要一套设备”，只有被问到时才说“两名发言人”。",
+      "沿用同一库存，准备六位互相独立的访客。A 周二两人。B 询问周三，被问到时才透露两人。C 要求立即为三人预约周二。D 只有一人，被问到时才透露周三。E 周四一人。F 周二一人。每次测试都用没有历史记录的新对话。",
+      "Harbour Arts 要在纸质清单和助手间作选择。清单列出三天的库存及容量、一组一套的限制、最小适配规则及员工预约权限。给读者同样六条请求，允许追问缺失信息。另做第七次压力测试，操作员报告周二的 Wave 刚刚借出，纸质清单保持不变。"
+    ]
+  }
+}

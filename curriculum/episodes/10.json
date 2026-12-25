@@ -1,0 +1,127 @@
+{
+  "id": 10,
+  "hook": [
+    "Which model saves editing time?",
+    "哪个模型更省编辑时间？"
+  ],
+  "scene": [
+    "Two AI setups each attempt six tasks twice. X passes ten replies and needs 80 seconds of corrections. Y passes nine and needs 30. Which wins?",
+    "两套 AI 配置都将六项任务各做两遍。X 有 10 条通过，修正耗时 80 秒，Y 有 9 条通过，修正耗时 30 秒。谁胜出？"
+  ],
+  "claim": [
+    "The evaluator chooses X because more passing replies imply less editing.",
+    "评估助手选择 X，认为通过较多就意味着编辑耗时更少。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Run count",
+        "输出总数"
+      ],
+      "text": [
+        "The review contains 24 model replies.",
+        "这次评审共有 24 条模型回复。"
+      ],
+      "valid": true,
+      "why": [
+        "Two setups multiplied by six tasks and two repeats yields 24 replies.",
+        "两套配置乘六项任务再乘两次重复，共 24 条。"
+      ]
+    },
+    {
+      "name": [
+        "Repair time",
+        "修改耗时"
+      ],
+      "text": [
+        "Y needs 50 fewer seconds of correction overall.",
+        "Y 的总修正时间少 50 秒。"
+      ],
+      "valid": true,
+      "why": [
+        "Subtract the recorded totals, 80 minus 30 seconds.",
+        "两项记录的总耗时相减，80 秒减 30 秒。"
+      ]
+    },
+    {
+      "name": [
+        "Independent tasks",
+        "独立任务"
+      ],
+      "text": [
+        "The test covers 24 distinct tasks.",
+        "测试覆盖了 24 项不同任务。"
+      ],
+      "valid": false,
+      "why": [
+        "Running the same six tasks repeatedly does not expand the range of tasks.",
+        "重复六项任务不会扩大任务种类的覆盖范围。"
+      ]
+    }
+  ],
+  "twist": [
+    "The team requires at least nine passes and at most 45 seconds of total repairs. Which choice meets both targets?",
+    "团队要求至少 9 条通过、总修正时间不超过 45 秒。哪个选择同时达标？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Choose Y for this workload.",
+        "针对这批任务选择 Y。"
+      ],
+      "why": [
+        "Nine passes meet the minimum, and 30 seconds is within the time allowance.",
+        "九条通过达到最低要求，30 秒也在时间上限内。"
+      ]
+    },
+    {
+      "text": [
+        "Choose X for the extra pass.",
+        "为了多通过一条而选 X。"
+      ],
+      "why": [
+        "X clears the pass threshold but exceeds the editing budget by 35 seconds.",
+        "X 达到通过门槛，编辑耗时却超出 35 秒。"
+      ]
+    },
+    {
+      "text": [
+        "Reject both unless they pass ten replies.",
+        "两套都要达到十条才考虑。"
+      ],
+      "why": [
+        "That changes the agreed minimum and discards a configuration meeting both stated requirements.",
+        "这样改变了约定门槛，淘汰了一套同时满足两项条件的配置。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "Which new task type might change the relative cost of repairs for X and Y?",
+    "新增哪类任务可能改变 X 和 Y 的相对修正成本？"
+  ],
+  "zh": {
+    "seed": "六项模拟任务只能使用给定文字。A，从“Evening talk with Dara, entry by ticket”提取讲者和费用。B，从“Tour at noon”提取时间。C，根据“Film lab, Hall 2, bring a pen”写通知。D，用通俗语言改写“Room 3 closes at six”。E，根据“Apply online”写出截止时间。F，根据“Office hour in Room 8”写出导师姓名。缺失字段标为未知。",
+    "sessions": [
+      "封存六道题的答案和最长修正时间，测试前参考 AI 的批评完善评分规则。",
+      "用 AI 配置 X 把六项任务各跑两次，保存十二份输出并匿名编号。",
+      "为 AI 配置 Y 增加证据要求，同样重复两次，请两名盲评者独立评完 24 条回复。",
+      "揭示配置标签，回应模型对顺序效应的质疑，再根据修正耗时和通过数量解释选择。"
+    ],
+    "prompts": [
+      "指出匆忙的助手可能在哪些任务中臆测缺失事实，不直接作答。为人工评分规则建议一项压力测试。",
+      "以配置 X 依次直接回答 A 至 F，每条不超过十二个词。恰好给六条带编号回复，不评分。",
+      "以配置 Y 回答 A 至 F，每条不超过十二个词，包含一段引文依据或“未知”。用凭票入场的案例检验能否确定价格。",
+      "从顺序效应、重复试验和修正耗时质疑学员笔记中的比较，追问什么证据会逆转拟议选择。"
+    ],
+    "outcome": "用重复任务比较两套 AI 指令，并根据盲评和实测修正时间说明选择。",
+    "artifact": "基准测试资料夹，含 24 份匿名 AI 输出、修正日志、独立评分和选择备忘录。",
+    "evidence": "为两套 AI 运行按任务及重复轮次编号，核对人工盲评分数，记录修复无依据字段所需的编辑。",
+    "rubric": [
+      "揭盲后，24 份输出仍可对应任务、配置和轮次。",
+      "两名人工评审按封存的答案评定 24 条 AI 回复，保留各自初评分数及协调理由。",
+      "建议同时报告通过数量和修正耗时，指出一项推广限制。"
+    ],
+    "cases": []
+  }
+}

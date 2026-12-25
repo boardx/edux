@@ -1,0 +1,131 @@
+{
+  "id": 82,
+  "hook": [
+    "Two campuses, sixty offers each",
+    "同样发出 60 份录取通知"
+  ],
+  "scene": [
+    "Each campus selected 60 of 100 applicants. North declined six of 60 panel-qualified people, South 32 of 80. Is opportunity equal?",
+    "两校区都从 100 人中录取了 60 人。北校区漏选了 60 名合格者中的 6 人，南校区漏选了 80 名中的 32 人。机会相同吗？"
+  ],
+  "claim": [
+    "Both campuses selected 60%, so qualified applicants had equal odds.",
+    "两边录取率都是 60%，合格申请人的机会相同。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Selection",
+        "录取率"
+      ],
+      "text": [
+        "Each campus selected three out of five applicants.",
+        "两个校区都录取了五分之三的申请人。"
+      ],
+      "valid": true,
+      "why": [
+        "Both counts use all 100 applicants as the denominator, regardless of the panel’s labels.",
+        "两边都以全部 100 名申请人为分母，与评审资格标签无关。"
+      ]
+    },
+    {
+      "name": [
+        "Missed applicants",
+        "漏选者"
+      ],
+      "text": [
+        "The missed rates differ by 30 percentage points.",
+        "两个校区的漏选率相差 30 个百分点。"
+      ],
+      "valid": true,
+      "why": [
+        "South missed 32/80, or 40%, while North missed 6/60, or 10%.",
+        "南校区漏选率为 32/80，即 40%，北校区为 6/60，即 10%。"
+      ]
+    },
+    {
+      "name": [
+        "Cause",
+        "原因"
+      ],
+      "text": [
+        "The ranking system deliberately favored North.",
+        "排名系统刻意偏袒北校区。"
+      ],
+      "valid": false,
+      "why": [
+        "The counts establish a difference but contain no evidence about intention or its cause.",
+        "人数差异有据可查，背后的原因和意图仍不清楚。"
+      ]
+    }
+  ],
+  "twist": [
+    "Two more declined South applicants are relabeled qualified. All offers stay fixed. Which missed fraction belongs in the new scorecard?",
+    "南校区另有两名未被录取者改判为合格，录取名单不变。新表中应填写哪个漏选比例？"
+  ],
+  "options": [
+    {
+      "text": [
+        "34 out of 80",
+        "80 人中漏选 34 人"
+      ],
+      "why": [
+        "This adds both missed applicants while leaving them out of the qualified population.",
+        "分子增加了两人，分母却没有把这两名新合格者算进去。"
+      ]
+    },
+    {
+      "text": [
+        "32 out of 82",
+        "82 人中漏选 32 人"
+      ],
+      "why": [
+        "Both new qualifiers were declined, so they also belong in the missed count.",
+        "新增的两名合格者都未被录取，漏选人数也应增加。"
+      ]
+    },
+    {
+      "text": [
+        "34 out of 82",
+        "82 人中漏选 34 人"
+      ],
+      "why": [
+        "The numerator and denominator each gain two, giving about 41.5% with no change to offers.",
+        "分子和分母各增加 2，漏选率约为 41.5%，录取人数不变。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How would you test whether the written qualification standard works equally well on both campuses?",
+    "你会如何检验同一套笔试合格标准是否同样适用于两个校区？"
+  ],
+  "zh": {
+    "seed": "一个模拟实习项目给两个校区各 100 名申请人排名。独立评审组也将每份申请标为合格或不合格。北校区录取了 54 名合格者和 6 名不合格者，未录取 6 名合格者和 34 名不合格者。南校区录取了 48 名合格者和 12 名不合格者，未录取 32 名合格者和 8 名不合格者。评审组只采用一次笔试。",
+    "sessions": [
+      "先拟标题，再手工还原两张表，找出 AI 分析员所选指标的局限。",
+      "用四份工作样本质疑 AI 命题人对校区专用术语的辩护，提出更公平的试题。",
+      "先改判一人再改判两人，均为未录取者，核查 AI 的计算并保持每校区 60 份录取不变。",
+      "回应 AI 委员对争议档案的质疑，独立论证一份 120 分钟的复核方案。"
+    ],
+    "prompts": [
+      "选出最能体现两校区相似性的指标。说明分子、分母及这一指标无法反映的情况。",
+      "扮演命题人，对照四份工作样本为“蓝单”试题辩护。指出对术语的一项假设，以及四个样本无法支持的一项推论。",
+      "分别按只有 S17 获得加分、S17 和 S19 都获得加分的情形重算南校区未录取的两格。列出合格总数，保持录取决定不变。",
+      "假设三份档案需要二次审阅，质疑委员会的复核时间分配。询问哪些申请人可能被遗漏，暂不提出最终分配方案。"
+    ],
+    "outcome": "重新分类后计算两种比例，检验模型的公平性判断，并论证可执行的人工复核方案。",
+    "artifact": "公平性评分表，含初稿和修订标题、修正后的模型表格及复核时间分配。",
+    "evidence": "附上最初宣称机会相同的标题、模型重分类表和修订标题，手工核算合格人数及争议档案复核用时。",
+    "rubric": [
+      "核对各组四格之和与申请人总数是否一致。",
+      "用原始人数还原 AI 指标，重新分类后独立核对两个校区的漏选率。",
+      "提出复核流程并指出资格标签的一项局限。"
+    ],
+    "cases": [
+      "实习工作要求把不完整的请求退回发件人。笔试问应使用哪种“蓝单”，这是北校区手册中的术语。南校区称同一表格为“退回单”。满分 10 分，7 分合格。南校区未获录取的 S17 和 S19 各得 6 分，都答错了术语题，但都正确处理了示例请求。北校区未获录取的 N04 和 N09 均得 7 分，N04 正确处理了请求，N09 没有。这四份档案是为了讨论而挑选的。",
+      "仅用于敏感性分析，假设第二组评审认可 S17 和 S19 的处理操作，两人都从 6 分升到 7 分，仍未获录取。按录取合格者、录取不合格者、未录取合格者、未录取不合格者的顺序，北校区四格为 54、6、6、34，南校区原为 48、12、32、8。其余标签和录取结果不变。",
+      "每校区各有 40 份未录取档案。两名审核员合计有 120 分钟，每次独立审阅用 5 分钟。委员会要求每校区至少审阅 4 份不同档案，所有争议档案都要二次审阅。时间用尽可将争议留到下次会议。录取结果暂缓确认两天，只有委员会能更改。"
+    ]
+  }
+}

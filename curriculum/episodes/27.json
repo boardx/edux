@@ -1,0 +1,127 @@
+{
+  "id": 27,
+  "hook": [
+    "Ten minutes, three rooms",
+    "十分钟，三间教室"
+  ],
+  "scene": [
+    "Three classes stay in rooms A, B and C for the same ten minutes. The only projector starts in A and takes two minutes per move. Can each class get three minutes?",
+    "三个班分别留在 A、B、C 室，共用同一段 10 分钟。唯一的投影仪从 A 室出发，每次转移需 2 分钟。每班能否投影 3 分钟？"
+  ],
+  "claim": [
+    "Three minutes per class leaves a full minute to spare.",
+    "每班投影3分钟后还能剩1分钟。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Showing time",
+        "放映时长"
+      ],
+      "text": [
+        "Three demonstrations of three minutes require nine minutes of projection.",
+        "每班演示3分钟，合计投影9分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The three viewing intervals total nine minutes before any equipment movement.",
+        "尚未计入设备移动时，三段放映合计9分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Transfers",
+        "转移次数"
+      ],
+      "text": [
+        "Visiting all three rooms requires at least two moves.",
+        "走遍三间教室至少要转移两次。"
+      ],
+      "valid": true,
+      "why": [
+        "Starting in A still leaves B and C to reach with the same projector.",
+        "从A室出发，同一台投影仪还得分别到B室和C室。"
+      ]
+    },
+    {
+      "name": [
+        "Timing",
+        "计时"
+      ],
+      "text": [
+        "The one remaining minute covers travel to both other rooms.",
+        "剩下1分钟足够转移到另外两间教室。"
+      ],
+      "valid": false,
+      "why": [
+        "Two moves take four minutes, so the full plan would need thirteen minutes.",
+        "转移两次需要4分钟，完整方案共需13分钟。"
+      ]
+    }
+  ],
+  "twist": [
+    "The hallway gets crowded and each move takes three minutes. If all rooms must see equal projection time, what is the maximum per room?",
+    "走廊拥挤，每次转移改为3分钟。若三间教室放映时间相同，每间最长能放多久？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Give each room two minutes.",
+        "每间放2分钟。"
+      ],
+      "why": [
+        "Six minutes of viewing plus six minutes of moving overruns the block by two minutes.",
+        "放映6分钟加转移6分钟，超时2分钟。"
+      ]
+    },
+    {
+      "text": [
+        "Give each room one minute.",
+        "每间放1分钟。"
+      ],
+      "why": [
+        "That fits but leaves one minute unused, which could be split across the rooms.",
+        "能放完，但还剩1分钟可以平分给三间教室。"
+      ]
+    },
+    {
+      "text": [
+        "Give each room one minute and twenty seconds.",
+        "每间放1分20秒。"
+      ],
+      "why": [
+        "After six minutes of travel, four minutes remain, or 80 seconds per room.",
+        "扣除6分钟路程，剩4分钟，平分后每间80秒。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How could the waiting classes learn the diagram without adding another projector?",
+    "在不增加投影仪的条件下，等待的班级可以怎样学习这幅图？"
+  ],
+  "zh": {
+    "seed": "虚构的 Delta 学院在 A、B、C 三间教室同时上10分钟的课。唯一的投影仪从 A 开始，每次换教室要两分钟。没有网络。三个班都要学习同一幅水循环图。可用纸、铅笔和共用走廊。",
+    "sessions": [
+      "先独立画出3种共用一台投影仪的方案，再让 AI 按相同约束提出6个办法。",
+      "隐藏 AI 标签，请同伴依据空间、时间或教学方式的变化给概念分组。",
+      "转移耗时增加后演练两份原理不同的 AI 时间表，找出哪个班损失了使用机会。",
+      "回应 AI 关于某班教学时间太少的质疑，为修改后的方案辩护。"
+    ],
+    "prompts": [
+      "在限制内提出6种教授这幅图的方式。描述运作原理，不起营销名称，标明额外假设。",
+      "根据学生体验的变化分组，给两种不同原理的做法逐分钟排程。标出仅有措辞差异的想法。",
+      "走廊拥挤，每次移动投影仪改为3分钟。重排两份时间表，展示各教室等待多久。",
+      "从资源最少的班级出发质疑所选时间表。询问教师怎样在不增加设备的条件下检查理解。"
+    ],
+    "outcome": "区分真正的新机制和仅改名的 AI 想法，选出三班共用投影仪的可行方案。",
+    "artifact": "6份配对概念草图、AI 点子分组和计时的教室分配方案",
+    "evidence": "把原始草图与隐去标题的 AI 创意配对，用演练测得的转移延迟批注修订后的时间表。",
+    "rubric": [
+      "展示6幅草图，覆盖至少3种运作原理。",
+      "用计时演练核查 AI 时间表，包含每次转移。",
+      "指出哪个班损失使用机会，并论证实际可行的补偿办法。"
+    ],
+    "cases": []
+  }
+}

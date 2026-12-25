@@ -1,0 +1,30 @@
+{
+  "scores": [
+    6.5,
+    7,
+    6.5,
+    6.5,
+    7
+  ],
+  "problem": "能读标题后，我还是容易混淆 A、B、F 的人工答案与索引返回数，导致查准率分母错误。",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/26061680/",
+  "finding": "检索研究按命中记录与入选记录计算查准率，真实样本中该值跨度很大。小样例只用于演练。",
+  "change": "开场锁定人工判断，首题让学生先记录分类理由。",
+  "check": "首屏区分校准集和复跑集，人工判断先于提示。",
+  "next": "如何避免查准率高掩盖漏检？",
+  "patch": {
+    "brief": [
+      "Act as a second librarian. Before using AI, label A–F by hand. Use those six titles to debug the query, then repeat it on IDs 01–13. Track relevant hits and all returns separately. Defend any claim that a study vanished.",
+      "你是复核馆员。使用 AI 前先手标 A–F 六个标题，用它们调试检索式，再到 01–13 号索引复跑。分别记合格命中和全部返回数。有人说研究消失了，请用记录回应。"
+    ],
+    "edits": [
+      {
+        "step": 1,
+        "transfer": [
+          "Copy your manual A–F decisions before testing. What single criterion excludes each rejected title?",
+          "先保存 A–F 人工判断，再试检索。每个排除项违反哪一条标准？"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 64,
+  "hook": [
+    "The missing books",
+    "消失的书目"
+  ],
+  "scene": [
+    "April’s report needs every book ID. A had loans on April 1 and 30, B on May 1 only, and C none. Which rows belong?",
+    "四月报告需包含每本书的编号。A 在 4 月 1 日和 30 日借出，B 只在 5 月 1 日借出，C 从未借出。该保留哪些行？"
+  ],
+  "claim": [
+    "AI joins only April matches and reports that the catalogue contains one book.",
+    "AI 只连接四月匹配的借阅记录，报告书目中只有一本书。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Matched pairs",
+        "匹配对"
+      ],
+      "text": [
+        "A has two matching April loan records.",
+        "A 有两条匹配四月的借阅记录。"
+      ],
+      "valid": true,
+      "why": [
+        "The first and last days both fall within the reporting month.",
+        "当月首日和末日都属于统计范围。"
+      ]
+    },
+    {
+      "name": [
+        "Next month",
+        "下月借阅"
+      ],
+      "text": [
+        "B belongs outside the April report because its only loan was in May.",
+        "B 只有五月借阅记录，因此不应列在四月报告里。"
+      ],
+      "valid": false,
+      "why": [
+        "Every book ID is required, so B needs a zero beside it.",
+        "报告要求列出每本书的编号，B 应显示零。"
+      ]
+    },
+    {
+      "name": [
+        "Silent title",
+        "无人借阅"
+      ],
+      "text": [
+        "C needs a row with zero April loans.",
+        "C 需要一行，四月借阅量为零。"
+      ],
+      "valid": true,
+      "why": [
+        "The catalogue supplies the book list even when the loan log has no matching entry.",
+        "即使借阅日志中没有匹配项，书目表仍提供该书的信息。"
+      ]
+    }
+  ],
+  "twist": [
+    "D shares A’s title but has no loans. Which grouping key preserves all four books after a catalogue-first join?",
+    "D 与 A 同名但没有借阅记录。以书目表为基准连接后，按哪个键分组能保留四本书？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Group by title and count loan IDs.",
+        "按书名分组并统计借阅编号。"
+      ],
+      "why": [
+        "The two identical titles merge, concealing D’s zero behind A’s two loans.",
+        "两个相同的书名被合并，D 的零次借阅被 A 的两次掩盖。"
+      ]
+    },
+    {
+      "text": [
+        "Group by book ID and count nonempty loan IDs.",
+        "按图书编号分组，统计非空借阅编号。"
+      ],
+      "why": [
+        "Each book keeps its own group and unmatched rows contribute zero loan IDs.",
+        "每本书独立成组，未匹配的行贡献零个借阅编号。"
+      ]
+    },
+    {
+      "text": [
+        "Group by loan ID and count joined rows.",
+        "按借阅编号分组并统计连接后的行。"
+      ],
+      "why": [
+        "That splits A into two groups and pools missing loan IDs together.",
+        "这样会把 A 拆成两组，还会把缺失借阅编号的行合并。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "Which two dates would you add to check both edges of the April filter?",
+    "你会加哪两个日期来检验四月筛选条件的两端边界？"
+  ],
+  "zh": {
+    "seed": "虚构的 SQLite 表 books(id, title) 包含 A River、B Glass、C Moon，表 loans(loan_id, book_id, day) 包含 1 A 2026-04-01、2 A 2026-04-30、3 B 2026-05-01。报告要求每个图书编号占一行，列出 2026 年 4 月借阅次数，含零借阅图书。",
+    "sessions": [
+      "根据借阅卡写出四月计数，与 AI 模拟的仅保留匹配项的连接结果比较。",
+      "让模型生成两种日期筛选条件的位置，手动追踪 B 和 C 的行在哪里消失。",
+      "增加一本同名图书，按独立编号清单检验 AI 的分组策略。",
+      "针对 AI 审计员提出的月份边界问题，用应保留的行论证查询的正确性。"
+    ],
+    "prompts": [
+      "请模拟两张表限定在四月的内连接。列出保留下来的编号对，解释连接所需条件。",
+      "请起草两条 SQLite LEFT JOIN 查询，一条在 ON 里筛日期，另一条在 WHERE 里筛。统计借阅编号并描述 B 和 C 的中间行，不要声称执行了查询。",
+      "请加入零借阅的 D 书，书名也为 River，比较按书名和按编号分组后各行对应的图书。指出冲突，不要修复报告。",
+      "请用 3 月 31 日和 5 月 1 日各一笔借阅挑战学习者的筛选条件，追问应保留哪些记录和零值，不要给替代查询。"
+    ],
+    "outcome": "诊断 AI 生成的 SQL 报告遗漏零借阅图书的原因，用记录卡验证修正后的查询。",
+    "artifact": "两版 SQLite 查询、带注释的 AI 连接过程、预期计数和同名图书测试。",
+    "evidence": "提交模型原始查询、修订版及两条手工追踪记录，说明为何要分别检查未匹配书目和同名图书。",
+    "rubric": [
+      "即使书名重复，每个图书编号也只返回一行。",
+      "样例数据中 A、B、C 的计数分别为 2、0、0。",
+      "将 AI 查询丢失的行追溯到筛选条件，并用手工连接表验证修复。"
+    ],
+    "cases": []
+  }
+}

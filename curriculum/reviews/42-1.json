@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6.5,
+    6.5,
+    7,
+    6,
+    5
+  ],
+  "problem": "初选 56 人时找不到一张完整价目表。第 8 项另收 5 美元，第 9 项 178 美元到底含费吗？缺少日期和统一口径，会误淘汰可用场地。",
+  "source": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+  "finding": "英国财政部通过关键成功因素先排除不可行选项，再比较候选方案。教学案例要统一人数、最终费用与可通行范围，才可比较。",
+  "change": "加入项目专用书面档案，隔离独立小题收费条件，给出正式平局规则。",
+  "check": "核对项目报价均含费，56 人与 69 人可分别选出合格且成本最低的场地。",
+  "next": "怎样封存独立选择，使推荐不先入为主？",
+  "patch": {
+    "resources": [
+      "Project file · 12 May, fictional. Headcount includes staff. Written all-in USD prices, no extra $5 exercise fee. At 09:00 River seats 75 at $140, stairs only. Cedar seats 60 at $170, step-free both ways until close. At 11:15 Sky confirms 70 at $178 with the same full route. Decide for 56 people at 09:30 and 69 at 11:30. One room, step-free throughout, $180 cap. Among eligible rooms pick the lowest total.",
+      "项目档案 · 模拟 5 月 12 日，人数含工作人员。美元书面价均已含费，不叠加调价小题的 5 美元。09:00 River 75 座 140 美元，仅有楼梯。Cedar 60 座 170 美元，散场前往返全程无台阶。11:15 Sky 确认 70 座 178 美元，往返条件同 Cedar。09:30 按 56 人、11:30 按 69 人分别决策。同室、全程无台阶、最多 180 美元，合格者中总价最低者优先。"
+    ]
+  }
+}

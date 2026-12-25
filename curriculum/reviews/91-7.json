@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    7,
+    7.5
+  ],
+  "problem": "讨论题和离堂题都能直接展开答案，首个自主动作模糊。",
+  "source": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+  "finding": "Bastani 等中学数学实验的引导型导师以提示替代直接给答案。仅借鉴提示方式。",
+  "change": "增加遮盖和追问。",
+  "check": "不透露差值也能引导重算。",
+  "next": "怎么转成可复用教案？",
+  "patch": {
+    "rescue": [
+      [
+        "Cover the AI claim. Write start → end for each group. What is missing if you only see final marks?",
+        "遮住AI论断，分组写“起点→终点”。只看末分丢了什么？"
+      ],
+      [
+        "Mark the evidence as prediction, discussion, revision or new test. Which shows performance without help?",
+        "标出预测、讨论、修订或新测验。哪份能显示撤去帮助后的表现？"
+      ]
+    ]
+  }
+}

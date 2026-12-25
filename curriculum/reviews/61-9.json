@@ -1,0 +1,48 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    8,
+    8
+  ],
+  "problem": "两次复盘有了，但原例 Dock 的失败量和比例都更高，无法检验学生是否按目标决策。第 4 题提示也只谈分母。",
+  "source": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+  "finding": "CDC 强调规模不同要用对应分母。模拟新路线让两个指标给出不同排序。",
+  "change": "加入反向排序练习，调整第一组救援提示。",
+  "check": "能算出 6% 和 10%，按比例选南。",
+  "next": "怎样验收项目中的等价说明？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "New site. North has 12 failures in 200 attempts. South has 9 in 90. Which route should a trial targeting the higher failure proportion prioritize?",
+        "新校区。北线 200 次尝试失败 12 次，南线 90 次失败 9 次。按失败比例优先试车，应选哪条？"
+      ],
+      "choices": [
+        [
+          "North, with 12 failures.",
+          "北线，失败 12 次。"
+        ],
+        [
+          "South, with a 10% failure rate.",
+          "南线，失败率 10%。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "North had more failures but only 12/200 = 6%. South had 9/90 = 10%. A different goal could change the choice.",
+        "北线失败次数更多，比例为 12/200 = 6%。南线为 9/90 = 10%。目标变动时选择也可能变。"
+      ]
+    },
+    "rescue": [
+      [
+        "First name the question. Use all attempts for a proportion, aligned lengths for magnitude, dates for change and a table for exact values.",
+        "先说清要回答的问题。比较比例用全部尝试作分母，比大小看对齐长度，看变化按日期，查精确值找表格。"
+      ],
+      [
+        "Cover the colors. Find Dock by name or labeled pattern and read its unit aloud before comparing.",
+        "遮住颜色，按名称或有图例的纹理找到 Dock，比较前先读出单位。"
+      ]
+    ]
+  }
+}

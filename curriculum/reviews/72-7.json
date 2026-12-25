@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    8
+  ],
+  "problem": "交接单虽能填，A 的“批准”即使出现在下拉框中仍可能没有签名。",
+  "source": "https://support.google.com/docs/answer/186103?hl=en",
+  "finding": "Google 表格可拦截列表外输入。模拟中的合法状态词仍须独立审查署名。",
+  "change": "加入逐格与审批的错误定位办法。",
+  "check": "A 和去签名后的 F 均进入待核。",
+  "next": "如何组织稿件到决定的追踪顺序？",
+  "patch": {
+    "rescue": [
+      [
+        "Underline the title, date and room on this row alone. Stop on any gap or ambiguous date before building a duplicate key.",
+        "只在本行原文画出标题、日期、场地。遇到缺项或歧义日期先停下，再决定能否生成查重键。"
+      ],
+      [
+        "Read the status, signer and version together. If the status says approved but a signer is missing, hold the record and check the last edit.",
+        "同时读状态、署名和版本。若显示批准却找不到署名，暂缓该记录并核查最近一次编辑。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": 2,
+  "hook": [
+    "Two events, one borrowed room",
+    "两场活动共用一个房间？"
+  ],
+  "scene": [
+    "The sound workshop is Wednesday at 09:30 with headphones required and venue pending. Tuesday’s translation clinic uses Room 4. Which details survive the AI rewrite?",
+    "声音工作坊周三 09:30 举行，须带耳机，地点待定。周二的翻译辅导在 4 号室。AI 改写中哪些细节可靠？"
+  ],
+  "claim": [
+    "AI writes ‘Sound workshop, Wednesday 09:30, Room 4. Bring headphones.’",
+    "AI 写道：“声音工作坊，周三 09:30，4 号室。请带耳机。”"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Venue",
+        "活动地点"
+      ],
+      "text": [
+        "Room 4 is the sound workshop venue.",
+        "声音工作坊地点是 4 号室。"
+      ],
+      "valid": false,
+      "why": [
+        "Room 4 belongs to the translation clinic, and the sound workshop has no confirmed room.",
+        "4 号室属于翻译辅导，声音工作坊的地点还没定。"
+      ]
+    },
+    {
+      "name": [
+        "Equipment",
+        "随身物品"
+      ],
+      "text": [
+        "Participants should bring headphones to the workshop.",
+        "工作坊参加者应自带耳机。"
+      ],
+      "valid": true,
+      "why": [
+        "The workshop brief explicitly requires headphones, so the action belongs in this notice.",
+        "工作坊简报明确要求带耳机，通知应保留这项行动。"
+      ]
+    },
+    {
+      "name": [
+        "Start time",
+        "开始时间"
+      ],
+      "text": [
+        "The sound workshop starts Wednesday at 09:30.",
+        "声音工作坊周三 09:30 开始。"
+      ],
+      "valid": true,
+      "why": [
+        "Both day and time match the sound workshop brief.",
+        "星期和时间都与声音工作坊简报一致。"
+      ]
+    }
+  ],
+  "twist": [
+    "The union now wants the same template for a lab that starts Saturday at 11:00 and has an unknown application deadline. Which rule travels best?",
+    "学生会想把模板用到周六 11:00 开始的实验课，报名截止时间未定。哪条规则最合适？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Repeat the event time as the deadline.",
+        "把活动时间也写成截止时间。"
+      ],
+      "why": [
+        "An event time alone establishes no application cutoff.",
+        "仅有活动时间无法确认报名截止时间。"
+      ]
+    },
+    {
+      "text": [
+        "Drop application fields whenever the deadline is missing.",
+        "缺截止时间时删掉所有申请信息。"
+      ],
+      "why": [
+        "Readers lose the distinction between no application and an application with an unknown deadline.",
+        "读者就分不清无需申请还是需要申请但截止时间未知。"
+      ]
+    },
+    {
+      "text": [
+        "Keep separate fields and label the deadline unconfirmed.",
+        "分栏记录，并标明截止时间待确认。"
+      ],
+      "why": [
+        "Separate fields preserve the known start time while making the unknown cutoff visible.",
+        "分栏能保留已知开始时间，也让未知的截止时间清楚可见。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What two briefs would make it easiest to detect facts leaking between events?",
+    "你会怎样设计两份简报，让不同活动的信息串用更容易被发现？"
+  ],
+  "zh": {
+    "seed": "学生会需要不超过 35 个词的通知。每份须写明活动、时间、地点和下一步行动，缺失信息标为待确认。练习简报 A：“地图漫步。周二 09:00。东门。带铅笔。”简报 B 测试时再公开：“作品集辅导。周四 16:00。带一份草稿。地点待定。”两项活动都没提费用或报名。",
+    "sessions": [
+      "先确定评分规则并写出修订提示词，再收集 AI 为地图漫步和作品集辅导分别写的两版通知。",
+      "切换 AI 提示中的读者角色，让学生与向导分别复述到达时间和行动。",
+      "每次从 AI 模板中删除一条指令，统计 D 和 E 六份通知里无依据的截止时间。",
+      "交换定稿模板，核查三份新 AI 通知有无串用活动信息，用读者盲评分数说明选择。"
+    ],
+    "prompts": [
+      "为 A 和 B 各写两份学生通知，每份少于 25 个词。先写通用版，再对照简报测试学员提出的受众、字段和缺失信息规则。",
+      "为 C 写两份简短通知，分别给访客和向导。只采用有事实依据的受众差异。",
+      "用 15 个词的通知格式测试 D 和 E 的三种变体：同时限定来源和标明未知、删除来源限制、只删除未知标记要求。按变体标记六份通知，保留笔记中明确的事实限制。",
+      "用笔记中已定稿的字段测试 F、G、H，分别写独立通知，每份不超过 30 个词。对简报间可能的信息串用提一个审核问题，留给读者评分。"
+    ],
+    "outcome": "用三份新简报检验哪些提示改动能阻止 AI 编造截止时间或混淆读者角色。",
+    "artifact": "带版本记录的提示词、标注差异的成对 AI 通知和三场新活动的四项评分表。",
+    "evidence": "附最初和修订的 AI 通知，说明哪些提示改动影响了已观察到的错误，逐项对照原简报核实三份新输出。",
+    "rubric": [
+      "模板区分可变简报和固定指令，并注明目标读者。",
+      "两处提示改动与 AI 实际措辞、读者独立核验和一项遗留问题对应。",
+      "三份新简报分别就事实准确性、下一步行动、缺失信息和长度评分。"
+    ],
+    "cases": [
+      "简报 C：“地图漫步。周二 09:00 东门集合。参加者带铅笔。学生向导 08:45 在东门领取地图。南门关闭。”学生会需要分别给来访学生和学生向导写通知，每份不超过 35 个词，写明活动、集合地点、活动时间和读者要做的事。",
+      "学生会现在要求通知中凡涉及申请都须注明截止时间。D：“版画实验课。周六 11:00。8 号工作室。通过学生门户申请。截止时间待定。”E：“电影社。周五 18:00。2 号厅。周三中午前通过门户申请。”两条错误草稿分别是 D“周六 11:00 前申请”和 E“截止时间待确认”。",
+      "交换模板后再公开以下简报。F：“维修咖啡馆。周一 14:00。中庭。带一件坏玩具。”G：“声音工作坊。周三 09:30。房间待定。带耳机。”H：“翻译辅导。周二 16:00。4 号室。周一 12:00 前通过门户申请。”读者为一年级学生。G 的一份拟稿错误添加了“到 4 号室集合”。"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scores": [
+    8,
+    8.5,
+    8,
+    7.5,
+    7.5
+  ],
+  "problem": "复跑时我只给排除总数。第二位审核者无法还原标题 05 为何被排除。",
+  "source": "https://www.prisma-statement.org/prisma-2020-flow-diagram",
+  "finding": "PRISMA 流程图区分找到、纳入和排除的记录并记录排除原因。虚构索引按编号保留理由。",
+  "change": "把筛选分歧改成可审计的裁决笔记，增加交接模板。",
+  "check": "模板分开保留两页命中、排除编号与理由。",
+  "next": "能否解释排序变化与检索策略变化的区别？",
+  "patch": {
+    "edits": [
+      {
+        "step": 5,
+        "transfer": [
+          "A colleague accepts 05 as peer review. Record the one title phrase and rule that settle this disagreement.",
+          "同事见到 peer review 便纳入 05。请记录决定裁决的题名短语和适用规则。"
+        ]
+      }
+    ],
+    "template": [
+      "Manual A–F decisions and reasons ___\nSimulated or generated AI strings 1 ___ / 2 ___\nDate ___ / index snapshot ___ / field and limits ___\nFor each run: order ___ / p1 IDs ___ / p2 IDs ___\nExcluded ID → title phrase → rule ___\nIncluded ___ / disagreements and resolutions ___\nIDs lost after both pages ___ / terms to retest ___",
+      "A–F 人工结论及理由 ___\n标明模拟或实际生成，两条 AI 式 1 ___ / 2 ___\n日期 ___ / 索引快照 ___ / 字段与限制 ___\n逐次记排序 ___ / 首页编号 ___ / 次页编号 ___\n排除编号 → 题名短语 → 规则 ___\n纳入 ___ / 分歧与裁决 ___\n核完两页仍缺的编号 ___ / 待重试术语 ___"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    7.5,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "第3题与第9题分子不同，学生只要猜对赢家，可能从未学会把附加费计入同一账期。",
+  "source": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+  "finding": "IES 建议在独立练习间安排解题示例。以清洁服务代替班车，示范总费用与计量单位的对齐。",
+  "change": "加入错例、算式和反向验证。",
+  "check": "能用单价乘次数还原含附加费总账。",
+  "next": "在没有设备时如何保留评阅证据？",
+  "patch": {
+    "worked": [
+      [
+        "A cleaner charges $90 plus a one-off $10 fee for five visits. An AI memo quotes $18 per visit. What was omitted?",
+        "清洁服务五次共90美元，另收一次10美元附加费。AI 写每次18美元，漏掉了什么？"
+      ],
+      [
+        "Total the same period first. ($90 + $10) ÷ 5 = $20 per visit. Multiply back. Five visits at $18 recover only $90. The missing $10 is charged once.",
+        "先合计同一账期，(90+10)÷5=20美元每次。乘回去，五次按18美元只能收回90美元。少算的10美元只加一次。"
+      ]
+    ]
+  }
+}

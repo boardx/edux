@@ -1,0 +1,21 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "最终编辑框未为两次决定分行。初选依据和 AI 建议可以写在同一句，接班人难以重建判断先后。",
+  "source": "https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/faq.html",
+  "finding": "AWS 指导使用决策记录减少重复讨论并向团队传达决定。这里转用为可接手的预订日志。",
+  "change": "提纲包含时间切片、原始推介、核查和撤销门槛。",
+  "check": "首次记录与修订记录分开，容量与价格两栏均有撤销字段。",
+  "next": "怎样通过正反例辨认一份可追溯的选择？",
+  "patch": {
+    "template": [
+      "Date ___ · headcount includes ___\n09:30 / 56 · independent choice ___ · room and return route ___ · all-in quote ___\nAI pitch ___ · supported claims ___ · unsupported claims ___\n11:30 / 69 · newly available evidence and time ___ · revised choice ___\nSpare seats ___ · budget left ___\nReopen at headcount ___ or price ___ or route change ___",
+      "日期 ___ · 人数包含 ___\n09:30 / 56 人 · 独立初选 ___ · 同室和返程路线 ___ · 全包报价 ___\nAI 推介 ___ · 有据说法 ___ · 缺证说法 ___\n11:30 / 69 人 · 新证据与到达时间 ___ · 修订决定 ___\n余座 ___ · 剩余预算 ___\n撤销条件为人数 ___ 或报价 ___ 或路线变化 ___"
+    ]
+  }
+}

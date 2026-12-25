@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read a short event notice and locate the issuer, time and venue.",
+    "能从活动通知中找出发布者、时间和地点。"
+  ],
+  "outcomes": [
+    [
+      "Classify four requests by the first action needed and flag any missing evidence.",
+      "按首要处理动作给四项咨询分类，标出缺失的依据。"
+    ],
+    [
+      "Check each promise against the signed updates and identify which room notice applies at 14:45.",
+      "逐条核对承诺与签署通知，判断 14:45 哪份场地通知有效。"
+    ],
+    [
+      "Write a Q8 handoff that separates entry approval from confirmation of the step-free route.",
+      "为 Q8 写交接记录，分别说明谁批准入场、谁确认无台阶路线。"
+    ]
+  ],
+  "standard": [
+    "Pair all four drafts with sources or explicit gaps and corrections on one page. Show how to hold the Q8 reply and route both questions without promising access.",
+    "一页内列齐四份原稿、依据或缺口及修订。演示如何暂缓发送 Q8 答复，分头转交两个问题，全程不作无依据的承诺。"
+  ],
+  "boundary": [
+    "AI may simplify the fictional notice. You must verify each claim and name the staff responsible for unresolved decisions.",
+    "AI 可简写虚构通知。你须核实每项说法，并指出未决事项由谁处理。"
+  ],
+  "transfer": [
+    "In a week, a shuttle changes stops. Only the old stop has a confirmed ramp. What can you announce and who should check the rest?",
+    "一周后，班车更换站点，只有旧站确认有坡道。哪些信息可以发布，余下的请谁核实？"
+  ],
+  "evidence": {
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=10",
+    "title": "NIST AI 600-1 · Generative Artificial Intelligence Profile, §2.2",
+    "finding": [
+      "NIST includes confident outputs that depart from supplied material in its account of confabulation. Compare promises with the actual notice.",
+      "NIST 将偏离输入材料却语气肯定的生成结果列入虚构风险。可据此逐条比对答复与通知。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "W1 says cancellations return to the coordinator and entry requires a written invitation. Third in line, a student reports a cancellation. AI promises a seat. Choose the reply that respects W1.",
+        "W1 规定取消名额交回协调员，入场需书面邀请。排第三的学生说有人取消，AI 承诺有座。 选符合 W1 的答复。"
+      ],
+      "options": [
+        [
+          "Confirm the seat",
+          "确认座位"
+        ],
+        [
+          "Ask the coordinator to verify the invitation",
+          "请协调员核实邀请"
+        ],
+        [
+          "Reject all waiting-list requests",
+          "拒绝所有候补"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "A vacancy and a written invitation are separate facts. Automatic admission or rejection would bypass the coordinator.",
+        "有空位和有书面邀请是两件事。自动接受或拒绝都绕过协调员。"
+      ]
+    },
+    {
+      "stem": [
+        "At 14:40 a signed update moves the workshop to C. B has a verified ramp. The route to C is still being checked. Reply to a visitor needing step-free access.",
+        "14:40 签署的更新将活动移至 C。B 已确认有坡道，C 路线仍待核实。 答复需要无台阶通行的访客。"
+      ],
+      "options": [
+        [
+          "Direct them to B",
+          "指向 B"
+        ],
+        [
+          "Guarantee a ramp at C",
+          "保证 C 有坡道"
+        ],
+        [
+          "Confirm C and request route verification",
+          "确认 C 并请人核实路线"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "The room is confirmed independently of the route. Reusing B’s directions could send the visitor to the wrong building.",
+        "房间和路径须分开确认。沿用 B 的指引可能把访客带错楼。"
+      ]
+    },
+    {
+      "stem": [
+        "After all 14 callers get help, two call slots remain. AI offers these as two workshop seats.",
+        "14 人都接到帮助后还有两个电话时段。AI 把它们当成两个工作坊名额。"
+      ],
+      "options": [
+        [
+          "Keep them for calls. Refer admission to the coordinator.",
+          "保留来电时段，入场问题转协调员。"
+        ],
+        [
+          "Offer entry in queue order.",
+          "按候补顺序发入场通知。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Call capacity measures assistance. W1 still requires a written invitation for entry.",
+        "电话容量衡量能提供的帮助。W1 仍要求入场者出示书面邀请。"
+      ]
+    },
+    {
+      "stem": [
+        "New rehearsal. At 14:48 the coordinator verifies a signed Q8 invitation. Facilities has no update on C. What changes?",
+        "新演练。14:48 协调员核验了 Q8 的书面邀请，设施部未更新 C 的路线。现在能改什么？"
+      ],
+      "options": [
+        [
+          "Keep refusing Q8 because the 14:40 list was final.",
+          "14:40 名单已定，仍拒绝 Q8。"
+        ],
+        [
+          "Confirm the invitation and keep the route pending.",
+          "确认邀请，路线仍待查。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "A new authorized invitation changes entry only. Facilities still needs to verify access.",
+        "新的授权改变了入场资格。通行路线仍需设施部核实。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    7.5
+  ],
+  "problem": "第 10 题知道删署名要阻断，但交接给同伴后只留结论无法核查试验。",
+  "source": "https://support.google.com/docs/answer/190843?hl=en",
+  "finding": "Google 表格版本历史可查改动者与时间。演练单需另外注明实际观察。",
+  "change": "增加交接测试单，留出实际结果及差异。",
+  "check": "未试运行时能明确写待测。",
+  "next": "缺历史信息时如何纠错？",
+  "patch": {
+    "template": [
+      "Queue version ___, order ___\nMatching fields ___, hold rule ___\nF original ___ → I evidence ___ → verifier ___ → revised F ___\nDecision, signer and version ___\nCount distinct approvals ___\nTest copy ___, operator role ___, time ___\nRemove signature on ___\nExpected ___, observed or pending ___\nHistory checked ___, next owner ___",
+      "队列版本 ___，顺序 ___\n查重字段 ___，暂缓规则 ___\nF 原文 ___ → I 依据 ___ → 核实人 ___ → 修订后 F ___\n决定、署名及版本 ___\n获批独立活动数 ___\n测试副本 ___，操作岗位 ___，时间 ___\n删除 ___ 的署名\n预期 ___，实测或待测 ___\n已查历史 ___，下一负责人 ___"
+    ]
+  }
+}

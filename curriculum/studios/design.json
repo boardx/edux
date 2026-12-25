@@ -1,0 +1,182 @@
+[
+  {
+    "id": 21,
+    "guide": "Draw twelve circles for empty seats. Mark nine with bags. Ask the class how many seats a newcomer could confidently use. The count gives us three empty seats without bags. It tells us little about how welcome those seats feel. A useful explanation predicts a choice we can observe. If uncertainty about bags drives departures, clearer information should change where people sit. If printer noise matters more, moving a table might change that choice. Ask AI for a competing explanation and check it against the remarks. Keep an explanation provisional until you can name a result that would make you reconsider it.",
+    "worksheet": [
+      "Draw the twelve empty seats and record a personal explanation for departures. Attach two AI hypotheses, each with a checked remark or count, an uncertain inference and a question that could expose an error.",
+      "Submit two plans labeled B1–B9 and P1–P3. Mark each change and enter AI predictions in a grid crossing both plans with visitors concerned about bags or noise. Circle a prediction the drawing cannot justify.",
+      "Record four anonymous testers or four labeled practice cases, including plan order, first choices, stated reasons and coaching. Compare each pair with the AI predictions and check the order effect flagged by the model.",
+      "Write a one-page decision using two observations and a revised drawing. Include the AI objection, your independent response, a field measure with denominator and a stop rule tested on both dispute scenarios."
+    ],
+    "more": [
+      {
+        "case": "Staff clarify that the nine bagged places B1–B9 are temporarily held. The three clear places P1–P3 share one table by a noisy printer. A quiet alcove can fit that table. Staff can either put a sign by the entrance explaining the current seat status or move the three-place table to the alcove. A visitor has a fifteen-minute reading task.",
+        "agenda": [
+          "Ask students to update their drawing with the newly confirmed status of B1–B9. Mark what they had assumed earlier.",
+          "Draw a shared baseline with the entrance, occupied places, printer and alcove. Agree on what will remain identical in both drawings.",
+          "Draw a sign on one copy and move the table on the other. Ask AI to predict how two visitor types would respond, then exchange drawings to check whether those predictions match the features actually shown.",
+          "Freeze the AI predictions before testing and identify a possible outcome consistent with both explanations."
+        ],
+        "example": "My sign reads ‘Seats with bags are held. The three clear seats beside the printer are open.’ A visitor who needs certainty might go directly to P1. Someone seeking quiet might still leave. Moving P1–P3 to the alcove could attract the second visitor, while the status of the bags could remain confusing.",
+        "debrief": "If the sign also advertises a quiet room, how would that affect your ability to tell which change mattered?"
+      },
+      {
+        "case": "Four peers will each see both plans. Visitors 1 and 3 see the sign first. Visitors 2 and 4 see the moved table first. Read the same task each time, ‘You have fifteen minutes to read. Show what you would do first.’ A tester can ask staff or leave. If peers are unavailable, use these practice responses in sign then table order. Visitor 1 picks P1 then P2 because both look open. Visitor 2 leaves then picks P3 to avoid noise. Visitor 3 asks staff twice about bags. Visitor 4 picks P2 then leaves because the alcove looks reserved.",
+        "agenda": [
+          "Hide the practice responses if peers are available. Number the plans and assign facilitator, observer and timekeeper roles.",
+          "Use the AI challenge about the alcove to rehearse a neutral follow-up. Cover the expected responses during testing and remove any hint about which seat to choose.",
+          "Run four paired walkthroughs or reconstruct the practice log. Ask for a reason after each choice and flag comments influenced by the earlier plan.",
+          "Compare actual or simulated choices with AI predictions. Tally who changes their mind and identify one case that challenges the leading explanation."
+        ],
+        "example": "In the practice log, visitors 1 and 4 sit with the sign and visitors 1 and 2 sit with the table move. The totals tie at two of four. Visitor 2 gains a usable place while visitor 4 loses one. I would ask visitor 4 which cue made the alcove look reserved.",
+        "debrief": "Why do eight recorded choices give us only four people’s perspectives? Which details might carry over from the first plan?"
+      },
+      {
+        "case": "Reed Bay can test one change for two lunch periods, observing the first ten arrivals each day. The original count was six departures in ten arrivals. A staff member warns that the bag policy varies after lunch. The library will allow anonymous counts and optional comments only. A dispute over a held seat must trigger an immediate pause.",
+        "agenda": [
+          "Have students mark one failed walkthrough on a plan and explain what they would now change.",
+          "Compare a sign limited to lunch hours with the table move. Choose one and list conditions that could differ from the original count.",
+          "Draft the memo, then ask AI to challenge the rule under different crowding and a dispute. Have a partner apply the rule to four and five departures over two days without disputes.",
+          "Repeat with one dispute on day one. Revise any ambiguous condition and defend your decision against one unresolved AI objection."
+        ],
+        "example": "I would test a lunchtime sign giving the current seat status and a staff contact. Pause at the first dispute. Otherwise, consider a longer test if at most nine of 20 visitors leave. Four plus five meets that threshold, but a small comparison with a different day leaves noise and crowding as competing explanations.",
+        "debrief": "A lower departure rate could reflect a quieter printer. What could you count alongside departures without identifying individual visitors?"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "guide": "Write ‘I thought I needed a finished draft’ on the board. Underline ‘thought’. The speaker describes a belief. We still need to ask where it came from and how it affected the decision. A leading question such as ‘Did the tutor’s strict rule scare you?’ adds a rule and a feeling to the record. Try ‘What happened after you booked?’ and wait. Keep the speaker’s words in one column and your interpretation in another. When AI offers a tidy theme, look for the line that fits least well. A useful exception can change which part of the service you investigate.",
+    "worksheet": [
+      "Enter A, B and C with exact phrases on an eight-box grid. Label the other slots unknown, compare your independent codes with the AI classification and correct one inference that the remarks cannot establish.",
+      "Circle assumptions in the original questions and compare them with the AI coach’s critique. Write three neutral replacements in timeline order and record how your peer understood the opener.",
+      "Use the AI challenge to revise one fictional probe and show the original and revised wording. Attach only approved, numbered notes with direct words separated from inferences, labeling any simulation. Keep all personal details outside AI.",
+      "Compare two independent readings and audit the fictional AI objection against A’s correction and C’s exception. Submit your corrected memo with evidence lines, one changed recommendation and the five unresolved cases."
+    ],
+    "more": [
+      {
+        "case": "Marlin’s team proposes three questions for A. ‘Did the strict draft rule make you nervous?’ ‘Would a reminder have made you attend?’ ‘Why didn’t you just email your tutor?’ The speaker recalls booking on Tuesday, reading a message on Wednesday and missing the Thursday appointment. The interviewer knows nothing more.",
+        "agenda": [
+          "Identify assumptions independently, then compare them with the AI interview coach’s critique of all three drafts.",
+          "Test the AI opener aloud and practice a pause. Have pairs arrange Tuesday, Wednesday and Thursday on a timeline with a gap under each day.",
+          "Rehearse two rounds with roles reversed. The speaker can answer ‘I don’t remember.’ Have an observer or the speaker mark any wording that pushed them toward an answer.",
+          "Collect three revised questions in event order. Read each aloud and ask whether a speaker could disagree with its premise."
+        ],
+        "example": "I would begin with ‘Take me back to Tuesday. How did you book?’ Then I would ask ‘What do you remember about Wednesday’s message?’ and ‘What happened as Thursday’s appointment approached?’ None requires the speaker to accept a draft rule or identify an emotion.",
+        "debrief": "How could the apparently helpful suggestion of a reminder change what a speaker tells you about Wednesday?"
+      },
+      {
+        "case": "Use this fictional role card for A as an alternative to a voluntary peer interview. A booked online on Tuesday. On Wednesday the tutor wrote ‘Bring any work so far.’ A classmate later said they always finished a draft first. A assumed everyone had to do that and stayed away. The speaker permits notes on the message and the assumption, but asks that personal details about the classmate be omitted.",
+        "agenda": [
+          "Offer the fictional option to everyone. Explain that the speaker may skip questions or end the conversation and that only approved notes will be kept.",
+          "Check the AI challenge about the competing messages against the fictional card. Choose one revised probe and rehearse asking permission. Use only fictional text in the model.",
+          "Interview in pairs, switch roles and use the revised probe on the fictional timeline. A speaker choosing a voluntary account may instead use a neutral parallel question and approve all notes before sharing.",
+          "Number approved lines and label direct speech, recollection and interviewer inference. Use only the fictional material for any AI exercise."
+        ],
+        "example": "Simulated note 1 records A’s recollection of ‘Bring any work so far.’ Note 2 paraphrases A’s belief that a complete draft was required. My interpretation is that a perceived requirement influenced attendance. The tutor’s reported words alone do not establish a formal requirement.",
+        "debrief": "Which note could a colleague safely quote as a speaker’s recollection, and what would require seeing the original message?"
+      },
+      {
+        "case": "Two readers review fictional A. Reader 1 writes ‘The tutor required a complete draft.’ Reader 2 writes ‘A inferred that a complete draft was necessary.’ A replies, ‘It was my assumption. The tutor never said complete.’ C adds, ‘I could see the appointment. I still couldn’t find a way to release the slot.’ No further replies arrive from the five unexplained cases.",
+        "agenda": [
+          "Cover the two reader statements and ask each student to code the earlier approved notes independently.",
+          "Compare code choices in pairs. Locate the line that best supports each and mark any inference presented as a verified fact.",
+          "Return an interpretation to a consenting speaker or use A’s correction. Give AI only the fictional findings for a counterexample involving the five unknowns. Preserve C’s exception and revise the recommendation yourself.",
+          "Read the memo to a reviewer who counts stated causes, known cases and unexplained slots. Correct any claim that overstates the sample."
+        ],
+        "example": "Fictional lines 1 and 2 and A’s correction support a perceived requirement. I would test whether ‘Partial drafts welcome’ makes preparation expectations clearer. C had already solved the problem, so I would separately watch someone try to cancel. The accounts leave five of eight missed slots unexplained.",
+        "debrief": "If A approves your interpretation, which claims about the other seven missed appointments remain untested?"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "guide": "A promising first customer has a recurring task, usable inputs and someone who can authorize a trial. Harbor’s mentoring team spends the most time reporting, yet its private notes are unavailable for this exercise. The events office can try a narrower task with public totals. Start the clock when someone opens the counts and stop when a checked report is ready. Include the minutes spent repairing errors. A fast AI draft might save very little overall. Ask the buyer what action would follow a successful test. A signed pilot request tells you more about buying intent than a compliment on a demo.",
+    "worksheet": [
+      "Rank all three teams by workload, input access and authority. Justify one selection with two facts, attach the first AI events update and verify visits, changes and any causal claim.",
+      "Submit manual and AI drafts for the second reporting period with correction marks. Time drafting, checking and repairs separately, flag simulated timings and recompute both totals and the percentage from the original counts.",
+      "Record the interviewer’s questions, evidence type and a revised scope. Compare the AI challenge with your independent sum of the four fictional work steps and mark the weakest assumption. Keep voluntary interview notes private.",
+      "Attach a checked report and pilot brief with owner, baseline, weekly time threshold, accuracy rule and buying signal. Record your decisions on A and B before the AI critique and defend any change afterward."
+    ],
+    "more": [
+      {
+        "case": "Harbor sends a second pair of weeks. Earlier visits were 50 at talks and 70 at workshops. Later visits were 48 and 84. The supplied practice draft says, ‘We attracted 132 distinct people, up 12% thanks to new publicity. Both formats grew.’ For a paper-only timing exercise, the manual draft takes seven minutes plus three to check. The assisted draft takes one minute plus four to check and three to fix.",
+        "agenda": [
+          "Set a common finish line for both methods. A finished update gives the two weekly totals, the percentage change and an accurate breakdown.",
+          "Write a manual draft before revealing the practice draft. Have a peer recalibrate the percentage using the earlier week as the denominator.",
+          "Run the AI update on the second pair of weeks and compare its audit of the practice draft with your own. Time correction and review, then exchange drafts for an independent check.",
+          "Compare the observed totals with the paper timing example. Mark the example as simulated and identify unmeasured portions of the 90-minute workflow."
+        ],
+        "example": "Visits rose from 120 to 132, a 10% increase. Workshop visits rose by 14 while talk visits fell by two. The paper timings give ten manual minutes and eight assisted minutes, saving two on this task. Neither unique attendance nor the effect of publicity is known.",
+        "debrief": "Which claims in the practice draft could survive a quick totals check but still mislead the director?"
+      },
+      {
+        "case": "A peer can play Harbor’s coordinator using this card. Last Friday, reconciling duplicate exports took 45 minutes, formatting took 20, writing the update took ten and sign-off took 15. Only the approved weekly totals may enter a model. The director can fund a small trial and wants to see time logs. A previous demonstration led to compliments but no purchase.",
+        "agenda": [
+          "Offer the role-play option and mark its answers as simulated. If using a voluntary interview, ask permission and avoid collecting any operational files.",
+          "Write three questions about the latest report, approval and the previous demo. Ask AI to challenge the 60-minute promise from the fictional role card only, keeping any real interview notes private.",
+          "Interview, sketch the reporting steps in sequence and read the sketch back. Ask the coordinator which step could change without exposing underlying records.",
+          "Recalculate the AI best-case estimate by hand using the four steps. Compare it with the 60-minute target and revise the scope or stop."
+        ],
+        "example": "The four steps total 90 minutes. Even free, instant drafting would leave 80. I would withdraw the 60-minute promise and ask to test an approved report template that also reduces formatting. The director’s request for logs is an evaluation condition, with payment still unconfirmed.",
+        "debrief": "What evidence would you need before claiming that a formatting template can remove any of those 20 minutes?"
+      },
+      {
+        "case": "Harbor agrees to evaluate a report template plus assisted drafting using approved totals. The director sets a maximum of 75 staff minutes each week and zero factual errors in either signed report. If both pass, the director will consider a paid extension upon receiving a written quote. Card A gives 74 and 72 minutes with zero errors. Card B gives 67 and 69 minutes with one incorrect total in week two.",
+        "agenda": [
+          "Write down the threshold, definition of a finished report and planned decision before revealing the result cards.",
+          "Assign the coordinator to log all work and the director to review the signed version. Draft an explicit rule for stopping and returning to the previous method.",
+          "Present to a mock director and decide both cards independently. Ask AI to challenge those decisions and have a peer check whether any savings can be attributed solely to AI.",
+          "Answer one AI challenge using the director’s conditions and state which concrete buying action would count as a paid continuation."
+        ],
+        "example": "Card A saves 34 staff minutes across the two weeks against the 180-minute baseline and passes both conditions. I would submit a written quote and track whether the director signs a paid order. Card B saves 44 minutes but fails accuracy, so I would pause and restore manual review. Both cards test the combined workflow.",
+        "debrief": "Why would passing the pilot still leave the amount the director is willing to pay unresolved?"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "guide": "Treat a finished three-minute clip as the unit of sale. A reviewer earning USD 24 an hour costs USD 0.40 a minute. At three review minutes, labor costs USD 1.20. Add USD 0.50 for transcription and the USD 5 price leaves USD 3.30 toward monthly overhead. Divide USD 330 by that amount to find the volume that covers costs. Check the AI formula by rounding up any fractional result and testing adjacent whole numbers. If each additional clip costs at least as much as its price, extra orders alone cannot cover positive fixed costs. A package changes this calculation because the buyer pays a minimum.",
+    "worksheet": [
+      "Estimate surplus before inspecting AI formulas. For three and six minutes, show labor, transcription, contribution and your own calculations at and one below each threshold. Test the AI guard at twelve minutes.",
+      "Write both billing rules first. Compare your results with the AI table at 99, 100, 101 and 120 clips, marking included quantity, extra quantity, revenue, costs and who bears unused capacity.",
+      "Build six rows crossing 60, 120 and 180 clips with three and six minutes. Compare against AI stress-test results and independently show the arithmetic of one loss and one positive result, including the overage count.",
+      "Submit the original offer and an annotated response to the AI buyer’s challenge. Include monthly fee, overage consent, bill at 120 clips, six- and seven-minute results, a measurement plan and the signal needed before assuming renewal."
+    ],
+    "more": [
+      {
+        "case": "Echo Desk compares offer A, USD 5 per clip with no minimum, with offer B, USD 520 a month covering up to 100 clips plus USD 4 for each additional clip. Unused clips expire. Keep one department, three review minutes, USD 0.50 transcription per clip, USD 24 hourly labor and USD 330 monthly overhead.",
+        "agenda": [
+          "Ask one person playing the buyer to explain what is owed if the department submits no clips.",
+          "Write both billing rules independently and compare them with the AI formulas. Check that extra quantity has a floor of zero.",
+          "Compute bills and surpluses for 99, 100, 101 and 120 clips. Compare with the AI table and use consecutive bills to catch an extra fee.",
+          "Compare buyer and supplier preferences at 99 and 120 clips. Identify why equal bills at one volume do not make the offers interchangeable."
+        ],
+        "example": "At 99 clips, costs total USD 498.30. Offer A bills USD 495 and loses USD 3.30, while B bills USD 520 and leaves USD 21.70. At 101 clips B bills USD 524. At 120 both bill USD 600, and costs of USD 534 leave USD 66.",
+        "debrief": "Why would charging the overage on all 101 clips create an implausible jump from the 100-clip bill?"
+      },
+      {
+        "case": "The department expects a quiet month of 60 clips, an ordinary month of 120 and a conference month of 180. Any month could require either three or six minutes of review per clip. Retain A at USD 5 each and B at USD 520 for up to 100 plus USD 4 per extra clip. Fixed costs recur every month and no included clips carry forward.",
+        "agenda": [
+          "Predict which month creates the largest loss under each offer. Save the predictions before doing arithmetic.",
+          "Derive the two variable costs per clip and set up the six scenarios with one row per combination.",
+          "Run the AI stress test and compare it with your own six rows. Independently recalculate one loss and one positive result and check whether all 180 clips were incorrectly billed as overages.",
+          "Compare predictions with actual results. Ask teams to select a month where the buyer benefits from an offer that strains the supplier."
+        ],
+        "example": "At 180 clips and six minutes, total cost is USD 330 plus 180 times USD 2.90, or USD 852. A bills USD 900 and leaves USD 48. B bills USD 840 and loses USD 12. Each extra clip still contributes USD 1.10 under B, but 80 overages do not cover the deficit at 100 clips.",
+        "debrief": "How can the conference month improve the supplier’s result over the ordinary month and still leave the package below break-even?"
+      },
+      {
+        "case": "The buyer can spend at most USD 700 for a month with 120 clips. A quote must cover costs even if every clip needs six minutes of review at that volume. The buyer will consider a one-month trial and wants advance notice before extra clips are billed. The three volume forecasts are estimates. There is no signed order.",
+        "agenda": [
+          "Calculate the feasible range for the 120-clip bill using the slow-review cost and the buyer’s ceiling.",
+          "Choose an included volume and overage rate. Draft a plain-language approval step for work above the included amount.",
+          "Give the proposed quote to the AI buyer and inspect the seven-minute challenge. Role-play a meeting and verify the price at 60, 120 and 180 clips independently.",
+          "Respond to the AI buyer’s objections with a revised quote, a review-time measurement plan and a specific sign of willingness to pay."
+        ],
+        "example": "I would quote USD 690 for up to 120 clips, with USD 4 per extra clip only after written approval. At six minutes, 120 clips cost USD 678, leaving USD 12. At seven minutes they cost USD 726, a USD 36 loss. I would time each clip in the trial and ask the buyer to confirm a paid renewal before assuming repeat demand.",
+        "debrief": "A quote fits the spending ceiling. What would tell you whether the department actually values the service at that price?"
+      }
+    ]
+  }
+]

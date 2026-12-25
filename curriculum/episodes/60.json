@@ -1,0 +1,127 @@
+{
+  "id": 60,
+  "hook": [
+    "Are sixteen minutes really saved?",
+    "真的省了十六分钟吗？"
+  ],
+  "scene": [
+    "Four manual reviews take 12, 14, 10 and 16 minutes. AI-assisted reviews take 8, 9, 8 and 11. Only the assisted set contains a wrong date.",
+    "四次人工审核分别耗时 12、14、10、16 分钟，AI 辅助审核用时 8、9、8、11 分钟，只有辅助组出现一次日期错误。"
+  ],
+  "claim": [
+    "AI argues that the department should expand because every paired review was faster.",
+    "AI 主张院系扩大试点，因为每对审核中辅助组都更快。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Manual baseline",
+        "人工基准"
+      ],
+      "text": [
+        "Manual review took 52 minutes overall.",
+        "人工审核合计 52 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The four manual durations add up to 52 minutes.",
+        "把四个人工审核时长相加，结果是 52 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Initial saving",
+        "初步节省"
+      ],
+      "text": [
+        "The assisted reviews initially saved 16 minutes.",
+        "辅助审核初步节省 16 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The assisted total is 36 minutes against the manual total of 52.",
+        "辅助审核合计 36 分钟，人工审核合计 52 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Reliability",
+        "可靠性"
+      ],
+      "text": [
+        "The assisted notices matched manual date accuracy.",
+        "辅助组的日期准确率与人工组相同。"
+      ],
+      "valid": false,
+      "why": [
+        "The assisted set contained one wrong date while the manual set had none.",
+        "辅助组出现一次日期错误，人工组没有。"
+      ]
+    }
+  ],
+  "twist": [
+    "The error costs 18 extra minutes. Expansion requires no date errors and positive net savings. What decision fits?",
+    "纠错额外花了 18 分钟，扩展要求日期零错误且净节省为正，应作何决定？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Expand because all four first reviews were faster.",
+        "因为四次初审都更快，所以扩大试点。"
+      ],
+      "why": [
+        "Faster initial reviews omit recovery work and do not satisfy the zero-error condition.",
+        "初审更快没有计入补救工作，也不满足零错误条件。"
+      ]
+    },
+    {
+      "text": [
+        "Hold expansion and retest the date check.",
+        "暂缓扩展，重新测试日期核验环节。"
+      ],
+      "why": [
+        "The assisted total reaches 54 minutes, two above baseline, and the error rule also fails.",
+        "辅助组总用时达 54 分钟，比基准多 2 分钟，也未通过错误门槛。"
+      ]
+    },
+    {
+      "text": [
+        "Expand after excluding the one faulty notice.",
+        "剔除出错的那份通知后扩大试点。"
+      ],
+      "why": [
+        "Removing the failure changes the evidence after seeing results and evades both original tests.",
+        "看到结果后才剔除失败记录，绕开了原本的两项检验。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What would a second pilot need to measure before you could recommend expansion?",
+    "下一轮试点还要测量什么，才能让你建议扩大使用？"
+  ],
+  "zh": {
+    "seed": "院系正用四份虚构课程通知测试 AI 草稿。相同的工作人员审核人工与辅助版本。即使审核更快，日期出错也可能让通知无法使用。在结果揭晓前，设定可接受的日期错误数上限和总节省时间下限。",
+    "sessions": [
+      "在查看模型对章程的评价前，为 AI 辅助课程通知设定错误上限和停止规则。",
+      "用四对审核时间核对 AI 支持扩展的论点，独立统计错误日期。",
+      "一处错误产生额外审核工作时，请 AI 质疑表面的时间节省，并检验持异议员工的反对理由。",
+      "回应 AI 委员会对仅有四次观察的质疑，作出附负责人和复审日期的决定。"
+    ],
+    "prompts": [
+      "扮演教师评审，追问停止规则能否测量、是否计入纠错时间。暂不公布任何试验结果，也不要选定门槛。",
+      "人工用时为 12、14、10、16 分钟，辅助用时为 8、9、8、11 分钟，人工日期错误 0 次，辅助 1 次。完整重复这些数据，再尽力提出暂时支持扩大试点的理由并标明假设。",
+      "记录的审核时间之外，错误日期另需 18 分钟员工时间处理。表达一名评审的异议，追问原规则是否考虑这项成本，净用时留给委员会计算。",
+      "询问委员会四次观察有哪些局限，以及下一次复审需要哪些证据。不要给出最终行动建议。"
+    ],
+    "outcome": "用预先登记的错误上限、时间节省和独立核实过的质疑，为教师 AI 试点决策辩护。",
+    "artifact": "注明日期的试点章程、配对时间表、批注过的 AI 建议和教师简报。",
+    "evidence": "附上注明日期的章程、批注过的 AI 论证以及计入 18 分钟纠错前后的配对计算，检查质量和时间两项门槛。",
+    "rubric": [
+      "章程在查看结果前给出可测量的质量门槛。",
+      "用全部四对时间差核实 AI 的用时说法，单列错误次数，加入纠错时间后重新检验规则。",
+      "决定回应一种不同意见，并指定负责人和复审日期。"
+    ],
+    "cases": []
+  }
+}

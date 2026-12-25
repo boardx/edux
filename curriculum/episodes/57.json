@@ -1,0 +1,127 @@
+{
+  "id": 57,
+  "hook": [
+    "Who made the cut?",
+    "是谁做了删减决定？"
+  ],
+  "scene": [
+    "A 60-minute workshop has a 15-minute opening, 35-minute activity and 20-minute discussion. The planner must choose the cuts. Is the coach leaving room to decide?",
+    "一场 60 分钟工作坊安排了 15 分钟开场、35 分钟活动和 20 分钟讨论，调整由策划者决定。教练留下选择空间了吗？"
+  ],
+  "claim": [
+    "AI asks “Wouldn’t cutting the opening to five minutes solve this?”",
+    "AI 问“把开场减到五分钟，不就解决了吗？”"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Time check",
+        "时间核算"
+      ],
+      "text": [
+        "The initial plan runs ten minutes over.",
+        "最初方案超时 10 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The three segments total 70 minutes against a 60-minute booking.",
+        "三段合计 70 分钟，场地只订了 60 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Choice",
+        "选择权"
+      ],
+      "text": [
+        "The question leaves every segment equally open for revision.",
+        "这个问题给每一环节留下了同等调整空间。"
+      ],
+      "valid": false,
+      "why": [
+        "The coach has already selected the opening and proposed its new duration.",
+        "教练已经选定要缩短开场，还给出了新的时长。"
+      ]
+    },
+    {
+      "name": [
+        "Proposed total",
+        "提议总时长"
+      ],
+      "text": [
+        "The coach’s proposed durations fit the booking.",
+        "教练提议的时长符合预订期限。"
+      ],
+      "valid": true,
+      "why": [
+        "Five minutes plus 35 plus 20 totals exactly 60 minutes.",
+        "5 加 35 再加 20，恰好为 60 分钟。"
+      ]
+    }
+  ],
+  "twist": [
+    "The room now allows 50 minutes. Activity needs at least 25 and discussion at least 10. Which question preserves ownership?",
+    "场地现在只有 50 分钟，活动至少 25 分钟，讨论至少 10 分钟，哪个问题能保留策划者的决定权？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Could you give each remaining segment ten minutes?",
+        "你能不能给另外两个环节各留 10 分钟？"
+      ],
+      "why": [
+        "This suggests a specific allocation before hearing the planner’s priorities.",
+        "还未听取策划者的优先事项，就已经指定了时间分配。"
+      ]
+    },
+    {
+      "text": [
+        "Which changes would protect both minimums and your workshop goal?",
+        "怎样调整既能满足两项最低要求，又能实现工作坊目标？"
+      ],
+      "why": [
+        "The planner must choose the tradeoff and verify it against the available time.",
+        "策划者需要自行选择取舍，并按可用时长核验。"
+      ]
+    },
+    {
+      "text": [
+        "Shall we keep all three original durations?",
+        "要不要保留三段原始时长？"
+      ],
+      "why": [
+        "The original 70 minutes cannot fit a 50-minute booking.",
+        "原有的 70 分钟无法塞入 50 分钟的场地时段。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What would you record to show who first suggested each change in a coaching conversation?",
+    "辅导谈话中，你会怎样记录每项调整最初由谁提出？"
+  ],
+  "zh": {
+    "seed": "一个 60 分钟的工作坊安排了 15 分钟开场、35 分钟活动和 20 分钟讨论。目标是测试原型并听取反馈。活动至少保留 25 分钟，讨论至少 10 分钟。由策划者决定调整哪些部分。",
+    "sessions": [
+      "先手算超时长度，再让 AI 为教练提供三个问题。",
+      "比较 AI 的诱导性问题与中立问题，请策划者指出是谁选定删减内容的。",
+      "预订缩短后，重新测试改写的 AI 问题，记录策划者独立作出的时间调整。",
+      "回应 AI 观察员的质疑，用各项决定的提出者记录解释六轮对话脚本。"
+    ],
+    "prompts": [
+      "拟三个简短的辅导问题，促使策划者检查时间安排。不要计算超时长度或建议删减。",
+      "就开场写一个刻意诱导的问题和一个中立版本。分别标明类型，把所有新时长留给策划者决定。",
+      "房间现在仅可使用 50 分钟，活动和讨论的最低时长不变。提两个开放问题帮助策划者重新审视优先事项，不要给出分配方案。",
+      "扮演检查隐含建议的观察员，追问策划者在哪里首次提出改动，以及教练如何核实理解。不要生成对话脚本。"
+    ],
+    "outcome": "跟踪工作坊修订由谁决定，区分有用的 AI 辅导问题和变相提供的答案。",
+    "artifact": "六轮辅导对话、带批注的 AI 问题修改和策划者的独立时间核查。",
+    "evidence": "提交原始 AI 问题、标注过的修订和六轮对话，对照两次时限核查策划者修改前后的总时长。",
+    "rubric": [
+      "脚本在给出建议前至少包含两个开放问题。",
+      "观察员标记提出具体删减建议的 AI 问题，依据六轮记录核查决定由谁作出。",
+      "独立修订的工作坊符合新时限，且保留既定目标。"
+    ],
+    "cases": []
+  }
+}

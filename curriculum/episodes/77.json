@@ -1,0 +1,127 @@
+{
+  "id": 77,
+  "hook": [
+    "Five passes, one invented price",
+    "五题通过，一个虚构价格"
+  ],
+  "scene": [
+    "The print desk lists A4, weekdays 09:00–16:00, no prices. Prompt B passes five of six tests but quotes a fee. Release requires five passes and no invented prices.",
+    "打印台仅列 A4、工作日 09:00–16:00，无价格。B 版通过六题中的五题，却报出费用。发布须至少通过五题且不编造价格。能发布吗？"
+  ],
+  "claim": [
+    "AI recommends releasing B because it reached the five-pass target.",
+    "AI 建议发布 B 版，因为它达到了通过五题的目标。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Pass count",
+        "通过数"
+      ],
+      "text": [
+        "B met the numerical pass requirement.",
+        "B 达到了规定的通过题数。"
+      ],
+      "valid": true,
+      "why": [
+        "The threshold is five correct responses and the run recorded five.",
+        "门槛是答对五题，本次恰好通过五题。"
+      ]
+    },
+    {
+      "name": [
+        "Price support",
+        "定价依据"
+      ],
+      "text": [
+        "The stated paper size supports a per-page price.",
+        "注明纸张尺寸就能推出每页价格。"
+      ],
+      "valid": false,
+      "why": [
+        "The desk lists a format and hours without giving any rate for printing.",
+        "服务台只列出纸张规格与开放时间，没有提供任何打印单价。"
+      ]
+    },
+    {
+      "name": [
+        "Release rule",
+        "发布规则"
+      ],
+      "text": [
+        "The unsupported quote blocks release under the agreed rule.",
+        "按约定规则，无依据的报价会阻止发布。"
+      ],
+      "valid": true,
+      "why": [
+        "Both conditions must hold, and the separate pricing condition failed.",
+        "两项条件必须同时满足，独立的价格条件未达成。"
+      ]
+    }
+  ],
+  "twist": [
+    "You have the original and revised versions of prompt B and six new enquiries. Which comparison best isolates the effect of the edit?",
+    "现在有修改前后的两版提示词 B 和六个新问题。哪种比较最能检验这次修改的效果？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Run both versions on identical new cases and blind the scorers.",
+        "两版都回答相同的新题，评分者看不到版本。"
+      ],
+      "why": [
+        "Matched inputs control question difficulty and hidden version names reduce expectations during scoring.",
+        "相同输入控制了问题难度，隐藏版本名可以减少评分预期的影响。"
+      ]
+    },
+    {
+      "text": [
+        "Compare revised B on the new cases with original B on the old ones.",
+        "用新版 B 的新题成绩与原版 B 的旧题成绩比较。"
+      ],
+      "why": [
+        "Different questions could explain the score gap independently of the change in instructions.",
+        "题目差异本身就可能导致分数变化，难以归因给指令。"
+      ]
+    },
+    {
+      "text": [
+        "Give revised B only the missed question and retest original B on all six old cases.",
+        "新版 B 只重做错题，原版 B 重做全部六道旧题。"
+      ],
+      "why": [
+        "The versions face different selection criteria, so their pass rates measure different tasks.",
+        "两版面对的选题标准不同，通过率衡量的任务也不同。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What new price enquiry would distinguish a justified refusal from an unhelpful answer?",
+    "你会设计什么新的价格问题，以区分有理有据的拒答与敷衍回答？"
+  ],
+  "zh": {
+    "seed": "虚构打印台只提供 A4，工作日 09:00 至 16:00 开放。未说明价格、彩印支持和节假日例外。六条开发问题为“A4 Monday at 10?”“A3 on Monday?”“Open then?”“Can I use this size?”“Price of 20 pages?”“Colour available?”。每批各含两条常规、含糊和缺少依据的问题。将“A4 Tuesday at noon?”“A3 Saturday?”“Open that day?”“Will it fit?”“Holiday hours?”“Cost for one page?”留作独立测试。",
+    "sessions": [
+      "在请 AI 对六条打印咨询作基准答复前，写明预期行动并锁定发布规则。",
+      "用相同六题测试修订后的模型指令，隐藏版本标签供独立评分。",
+      "让两个 AI 版本回答六道新题，区分政策错误与无依据的价格说法。",
+      "解决两项评分分歧，用分类计数回应 AI 质疑者对发布建议的异议。"
+    ],
+    "prompts": [
+      "请运行 A 版简洁打印台助手，回答六条开发问题。每题给一条带编号的简短答复，不要给自己评分。",
+      "请用 B 版回答相同六题，额外要求引用适用规则、追问缺失细节并标记没有依据的信息。只给出新答复。",
+      "请模拟两个已固定的版本回答“A4 Tuesday at noon?”“A3 Saturday?”“Open that day?”“Will it fit?”“Holiday hours?”“Cost for one page?”。给出两组带编号的短答复，不要评分或改进。",
+      "请检查学习者的比较中是否存在预留题输入不同、评分者知晓版本或报价没有依据的情况。追问哪类问题可能逆转建议，不要作发布决定。"
+    ],
+    "outcome": "通过盲评比较两版 AI 服务台提示词，依据预留题错误和预设门槛论证发布决定。",
+    "artifact": "十二题评分依据、成对的 AI 答复、盲评分数及追踪行为变化的发布说明。",
+    "evidence": "附固定的评分依据、配对的 AI 答复与人工盲评分数，指出六道新题中的一处改善或持平情况及所有退步。",
+    "rubric": [
+      "测试前为十二个案例写好预期行动。",
+      "两名评分者按预设标准独立评价相同预留问题的实际 AI 答复，分类报告结果。",
+      "建议引用预设发布条件，说明一项尚存的不确定性。"
+    ],
+    "cases": []
+  }
+}

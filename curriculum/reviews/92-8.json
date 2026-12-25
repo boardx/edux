@@ -1,0 +1,31 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "第5题练习修订和第10题校准都要写改动，结课时容易混写学生修订与评分者修改。",
+  "source": "https://teaching.cornell.edu/generative-artificial-intelligence/ai-assignment-design",
+  "finding": "康奈尔建议先核对作业与学习成果是否对齐，再确定 AI 的使用位置。分离考生与评分者记录。",
+  "change": "搭建考生与教师各自交付框架。",
+  "check": "学生证据与校准记录各有独立字段。",
+  "next": "怎样核对量规不因答题形式改变？",
+  "patch": {
+    "bridge": [
+      [
+        "Keep the AI sentence you would underline. Name a condition that will change on the solo test.",
+        "保留拟划线的AI原话，写出个人测试要改变的条件。"
+      ],
+      [
+        "Give each mark an observable action. Reserve minutes to compare two independent ratings.",
+        "每一分对应可观察动作，留出核对两份独立评分的时间。"
+      ]
+    ],
+    "template": [
+      "Memo and annotation ___\nNew trip counts and fees ___\nAllowed response modes ___\nTwo calculations and decision ___\nMinutes for 60 and review ___\nRaters A ___ B ___\nRevised criterion and fresh check ___",
+      "建议书与批注___\n新趟数与附加费___\n允许的作答方式___\n两道计算和决定___\n60人评分与复核分钟___\n评分者甲___乙___\n修订标准与新样本核查___"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    7,
+    7.5
+  ],
+  "problem": "学生按第8题调一格增加60分钟，容易误把每份分钟和全班合计混为一谈。",
+  "source": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+  "finding": "IES 建议将抽象量与具体表示连接。结合反向乘法和全班时长核验。",
+  "change": "用每格的单位关联成本和工作量。",
+  "check": "两次滑块都能从单位量反推总量。",
+  "next": "怎样检验只报赢家的人是否真正掌握？",
+  "patch": {
+    "lens": [
+      [
+        "Each move adds one dollar per A trip. Read the multiplication line. Does your price times all 40 trips reconstruct the invoice?",
+        "每增加一格，A每趟增加1美元。看乘法行，单价乘40趟能否还原账单？"
+      ],
+      [
+        "One more minute per response costs 60 class minutes. Read the total above the bar. It already includes the 120 minutes for memos and the 60 reserved for review.",
+        "每份多用1分钟，全班就多用60分钟。图条上方总数已含120分钟建议书和60分钟复核，别再加一次。"
+      ]
+    ]
+  }
+}

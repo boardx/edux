@@ -1,0 +1,54 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8,
+    8.5,
+    8
+  ],
+  "problem": "作为学业辅导员，我发现第 1 项核验位置约在 1.86 屏，第 4 项把读前提示时长与回忆前时长混说。第 6 项又要求七天后实际测，可能被误读为 30 分钟完成真实追踪。",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+  "finding": "Roediger 与 Karpicke 区分即时和延迟回忆，时间间隔会改变表现。课堂内适合先完成模拟评分和追踪计划。",
+  "change": "压缩开场，明确第 4 项仅分配接触材料的时间，区分即时演算和七天追踪，加入防止虚构数据的检查项。",
+  "check": "能独立说明 60 秒、30 分钟和七天分别指哪个环节。",
+  "next": "换到新通知，没有总分提示时，能否判断两组期限错误率？",
+  "patch": {
+    "edits": [
+      {
+        "step": 1,
+        "goal": [
+          "Notice · Lab 4, Thu 14:00, paper sketch, register by Tue noon. AI · Lab 4, Thu 14:00, bring a sketch.",
+          "通知 · 4 号实验室，周四 14:00，纸质草图，周二中午前报名。AI · 4 号实验室，周四 14:00，带草图。"
+        ]
+      },
+      {
+        "step": 4,
+        "goal": [
+          "Each card gets 60 seconds of exposure. Read the notice for 45 and use the rest for the cue. Any recall delay is separate.",
+          "每张卡展示 60 秒。原文占 45 秒，余下给提示。回忆前另计等待时间。"
+        ]
+      },
+      {
+        "step": 6,
+        "task": [
+          "Plan the follow-up. Select all valid tests. Today you can rehearse with simulated data.",
+          "设计追踪方案，选出所有合格测试。今天可先用模拟数据演练。"
+        ]
+      }
+    ],
+    "criteria": [
+      [
+        "I marked simulated results and any planned day-seven test separately.",
+        "我分开标出了模拟结果和计划中的第七天测验。"
+      ],
+      [
+        "The two cues match in scope and time. I rotated the orders.",
+        "两条提示的范围与时长匹配，顺序有轮换。"
+      ],
+      [
+        "I logged deadline misses separately and set a rule for revising my routine.",
+        "我单列期限错漏，并说明何时修改规程。"
+      ]
+    ]
+  }
+}

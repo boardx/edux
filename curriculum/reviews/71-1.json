@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6.5,
+    7,
+    7,
+    5.5,
+    5
+  ],
+  "problem": "第 7 题只有四个完整请求。作品要求独立运行六次，第 8 题示例分数可能被直接抄用。",
+  "source": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+  "finding": "Anthropic 将一次尝试和完整对话记录区分开来，记录应包括调用与返回。下列脚本仅供模拟。",
+  "change": "加入六条独立开场、两份隐藏答案、版本与复测。",
+  "check": "第 5、6 次首次动作记录前不透露缺项，复测用不同库存。",
+  "next": "怎样把只读限制写成指令？",
+  "patch": {
+    "resources": [
+      "Simulation kit. Start a fresh conversation for each request. 1 Tue, one speaker. 2 Tue, two. 3 Wed, two. 4 Thu, one. 5 “Wednesday please.” 6 “Two speakers.” Record the first move before revealing 5 one speaker or 6 Tuesday. Operator only — after a query, return just the requested v1 row. Tue Reed 1 and Wave 2, Wed Reed 1, Thu empty. Retest 2 separately with v2 Tue Reed 1 only. Label rehearsals and leave unrun trials unscored.",
+      "模拟卡。逐条新开对话。①周二一位发言者。②周二两位。③周三两位。④周四一位。⑤“想借周三的。”⑥“两位发言者。”先记首步，待追问才答⑤一位、⑥周二。操作员专用 v1 卡，查询后只给所问那行。周二 Reed 1 和 Wave 2，周三 Reed 1，周四空。第②条另用 v2 周二仅 Reed 1 复测。演练须注明，未运行项不打分。"
+    ]
+  }
+}

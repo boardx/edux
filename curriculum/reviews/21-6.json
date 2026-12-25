@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    8,
+    7.5
+  ],
+  "problem": "四人走查两种非离场人数不同，仍可能跳过单独检验直接采用乙图。",
+  "source": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+  "finding": "NIST 在可控干扰因素内比较不同处理。此处固定桌位再测标牌，不能把原型差异解释成标牌效果。",
+  "change": "加入基于四人数据的 AI 质疑分支。",
+  "check": "两项能区分观察差异与可归因的差异。",
+  "next": "学生给错时能否从动画返回具体记录？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "AI counts two exits with A and one with B. “The sign prevented one exit.”",
+        "AI 数出甲离场两次、乙一次，断言“标牌阻止了一人离开”。"
+      ],
+      "choices": [
+        [
+          "Adopt the sign as proven.",
+          "认定标牌有效并采用。"
+        ],
+        [
+          "Compare signs at a fixed table first.",
+          "先固定桌位再比有无标牌。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "The counts match. A also moved the table. Hold location constant and vary the sign within each day.",
+        "次数没错，甲还移了桌子。须固定位置，每日内部比较有牌和无牌。"
+      ]
+    }
+  }
+}

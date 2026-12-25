@@ -1,0 +1,31 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "报价者已会算负边际，仍可能交一份只验证报价低于预算、忽视7分钟亏损和超额条款的方案。",
+  "source": "https://www.cmu.edu/teaching/assessment/assesslearning/rubrics.html",
+  "finding": "CMU 要求量规同时说明评价维度与可观察的表现描述。这里将表现写成具体报价核查。",
+  "change": "给报价加入单位口径、边界代入与续约风险核查。",
+  "check": "三项均指向可复算的数字或可执行的条款。",
+  "next": "若买方不愿加价，能否提出保留复核的替代方案？",
+  "patch": {
+    "criteria": [
+      [
+        "My unit cost separates audio charges from review minutes at the hourly rate.",
+        "单位成本区分音频费和按时薪折算的人工复核费。"
+      ],
+      [
+        "I check both $5 break-even volumes and the loss one clip below each.",
+        "按5美元单价验算两种保本量，并复算分别少一段的亏损。"
+      ],
+      [
+        "I specify the cap, overage price and a response to seven-minute reviews that retains quality checks.",
+        "我写明套餐上限、超额单价和七分钟复核时保留质检的处理办法。"
+      ]
+    ]
+  }
+}

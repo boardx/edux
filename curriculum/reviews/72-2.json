@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7,
+    6.5,
+    6,
+    7
+  ],
+  "problem": "A 稿原文和决定都有了，第 2 题“保留”可能误导我删除 AI 草稿中的错误。",
+  "source": "https://learn.microsoft.com/en-us/power-automate/get-started-approvals",
+  "finding": "微软的审批流程区分请求和人工决定。课堂表也要分开来源、草稿和授权。",
+  "change": "预告审核职责，并明确第 2 题选择的是核准字段。",
+  "check": "10 点只在草稿中可查，原文和审核名栏无新增值。",
+  "next": "如何处理歧义日期？",
+  "patch": {
+    "brief": [
+      "Build a rehearsal queue for Pier Gallery. Keep the source, the AI draft and the editorial decision separate. Ari investigates missing information and duplicates. Noor signs off. Nothing goes live.",
+      "给 Pier Gallery 做一份演练队列。分别保留原稿、AI 草稿和编辑决定。Ari 核查缺项与重复，Noor 署名审批。演练不实际发布。"
+    ],
+    "edits": [
+      {
+        "step": 2,
+        "task": [
+          "Keep the entire AI draft for audit. Which proposed values can go in the verified fields on the evidence of A alone? Select all that qualify.",
+          "保留完整 AI 草稿备查。仅依据 A 原文，哪些候选值可写进已核实字段？全部选出。"
+        ]
+      }
+    ]
+  }
+}

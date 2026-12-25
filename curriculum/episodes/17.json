@@ -1,0 +1,127 @@
+{
+  "id": 17,
+  "hook": [
+    "A minute for every voice",
+    "每人一分钟，排得下吗？"
+  ],
+  "scene": [
+    "A 180-person lecture has ten minutes. Each student must speak for a minute and answer a written exit question. Can the AI plan fit?",
+    "180 人的大课有十分钟，每人须发言一分钟并完成书面离堂题。AI 的安排来得及吗？"
+  ],
+  "claim": [
+    "AI suggests groups of ten speaking in parallel, one speaker at a time per group, then a two-minute written response.",
+    "AI 建议十人一组并行讨论，组内每次一人发言，之后再用两分钟书面作答。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Group count",
+        "组数"
+      ],
+      "text": [
+        "The plan creates eighteen simultaneous discussion groups.",
+        "这个方案形成 18 个同步讨论组。"
+      ],
+      "valid": true,
+      "why": [
+        "Dividing 180 learners into groups of ten yields 18 groups.",
+        "180 名学生每十人一组，共 18 组。"
+      ]
+    },
+    {
+      "name": [
+        "Time budget",
+        "时间预算"
+      ],
+      "text": [
+        "The proposed plan fits within ten minutes.",
+        "拟议方案能在十分钟内完成。"
+      ],
+      "valid": false,
+      "why": [
+        "Ten one-minute turns fill the entire window before the two-minute written task even starts.",
+        "十轮一分钟发言已占满时段，尚未开始两分钟书面任务。"
+      ]
+    },
+    {
+      "name": [
+        "Pair alternative",
+        "结对替代"
+      ],
+      "text": [
+        "Simultaneous pairs could finish both speaking turns in two minutes.",
+        "所有人同时结对，可以用两分钟完成双方发言。"
+      ],
+      "valid": true,
+      "why": [
+        "Each pair needs two one-minute turns while all ninety pairs work concurrently.",
+        "90 对同时进行，每对只需两个一分钟的轮次。"
+      ]
+    }
+  ],
+  "twist": [
+    "Setup takes two minutes. Ten students lack a shared language with neighbors, but compatible remote partners are ready. Which plan preserves both goals?",
+    "准备占用两分钟。十名学生与邻座语言不通，但已有同语种远程搭档待命。哪个方案兼顾两项目标？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Use groups of ten and omit the exit question.",
+        "维持十人组，取消离堂题。"
+      ],
+      "why": [
+        "Ten turns still exceed eight minutes, and the individual written check disappears.",
+        "十轮仍超过余下八分钟，个人书面核验也被取消了。"
+      ]
+    },
+    {
+      "text": [
+        "Use compatible pairs for two minutes, then a two-minute individual exit task.",
+        "与同语种搭档交流两分钟，再独立答题两分钟。"
+      ],
+      "why": [
+        "Parallel turns fit the remaining eight minutes and remote matching includes students without local partners.",
+        "并行发言能在剩余八分钟内完成，远程匹配也照顾到缺少邻座搭档的人。"
+      ]
+    },
+    {
+      "text": [
+        "Let the unmatched ten submit only written notes.",
+        "让未匹配的十人只交书面笔记。"
+      ],
+      "why": [
+        "They would miss the full minute of speaking required for everyone.",
+        "这十人无法获得每个人都必须有的一分钟发言机会。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How could you tell whether every learner actually had a chance to explain the idea?",
+    "你会怎样确认每位学生确实有机会解释这个概念？"
+  ],
+  "zh": {
+    "seed": "某虚构研讨课中，12 名学生用共同语言向搭档解释一个概念。另一堂大课有 180 名学生、一名教师、三种偏好讨论语言，固定座位每排十人，总时长十分钟。每名学生须发言整整一分钟，并独立完成一道书面离堂题。",
+    "sessions": [
+      "列出三项迁移风险，再与 AI 对十二人研讨课的批评比较。",
+      "计算 180 人同时发言的容量，核验模型的十分钟时间表。",
+      "扣除两分钟并加入十人语言不匹配的情形，在固定座位条件下检验 AI 修订版。",
+      "回应模型对被遗漏学生的质疑，在模拟教师会议上为暂停或调整的阈值答辩。"
+    ],
+    "prompts": [
+      "比较两个场景，标出哪些关于同伴讲解的假设在大课中可能失效，指出一项语言可及性假设。",
+      "为 180 名学生逐分钟安排活动，说明组别人数、同时发言人数、转换时间和离堂题用时。",
+      "假设准备占去两分钟，十名学生找不到同语种邻座。检验并修订方案，保留每人的发言时长和离堂核验。",
+      "质疑拟议的停止阈值，指出测验平均分可能掩盖的一项参与障碍，把决定留给委员会。"
+    ],
+    "outcome": "评估 AI 改编的教学活动在大课限制下能否保障个人讲解时间和参与机会。",
+    "artifact": "迁移备忘录，含两版 AI 时间表、修正后的时间预算和可测量的试点停止规则。",
+    "evidence": "提交两份 AI 时间表、自算的时间预算、语言参与核查，以及触发调整的离堂题结果。",
+    "rubric": [
+      "备忘录指出两个场景中三项有实质影响的差异。",
+      "独立核算分组和时间，检验两份 AI 方案，包括缩为八分钟的安排。",
+      "方案明确停止或调整试点的可测量标准。"
+    ],
+    "cases": []
+  }
+}

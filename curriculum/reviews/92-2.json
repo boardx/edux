@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7.5,
+    7.5,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "第2题的点评与独立计算能配对，但学生可在结课时直接重抄练习数字，无法体现新情境。",
+  "source": "https://educational-innovation.sydney.edu.au/teaching@sydney/frequently-asked-questions-about-the-two-lane-approach-to-assessment-in-the-age-of-ai/",
+  "finding": "悉尼大学的双轨设计强调在关键时刻独立验证学习。需提前约定何时撤回辅助。",
+  "change": "明确个人测验必须换数字并留计算轨迹。",
+  "check": "开课即知道先标注、后换条件独答。",
+  "next": "如何让首次做单位成本的人理解分母？",
+  "patch": {
+    "brief": [
+      "Design an exam for 60 shuttle analysts. First critique a common AI memo. Then put it away and invent new trip counts for a solo test. The class must show both divisions and explain whether the cheaper route changes.",
+      "给60名班车分析员设计考核。先批注统一的 AI 建议，再收回材料，另设未见过的趟数让学生独答。要求写两道除法，再解释更便宜的线路是否改变。"
+    ]
+  }
+}

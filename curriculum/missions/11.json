@@ -1,0 +1,649 @@
+{
+  "id": 11,
+  "comparator": {
+    "name": "Academic Information Seeking · University of Copenhagen and DTU, Coursera",
+    "url": "https://www.coursera.org/learn/academicinfoseek",
+    "duration": [
+      "6 hours to complete",
+      "共 6 小时"
+    ],
+    "scope": [
+      "The comparator covers search planning through documentation. This focused audit begins with sources in hand and ends with a corrected classroom slide.",
+      "对标课从检索策划讲到记录。本课直接使用给定材料，聚焦审核与幻灯片更正，因而较短。"
+    ]
+  },
+  "project": [
+    "Build a four-claim audit of the AI tutoring headline, preserve its original wording, recalculate after correction C and defend a two-sentence slide with pinpoint sources.",
+    "给 AI 辅导标题做四项核验，保留原文，按更正 C 复算，提交有精确出处的两句话幻灯片并答辩。"
+  ],
+  "projectMinutes": 35,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "A plausible page number",
+        "看似可信的页码"
+      ],
+      "goal": [
+        "Fictional Bay College has sign-in A for 40 volunteers, poll B with 20 replies and 12 confidence gains. AI cites unavailable page 8 for doubled passes.",
+        "虚构海湾学院的签到表 A 有 40 名到场的志愿者，问卷 B 的 20 份回复中有 12 人自报信心增强。AI 引用无法取得的第 8 页，声称通过率翻倍。"
+      ],
+      "task": [
+        "Keep only directly supported claims.",
+        "只保留有直接依据的主张。"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "hint": [
+        "Which measures actually appear in A and B?",
+        "A 和 B 实际记录什么？"
+      ],
+      "why": [
+        "A counts attendance and B records responses. Treating a missing page as evidence invents an exam result.",
+        "A 记到场，B 记回复。用未取得的页面作证据会虚构考试结果。"
+      ],
+      "transfer": [
+        "How should the editor flag that citation?",
+        "编辑该如何标注这条引用？"
+      ],
+      "source": {
+        "name": "Walters & Wilder · Scientific Reports, 2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37679503/",
+        "finding": [
+          "Across 636 references in 84 generated papers, 55% of GPT-3.5 and 18% of GPT-4 citations were fabricated in that sample.",
+          "研究核查 84 篇生成文章的 636 条引文，该样本中 GPT-3.5 和 GPT-4 的虚构引文比例分别为 55% 和 18%。"
+        ]
+      },
+      "items": [
+        [
+          "40 volunteers attended",
+          "40 名志愿者到场"
+        ],
+        [
+          "12 reported more confidence",
+          "12 人自报信心增强"
+        ],
+        [
+          "12 passed an exam",
+          "12 人考试通过"
+        ],
+        [
+          "Page 8 confirms a doubling",
+          "第 8 页证实翻倍"
+        ]
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "title": [
+        "Pinpoint the record",
+        "精确定位记录"
+      ],
+      "goal": [
+        "A line 1 lists attendance. B row 2 lists replies and confidence. No exams are recorded.",
+        "A 第 1 行记录到场，B 第 2 行记录回复和信心，无考试记录。"
+      ],
+      "task": [
+        "Link each claim to the minimum sufficient evidence.",
+        "把主张与最少充分证据配对。"
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which ratio needs both records?",
+        "哪个比率需要两份记录？"
+      ],
+      "why": [
+        "Response rate uses replies divided by attendance. Looking only at B loses its denominator.",
+        "回复率是回复数除以到场人数。只看 B 会失去分母。"
+      ],
+      "transfer": [
+        "How would you cite two table rows on one slide?",
+        "一张幻灯片如何注明两行出处？"
+      ],
+      "source": {
+        "name": "University of Sydney Library · Referencing",
+        "url": "https://www.library.sydney.edu.au/support/referencing/introduction-to-referencing",
+        "finding": [
+          "Sydney recommends identifying the particular page, section or table supporting a statement.",
+          "悉尼大学建议注明支持主张的具体页码、章节或表格。"
+        ]
+      },
+      "items": [
+        [
+          "Attendance",
+          "到场数"
+        ],
+        [
+          "Positive replies",
+          "积极回复数"
+        ],
+        [
+          "Response rate",
+          "回复率"
+        ],
+        [
+          "Exam passes",
+          "通过数"
+        ]
+      ],
+      "targets": [
+        [
+          "B row 2 only",
+          "仅 B 第 2 行"
+        ],
+        [
+          "No record",
+          "无记录"
+        ],
+        [
+          "A line 1 only",
+          "仅 A 第 1 行"
+        ],
+        [
+          "A and B",
+          "A 与 B"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Two DOI candidates",
+        "两个候选 DOI"
+      ],
+      "goal": [
+        "A metadata search returns two candidates with the same title but different authors. The AI citation omits the author.",
+        "元数据检索返回两个同名不同作者的候选项，AI 引文漏了作者。"
+      ],
+      "task": [
+        "Choose a defensible matching action.",
+        "选择可靠的匹配办法。"
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Is the title a unique key?",
+        "标题能唯一定位吗？"
+      ],
+      "why": [
+        "Compare independent metadata before choosing. A forced match can send readers to a different work.",
+        "选择前核对独立元数据。强行匹配可能将读者引向另一篇文章。"
+      ],
+      "transfer": [
+        "Which extra field would you seek first?",
+        "你先寻找哪个补充字段？"
+      ],
+      "source": {
+        "name": "Crossref · Simple Text Query",
+        "url": "https://www.crossref.org/documentation/retrieve-metadata/simple-text-query/",
+        "finding": [
+          "Insufficient metadata can produce several DOI candidates that require evaluation.",
+          "元数据不足可能产生多个候选 DOI，需要进一步评估。"
+        ]
+      },
+      "items": [
+        [
+          "Keep the first hit",
+          "用第一条结果"
+        ],
+        [
+          "Combine author lists",
+          "合并作者名单"
+        ],
+        [
+          "Check original publisher records and leave unresolved if needed",
+          "核对出版方原记录，必要时保留未定"
+        ]
+      ],
+      "effects": [
+        [
+          "Rank substitutes for identity.",
+          "把排名当作身份依据。"
+        ],
+        [
+          "A nonexistent author list appears.",
+          "拼出不存在的作者名单。"
+        ],
+        [
+          "Uncertainty remains visible pending confirmation.",
+          "确认前保留不确定性。"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "title": [
+        "Who replied?",
+        "谁回复了？"
+      ],
+      "goal": [
+        "Of 40 attendees, 20 replied. Of those, 12 reported greater confidence. Nonrespondents gave no ratings.",
+        "40 名参加者中 20 人回复，其中 12 人信心增强。未回复者未评分。"
+      ],
+      "task": [
+        "Set the positive percentage among respondents.",
+        "设置回复者中的积极反馈百分比。"
+      ],
+      "answer": [
+        60
+      ],
+      "hint": [
+        "Who could give a rating in this poll?",
+        "哪些人实际给出了评价？"
+      ],
+      "why": [
+        "12 ÷ 20 × 100 = 60%. Dividing by 40 yields a different population measure.",
+        "12 ÷ 20 × 100 = 60%。除以 40 算的是另一个群体的比例。"
+      ],
+      "transfer": [
+        "What might differ about silent attendees?",
+        "未回复者可能有哪些不同？"
+      ],
+      "source": {
+        "name": "AAPOR · Reassessing Survey Methods",
+        "url": "https://aapor.org/wp-content/uploads/2023/01/AAPOR_Reassessing_Survey_Methods_Report_Final.pdf#page=10",
+        "finding": [
+          "AAPOR discusses how differences between respondents and nonrespondents can bias survey estimates.",
+          "AAPOR 讨论了回复者与未回复者的差异如何使调查估计产生偏差。"
+        ]
+      },
+      "range": [
+        0,
+        100,
+        30
+      ],
+      "unit": [
+        "percent",
+        "百分比"
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Find the original",
+        "找到原文"
+      ],
+      "goal": [
+        "A secondary summary cites a table. You must identify the paper from that citation, inspect the paper and cite only claims you verified.",
+        "二手摘要引用表格。须从引文定位论文，查阅原文，只引用核实过的说法。"
+      ],
+      "task": [
+        "Order the audit trail.",
+        "排列核验步骤。"
+      ],
+      "answer": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "hint": [
+        "What must you locate before reading the table?",
+        "看表之前要先找到什么？"
+      ],
+      "why": [
+        "Trace the citation to the paper and table before using the result. Citing a summary as an original hides indirect access.",
+        "循引文找到论文和表格后再引用。把二手摘要当原文会隐瞒间接取材。"
+      ],
+      "transfer": [
+        "If access fails, how will you label the summary?",
+        "无法取到原文时如何标注摘要？"
+      ],
+      "source": {
+        "name": "US Office of Research Integrity · Guideline 18",
+        "url": "https://ori.hhs.gov/28-guidelines-glance-avoiding-plagiarism",
+        "finding": [
+          "The guidance cautions against citing an original paper solely on the basis of a secondary summary.",
+          "指南提醒，仅凭二手摘要不宜把原论文列作直接阅读的来源。"
+        ]
+      },
+      "items": [
+        [
+          "Inspect the original table",
+          "核查原表"
+        ],
+        [
+          "Extract the cited paper details",
+          "提取被引论文信息"
+        ],
+        [
+          "Locate that original paper",
+          "定位该原文"
+        ],
+        [
+          "Cite the verified result",
+          "引用已核结果"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Units matter",
+        "别看错单位"
+      ],
+      "goal": [
+        "Table 9 reports mean writing scores of 75.160 for the intervention and 71.920 for the comparison group. AI calls the difference a pass-rate gain.",
+        "同伴辅导论文表 9 报告写作后测均分，干预组为 75.160，对照组为 71.920。AI 称差值代表通过率提升。"
+      ],
+      "task": [
+        "Set the intervention mean minus the comparison mean in hundredths of a score point.",
+        "计算干预组均分减去对照组均分，以百分之一分为单位设置结果。"
+      ],
+      "answer": [
+        324
+      ],
+      "hint": [
+        "How many hundredths make one score point?",
+        "一分包含多少个百分之一分？"
+      ],
+      "why": [
+        "(75.160 − 71.920) × 100 = 324 hundredths. Calling this a pass-rate gain changes the measured outcome.",
+        "(75.160 − 71.920) × 100 = 324 个百分之一分。称为通过率提升会偷换测量指标。"
+      ],
+      "transfer": [
+        "What data would let you calculate pass rates?",
+        "计算通过率还需什么数据？"
+      ],
+      "source": {
+        "name": "Huang & Arumugam · PLOS One, Table 9",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362263",
+        "finding": [
+          "The article compares writing scores after 11 weeks of peer-supported collaborative writing in an English-language course.",
+          "该论文比较英语课程中 11 周同伴支持协作写作后的写作成绩。"
+        ]
+      },
+      "range": [
+        200,
+        400,
+        300
+      ],
+      "unit": [
+        "hundredths of a point",
+        "百分之一分"
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Make a causal call",
+        "判断因果"
+      ],
+      "goal": [
+        "Bay’s demo has a single volunteer group and an exit poll. The chair asks whether AI caused improvement.",
+        "海湾学院演示仅有一组志愿者和离场问卷。系主任问 AI 是否带来了改善。"
+      ],
+      "task": [
+        "Choose the defensible answer.",
+        "选择能自圆其说的回答。"
+      ],
+      "answer": [
+        0
+      ],
+      "hint": [
+        "What happened without the intervention?",
+        "未接受干预时会怎样？"
+      ],
+      "why": [
+        "The poll describes feelings after attendance. Neither silence nor a different course supplies the missing counterfactual.",
+        "问卷描述参与后的感受。沉默和另一门课程都无法补足反事实。"
+      ],
+      "transfer": [
+        "What comparison could another campus pilot?",
+        "另一校区能试行什么对照？"
+      ],
+      "source": {
+        "name": "J-PAL · Why Randomize?",
+        "url": "https://www.povertyactionlab.org/why-randomize",
+        "finding": [
+          "An impact estimate compares observed outcomes with what would have happened without the program.",
+          "影响估计比较观测结果与未实施项目时可能出现的结果。"
+        ]
+      },
+      "items": [
+        [
+          "Describe reported confidence and request a credible comparison",
+          "描述自报信心并要求可信对照"
+        ],
+        [
+          "Use silent attendees as controls",
+          "把未回复者当对照"
+        ],
+        [
+          "Use the unrelated writing class as controls",
+          "用无关写作班作对照"
+        ]
+      ],
+      "effects": [
+        [
+          "Descriptive and causal claims stay separate.",
+          "描述性和因果性主张分开。"
+        ],
+        [
+          "Both groups attended the demo.",
+          "两组都参加过演示。"
+        ],
+        [
+          "Population and outcome change together.",
+          "人群和指标同时改变。"
+        ]
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "A correction arrives",
+        "收到更正"
+      ],
+      "goal": [
+        "A status flag points to correction C. Archive B first, read C before replacing values on a copy, then recalculate from the updated copy before release.",
+        "更新标记指向更正 C。先归档 B，读 C 后才能替换副本数值，再根据更新的副本复算，最终发布。"
+      ],
+      "task": [
+        "Order the version change.",
+        "排列版本更新步骤。"
+      ],
+      "answer": [
+        2,
+        1,
+        3,
+        4,
+        0
+      ],
+      "hint": [
+        "Which step keeps the old audit reproducible?",
+        "哪一步保证原审核可复现？"
+      ],
+      "why": [
+        "Archive, inspect, replace, calculate, release. Overwriting B first destroys the audit trail.",
+        "归档、核查、替换、重算、发布。先覆盖 B 会破坏追溯记录。"
+      ],
+      "transfer": [
+        "Where should a version date be displayed?",
+        "版本日期应放在哪里？"
+      ],
+      "source": {
+        "name": "Crossref · Crossmark",
+        "url": "https://www.crossref.org/documentation/crossmark/",
+        "finding": [
+          "Crossmark exposes the current status of participating records, including corrections and retractions.",
+          "Crossmark 显示参与记录的当前状态，包括更正和撤稿。"
+        ]
+      },
+      "items": [
+        [
+          "Publish corrected slide",
+          "发布修订页"
+        ],
+        [
+          "Read replacement values in C",
+          "读取 C 的替换数值"
+        ],
+        [
+          "Archive original B",
+          "归档原 B"
+        ],
+        [
+          "Apply replacements to a copy",
+          "在副本上替换"
+        ],
+        [
+          "Recompute both rates",
+          "重算两个比率"
+        ]
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Remove duplicate votes",
+        "剔除重复票"
+      ],
+      "goal": [
+        "C removes two positive duplicates from B’s 20 replies and 12 positives. A still counts 40 attendees. Round percentages to one decimal.",
+        "C 从 B 的 20 份回复及 12 份积极回复中剔除两份重复积极票。A 仍有 40 人，百分比保留一位小数。"
+      ],
+      "task": [
+        "Match each corrected quantity.",
+        "匹配修正后的数量。"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Which two counts shrink together?",
+        "哪两个计数一起减少？"
+      ],
+      "why": [
+        "18 ÷ 40 = 45.0% and 10 ÷ 18 ≈ 55.6%. Leaving the old denominator would yield 50% for confidence.",
+        "18 ÷ 40 = 45.0%，10 ÷ 18 ≈ 55.6%。保留原分母会把信心比例算成 50%。"
+      ],
+      "transfer": [
+        "Which figures need a correction note?",
+        "哪些数字需加更正说明？"
+      ],
+      "source": {
+        "name": "Cochrane Handbook · Collecting data",
+        "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+        "finding": [
+          "Cochrane advises linking related reports and checking errata before selecting figures for analysis.",
+          "Cochrane 建议关联相关报告、核查勘误后再选取分析数字。"
+        ]
+      },
+      "items": [
+        [
+          "Unique replies",
+          "独立回复"
+        ],
+        [
+          "Positive count",
+          "积极回复"
+        ],
+        [
+          "Response rate",
+          "回复率"
+        ],
+        [
+          "Positive share among replies",
+          "回复中积极占比"
+        ]
+      ],
+      "targets": [
+        [
+          "45.0 percent",
+          "45.0%"
+        ],
+        [
+          "18 replies",
+          "18 份"
+        ],
+        [
+          "55.6 percent",
+          "55.6%"
+        ],
+        [
+          "10 positive",
+          "10 份"
+        ]
+      ]
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "Clear for projection?",
+        "可以投影吗？"
+      ],
+      "goal": [
+        "Only 18 of 40 volunteers replied, with 10 reporting confidence. No exam or baseline figures exist. Review AI’s final slide.",
+        "40 名志愿者中 18 人回复，10 人自报信心增强。没有考试或基准数字。审核 AI 最后版本。"
+      ],
+      "task": [
+        "Keep defensible quantitative statements.",
+        "保留可辩护的定量表述。"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "hint": [
+        "Who belongs in each denominator?",
+        "两处分母分别是谁？"
+      ],
+      "why": [
+        "10 ÷ 40 = 25% and 10 exceeds half of 18. Missing responses cannot be turned into losses or exam results.",
+        "10 ÷ 40 = 25%，10 超过 18 的一半。缺失回复不能视为信心下降或考试结果。"
+      ],
+      "transfer": [
+        "How would you show counts beside percentages?",
+        "怎样在百分比旁标明人数？"
+      ],
+      "source": {
+        "name": "OpenStax · A Population Proportion",
+        "url": "https://openstax.org/books/introductory-statistics/pages/8-3-a-population-proportion",
+        "finding": [
+          "A sample proportion divides observations with a specified attribute by the relevant sample size.",
+          "样本比例用具备指定属性的观测数除以相关样本量。"
+        ]
+      },
+      "items": [
+        [
+          "One quarter of attendees reported more confidence",
+          "四分之一到场者报告信心增强"
+        ],
+        [
+          "Most respondents reported more confidence",
+          "多数回复者报告信心增强"
+        ],
+        [
+          "Most attendees lost confidence",
+          "多数到场者信心降低"
+        ],
+        [
+          "Pass rates rose 25%",
+          "通过率上升 25%"
+        ]
+      ]
+    }
+  ]
+}

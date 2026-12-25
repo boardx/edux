@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    7.5,
+    7,
+    7,
+    7
+  ],
+  "problem": "第 5 和第 8 项横线都在正中画一条竖线。学生可能把量程尽头理解为截止点，或者靠颜色猜。",
+  "source": "https://www.w3.org/WAI/tutorials/images/complex/",
+  "finding": "W3C 在复杂图像教程中建议说明数值和视觉结构之间的关系。时间轴上的位置与边界需要独立于颜色表达。",
+  "change": "用文字定位图中间的两种截止线，并解释线右侧含义。",
+  "check": "学生能说清为何线段右半部分不能用于申请或彩排。",
+  "next": "能否区分来得及和已经办成？",
+  "patch": {
+    "lens": [
+      [
+        "The dot starts at 11:45. The centre mark is noon. A dot on its right means the booking hold has already expired.",
+        "圆点从 11:45 出发。中间刻线是正午。圆点越过刻线，房间保留期就已经结束。"
+      ],
+      [
+        "This time the centre mark is 17:00. Trace the dot from 16:50. Any segment to the right borrows time from rehearsal.",
+        "这次中线代表 17:00。从 16:50 追踪圆点，右侧每一段都挤占了排练时间。"
+      ]
+    ]
+  }
+}

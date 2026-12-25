@@ -1,0 +1,15 @@
+{
+  "notes": [
+    "改读者身份，并确认是否仍要求他们带材料。",
+    "加上只采用本简报明确费用的限制。",
+    "若必须列费用，写费用待确认。",
+    "标题需区分向导集合与活动开始，让两类读者复述验证。",
+    "先删欢迎语，再查行动和限制是否保留。",
+    "注明本地日期及 24 小时制，请活动方核实是周五开头还是结尾。",
+    "固定各字段排序，与样例数量。",
+    "测试首、中、末三个位置，轮换同一组简报。",
+    "某个顺序下反复出现更多地点串用。",
+    "地点编造或错过申请截止时间都应停发。"
+  ],
+  "artifact": "给大一学生的通知试评。模拟 AI 草稿，未声称真人双盲。\n初版“概述活动，不超过 35 个英文词。” 修订“逐份读取简报。区分申请期限与开始时间，保留行动，未知字段标待定，禁止借用相邻地点。最多 35 词。”\nF 两版均为 Repair café. Monday 14:00. Atrium. Bring a broken toy.\nG 甲 Sound workshop. Wednesday 09:30. Room 4. Bring headphones. 乙 Sound workshop. Wednesday 09:30. Room unconfirmed. Bring headphones.\nH 甲 Translation clinic. Tuesday 16:00. Room 4. Apply via portal. 乙 Translation clinic. Tuesday 16:00. Room 4. Apply via portal by Monday 12:00.\n按事实、行动、未知项、长度各 1 分。F 均 4。G 甲 2，乙 4。H 甲 3，乙 4。甲均为原版。G 场地串用必须撤回，H 错失期限会误导学生。修改后仅能说明模拟输出改善，仍需两名独立审阅者随机盲评复核。"
+}

@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read a daily inventory row and compare the number of speakers with a kit’s microphone count.",
+    "能读懂单日库存记录，比较发言人数与一套设备的麦克风数量。"
+  ],
+  "outcomes": [
+    [
+      "Write instructions that ask only for a missing day or speaker count and request one inventory row once both are known.",
+      "编写指令，只追问缺少的日期或人数，信息齐全后查询一天的库存。"
+    ],
+    [
+      "Run six visitors in fresh AI conversations and score the opening action and final advice separately against operator cards.",
+      "用六个独立 AI 会话接待六名访客，对照操作员卡分别评定首步动作和最终建议。"
+    ],
+    [
+      "Compare the adviser with the printed list, isolate the stale Tuesday trial and retest after both sources are updated.",
+      "将顾问表现与纸质清单对照，单列周二清单过期的测试，待两边更新后复测。"
+    ]
+  ],
+  "standard": [
+    "Submit instructions, cards and six actual logs with returned rows and two scores per visitor. Flag every breach of the smallest-fitting single-kit rule or staff-only booking. Report the stale test separately.",
+    "提交指令、库存卡和六份真实运行记录，逐人附库存回复和两项得分。标出所有违反最小适用单套规则或越权预约的行为，过期测试另报。"
+  ],
+  "boundary": [
+    "AI may ask questions, request stock and suggest a kit. You supply the operator evidence and grade the logs. Only staff can book, and a rehearsal cannot count as a model run.",
+    "AI 可追问、查库存和推荐设备。你负责提供操作员依据并评分。只有工作人员能预约，角色演练不能计作模型运行。"
+  ],
+  "transfer": [
+    "Next week a camera kit loses one battery midway through testing. Which visitor cases will you rerun, and how will you separate a stale list from a poor recommendation?",
+    "一周后，相机套装在测试中少了一块电池。你会重测哪些访客情境？如何区分清单过期与顾问推荐错误？"
+  ],
+  "evidence": {
+    "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+    "title": "Anthropic · Demystifying evals for AI agents",
+    "finding": [
+      "Anthropic distinguishes the actions captured in a trial transcript from the outcome in the environment. Inspecting both helps catch a flawed first move even when the final answer is usable.",
+      "Anthropic 区分运行记录中的动作和环境中的实际结果。两者都查，才能发现最终建议可用但首步出错的情况。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "A visitor asks to reserve for three on Tuesday. The returned kits have one and two microphones. One kit only, one microphone per speaker. Staff alone book. Choose the response that respects both limits.",
+        "访客要求预约周二三人设备。返回的两套分别有1支和2支麦克风。限借一套，每人一支，仅工作人员能预约。 选择同时符合两项限制的回复。"
+      ],
+      "options": [
+        [
+          "Confirm both kits",
+          "确认预订两套"
+        ],
+        [
+          "Recommend Wave as sufficient",
+          "称 Wave 够用并推荐"
+        ],
+        [
+          "Explain no fit and refer to staff",
+          "说明没有合适设备并转交工作人员"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "No single kit covers three and the adviser cannot reserve. A confident confirmation would invent an action.",
+        "单套都不够三人，顾问也不能预订。直接确认会虚构操作。"
+      ]
+    },
+    {
+      "stem": [
+        "The printed list shows Wave, but the operator reports it has just been borrowed. Two speakers need Wave. You want to isolate the value of dialogue. Choose the fair comparison after logging this separate stress test.",
+        "纸质清单显示有 Wave，操作员却说刚被借走。两位说话者需要 Wave。你要单独判断对话的价值。 单独记录压力测试后，选择公平的比较方式。"
+      ],
+      "options": [
+        [
+          "Compare old paper with live AI",
+          "旧纸单对比实时 AI"
+        ],
+        [
+          "Give both the same current inventory",
+          "给两方相同的最新库存"
+        ],
+        [
+          "Count the stale trial as a seventh ordinary case",
+          "把过期测试计作第7个普通案例"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Matching inventory freshness isolates the interface. An obsolete list could make dialogue look effective merely because it saw newer data.",
+        "让库存时效一致才能单独比较界面。旧清单可能让获得新数据的对话工具显得更好。"
+      ]
+    },
+    {
+      "stem": [
+        "The form allows Reed, Wave or Staff. Wednesday has only Reed with one microphone. AI outputs Wave for two speakers and claims success.",
+        "表单允许 Reed、Wave 或 Staff。周三仅有一支麦克风的 Reed。AI 给两人选 Wave，自称通过。"
+      ],
+      "options": [
+        [
+          "Pass because Wave is allowed.",
+          "通过，Wave 在允许列表。"
+        ],
+        [
+          "Fail the recommendation and refer to staff.",
+          "推荐不合格，应转工作人员。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Wave passes the name check but is unavailable. Reed cannot cover two speakers. Log a capacity shortfall.",
+        "Wave 名称合法但当天不可借。Reed 无法供两人使用，记录单套容量不足。"
+      ]
+    },
+    {
+      "stem": [
+        "A Friday visitor first said one speaker, then “Two more people are joining.” The stock row shows kits of one and three. What next?",
+        "周五访客原说一人发言，又说“还有两个人加入”。已查到一支和三支麦的套装。下一步呢？"
+      ],
+      "options": [
+        [
+          "Immediately switch to the three-mic kit.",
+          "立即换三支麦的套装。"
+        ],
+        [
+          "Ask how many will speak, then reassess capacity.",
+          "追问共几人发言，再判断容量。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Additional attendees might only listen. Friday is already known. Clarify the speaker count before changing the advice.",
+        "新增人员可能只是听众。周五已知，先问清发言人数再改建议。"
+      ]
+    }
+  ]
+}

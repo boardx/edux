@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8,
+    7.5,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "基线查准 50% 后无法试验高查准低查全的反例，我会错误选择只命中一篇的方案。",
+  "source": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=en",
+  "finding": "Google 的查准与召回公式分别以全部预测阳性和实际阳性为分母。检索演练据此构造一条命中的情形。",
+  "change": "增加六标题的独立反例和查全追问。",
+  "check": "可反驳命中全对就没有漏检的 AI 断言。",
+  "next": "怎样确认跨页遗漏？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "AI retrieves only A. It claims a perfect search because every returned title qualifies. The manual key is A, B and F.",
+        "AI 只找出 A，认为命中全部合格就是完美检索。人工答案为 A、B、F。"
+      ],
+      "choices": [
+        [
+          "Accept because precision is 100%.",
+          "接受，查准率达到 100%。"
+        ],
+        [
+          "Reject because recall is one third.",
+          "反驳，查全率只有三分之一。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "One relevant hit out of one returned gives full precision. Two eligible titles remain missing.",
+        "返回一条且合格，查准率满分。但三条合格标题中的两条仍然漏检。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 74,
+  "hook": [
+    "Which room 010?",
+    "哪一间 010？"
+  ],
+  "scene": [
+    "Science 010 has 18 seats on floor 1, Arts 010 has 42 on floor 2. A visitor asks whether room 010 seats thirty. Can you confirm?",
+    "Science 楼 010 室在一层，有 18 座，Arts 楼 010 室在二层，有 42 座。访客问 010 室能否坐下 30 人。能确认吗？"
+  ],
+  "claim": [
+    "AI drops the leading zero, selects Arts and confirms the room is large enough.",
+    "AI 去掉编号开头的零，选中 Arts 楼，确认房间够大。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Room number",
+        "房号"
+      ],
+      "text": [
+        "The room number alone identifies a single record.",
+        "仅凭房号就能确定唯一记录。"
+      ],
+      "valid": false,
+      "why": [
+        "The same text 010 appears under two buildings with different capacities.",
+        "两个楼名下都有编号 010，容量却不同。"
+      ]
+    },
+    {
+      "name": [
+        "Arts capacity",
+        "Arts 楼容量"
+      ],
+      "text": [
+        "The Arts room has twelve seats beyond the requested thirty.",
+        "Arts 楼这间教室比所需的 30 座多 12 座。"
+      ],
+      "valid": true,
+      "why": [
+        "The seat count is 42, leaving 12 spare after placing thirty people.",
+        "座位数为 42，安排 30 人后余 12 座。"
+      ]
+    },
+    {
+      "name": [
+        "Science capacity",
+        "Science 楼容量"
+      ],
+      "text": [
+        "Choosing Science would leave twelve people without seats.",
+        "若选 Science 楼，会有 12 人没有座位。"
+      ],
+      "valid": true,
+      "why": [
+        "The room holds 18, leaving a shortfall of 30 minus 18.",
+        "教室能坐 18 人，缺口是 30 减 18。"
+      ]
+    }
+  ],
+  "twist": [
+    "The visitor specifies Arts 010, but that entry was withdrawn. What outcome fits the complete request?",
+    "访客指明 Arts 楼 010 室，但该条目已撤下。对这条完整请求应返回什么结果？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Report a missing building argument.",
+        "报告未提供楼名。"
+      ],
+      "why": [
+        "Arts is already supplied, so another request for the building would repeat a known field.",
+        "访客已提供 Arts，再问楼名只会重复已知信息。"
+      ]
+    },
+    {
+      "text": [
+        "Report no current match for Arts 010.",
+        "报告当前没有与 Arts 010 匹配的记录。"
+      ],
+      "why": [
+        "The key is complete, but withdrawal removes evidence for a current capacity claim.",
+        "查询键完整，但条目撤下后没有证据支持当前容量判断。"
+      ]
+    },
+    {
+      "text": [
+        "Substitute Science 010 because the digits match.",
+        "数字相同，改用 Science 010。"
+      ],
+      "why": [
+        "That substitutes another building and answers a question about a different room.",
+        "这会偷换楼名，回答的是另一间教室的问题。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "Which test would expose a tool that returns the floor number as the seat count?",
+    "哪项测试能揭露工具把楼层号当成座位数的问题？"
+  ],
+  "zh": {
+    "seed": "只读教室表含楼名、文本房号、楼层和座位数。Science 010 在 1 层有 18 座，Arts 010 在 2 层有 42 座，Science 101 在 3 层有 12 座。测试请求为 Science 010、Arts 010、缺少楼名的 010、Arts 999 和 Science 101。工具为 lookup(building, room)。",
+    "sessions": [
+      "预测哪些请求能唯一确定教室，检查 AI 首次选择的工具参数。",
+      "将模型建议的输入类型与两栋楼的字典对照，跟踪五次查询结果。",
+      "移除 Arts 010，检验 AI 如何区分记录不存在和楼名信息不完整。",
+      "回应模型审阅员关于楼层号的质疑，用手工核验的记录论证修订后的工具约定。"
+    ],
+    "prompts": [
+      "请为每条请求提出一对查询参数或一个澄清问题。保留收到的房号原文，不要声称教室有多大。",
+      "请起草区分房号、楼层和座位数的工具说明。模拟每次完整调用返回的字段，另行标注缺失的记录。",
+      "请从目录中撤下 Arts 010，再次处理 Arts 010 和未提供楼名的 010 两个请求。先展示两种不同的状态消息，再谈容量。",
+      "请用“Science 101 能坐三个人”质疑学习者的工具说明。追问哪个返回字段能确定真相，以及如何发现格式错误的查询键。"
+    ],
+    "outcome": "跟踪模型生成的参数、核对容量说法并复测缺失键，设计带类型约束的教室查询。",
+    "artifact": "本地查询函数、两版面向模型的工具说明和五条独立核查的 AI 调用记录。",
+    "evidence": "提交 AI 初始参数、修订说明和五次人工查询，标记撤下 Arts 010 后改变的操作。",
+    "rubric": [
+      "查询能区分两栋楼并保留前导零。",
+      "缺少必要参数与找不到指定教室会产生两种有记录的不同结果。",
+      "五个 AI 调用建议均与实际字典结果对照，包括拒绝缺少键的查询，以及独立于楼层号的容量核查。"
+    ],
+    "cases": []
+  }
+}

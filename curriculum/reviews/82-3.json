@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "从第2题人数配对跳到第3题百分点时，未先示范人数差与比例差的区别。",
+  "source": "https://fairlearn.org/v0.9/api_reference/generated/fairlearn.metrics.demographic_parity_difference.html",
+  "finding": "Fairlearn 将人口统计均等差定义为组间选择率最高值减最低值。示范使用不同分母再迁移到合格者。",
+  "change": "插入非原题的比例差微例。",
+  "check": "能解释同样人数为何相差40个百分点。",
+  "next": "样本与标签纠错能否分别诊断？",
+  "patch": {
+    "worked": [
+      [
+        "Two clubs each admit eight people. One had ten applicants, the other twenty. Does the headcount settle the rate gap?",
+        "两个社团各录取8人，分别有10人和20人申请。人数相同就代表比例差为零吗？"
+      ],
+      [
+        "8/10 = 80%, 8/20 = 40%. Subtract rates to get 40 percentage points. For a qualified-only comparison, rebuild both the numerator and denominator within that group.",
+        "8/10为80%，8/20为40%，相减得到40个百分点。若只比较合格者，分子与分母都要限制在该人群内。"
+      ]
+    ]
+  }
+}

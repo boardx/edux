@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    7,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "C 与 E 已能区分，但第 3 题若误把克数当砝码数，滑块最大 36，无法验证单位。",
+  "source": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+  "finding": "NIST 列明 kilo 代表 1000。模拟演算把换单位与配平分两步。",
+  "change": "增加小于一千克的平行演算，并加入反向验证。",
+  "check": "能把砝码数乘回克数再除以一千。",
+  "next": "怎样看懂两次秤面变化？",
+  "patch": {
+    "worked": [
+      [
+        "Practice ticket X weighs 0.35 kg. How many 50 g weights balance it?",
+        "练习票 X 重 0.35 千克，需要几枚 50 克砝码？"
+      ],
+      [
+        "0.35 × 1,000 = 350 g. Divide 350 by 50 to get 7 weights. Check backwards — 7 × 50 ÷ 1,000 gives 0.35 kg. Leave X out of the import.",
+        "0.35 × 1,000 = 350 克。350 除以 50 得 7 枚。反算 7 × 50 ÷ 1,000 还原 0.35 千克。X 不入原表。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 3,
+        "hint": [
+          "First convert kg to g. Your setting times 50 must match that result in grams.",
+          "先将千克换成克。滑块读数乘 50 应当等于刚算出的克数。"
+        ]
+      }
+    ]
+  }
+}

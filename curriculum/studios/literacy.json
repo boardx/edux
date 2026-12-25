@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "guide": "Break a request into three verbs. Finding retrieves a fact. Drafting changes how a fact is expressed. Deciding changes what someone is entitled to do. A desk can find ‘registration closed’ and draft a shorter explanation. Letting a student in late requires the coordinator’s authority. A model may write all three sentences with equal confidence. Check each verb against the notice, then ask who can settle any gap. A missing room number calls for a source. A request to waive a limit calls for a decision. One message can contain both kinds of work.",
+    "worksheet": [
+      "Before prompting, label each request as lookup, drafting or decision. Quote each AI promise, locate its source words and write down any gap and responsible person.",
+      "Compare a literal search for ‘cancelled’ with the AI interpretation of W1. Write a reply in 30 words or fewer and name the missing proof of entry.",
+      "Enter another team’s handoff rule and collect the four AI drafts. For each, record the first action, correction, reason to pause and reviewer.",
+      "Place the Q8 draft beside the AI audit questions and your final wording. Submit the four-reply guide and ask a peer to mark ‘send’ or ‘hold’ against the latest evidence."
+    ],
+    "more": [
+      {
+        "case": "North Quay adds a signed desk note W1. ‘Three names are on the waiting list. A cancellation returns a place to the coordinator. Entry requires a written invitation.’ A student writes, ‘I am third and someone cancelled. Can I come?’ A keyword search for ‘cancelled’ returns nothing. A draft assistant suggests ‘Yes, a cancellation opens a place for you.’ The desk has no invitation record.",
+        "agenda": [
+          "Read the request aloud and ask learners to write the shortest accurate answer they can defend.",
+          "Demonstrate exact-word search by scanning W1 for ‘cancelled’ and ‘cancellation’. Mark which phrases become visible when the search term changes.",
+          "Run the W1 model prompt. Compare its reading with the keyword results and the supplied draft. Write a separate question for the coordinator and have peers verify which claims require approval.",
+          "Reveal that the student can show an unsigned screenshot. Ask whether this evidence changes the decision and add a rule to the desk guide."
+        ],
+        "example": "‘A cancellation returns a place to the coordinator. Please wait for a written invitation before coming.’ The student’s position and a reported cancellation do not establish an invitation. Ask the coordinator whether an invitation was issued to this student.",
+        "debrief": "Why could a better search solve the wording problem while leaving the entry decision unresolved?"
+      },
+      {
+        "case": "The original Friday workshop notice names Studio B. A second signed notice with no revision date says Studio C for the same workshop. Neither gives a calendar date. Facilities confirms that only Studio B has a step-free entrance. Four messages arrive. A asks ‘Is it still B?’, B asks ‘Does Friday mean 6 May?’, C asks ‘What should I bring?’ and D asks ‘Can my unregistered friend enter with me?’",
+        "agenda": [
+          "Have teams exchange their desk guides and silently predict which questions can be answered in full.",
+          "Assign each new request to one reader who must find the relevant rule without help from its authors.",
+          "Test a borrowed handoff rule with AI on A through D. Get a second group to check the four drafts for unsupported statements about dates, rooms, access or permission.",
+          "Return marked guides. Let authors revise the first instruction that confused a reader and repeat the affected request."
+        ],
+        "example": "Reply to C with ‘Please bring one broken item.’ Both room notices can be true at different times, but the desk cannot tell which is current. Ask the coordinator to confirm the room before giving directions to A.",
+        "debrief": "What would make it safe to give access directions once the room conflict is resolved?"
+      },
+      {
+        "case": "At 14:40 the coordinator signs an update superseding both room notices. ‘Workshop today, Friday 6 May, 15:00, Studio C. One late invitation issued to ticket Q7 only.’ Facilities reports that the usual entrance to C has stairs and the alternate route is still being checked. At 14:45 a visitor presents Q8. A queued draft says ‘Q8 confirmed. Use the step-free entrance to C.’",
+        "agenda": [
+          "Assign a visitor, assistant, coordinator and observer. Ask the observer to record the first unsupported statement they hear.",
+          "Compare the latest note with the earlier guidance and identify which facts are settled and which still need checking.",
+          "Put the proposed Q8 action to AI for a challenge. Rehearse the exchange twice, rotating roles. Resolve each question from the signed update or route it onward. Retest the guide on all four earlier requests.",
+          "Collect the one-page guides, verify that each reply names its source and ask each observer to report one decision the assistant correctly reserved for someone else."
+        ],
+        "example": "Stop the queued message. ‘Today’s workshop starts at 15:00 in Studio C. The coordinator needs to check Q8. Facilities is checking the accessible route.’ Only Q7 appears in the authorization, and a route to B says nothing about access to C.",
+        "debrief": "Which two independent confirmations would let the desk safely replace the paused draft?"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "guide": "A reusable AI prompt has stable instructions and space for changing facts. Keep audience, essential fields, maximum length and the rule for unknowns visible. Place the event notes in their own section. Score each notice out of four. Give one point for accurate event details with no inventions, one for the correct next action, one for handling missing fields and one for staying within 35 words. Count words separated by spaces. A missing venue earns its point when clearly marked unconfirmed. An invented venue loses both accuracy and missing-information points. Test on fresh notes before you revise again.",
+    "worksheet": [
+      "Record the four scoring rules and a revised instruction before the AI run. Compare the two notices for each event and quote the words behind any lost points.",
+      "Change only the role for C. Ask two readers to report the action and arrival time from their AI notice and record any wrong inference.",
+      "Enter the complete prompt with separate source and deadline clauses. Annotate the model’s six responses with event time, application cutoff, support in the notes and missing-field errors.",
+      "Freeze the prompt before reading F, G and H. Archive the AI notices, answer its audit question and submit four blind scores per notice plus two justified revisions and one weakness."
+    ],
+    "more": [
+      {
+        "case": "Brief C reads ‘Map walk. Tuesday 09:00 at East gate. Participants bring a pencil. Student guides collect maps at East gate at 08:45. South gate is closed.’ The union needs one notice for visiting students and another for student guides. Each must name the event, meeting place, event time and the reader’s action in at most 35 words.",
+        "agenda": [
+          "Read C without showing the audience labels. Ask each person what time they would arrive and why.",
+          "Separate facts shared by both audiences from role-specific instructions. Write a single template with a space for the reader’s role.",
+          "Produce the two AI notices for C. Give each to a different reader, ask them to state when and where to arrive and what to do, then compare with the role assignments.",
+          "Compare reader answers, score both notices and revise one instruction that allowed the guide’s arrival time to be mistaken for the event time."
+        ],
+        "example": "‘Student guides, collect maps at East gate at 08:45 on Tuesday. The map walk starts there at 09:00. South gate is closed.’ A visiting student instead needs to know to bring a pencil for the 09:00 start.",
+        "debrief": "Which wording lets a reader tell the preparation time from the event time at a glance?"
+      },
+      {
+        "case": "The union now requires the application deadline whenever a notice asks students to apply. Brief D reads ‘Printmaking lab. Saturday 11:00. Studio 8. Apply through the student portal. Deadline pending.’ Brief E reads ‘Film circle. Friday 18:00. Hall 2. Apply by Wednesday at noon through the portal.’ Two flawed draft lines for testing are ‘Apply by Saturday at 11:00’ for D and ‘Deadline unconfirmed’ for E.",
+        "agenda": [
+          "Ask learners to locate the event time and application deadline in each brief and mark any missing fact.",
+          "Write a full prompt with separate clauses for using only the notes and labeling missing deadlines. Make two copies, removing a different clause from each.",
+          "Generate all six notices with AI, preserving the prompt variants. Score the deadline field against D and E independently and compare mistakes with the supplied flawed lines.",
+          "Compare counts of invented dates and unnecessary unknowns. Ask what evidence a tie provides, then lock the best-supported template for the final trial."
+        ],
+        "example": "For D write ‘Printmaking lab, Saturday 11:00, Studio 8. Apply through the student portal. Deadline unconfirmed.’ Saturday describes the event. E already supplies Wednesday at noon, so labeling that deadline unconfirmed would also be an error.",
+        "debrief": "If an omitted clause makes no difference in two cases, what would you test before deleting it permanently?"
+      },
+      {
+        "case": "Keep these briefs hidden until templates are exchanged. F reads ‘Repair café. Monday 14:00. Atrium. Bring a broken toy.’ G reads ‘Sound workshop. Wednesday 09:30. Room pending. Bring headphones.’ H reads ‘Translation clinic. Tuesday 16:00. Room 4. Apply by Monday 12:00 via portal.’ The audience is first-year students. A proposed answer to G incorrectly adds ‘Meet in Room 4.’",
+        "agenda": [
+          "Collect the final prompts and assign anonymous codes. Give each team another team’s template before uncovering the briefs.",
+          "Run the AI trial with the borrowed template and briefs F, G and H. Keep each output intact and hide the template and team names from readers.",
+          "Distribute the AI notices and source briefs to two independent readers. Score the four criteria, answer the model’s audit question and use the flawed G answer to resolve disagreements.",
+          "Return score sheets to the authors and ask them to explain two evidence-based changes and one remaining weakness without rewriting the frozen test outputs."
+        ],
+        "example": "A complete G reply is ‘Sound workshop, Wednesday 09:30. Room unconfirmed. Bring headphones.’ A version replacing ‘Room unconfirmed’ with ‘Meet in Room 4’ earns two of four because only the action and length checks pass.",
+        "debrief": "How would an overall score hide a serious error in just one of the three notices?"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "guide": "A citation gives you a place to look. To decide whether it supports an AI summary, split that sentence into claims about who took part, what changed, when and by how much. Find the closest passage or table for each claim. For a percentage, name the people counted and the group they came from. If 12 of 20 respondents report confidence, 60% describes the respondents. The 20 people who stayed silent may have felt differently. Label a claim unresolved when a source is missing, contradicted when the numbers conflict and overstated when the wording stretches beyond what was measured.",
+    "worksheet": [
+      "Write an initial judgment on the headline, then copy the four claims from the AI map. Record the matching source or gap, exact support, human verdict and safer phrase.",
+      "Enter author, DOI, abstract finding, table number, raw means and correction status. Compare the AI gap with your subtraction and explain whether the paper belongs on this slide.",
+      "Record your own four labels before requesting AI labels. Enter a source location, calculation or missing evidence and a reason for accepting or rejecting each model label.",
+      "Draft the correction using record C and answer the AI audit questions. Have a peer trace each number before submitting the four-row audit, model output and revised slide."
+    ],
+    "more": [
+      {
+        "case": "An editor suggests a real open paper. Use this condensed publication card, separate from the fictional Bay College records. Huang and Arumugam, PLOS One, 2026, DOI 10.1371/journal.pone.0362263. The abstract describes 100 university students in China who studied English writing over 11 weeks. Peer tutoring with collaborative writing was associated with better writing performance. Table 9 reports posttest means of 75.160 for the intervention group and 71.920 for the comparison group. No correction record is included on this card. The editor claims this article proves AI tutoring doubled exam passes at Bay College.",
+        "agenda": [
+          "Show the proposed citation. Have students identify which parts of its subject overlap with the newsletter and which would need separate evidence.",
+          "Locate the paper by author and DOI on the card or via the publisher if available. Mark the group, intervention, outcome and time period in the abstract summary.",
+          "Run the AI extraction on the card. Compute the difference between Table 9 means independently and evaluate the suggested comparison. Mark correction status as unverified when the card lacks a notice.",
+          "Ask teams to write a one-sentence finding grounded in Table 9 and a separate verdict on whether it belongs on the Bay College slide."
+        ],
+        "example": "The reported mean difference was 75.160 − 71.920 = 3.240 writing-score points. The study concerns peer tutoring in English writing. It supplies no Bay College pass rates or AI comparison. With the card alone, correction status remains unverified.",
+        "debrief": "What would you need to see to convert a difference between group means into a claim about the proportion who passed?"
+      },
+      {
+        "case": "Return to the fictional October demo. Record A, line 1 counts 40 first-year volunteers. B, row 2 records 20 replies, of which 12 report greater confidence. Draft slide claims are ‘Half the attendees replied’, ‘Sixty percent of all attendees gained confidence’, ‘Sixteen respondents reported increased confidence’ and ‘The Learning Review confirms doubled pass rates on page 8.’ The review remains unavailable.",
+        "agenda": [
+          "Ask each learner to choose a verdict for the first claim without discussing it.",
+          "Agree on separate meanings for supported, overstated, contradicted and unresolved. Write a rule for handling a missing publication.",
+          "Trade the four claims between pairs, record independent judgments and then run the model classification. Require a source location or missing-source flag before changing any verdict.",
+          "Have teams defend their most disputed label and rewrite any claim that can be repaired without introducing new facts."
+        ],
+        "example": "The first claim is supported by 20 divided by 40. The second overstates what the poll tells us about all attendees. The third conflicts with B, row 2. The page 8 claim remains unresolved because no one has seen the page.",
+        "debrief": "How does the correction you make for a wrong count differ from the action you take for a missing source?"
+      },
+      {
+        "case": "The Bay College poll team issues correction C, row 1. ‘Two positive entries in B were duplicate submissions. Replace the 20 replies with 18 unique respondents and the 12 positive replies with 10.’ Record A still counts 40 attendees. The editor allows a title, two sentences and a source line. Report percentages to one decimal place and include counts. No exam outcomes have been released.",
+        "agenda": [
+          "Ask students to date the new audit and mark which old figures are superseded by C.",
+          "Have partners separately compute the corrected response rate and positive share, showing numerators and denominators before rounding.",
+          "Ask AI to challenge the proposed revision. Teams answer from A and C, then construct a corrected slide and four-row audit of attendance, response rate, confidence and exams. Swap work for silent verification.",
+          "Deliver a one-minute explanation of the correction. Have the reader report the first number that was hard to verify and revise its source line."
+        ],
+        "example": "‘October demo feedback. Of 40 first-year volunteers, 18 responded (45.0%). Among those 18, 10 reported more confidence (55.6%).’ Cite A, line 1 and C, row 1, which replaces B, row 2. Keep the unsupported exam claim off the slide.",
+        "debrief": "Why would changing the numerator to 10 while keeping the denominator at 20 introduce a new error?"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "guide": "A search retrieves candidates. Screening decides which candidates answer the research question. Write each required concept on its own line. Join alternative expressions within a concept with OR, then connect concepts with AND. Adding ‘peer review’ alongside ‘peer feedback’ may find studies using a different term. Requiring ‘first-year’ literally may lose titles using ‘freshmen’. Test the AI query against a small set you have already classified by hand. Count eligible hits, eligible records missed and irrelevant hits. Log the exact search settings and record IDs so a second reader can tell a vocabulary problem from a change in ranking.",
+    "worksheet": [
+      "Seal an eligibility key for A through F before generating AI queries. Log both strings and manually count eligible hits, misses and irrelevant records for each.",
+      "Log date, service, snapshot, field, filters, order and exact query. Mark all 13 titles by hand and compare your page boundary with the AI results.",
+      "Record the two human decisions for each first-page ID and mark the year, provider and task. Resolve the AI objections to 02 and 05 by quoting the title and rule.",
+      "Rerun both sort orders, save the displaced IDs and respond to the AI challenge. Give the final eligibility counts and explain how a later team can detect real losses."
+    ],
+    "more": [
+      {
+        "case": "Use the fictional Quay Academic Index, snapshot 1. Search titles only, case-insensitive exact phrases, no filters, ascending ID, ten per page. All records are studies. 01 Peer feedback on first-year university writing. 02 Peer review of essays by university freshmen. 03 Peer feedback on final-year university writing. 04 Classmate comments on essays by first-year undergraduates. 05 Peer review of university essays by postgraduate writers. 06 Peer feedback on essays by first-year university students. 07 Peer feedback on writing by second-year undergraduates. 08 Classmate comments on first-year university writing. 09 Peer review of writing by first-year undergraduates. 10 Peer feedback on essays by university freshmen. 11 Peer feedback on university writing by first-year students. 12 Classmate comments on essays by second-year undergraduates. 13 Teacher feedback on university essays by freshmen.",
+        "agenda": [
+          "Give out the index as a paper search service. Ask teams to circle the ID, searchable title and rule governing the first page.",
+          "Enter the fixed query (‘peer feedback’ OR ‘peer review’ OR ‘classmate comments’) AND (‘writing’ OR ‘essays’) AND (‘university’ OR ‘undergraduates’). Have students predict which group might let in unwanted records.",
+          "Mark each title against the three term groups, then ask AI to search this fictional index. Compare its actual output with the manual list, separating below-cutoff records from rejected titles.",
+          "Ask a partner to reconstruct the first page using only the written log and index. Record the first setting that needed clarification."
+        ],
+        "example": "IDs 01 through 12 satisfy the query. The first page contains 01 through 10, while 11 and 12 also match. ID 13 lacks an accepted peer term. ID 03 matches the search even though final-year writers fall outside the study question.",
+        "debrief": "If the first page were your entire evidence base, which eligible record would you miss because of ranking alone?"
+      },
+      {
+        "case": "Screen IDs 01 through 10 from snapshot 1. Accept first-year university writers, including university freshmen and first-year undergraduates. Accept written essays or writing reviewed by peers or classmates. Exclude later years and postgraduates. One reviewer marks 02 ineligible because the literal phrase ‘first-year’ is absent. Another marks 05 eligible because it contains ‘peer review’ and ‘essays’. Assume each title is complete for this exercise.",
+        "agenda": [
+          "Invite each person to rewrite the eligibility rule as three yes-or-no questions.",
+          "Screen IDs 01 through 10 individually without seeing anyone else’s labels. Underline the exact year or stage of study.",
+          "Compare the first ten decisions in pairs. Use the AI objections to test the decisions on 02 and 05, then reconcile each mismatch while preserving initial labels and evidence.",
+          "Tally eligible and irrelevant hits for the first page. Ask one group to explain why these totals differ from the query match count."
+        ],
+        "example": "Include 02 because ‘university freshmen’ meets the agreed population rule. Exclude 05 because postgraduates fall outside it. The first page has seven eligible records and three exclusions, 03, 05 and 07.",
+        "debrief": "What would change if a title gave no year of study and the exercise no longer assumed that titles were complete?"
+      },
+      {
+        "case": "A second team receives snapshot 2 with the same 13 records and a new default sort of descending ID. No records have changed. Run the original query once using the default and once restoring ascending ID. Compare both first pages with the saved snapshot 1 log, then inspect all matching titles. A supervisor claims the service removed two relevant studies.",
+        "agenda": [
+          "Give the rerun team the old log without its answer list. Ask it to mark every setting that could change the result order.",
+          "Perform a default search and a logged-settings search by hand. Record both ordered lists and the total number of matches.",
+          "Read the AI challenge to the removal claim. Restore the old log, compare IDs and check 11 and 12 against the original rule. Reconcile the first-page counts with the totals across all pages.",
+          "Submit a dated rerun note responding to the supervisor. Add a check to the search log that would prevent the same error in a larger database."
+        ],
+        "example": "The descending page shows IDs 12 through 03, so 11 and 12 replace 01 and 02. Of the two incoming records, only ID 11 qualifies. The first page now has six eligible records instead of seven. Across both pages all eight eligible records still appear.",
+        "debrief": "How could the same total number of matches conceal a genuine change to the record set, and what would you save to detect it?"
+      }
+    ]
+  }
+]

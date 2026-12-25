@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7.5,
+    7.5,
+    6.5,
+    6.5,
+    6.5
+  ],
+  "problem": "第7题重分类后，写作时必须倒回前几题寻找48人和80人的来源。",
+  "source": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+  "finding": "Google 对召回率的说明强调分母必须计入假阴性。两人改判会改变标签分母。",
+  "change": "给出两校底表并标明哪两格可移动。",
+  "check": "能独立复原南校合格人数和未变的录取总数。",
+  "next": "怎样区分百分点和百分比？",
+  "patch": {
+    "resources": [
+      "Simulation register · 100 applicants and 60 admits at each campus. North has 60 qualified including 54 admits. South has 80 qualified including 48 admits. On appeal, two South applicants previously marked unqualified and rejected are relabelled qualified. Neither decision is reversed. Keep the separate track example out of this register.",
+      "模拟底表。两校均100人申请、60人录取。北校合格60人，含录取54人。南校合格80人，含录取48人。复判把南校两名原判不合格且落选者改为合格，录取决定不动。另一个方向分组案例不可并入本表。"
+    ]
+  }
+}

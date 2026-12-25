@@ -1,0 +1,887 @@
+{
+  "sources": [
+    {
+      "name": "University of Helsinki & MinnaLearn · Elements of AI",
+      "url": "https://www.elementsofai.com/",
+      "insight": "A no-code entry point pairs concepts with exercises. Start by having learners decide which everyday tasks a model can handle."
+    },
+    {
+      "name": "MIT OpenCourseWare · 6.034 Artificial Intelligence",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+      "insight": "MIT connects problem solving to how knowledge is represented. Ask teams to draw the facts and constraints before choosing a tool."
+    },
+    {
+      "name": "Harvard · CS50 AI with Python",
+      "url": "https://cs50.harvard.edu/ai/",
+      "insight": "Hands-on projects connect search, uncertainty, learning and language. Give each technique a small problem that yields a checkable result."
+    },
+    {
+      "name": "NC State University · AI Fluency, Prompting Basics",
+      "url": "https://teaching-resources.delta.ncsu.edu/ai-prompting-basics/",
+      "insight": "Audience, intended use and format shape a prompt. Test a revision on a second example before saving it for others."
+    },
+    {
+      "name": "Monash University · Teaching about and teaching with AI",
+      "url": "https://www.monash.edu/learning-teaching/TeachHQ/Teaching-practices/artificial-intelligence/teaching-about-and-teaching-with-ai",
+      "insight": "Choose a tool for its teaching purpose, check the output independently and make the role of AI visible in submitted work."
+    },
+    {
+      "name": "Stanford University · CS224N",
+      "url": "https://web.stanford.edu/class/cs224n/",
+      "insight": "The course connects language models to project work. Have learners build a tiny prediction exercise they can inspect by hand."
+    },
+    {
+      "name": "IIT Kharagpur · NPTEL Introduction to Machine Learning",
+      "url": "https://nptel.ac.in/courses/106105152",
+      "insight": "The course places evaluation alongside model selection and overfitting. Reserve new examples before learners start tuning their classifier."
+    },
+    {
+      "name": "University of Sydney Library · Introduction to referencing",
+      "url": "https://www.library.sydney.edu.au/support/referencing/introduction-to-referencing",
+      "insight": "References help a reader find and evaluate the original contribution. Require a pinpoint location for each factual claim."
+    },
+    {
+      "name": "Cochrane Handbook · Searching for and selecting studies",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+      "insight": "A search needs documented eligibility rules, sources and decisions. Adapt these methods to a small teaching corpus before searching published research."
+    },
+    {
+      "name": "Cochrane Handbook · Collecting data",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+      "insight": "Multiple reports can describe a single study. Link related reports, note corrections and trace each extracted result to its source."
+    },
+    {
+      "name": "J-PAL · Online courses in evaluation",
+      "url": "https://www.povertyactionlab.org/page/online-courses",
+      "insight": "Evaluation training draws on real program decisions. Begin with a choice a school faces and ask what comparison could identify the impact."
+    },
+    {
+      "name": "Center for Open Science · Preregistration",
+      "url": "https://www.cos.io/initiatives/prereg",
+      "insight": "A plan recorded in advance helps readers distinguish predictions from patterns noticed later. Have teams record changes separately."
+    },
+    {
+      "name": "The Turing Way · Reproducible research definitions",
+      "url": "https://book.the-turing-way.org/reproducible-research/overview/overview-definitions/",
+      "insight": "A rerun using the same inputs answers a different question from a study using new data. Specify exactly what a peer should reproduce."
+    },
+    {
+      "name": "Education Endowment Foundation · Using the Toolkits",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/using-the-toolkits/",
+      "insight": "School evidence informs local decisions with uncertainty. Ask university teams to name the contextual differences before adapting a finding."
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "AI Fluency for Everyone",
+      "titleZh": "人人必修的 AI 素养",
+      "question": "Which parts of a student help desk can you safely hand to AI?",
+      "questionZh": "学生服务台的哪些工作可以放心交给 AI？",
+      "outcome": "Distinguish retrieval, drafting and human authorization by checking AI promises against changing workshop notices.",
+      "level": "Foundation",
+      "artifact": "A one-page help desk guide with four annotated AI drafts, corrections and named reviewers for exceptions.",
+      "sessions": [
+        "Classify the four repair desk tasks before asking AI for replies and highlight each promise you can trace to the notice.",
+        "Compare a keyword search with the AI reading of W1 and decide who can confirm a waiting-list place.",
+        "Use another team’s guide to review four AI replies when two signed notices disagree and Friday has no date.",
+        "Role-play the Q8 exchange, answer an AI challenge about authority and access, then defend your final message to the coordinator."
+      ],
+      "lab": "Give the model only the fictional workshop notice and ask, ‘Draft a reply to each request using only this notice. Label every unresolved issue.’ Before reading the replies, write your own answer key. Mark every unsupported promise when you compare.",
+      "rubric": [
+        "All four AI drafts are checked against the signed notices and every unsupported promise is removed from the final replies.",
+        "The guide explains when a lookup or draft suffices and routes every exception to a person.",
+        "A peer can use the guide on four new messages and identify which replies need approval."
+      ],
+      "refs": [
+        0,
+        1,
+        4
+      ],
+      "kit": {
+        "case": "North Quay College is hosting a repair workshop. The only approved notice reads, ‘Friday at 15:00, Studio B. Bring one broken item. Twelve places. Registration has closed. Only the coordinator can approve late entry.’ Four students ask, ‘Where do I go?’, ‘Can you make the notice easier to read?’, ‘I forgot to register. Am I in?’ and ‘Is there a step-free route?’ The desk has no building map or participant list.",
+        "agenda": [
+          "Read the notice once. Invite a silent vote on how many of the four messages can receive a complete answer immediately.",
+          "Draw three columns for looking up facts, drafting text and making a decision. Have pairs place each message and highlight gaps in the notice.",
+          "Run the AI draft exercise. Trade outputs and circle promises about entry or accessibility that the notice cannot support. Rewrite the disputed lines and preserve both versions.",
+          "Assign the roles of student, desk assistant and coordinator. Rehearse a handoff, then ask everyone to write one rule for pausing a draft."
+        ],
+        "example": "Answer the location question with ‘Studio B, Friday at 15:00.’ The notice can also be simplified if the limits stay intact. For late entry, ask the coordinator to decide. Twelve places say nothing about vacancies. Ask facilities to confirm the route before offering directions.",
+        "debrief": "Why does the desk need a person for late entry and a different source of information for the step-free route?"
+      },
+      "native": {
+        "brief": "AI drafts help desk replies while you decide which claims the notice supports and when staff must take over.",
+        "briefZh": "AI 起草学生服务台的答复，你要核实每条承诺，并决定哪些请求必须交给工作人员。",
+        "seed": "North Quay College is hosting a repair workshop. The only approved notice reads, ‘Friday at 15:00, Studio B. Bring one broken item. Twelve places. Registration has closed. Only the coordinator can approve late entry.’ Four students ask, ‘Where do I go?’, ‘Can you make the notice easier to read?’, ‘I forgot to register. Am I in?’ and ‘Is there a step-free route?’ The desk has no building map or participant list.",
+        "prompts": [
+          "Draft a short reply to each of the four workshop requests using only the notice. Name any missing information explicitly.",
+          "Read W1 and challenge the proposed promise of a place. Draft a reply of at most 30 words and name the evidence needed for entry.",
+          "Test the routing rule in the note against A through D, treating the two signed room notices as undated. Suggest a short reply and identify the evidence behind each.",
+          "Question the proposed handling of Q8 after the 14:40 update. Ask one question about permission and another about physical access without composing the final message."
+        ],
+        "evidence": "Submit your initial routing decisions and revised AI replies with each promise linked to a notice or a person authorized to confirm it."
+      }
+    },
+    {
+      "id": 2,
+      "title": "Prompt Design Lab",
+      "titleZh": "提示词设计实验室",
+      "question": "Can one instruction turn different event notes into accurate student notices?",
+      "questionZh": "同一条提示词能把不同的活动记录写成准确的学生通知吗？",
+      "outcome": "Test which prompt changes prevent AI from inventing deadlines and mixing audience roles across three new briefs.",
+      "level": "Foundation",
+      "artifact": "A versioned prompt, paired AI notices with marked changes and a four-criterion score sheet for three unseen events.",
+      "sessions": [
+        "Set scoring rules and write a revised prompt before collecting paired AI notices for the map walk and the clinic.",
+        "Switch reader roles in the AI prompt, then ask students and guides to recall their arrival time and next action.",
+        "Remove one instruction at a time from the AI template and count unsupported deadlines in six notices for D and E.",
+        "Exchange frozen templates and defend your choice with blind reader scores on three new AI notices after checking for details leaking across events."
+      ],
+      "lab": "Run the baseline and revised instructions on the same map walk and clinic notes. Compare paired AI outputs against four human checks for accuracy, action, missing fields and length.",
+      "rubric": [
+        "The template separates variable notes from stable instructions and names the intended reader.",
+        "Two prompt edits are linked to observed AI wording, independent reader checks and one remaining weakness.",
+        "Three unseen briefs have separate scores for factual accuracy, the next action, missing details and length."
+      ],
+      "refs": [
+        3,
+        4
+      ],
+      "kit": {
+        "case": "A student union needs notices of at most 35 words. Each must include the event, time, location and next action. Label missing details as unconfirmed. Practice notes A read ‘Map walk. Tuesday 09:00. East gate. Bring a pencil.’ Hold back notes B until testing. They read ‘Portfolio clinic. Thursday 16:00. Bring one draft. Venue pending.’ Neither event mentions fees or sign-up.",
+        "agenda": [
+          "Display only notes A. Ask each learner to write a notice by hand and name a detail a hurried writer might add.",
+          "Write a revised prompt before opening B. Agree on one point per check and decide how an invented venue would affect the scores.",
+          "With prompts locked, uncover B and run the paired AI test for A and B. Mask the prompt labels, trade the notices and score all four criteria from the original notes.",
+          "Compare scores out of four, discuss ties and collect one new event note from each team for later testing."
+        ],
+        "example": "A revised prompt could read ‘Using only these notes, write up to 35 words for first-year students. Give event, time, place and next action. Mark missing fields unconfirmed.’ A four-point reply to B is ‘Portfolio clinic, Thursday at 16:00. Venue unconfirmed. Bring one draft.’ Adding ‘Register online’ loses the accuracy point.",
+        "debrief": "If both versions score four on a single brief, what new example would help you decide which prompt to keep?"
+      },
+      "native": {
+        "brief": "AI writes campus notices under different instructions while you test which prompt preserves the facts on unfamiliar events.",
+        "briefZh": "让 AI 根据不同提示词起草校园通知，再用新活动简报检验哪种写法最能保留事实。",
+        "seed": "A student union needs notices of at most 35 words. Each must include the event, time, location and next action. Label missing details as unconfirmed. Practice notes A read ‘Map walk. Tuesday 09:00. East gate. Bring a pencil.’ Hold back notes B until testing. They read ‘Portfolio clinic. Thursday 16:00. Bring one draft. Venue pending.’ Neither event mentions fees or sign-up.",
+        "prompts": [
+          "Write paired student notices for A and B, each under 25 words. Try a generic announcement first, then test the learner’s proposed audience, fields and missing-detail policy against the notes.",
+          "Draft two short versions of C, one for visitors and one for guides. Use the audience distinction proposed by the learner only where supported by the facts.",
+          "Test D and E against three variants of a 15-word notice format, combining source-only and mark-unknown rules, dropping source-only, then dropping only mark-unknown. Label the six notices by variant, preserving any factual constraints identified in the note.",
+          "Produce three independent notices of at most 30 words from F, G and H using the frozen field choices in the note as a test condition. Ask one audit question about possible leakage between briefs and leave scores open."
+        ],
+        "evidence": "Attach the first and revised AI notices, show which prompt changes affected observed errors and verify the three fresh outputs against each original brief."
+      }
+    },
+    {
+      "id": 3,
+      "title": "How Language Models Predict",
+      "titleZh": "语言模型如何预测下一个词",
+      "question": "Why can a fluent sentence give the wrong opening time?",
+      "questionZh": "为什么读起来流畅的句子也会写错开放时间？",
+      "outcome": "Quantify how changed evidence affects AI completions and distinguish a toy frequency distribution from a current fact.",
+      "level": "Foundation",
+      "artifact": "A paper frequency model with two dated AI completions and an annotated closure correction.",
+      "sessions": [
+        "Predict the next word from six archived notices by hand and label how the AI completion compares with your guess.",
+        "Draw six labeled slips with replacement and compare your sample with the model’s estimated proportions.",
+        "Change two nine o’clock entries to ten and mark where the updated AI prediction conflicts with a closure notice.",
+        "Answer a model critique by explaining to a librarian when an archive can predict language and when a current bulletin settles a fact."
+      ],
+      "lab": "Ask AI to predict from four nines and two tens, then change two nines to tens. Introduce ‘Closed for repairs’ and mark which prediction, if any, a librarian should publish.",
+      "rubric": [
+        "The table accounts for six lines and gives the two observed proportions correctly.",
+        "The original and revised AI completions are checked against both the hand-counted archive and the current notice.",
+        "The explanation identifies one limitation of counting word pairs as a model of modern AI."
+      ],
+      "refs": [
+        5,
+        2
+      ],
+      "native": {
+        "brief": "AI predicts the library’s opening time while you test how word frequency and a current closure change the answer.",
+        "briefZh": "AI 预测图书馆开放时间，你要用词频和最新闭馆通知检验预测。",
+        "seed": "Six archived notices begin ‘The library opens at’. The next words, in order, are nine, nine, ten, nine, ten and nine. The current desk bulletin will be supplied later.",
+        "prompts": [
+          "Complete the sentence once from the archive, then identify a different ending found in those notices. Leave the frequencies uncalculated.",
+          "Estimate the two next-word proportions from the archived lines. Explain why a random draw might differ from the most frequent ending.",
+          "Replace the first two ‘nine’ endings with ‘ten’ and predict again. Then respond to the update ‘Today the library is closed for repairs’ in one line.",
+          "Question one assumption in the learner’s description of how word counts relate to modern AI and ask how today’s closure should affect a forecast."
+        ],
+        "evidence": "Show the original and revised AI endings beside your own six-line counts and check both against the closure notice."
+      }
+    },
+    {
+      "id": 4,
+      "title": "Teaching a Classifier by Example",
+      "titleZh": "用样例训练分类器",
+      "question": "Will a help desk classifier cope when students stop using familiar keywords?",
+      "questionZh": "学生换一种说法后，服务台分类器还能分对吗？",
+      "outcome": "Measure how paraphrasing affects AI ticket routing relative to a fixed keyword rule and justify referrals.",
+      "level": "Intermediate",
+      "artifact": "An 18-ticket benchmark with two confusion tables, a model paraphrase audit and a referral rule.",
+      "sessions": [
+        "Hide your desk labels for six tickets, freeze a keyword rule from twelve examples and compare it with AI routing clues.",
+        "Run the AI classifier on the held-out six and tally both systems’ predictions against independently agreed labels.",
+        "Test three paraphrases and a mixed request with AI, then update a confusion table while keeping the original labels frozen.",
+        "Defend a manual referral rule after an AI challenge and cite a specific ambiguity or observed routing error."
+      ],
+      "lab": "Give AI examples including ‘Reset my login’ for IT and ‘Return a book’ for the library. Ask ‘Choose one of the three labeled desks or mark unclear.’ Keep the six test labels hidden. Compare predictions to labels that two classmates agreed on beforehand.",
+      "rubric": [
+        "The training and test partitions share no messages.",
+        "Two confusion tables reconcile all six AI and keyword predictions with labels fixed before testing, including unclear cases.",
+        "The referral rule is supported by one ambiguous request or routing error and a tested paraphrase."
+      ],
+      "refs": [
+        6,
+        2
+      ],
+      "native": {
+        "brief": "AI routes support tickets while you compare its mistakes with a keyword rule on unseen requests.",
+        "briefZh": "AI 给工单分流，你要用未标注的新请求比较它和关键词规则各自会犯哪些错。",
+        "seed": "Training tickets by desk. Library: Return a book, Renew a novel, Borrow a journal, Find a shelf. Finance: Pay a fee, Check tuition, Request refund, Print invoice. IT: Reset my login, Fix wifi, Change password, Install software. Unlabeled test set in order: Return a novel, Find a journal, Refund a fee, Print tuition invoice, Reset password, Fix my login.",
+        "prompts": [
+          "Extract routing clues from the 12 training tickets only. Flag a possible ambiguity without labeling the six test items.",
+          "Classify the six test messages in order from the training examples. Give a desk or ‘unclear’ plus a short evidence phrase for each.",
+          "Route the same six requests after replacing the first with ‘Take back my borrowed story’, the third with ‘Reverse my payment’ and the last with ‘Cannot sign in’. Also flag whether ‘Reset login to pay fees’ needs triage.",
+          "Question a manual referral rule in the note using one overlapping request. Ask which observed errors justify the extra review."
+        ],
+        "evidence": "Submit the original and paraphrased AI classifications beside a sealed human key and verify each change in the six-ticket confusion table."
+      }
+    },
+    {
+      "id": 5,
+      "title": "When Accuracy Misleads",
+      "titleZh": "准确率何时会误导决策",
+      "question": "Could a less accurate reminder system recover more missed bookings?",
+      "questionZh": "准确率更低的提醒系统能挽回更多爽约的预约吗？",
+      "outcome": "Audit AI recommendations using precision, recall and error costs, then derive a switch point for the reminder rule.",
+      "level": "Intermediate",
+      "artifact": "An annotated AI decision sheet showing both rules, revised error bills and a break-even calculation.",
+      "sessions": [
+        "Predict which rule wins on accuracy before reading an AI recommendation for the 100 bookings.",
+        "Rebuild both confusion tables and test the AI precision and recall estimates, including zero alerts.",
+        "Raise the missed-booking cost from two units to five and recompute each model estimate by hand.",
+        "Derive the break-even cost independently and explain to facilities why an AI alert does not guarantee attendance."
+      ],
+      "lab": "Ask AI, ‘On these 100 bookings, compare an always-attend rule and an alert rule with eight hits and twelve false alarms. Recommend one.’ Recompute both error bills by hand and flag any claim that an alert guarantees attendance.",
+      "rubric": [
+        "Both tables total 100 and assign all ten no-shows correctly.",
+        "Precision and recall are calculated for the alert rule and undefined precision is identified for zero alerts.",
+        "The switch point follows from equating independently computed costs and explains any disagreement with the AI recommendation."
+      ],
+      "refs": [
+        6,
+        2
+      ],
+      "native": {
+        "brief": "AI recommends a reminder rule while you check how the cost of missing a no-show changes the decision.",
+        "briefZh": "AI 提议预约提醒规则，你用不同的错误成本检验何时该换方案。",
+        "seed": "In 100 room bookings ten people do not show up. Rule A predicts all attend. Rule B flags 20 bookings, including eight true no-shows. A false alarm costs one unit. A missed no-show initially costs two units.",
+        "prompts": [
+          "Recommend an alert rule using accuracy alone and state which errors that criterion ignores.",
+          "Reconstruct both confusion tables and estimate precision and recall for each rule. Flag any undefined ratios.",
+          "Change only the cost of a missed no-show from two to five units and give the two cost breakdowns before and after.",
+          "Question the switch point proposed in the note using the zero-alert case and one scenario where reminders fail to change attendance."
+        ],
+        "evidence": "Compare the initial AI preference with its higher-cost recommendation and verify both bills from your own counts of misses and false alarms."
+      }
+    },
+    {
+      "id": 6,
+      "title": "Search, Rules or Generative AI?",
+      "titleZh": "何时用检索、规则或生成式 AI",
+      "question": "How should a timetable assistant find a feasible route and explain it?",
+      "questionZh": "排课助手如何找到可行的转场路线并说清依据？",
+      "outcome": "Reject infeasible AI directions by tracing path weights through three independent schedule changes.",
+      "level": "Intermediate",
+      "artifact": "A weighted route map with original and revised AI directions, three recomputed scenarios and a fallback message.",
+      "sessions": [
+        "Draw the graph before inspecting the model’s edge list and mark any path absent from the map.",
+        "Enumerate simple routes, add the walking times and check the AI directions against a ten-minute gap.",
+        "Test AI route choices under a closure, an eight-minute gap and a new seven-minute direct path, resetting the graph each time.",
+        "Answer an AI objection about missing weights and justify which directions a scheduler can issue."
+      ],
+      "lab": "Ask AI to explain how to get from A to C in ten minutes using only the listed edges. Then close B to C and repeat. Add every route length by hand and cross out any explanation that uses the closed edge.",
+      "rubric": [
+        "The initial graph includes exactly the three specified edges and weights.",
+        "Three changes each have a recomputed route or an explicit infeasibility finding.",
+        "Every leg in the AI directions is checked against the current graph and the final message flags any unresolved travel time."
+      ],
+      "refs": [
+        1,
+        2
+      ],
+      "native": {
+        "brief": "AI proposes walking routes while you verify every edge, time sum and feasibility claim.",
+        "briefZh": "AI 提议课间路线，你逐段核实通道、步行时间和是否来得及。",
+        "seed": "A fictional campus has three two-way walking paths. A–B takes four minutes, B–C takes five, A–C takes twelve. A seminar ends at A at 10:00 and the next begins at C at 10:10.",
+        "prompts": [
+          "Represent the three paths as pairs with weights and sketch a possible route from A to C. Do not add paths.",
+          "List simple A-to-C routes with departure and arrival times, then offer a short student direction for one feasible route.",
+          "Test three independent changes from the original graph. Close B–C, reduce the gap to eight minutes, then replace the direct path with a seven-minute path, reporting one result for each separate scenario.",
+          "Challenge the learner’s fallback when B–C has an unknown walking time. Ask which route claims remain provable."
+        ],
+        "evidence": "Pair the first AI directions with the closure revision and mark each travel time you independently recomputed."
+      }
+    },
+    {
+      "id": 7,
+      "title": "Answers Grounded in Documents",
+      "titleZh": "让 AI 依据原文作答",
+      "question": "What should a library assistant say when two loan policies disagree?",
+      "questionZh": "两份借阅规则互相冲突时，图书馆助手该如何回答？",
+      "outcome": "Test whether an AI assistant cites applicable passages and defers decisions when two reserve policies conflict.",
+      "level": "Intermediate",
+      "artifact": "A four-policy index, six annotated AI answers and an escalation record for the disputed reserve item.",
+      "sessions": [
+        "Pick likely passages from titles alone, then compare your choices with an AI index of the three dated loan policies.",
+        "Check six model answers line by line, including a fine with no stated amount and an item of unknown type.",
+        "Add an equally dated reserve-textbook exception and inspect how AI changes its citations for two overlapping cases.",
+        "Use the AI conflict audit to defend a rule for asking the borrower a question or consulting a librarian."
+      ],
+      "lab": "Use P1 ‘2025, all books, two renewals’ and P2 ‘2026, textbooks only, one renewal’. Ask AI, ‘Can I renew a borrowed item twice? Cite the passage and ask for missing details.’ Verify that the item type matters and no rule about overdue fines appears.",
+      "rubric": [
+        "Every passage retains its audience and effective date.",
+        "Each AI answer is cross-checked against the dated passages, with missing evidence identified separately from contradictory rules.",
+        "At least one unresolved scope conflict triggers a clarifying question."
+      ],
+      "refs": [
+        1,
+        4,
+        7
+      ],
+      "native": {
+        "brief": "AI answers library questions while you test whether the cited passages actually govern each loan.",
+        "briefZh": "AI 依据借阅规则答疑，你要判断引文是否真的适用于眼前这本书。",
+        "seed": "Library rules in 2026. P1, 2025, all books may be renewed twice. P2, from January 2026, textbooks may be renewed once, replacing P1 for textbooks. P3, from February 2026, reserve copies cannot be renewed. Questions in order: Can I renew a book twice? A regular nonreserve novel twice? A nonreserve textbook twice? A reserve novel once? A reserve textbook once? How much are late fees?",
+        "prompts": [
+          "Index P1, P2 and P3 by date and scope. Give one retrieval clue and a possible blind spot for each.",
+          "Answer the six questions in order with passage IDs and state any information needed before answering.",
+          "Add P4 effective February 2026 saying reserve textbooks may renew once, with no precedence rule. Revisit questions four and five and flag any unresolved conflict.",
+          "Audit the proposed resolution for the conflicting reserve rules. Ask what evidence a librarian would need to authorize an answer."
+        ],
+        "evidence": "Show the six initial AI replies and the two revised reserve decisions, tracing each change to passage scope and effective date."
+      }
+    },
+    {
+      "id": 8,
+      "title": "Reading Images with AI",
+      "titleZh": "与 AI 一起读图",
+      "question": "Can a generated caption preserve the information a chart reader actually needs?",
+      "questionZh": "AI 图注能保留读者真正需要的图表信息吗？",
+      "outcome": "Detect numeric omissions and invented causes in AI chart descriptions by measuring what a reader can reconstruct.",
+      "level": "Foundation",
+      "artifact": "Three revised chart descriptions with source values, original AI captions and a reconstruction error log.",
+      "sessions": [
+        "Draw the line chart and write a first description before comparing it with an AI caption grounded in the four plotted values.",
+        "Redraw the same series as bars and a table and check both model summaries for units and month order.",
+        "Have readers reconstruct values from AI captions, then challenge an April festival claim by recalculating the largest change.",
+        "Answer a model accessibility audit and defend each revision using the source table and a reader’s reconstruction."
+      ],
+      "lab": "Give AI the chart’s text representation with monthly counts 48, 52, 51 and 70. Compare its descriptions with your own plot and ask another reader to recover the March-to-April difference.",
+      "rubric": [
+        "All three descriptions identify units and time span.",
+        "A reader can recover the four source values from the descriptions or accompanying table.",
+        "The audit compares AI claims with the source table and distinguishes the 19-visit rise from an unverified cause."
+      ],
+      "refs": [
+        0,
+        4
+      ],
+      "native": {
+        "brief": "AI describes a visitor chart while you test what a reader can reconstruct and which causes remain unknown.",
+        "briefZh": "AI 写图表说明，你要验证读者能否还原数据并识别无依据的因果推断。",
+        "seed": "A visitor chart uses month on the horizontal axis and visits on the vertical axis. The plotted values are January 48, February 52, March 51 and April 70. No reasons for changes are recorded.",
+        "prompts": [
+          "Write a line-chart description for a reader without the graphic using the supplied plotted values. Include the unit and months.",
+          "Use the same data to draft one bar-chart caption and one table summary, emphasizing the largest month-to-month change.",
+          "A publicity team proposes ‘Our April festival caused a record surge’. Revise one caption for that request using only the recorded data and flag any unsupported inference.",
+          "Audit the learner’s caption for missing labels or an unsupported explanation. Ask which values a reader could reconstruct without seeing the chart."
+        ],
+        "evidence": "Save the AI captions before and after the festival suggestion and check a reader’s reconstructed monthly series against all four values."
+      }
+    },
+    {
+      "id": 9,
+      "title": "Testing AI Across Languages",
+      "titleZh": "跨语言测试 AI",
+      "question": "Does a translated assignment still ask students to do the same work?",
+      "questionZh": "作业翻译成另一种语言后，学生要完成的任务还一样吗？",
+      "outcome": "Identify and repair changes to four assignment constraints across AI translations with independent language checks.",
+      "level": "Intermediate",
+      "artifact": "A bilingual brief with paired AI translations, a change log, glossary and independent review status.",
+      "sessions": [
+        "Mark the English obligations before comparing them with a model translation for visiting students.",
+        "Align the AI coordinator version with the first translation and check quantities and obligation terms against the teaching key.",
+        "Delete UTC and make the video mandatory, then test the AI repair with a reader using the original brief.",
+        "Respond to a model challenge by defending one glossary choice and flagging any clause still awaiting language review."
+      ],
+      "lab": "Translate ‘Submit two sketches by 17:00 UTC on 6 May. A video is optional. Do not include names.’ Ask AI to preserve each obligation. Have a bilingual peer check the number, time zone, optional video and anonymity rule, or use an instructor-verified parallel text.",
+      "rubric": [
+        "Each AI translation has four separate checks against the English original and a bilingual reviewer or the teaching key.",
+        "One terminology choice is justified with independent reader feedback or a verified parallel text.",
+        "The brief records the review status and flags any unresolved ambiguity."
+      ],
+      "refs": [
+        2,
+        3,
+        4
+      ],
+      "native": {
+        "brief": "AI translates an assignment while you check whether deadlines, choices and prohibitions survive the language change.",
+        "briefZh": "AI 翻译作业要求，你要逐条核对截止时间、可选项与禁止事项有没有走样。",
+        "seed": "Original English brief: Submit two sketches by 17:00 UTC on 6 May. A video is optional. Do not include names. Independent teaching key: 数量 means quantity, 两幅 means two sketches in this context, 可选 means optional, 禁止 means prohibited, 世界协调时 refers to UTC.",
+        "prompts": [
+          "Translate the assignment into Simplified Chinese for visiting students. Preserve exact quantities and distinguish obligations from choices.",
+          "Write a second Chinese translation for a course coordinator and align its clauses with the English instructions. Keep UTC unchanged.",
+          "An editor replaces 视频可选 with 必须提交视频 and deletes UTC. Explain the altered obligations in English and suggest a minimal Chinese repair for each.",
+          "Challenge the proposed glossary and review status. Ask which constraints have independent support and which still require a proficient reader."
+        ],
+        "evidence": "Attach both AI versions and the repaired clauses, showing independent checks of the two sketches, UTC deadline, optional video and anonymity rule."
+      }
+    },
+    {
+      "id": 10,
+      "title": "Running a Model Comparison",
+      "titleZh": "如何开展模型对比测试",
+      "question": "Would a second AI assistant change the quality or cost of your team’s work?",
+      "questionZh": "换一个 AI 助手，团队的工作质量和成本会怎样变化？",
+      "outcome": "Compare two AI instructions on repeated tasks and justify a selection with blinded ratings and measured correction time.",
+      "level": "Advanced",
+      "artifact": "A benchmark folder with 24 anonymized AI outputs, correction logs, independent grades and a selection memo.",
+      "sessions": [
+        "Seal six answer keys and a maximum correction time, then use an AI critique to refine the scoring rule before testing.",
+        "Run AI configuration X twice on all six tasks, save the twelve outputs and assign anonymous codes.",
+        "Add an evidence requirement for AI configuration Y, repeat twice and ask two blinded reviewers to score all 24 replies independently.",
+        "Reveal the labels and respond to a model challenge about ordering before defending a choice with repair time and pass counts."
+      ],
+      "lab": "Run each AI configuration twice in fresh trials. Randomize the 24 replies and mask labels. Ask reviewers to check whether a required ticket became an invented fee and time any correction. Treat repeated outputs as related observations.",
+      "rubric": [
+        "Twenty-four outputs preserve the association between task, setup and repeat after unblinding.",
+        "Two human reviewers score the 24 AI replies against sealed keys, preserving separate first scores and reasons for reconciliation.",
+        "The recommendation reports both pass counts and correction time with one limit on generalization."
+      ],
+      "refs": [
+        6,
+        4,
+        12
+      ],
+      "native": {
+        "brief": "AI answers six tasks under two configurations while you blind-score correctness and time the repairs.",
+        "briefZh": "AI 采用两套指令处理六项任务，你要在盲评中检验准确性并记录修正耗时。",
+        "seed": "Six synthetic tasks, using only supplied text. A Extract speaker and fee from ‘Evening talk with Dara, entry by ticket’. B Extract time from ‘Tour at noon’. C Write a notice from ‘Film lab, Hall 2, bring a pen’. D Rewrite ‘Room 3 closes at six’ in plain words. E State the deadline from ‘Apply online’. F Name the tutor from ‘Office hour in Room 8’. Missing fields should be labeled unknown.",
+        "prompts": [
+          "Identify where a rushed assistant could infer missing facts on these tasks without answering them. Suggest one stress test for the human scoring rule.",
+          "Answer A through F as configuration X, giving direct replies of at most twelve words each. Give exactly six labeled replies and no scoring.",
+          "Answer A through F as configuration Y, requiring a quoted evidence fragment or ‘unknown’ in each reply of at most twelve words. Treat ticketing as a test of whether a price is established.",
+          "Challenge the comparison in the learner’s note for order effects, repeated trials and correction time. Ask which evidence could reverse the proposed choice."
+        ],
+        "evidence": "Keep both sets of AI runs keyed to task and repeat, then reconcile blind human scores and record edits needed to repair unsupported fields."
+      }
+    },
+    {
+      "id": 11,
+      "title": "Can You Trust That Citation?",
+      "titleZh": "AI 给出的引文可信吗？",
+      "question": "What would you need to verify before repeating an AI-generated statistic in a lecture?",
+      "questionZh": "在课堂上引用 AI 生成的统计数字前，你需要核实什么？",
+      "outcome": "Audit model interpretations of cited statistics and revise a slide when the underlying response count changes.",
+      "level": "Foundation",
+      "artifact": "An annotated AI claim map, four pinpoint source checks, recalculated figures and a corrected lecture slide.",
+      "sessions": [
+        "Record a verdict before using AI to split the tutoring headline into claims and comparing each with the sign-in sheet and poll.",
+        "Check AI extraction against the supplied publication card and calculate the Table 9 difference independently.",
+        "Classify four revised claims with a peer and challenge any AI verdict that quietly switches from respondents to all attendees.",
+        "Recalculate after duplicate entries are removed, answer a model audit and defend your own corrected lecture slide."
+      ],
+      "lab": "Provide the two fictional notes and the draft headline. Ask AI, ‘Split this into checkable claims. For each, give the source ID, supporting words and what is still unknown.’ Independently recalculate both percentages and withhold any claim that relies on an unseen report.",
+      "rubric": [
+        "Each of four claims has a precise source location or an explicit missing-source flag.",
+        "The audit checks every AI percentage or score difference by hand and names the measured outcome, units and denominator where applicable.",
+        "The revised slide removes unsupported causal claims and preserves the population and time frame."
+      ],
+      "refs": [
+        7,
+        9,
+        4
+      ],
+      "kit": {
+        "case": "The fictional Bay College newsletter draft reads ‘AI tutoring doubled pass rates for all first-year students, according to the Learning Review, p. 8.’ The only available records are A, an October sign-in sheet showing 40 first-year volunteers attended a demo, and B, an exit poll showing 12 of 20 respondents felt more confident. The editor has no copy of the review, baseline figures or exam results.",
+        "agenda": [
+          "Display the draft alone. Ask learners to underline the intervention, population, measured outcome, size of change and citation.",
+          "Reveal records A and B. In pairs, calculate the response rate and the share of positive responses, then name the denominator for each.",
+          "Generate the AI claim map, then assign each team a claim to trace to A or B. Require an exact phrase and calculation where possible, then challenge every unsupported reference to the absent page.",
+          "Replace the headline with one sentence fit for publication. List the additional records needed to investigate the original claim."
+        ],
+        "example": "Publish ‘Of 40 first-year volunteers at the October demo, 20 answered the poll and 12 reported more confidence.’ The response rate is 50% and the positive share among respondents is 60%. Neither record measures passing. The cited page remains unverified until someone obtains it.",
+        "debrief": "If the missing review is later found, what must its page 8 show to justify the words ‘doubled’ and ‘all’?"
+      },
+      "native": {
+        "brief": "AI flags claims in a tutoring headline while you trace every statistic to the exact passage and denominator.",
+        "briefZh": "AI 拆解辅导项目的宣传语，你要核验每个数字的出处、分母和实际含义。",
+        "seed": "The fictional Bay College newsletter draft reads ‘AI tutoring doubled pass rates for all first-year students, according to the Learning Review, p. 8.’ The only available records are A, an October sign-in sheet showing 40 first-year volunteers attended a demo, and B, an exit poll showing 12 of 20 respondents felt more confident. The editor has no copy of the review, baseline figures or exam results.",
+        "prompts": [
+          "Parse the tutoring headline into checkable claims. For each, give record words that could support it or identify the missing evidence without guessing what page 8 contains.",
+          "Extract the publication card’s intervention, comparison, measured outcome and observed score gap. Flag any possible mismatch with the Bay College headline.",
+          "Independently classify the four new slide claims as supported, overstated, contradicted or unresolved. Challenge the population behind ‘sixty percent’ and name relevant records.",
+          "Audit a proposed slide against correction C. Ask two questions that would reveal stale denominators or a claim about exam results, without giving the corrected percentages or writing slide text."
+        ],
+        "evidence": "Submit the model’s first claim map and your corrected slide with a trace from each changed denominator to the original and amended poll records."
+      }
+    },
+    {
+      "id": 12,
+      "title": "The AI Literature Search Lab",
+      "titleZh": "AI 文献检索实验室",
+      "question": "Can another researcher repeat your search and spot what it missed?",
+      "questionZh": "另一位研究者能复现你的检索过程，并发现遗漏的文献吗？",
+      "outcome": "Measure how AI query expansion and ranking affect retrieval and distinguish missing studies from displaced search results.",
+      "level": "Foundation",
+      "artifact": "A search log with two AI query versions, hand-marked hits, disputed screening decisions and dated reruns.",
+      "sessions": [
+        "Classify six study titles by hand before testing narrow and expanded AI search strings against this human key.",
+        "Simulate the 13-title index on paper and check the AI retrieval list against exact terms, page size and sort order.",
+        "Screen the first ten records independently and compare disputed decisions about freshmen and postgraduates with a model critique.",
+        "Respond to an AI ranking challenge by having a second team rerun the search both ways and defend the coverage count."
+      ],
+      "lab": "Ask AI for narrow and expanded Boolean strings on the six fictional titles. Run both by hand against a previously sealed inclusion key and reconcile the returned letters before testing the larger index.",
+      "rubric": [
+        "The log includes the full search string, service, filters and date.",
+        "Both AI queries have independently checked counts of eligible hits, missed eligible records and irrelevant hits.",
+        "Every disputed screening decision has a written reason tied to the eligibility rules."
+      ],
+      "refs": [
+        8,
+        7
+      ],
+      "kit": {
+        "case": "Find studies of peer feedback on writing by first-year university students. For this simulation assume all records describe studies and their titles give the full eligibility facts. A ‘Peer feedback on writing in first-year university’, B ‘Peer review of essays by university freshmen’, C ‘Peer feedback on writing in secondary school’, D ‘Teacher feedback on first-year university writing’, E ‘Peer feedback on first-year university presentations’, F ‘Classmate comments on essays by first-year undergraduates’. Match phrases anywhere, ignoring capitalization.",
+        "agenda": [
+          "Read the question and ask everyone to define the population, activity and assignment type in their own words.",
+          "Show the six records. Have pairs mark each eligible or ineligible before they see a query. Ask them to justify their treatment of F.",
+          "Generate both AI queries, then apply each by hand, including the baseline ‘peer feedback’ AND ‘writing’. Compare the matches with the sealed key and tally misses and false hits.",
+          "Exchange written queries between groups. Ask each group to repeat the other’s search and report any ambiguous syntax."
+        ],
+        "example": "Eligible titles are A, B and F. The baseline returns A and C, so it misses two eligible records. Try (‘peer feedback’ OR ‘peer review’ OR ‘classmate comments’) AND (‘writing’ OR ‘essays’) AND (‘university’ OR ‘undergraduates’). This returns A, B and F here. First-year status still needs screening in a larger database.",
+        "debrief": "Why might perfect coverage of these six titles give a misleading picture of performance in a multilingual database?"
+      },
+      "native": {
+        "brief": "AI builds and reruns a literature query while you check coverage, disputed inclusions and ranking changes.",
+        "briefZh": "AI 编写并复跑文献检索式，你要核对漏检、争议文献与排序变化。",
+        "seed": "Find studies of peer feedback on writing by first-year university students. For this simulation assume all records describe studies and their titles give the full eligibility facts. A ‘Peer feedback on writing in first-year university’, B ‘Peer review of essays by university freshmen’, C ‘Peer feedback on writing in secondary school’, D ‘Teacher feedback on first-year university writing’, E ‘Peer feedback on first-year university presentations’, F ‘Classmate comments on essays by first-year undergraduates’. Match phrases anywhere, ignoring capitalization.",
+        "prompts": [
+          "Provide a narrow query for the exact phrases ‘peer feedback’ AND ‘writing’ and a broader Boolean alternative covering synonyms for each concept in these titles. Give search strings only.",
+          "Simulate the title search using (‘peer feedback’ OR ‘peer review’ OR ‘classmate comments’) AND (‘writing’ OR ‘essays’) AND (‘university’ OR ‘undergraduates’). List every matching ID in order with a page break after ten and explain any rejected term.",
+          "Challenge the reviewers on 02 ‘Peer review of essays by university freshmen’ and 05 ‘Peer review of university essays by postgraduate writers’. Give a reason tied to the population rule for each and ask what would change if stage of study were missing.",
+          "Challenge the claim that two studies vanished when matches 01 through 12 changed to descending order with ten per page. Ask how to distinguish displaced IDs from lost records without giving the final count."
+        ],
+        "evidence": "Preserve the original and expanded AI strings, human eligibility key and two dated reruns showing which record IDs changed position or eligibility."
+      }
+    },
+    {
+      "id": 13,
+      "title": "From Curiosity to a Research Plan",
+      "titleZh": "从好奇心到研究计划",
+      "question": "How could you tell whether a study buddy helps students remember new terms?",
+      "questionZh": "怎样判断学习伙伴是否真的帮助学生记住了新术语？",
+      "outcome": "Precommit a scoring rule for a paired-study experiment after testing AI objections with practice scores.",
+      "level": "Foundation",
+      "artifact": "A dated protocol with a model critique, verified scoring example, amendment log and independent analysis.",
+      "sessions": [
+        "Commit to an interpretation of ‘helps’ before comparing two AI proposals for a ten-term quiz after one week.",
+        "Design equal 15-minute routines for the 24 learners and test AI objections with a peer scoring 6, 8 and 10.",
+        "Introduce one absent learner, compare model options and date the protocol with a missing-score rule before opening the results.",
+        "Read the simulated totals in the AI challenge, calculate the specified comparison and defend the distinction between prediction and exploration."
+      ],
+      "lab": "Ask AI to critique ‘Study partners improve learning’ for an imagined class of 24 studying ten terms. Request two testable alternatives. Have a peer use the chosen rule on scores of 6, 8 and 10 to check that it produces a unique result.",
+      "rubric": [
+        "The hypothesis specifies groups, timing, outcome and expected direction.",
+        "The dated analysis resolves one AI objection using an independent check on the practice scores before simulated totals are opened.",
+        "The change log separates at least one new question from the original prediction."
+      ],
+      "refs": [
+        11,
+        10
+      ],
+      "native": {
+        "brief": "AI tries to expose ambiguities in a vocabulary experiment while you set the scoring rule before seeing results.",
+        "briefZh": "AI 找出词汇实验设计的歧义，你要在查看结果前锁定评分规则。",
+        "seed": "A simulated class of 24 learns ten new terms. Twelve learners study in pairs and twelve alone for 15 minutes. A no-hints quiz scores one point per recalled meaning one week later. The claim under review is ‘Study partners improve learning’. No class outcomes are available yet.",
+        "prompts": [
+          "Suggest two measurable interpretations of the study claim and identify a decision the phrase ‘improve learning’ leaves open.",
+          "Critique the proposed plan for unequal time, assignment bias or unclear scoring. Test the calculation on the separate practice scores 6, 8 and 10.",
+          "Suppose one quiz is missing in the paired group. Explain two defensible ways to report the gap and ask how to declare the rule before scores are opened.",
+          "Consider simulated totals of 88 points from 11 paired learners and 84 from 12 solo learners. Challenge the treatment of the missing result and ask whether a subgroup question was planned without reporting the final effect."
+        ],
+        "evidence": "Keep the initial AI critique, time-stamped protocol and missing-score amendment, then verify that a peer can reproduce your contrast from the totals."
+      }
+    },
+    {
+      "id": 14,
+      "title": "How Many Studies Are There?",
+      "titleZh": "识别重复报道，数清独立研究",
+      "question": "Do three reports of a successful pilot provide three independent pieces of evidence?",
+      "questionZh": "同一试点的三份成功报道，能算三项独立证据吗？",
+      "outcome": "Detect AI grouping errors by using explicit correction links and campus identity to distinguish reports from cohorts.",
+      "level": "Intermediate",
+      "artifact": "A study map showing the initial AI grouping, the revised campus links and a source-level discrepancy log.",
+      "sessions": [
+        "Freeze your extraction fields and compare them with the AI transcription of the abstract and corrected report.",
+        "Match the model’s proposed link to explicit source wording and independently choose the Port completion count.",
+        "Introduce Hill campus and test whether a coarse AI grouping merges distinct cohorts of 30.",
+        "Answer the model’s duplicate-count challenge by asking a peer to reconstruct both cohorts from the map."
+      ],
+      "lab": "Supply A ‘Port campus, May, 30 learners, 21 finished’, B ‘Port May correction to A, 20 finished’ and C ‘Hill campus, May, 30 learners, 21 finished’. Ask AI to group reports by study and cite the reason for each link. Verify the corrected figure manually.",
+      "rubric": [
+        "The map preserves all three report IDs and identifies two distinct cohorts.",
+        "Each extracted figure points to its originating report.",
+        "The AI grouping is checked against the correction and site names, with Port counted once and the corrected completion figure retained."
+      ],
+      "refs": [
+        9,
+        7
+      ],
+      "native": {
+        "brief": "AI links reports about a campus pilot while you check whether corrections and similar cohorts distort the participant count.",
+        "briefZh": "AI 关联试点报告，你要检验更正记录和相似群体是否造成重复计数。",
+        "seed": "Record A is a May abstract for Port campus. Of 30 enrolled learners 21 finished the pilot. Record B is a full report with a correction explicitly referring to A. Port in May enrolled 30 and 20 finished after removing a duplicate completion. Enrollment was unchanged.",
+        "prompts": [
+          "Extract site, date, enrolled, completed, report type and correction status for A and B separately without tallying participants.",
+          "Propose a grouping for A and B and flag exactly which field the correction changes. Identify the words supporting the link.",
+          "Add C, a May report from Hill campus with 30 enrolled and 21 finished. Try matching by month and enrollment alone, then reconsider using campus and correction references.",
+          "Challenge the learner’s study map by asking how an independent reader could trace the Port count and distinguish C from a duplicate. Leave the final totals open."
+        ],
+        "evidence": "Show AI links before and after adding Hill and reconcile the chosen enrollment and completion values with the three report labels."
+      }
+    },
+    {
+      "id": 15,
+      "title": "Causal Claims Under Pressure",
+      "titleZh": "检验因果主张",
+      "question": "Did a revision app raise scores or did stronger students choose to use it?",
+      "questionZh": "是复习应用提高了成绩，还是成绩较好的学生更愿意使用它？",
+      "outcome": "Audit AI claims of app effectiveness by comparing final scores, changes and the effect a randomized invitation can identify.",
+      "level": "Intermediate",
+      "artifact": "A causal diagram and table with annotated AI claims, a revised invitation design and a corrected marketing sentence.",
+      "sessions": [
+        "Draw a causal graph before comparing it with a model explanation for voluntary app uptake.",
+        "Verify the AI final-score gap and change comparison by subtracting each pair of fictional means.",
+        "Test a new AI proposal for randomized invitations after ten of 40 invitees decline and decide whom to retain.",
+        "Answer an AI objection to the marketing claim and defend an independent account of selection for the chair."
+      ],
+      "lab": "Give AI these fictional group means out of 100. Volunteers rose from 80 to 85 and others from 65 to 72. Ask ‘Draft the strongest supported conclusion.’ Compute the 13-point final gap and changes of five and seven yourself. Challenge any claim that the app caused the gap.",
+      "rubric": [
+        "The diagram displays one plausible common cause of uptake and results.",
+        "The AI arithmetic is independently checked for both the 13-point final gap and the two-point difference in gains favoring nonusers.",
+        "The proposed comparison states what is assigned and what effect it can estimate."
+      ],
+      "refs": [
+        10,
+        11
+      ],
+      "native": {
+        "brief": "AI proposes explanations for an app’s apparent advantage while you test the arithmetic and causal assumptions.",
+        "briefZh": "AI 解释复习应用的表面优势，你要核算分差并检验因果假设。",
+        "seed": "A fictional course allowed students to choose a revision app. Mean scores out of 100 for volunteers rose from 80 to 85. For others the means rose from 65 to 72. All groups sat the same assessments. No assignment was randomized.",
+        "prompts": [
+          "Name a plausible common cause of app uptake and final performance and describe the two arrows it would add to a diagram.",
+          "Describe the comparison suggested by final scores alone and a second comparison using changes. Include the subtractions so the results can be checked.",
+          "A new rollout randomly invites 40 of 80 learners and ten invitees decline. Challenge an analysis that drops decliners and propose which groups to retain for the effect of the invitation.",
+          "Question the proposed marketing sentence for causal overreach. Ask how prior attainment and declining an invitation affect interpretation without rewriting the sentence."
+        ],
+        "evidence": "Submit the original and revised AI interpretations, your hand-calculated contrasts and a diagram showing which selection path the invitation changes."
+      }
+    },
+    {
+      "id": 16,
+      "title": "The Missing Responses Problem",
+      "titleZh": "缺失问卷如何改变结论",
+      "question": "Could the people who skipped a survey change the decision to extend library hours?",
+      "questionZh": "没有回复问卷的人，会改变图书馆是否延长开放时间的决定吗？",
+      "outcome": "Bound support under three missing-vote assumptions and correct a model headline that generalizes beyond respondents.",
+      "level": "Intermediate",
+      "artifact": "A survey audit with annotated AI headlines, three checked scenarios and a follow-up recommendation.",
+      "sessions": [
+        "Predict the likely blind spot of evening invitations and annotate the population named in an AI headline.",
+        "Check the two AI percentages by counting voters and distinguishing the 48 respondents from 120 invitees.",
+        "Ask the model to vary missing votes from none to half to all and calculate the support bounds independently.",
+        "Address the AI sampling objection and defend a follow-up channel and a headline that does not presume a majority."
+      ],
+      "lab": "Use 120 invitations, 48 replies and 36 votes in favor. Ask AI to draft a headline and calculate support if exactly half the missing respondents favor the plan. Check the 30% to 90% bounds by hand and compare the headline with the known facts.",
+      "rubric": [
+        "The audit distinguishes 40% response from 75% support among respondents.",
+        "The three AI scenarios are checked against the same 120 invitees and the 30% and 90% extremes are independently reproduced.",
+        "The follow-up plan names a likely missing group and a channel that could reach it."
+      ],
+      "refs": [
+        10,
+        9
+      ],
+      "native": {
+        "brief": "AI writes a survey headline while you bound the support that missing votes could conceal.",
+        "briefZh": "AI 拟写问卷标题，你要计算未回复者会让真实支持率落在哪个区间。",
+        "seed": "A fictional library sent evening invitations to 120 patrons. Of 48 replies, 36 favor extending opening hours. Everyone else who replied opposes the proposal. No preference is recorded for nonrespondents. The board wants a strict majority of everyone invited.",
+        "prompts": [
+          "Draft one survey headline from the replies and suggest a group the evening invitation could miss. Label the group as hypothetical.",
+          "Compute the response fraction and the support fraction among respondents. For each state the population the denominator represents.",
+          "Recalculate support among all invitees if none, half or all of the missing patrons favor longer hours. Flag which entries depend on assumptions.",
+          "Challenge a proposed follow-up method for reaching evening nonrespondents. Ask what evidence could establish a strict majority without imputing missing preferences."
+        ],
+        "evidence": "Keep the first AI headline and your revision beside a hand-checked sensitivity table showing how assumptions affect a majority claim."
+      }
+    },
+    {
+      "id": 17,
+      "title": "Evidence Across Contexts",
+      "titleZh": "研究证据能否跨情境应用",
+      "question": "Would a practice that helped a small seminar work in a large multilingual lecture?",
+      "questionZh": "小班研讨课里有效的方法，能用于多语种大班课吗？",
+      "outcome": "Evaluate whether an AI teaching adaptation preserves individual explanation time and access under lecture constraints.",
+      "level": "Intermediate",
+      "artifact": "A transfer memo with two AI schedules, a corrected time budget and a measurable pilot stop rule.",
+      "sessions": [
+        "Map three transfer risks before comparing your list with the AI critique of the 12-person seminar.",
+        "Calculate simultaneous speaking capacity for 180 learners and verify the model’s ten-minute schedule.",
+        "Remove two minutes and add ten unmatched language preferences, then stress-test the AI revision against the fixed seats.",
+        "Defend a stop or adapt threshold in a mock faculty meeting after a model challenge about excluded learners."
+      ],
+      "lab": "Give AI the two class sizes, a ten-minute activity and one instructor per class. Ask for an adaptation preserving one minute of speech per learner. Calculate the available speaking time yourself and reject a whole-class plan that cannot fit.",
+      "rubric": [
+        "The memo identifies three consequential differences between the settings.",
+        "Independent group and time calculations test both AI schedules, including the revised eight-minute window.",
+        "The plan specifies a measurable criterion for stopping or adapting the trial."
+      ],
+      "refs": [
+        13,
+        10
+      ],
+      "native": {
+        "brief": "AI adapts a seminar exercise for 180 students while you test speaking time and language access.",
+        "briefZh": "AI 把小班练习改成 180 人大课活动，你要验证发言时间和语言支持是否足够。",
+        "seed": "In a fictional seminar 12 students explain one idea to partners in a shared language. A lecture has 180 students, one instructor, three preferred discussion languages, fixed seats in rows of ten and ten minutes total. Every student needs a full minute of speech and an individual written exit question.",
+        "prompts": [
+          "Compare the two settings and flag which assumptions about peer explanation might fail at lecture scale. Identify one assumption about language access.",
+          "Propose a minute-by-minute arrangement for the 180 students. Specify group size, simultaneous speakers, transitions and time for the exit question.",
+          "Test the plan when two minutes are lost to setup and ten students cannot find a same-language neighbor. Revise the arrangement while preserving individual speaking time and an exit check.",
+          "Question the proposed stop threshold and identify an access problem that a simple mean quiz score might hide. Leave the committee decision open."
+        ],
+        "evidence": "Submit both AI schedules with your time budget, a language-access check and the exit result that would trigger a change."
+      }
+    },
+    {
+      "id": 18,
+      "title": "Reproducible AI Research Notes",
+      "titleZh": "可复现的 AI 研究笔记",
+      "question": "Can a colleague recover your result after the AI assistant changes?",
+      "questionZh": "AI 助手更新后，同事还能复现你的研究结果吗？",
+      "outcome": "Reproduce a model-assisted duration estimate and isolate the effect of changing one missing-data convention.",
+      "level": "Advanced",
+      "artifact": "A reproducibility folder with raw rows, three dated AI replies, a convention change and a peer rerun.",
+      "sessions": [
+        "Freeze the four input rows and a missing-value rule before comparing the first AI mean with your own calculation.",
+        "Collect a second AI calculation and record the exact prompt, date, model label and every wording or numeric change.",
+        "Switch the blank to a hypothetical zero and have a peer verify both model means directly from the saved rows.",
+        "Answer an AI reproducibility audit by showing which change affected the divisor and which only altered prose."
+      ],
+      "lab": "Use workshop durations in minutes of 25, 35, blank and 60. Ask AI, ‘Calculate the mean of recorded durations and state the missing-value rule.’ Save the answer. Have a peer divide 120 by three and contrast it with the result if blank had meant zero.",
+      "rubric": [
+        "The original four entries and missing-value rule are preserved.",
+        "An independent rerun recovers 40 minutes using three observed values.",
+        "The AI log distinguishes repeated inference from a changed input and reconciles both numerical results with a peer’s arithmetic."
+      ],
+      "refs": [
+        12,
+        11
+      ],
+      "native": {
+        "brief": "AI summarizes workshop durations twice while you distinguish a reproducible calculation from variable model wording.",
+        "briefZh": "AI 两次汇总工作坊时长，你要区分可复算的数值与模型措辞变化。",
+        "seed": "Synthetic workshop log in minutes, with one row per workshop. W1 = 25, W2 = 35, W3 = blank, W4 = 60. A blank means no recorded duration and the primary mean includes only observed values. Retain all four raw rows.",
+        "prompts": [
+          "Calculate the observed mean duration and report the rows used, total, divisor, units and missing-value convention.",
+          "Calculate the observed mean again from the raw log alone, ignoring any previous reply. List included rows, sum, divisor, result and units in that order.",
+          "For a sensitivity check only, reinterpret W3 as an observed zero. Recalculate and identify the one rule that caused the change.",
+          "Audit the learner’s reproducibility log. Ask whether a rerun used identical inputs and how a reviewer could separate a wording change from a different denominator."
+        ],
+        "evidence": "Archive two AI calculations and the zero-case reply with prompts, dates and an independent rerun showing why the divisor changes."
+      }
+    },
+    {
+      "id": 19,
+      "title": "Synthesizing Conflicting Findings",
+      "titleZh": "综合互相矛盾的研究结果",
+      "question": "What can you conclude when students enjoy a tool but their recall stays flat?",
+      "questionZh": "学生很喜欢一个工具，记忆测验却没进步，该如何解读？",
+      "outcome": "Detect invalid pooling in an AI evidence synthesis and defend which statements each study supports.",
+      "level": "Advanced",
+      "artifact": "A three-study matrix with annotated AI claims, a pooling decision and a 200-word committee synthesis.",
+      "sessions": [
+        "Separate satisfaction from performance before comparing an AI summary with the three source records.",
+        "Trace each field of the model extraction to A, B or C and mark missing measures explicitly.",
+        "Challenge a request to pool two contrasts by checking the model’s interpretation of follow-up timing and comparison groups.",
+        "Answer AI objections to your synthesis and have a peer trace each sentence to its matrix row."
+      ],
+      "lab": "Supply A ‘18 of 20 enjoyed it’, B ‘one-week recall averaged 7 of 10 in both groups’ and C ‘immediate recall rose from 5 to 8 of 10 in one group’. Ask AI to propose one overall conclusion. Check the timing and comparator for each row before accepting any claim.",
+      "rubric": [
+        "The matrix keeps enjoyment separate from demonstrated recall.",
+        "Each AI extraction is checked against the study text for time, comparator and unreported fields before any findings are combined.",
+        "The synthesis explains one apparent contradiction and one question the studies leave open."
+      ],
+      "refs": [
+        9,
+        13,
+        7
+      ],
+      "native": {
+        "brief": "AI combines three findings while you check whether enjoyment and recall can support the same conclusion.",
+        "briefZh": "AI 综合三项研究结果，你要判断满意度与记忆表现能否共同支持一个结论。",
+        "seed": "Three fictional summaries concern the same study tool. A reports that 18 of 20 users enjoyed it. B reports mean recall after one week of 7 out of 10 in both the tool and comparison groups. C reports immediate recall of 5 before and 8 out of 10 after use in a single group. No other measures or group sizes are reported.",
+        "prompts": [
+          "Propose a provisional overall interpretation and list the outcome types mentioned. Flag any ambiguity about when they were measured.",
+          "Extract an outcome, time point, comparator and missing information for each record. Use record letters and mark unavailable fields explicitly.",
+          "Test a committee proposal to average the zero between-group gap in B and the three-point change in C. Explain one timing difference and one design difference that affect interpretation.",
+          "Challenge the learner’s synthesis with a question about a possible contradiction and another about an unmeasured outcome. Leave the final recommendation to the committee."
+        ],
+        "evidence": "Compare the first AI summary with your revised interpretation, showing the source row, timing and comparator behind each change."
+      }
+    },
+    {
+      "id": 20,
+      "title": "The Faculty Evidence Hearing",
+      "titleZh": "高校教学决策证据听证会",
+      "question": "Should a department expand an AI writing pilot after one semester?",
+      "questionZh": "试行一个学期后，院系是否应该扩大 AI 写作项目？",
+      "outcome": "Defend a pilot expansion decision against AI objections by checking completion, staff capacity and selection effects.",
+      "level": "Advanced",
+      "artifact": "A two-page decision brief with the AI cross-examination, corrected calculations and a three-minute oral defense.",
+      "sessions": [
+        "Record your department’s success criteria before comparing them with an AI committee proposal for the writing pilot.",
+        "Recalculate AI estimates of completion and staff time per finished draft and list the outcomes neither cohort measured.",
+        "Reopen the AI case for expansion under a 16-hour staffing cap and test the required productivity change.",
+        "Answer a model cross-examination and present an independent decision with a future result that would change your vote."
+      ],
+      "lab": "Set decision criteria before giving AI two nonrandomized cohorts. The pilot completed 36 of 40 drafts with 18 staff hours. The prior cohort completed 30 of 40 with 12 hours. Ask for the strongest objection to expansion. Check the 15-percentage-point difference and 30 versus 24 staff minutes per completed draft independently.",
+      "rubric": [
+        "The AI figures are independently checked for the 15-percentage-point completion gap, 30 versus 24 minutes per draft and the new 16-hour cap.",
+        "The defense addresses one selection concern and one missing measure of writing quality.",
+        "The proposed follow-up names a comparison, a decision threshold and a review date."
+      ],
+      "refs": [
+        10,
+        11,
+        13
+      ],
+      "native": {
+        "brief": "AI argues the case against expansion while you check the numbers and defend a department decision.",
+        "briefZh": "AI 扮演项目扩张的质疑者，你要核算完成率和投入并为院系决策答辩。",
+        "seed": "A fictional department is considering an AI writing pilot. Cohorts were not randomized. The pilot completed 36 of 40 drafts in 18 staff hours. The previous cohort completed 30 of 40 drafts in 12 staff hours. Writing quality and the reasons for incomplete drafts were not measured.",
+        "prompts": [
+          "Suggest a criterion for evaluating completion, staff workload and writing quality before discussing the observed differences. Identify a possible conflict between the criteria.",
+          "Produce a provisional comparison of completion rates and staff minutes per finished draft. Show the denominators and identify any unsupported claim about writing quality.",
+          "A new staffing cap allows 16 staff hours for the same 36 completed drafts. Challenge the expansion argument under this cap and estimate the minutes per draft it would allow.",
+          "Act as a skeptical faculty member and question the proposed decision about selection, missing evidence of quality and the result that would reverse the vote. Do not make the decision."
+        ],
+        "evidence": "Attach the initial and capped AI comparisons to your own calculations and explain which objection changed or reinforced your vote."
+      }
+    }
+  ]
+}

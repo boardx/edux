@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6,
+    6.5,
+    6.5,
+    6.5,
+    4
+  ],
+  "problem": "六标题和十三条索引只有零散编号，无法复现两条检索式。",
+  "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+  "finding": "Cochrane 建议在概念内用 OR 扩展措词。模拟索引必须保留原字符串以便比较。",
+  "change": "提供完整双语索引和快照规则。",
+  "check": "A–F、01–13 均可查，快照只改变排序。",
+  "next": "能否先试写再看答案？",
+  "patch": {
+    "resources": [
+      "Find studies of peer feedback on writing by first-year university students. For this simulation assume all records describe studies and their titles give the full eligibility facts. A ‘Peer feedback on writing in first-year university’, B ‘Peer review of essays by university freshmen’, C ‘Peer feedback on writing in secondary school’, D ‘Teacher feedback on first-year university writing’, E ‘Peer feedback on first-year university presentations’, F ‘Classmate comments on essays by first-year undergraduates’. Match phrases anywhere, ignoring capitalization.\n\nUse the fictional Quay Academic Index, snapshot 1. Search titles only, case-insensitive exact phrases, no filters, ascending ID, ten per page. All records are studies.\n01 Peer feedback on first-year university writing.\n02 Peer review of essays by university freshmen.\n03 Peer feedback on final-year university writing.\n04 Classmate comments on essays by first-year undergraduates.\n05 Peer review of university essays by postgraduate writers.\n06 Peer feedback on essays by first-year university students.\n07 Peer feedback on writing by second-year undergraduates.\n08 Classmate comments on first-year university writing.\n09 Peer review of writing by first-year undergraduates.\n10 Peer feedback on essays by university freshmen.\n11 Peer feedback on university writing by first-year students.\n12 Classmate comments on essays by second-year undergraduates.\n13 Teacher feedback on university essays by freshmen.\nSnapshot 2 has identical titles and descending IDs.",
+      "查找有关大学一年级学生写作同伴反馈的研究。本次模拟假设所有记录都是研究，标题已提供完整的资格判断信息。保留英文原题以便检索。A ‘Peer feedback on writing in first-year university’, B ‘Peer review of essays by university freshmen’, C ‘Peer feedback on writing in secondary school’, D ‘Teacher feedback on first-year university writing’, E ‘Peer feedback on first-year university presentations’, F ‘Classmate comments on essays by first-year undergraduates’. 短语可在任何位置匹配，忽略大小写。\n\n使用虚构的码头学术索引快照 1。只检索标题，精确匹配短语，不区分大小写，不设过滤条件，按编号升序排列，每页十条。所有记录均为研究。以下为供匹配的英文原题。01 Peer feedback on first-year university writing.\n02 Peer review of essays by university freshmen.\n03 Peer feedback on final-year university writing.\n04 Classmate comments on essays by first-year undergraduates.\n05 Peer review of university essays by postgraduate writers.\n06 Peer feedback on essays by first-year university students.\n07 Peer feedback on writing by second-year undergraduates.\n08 Classmate comments on first-year university writing.\n09 Peer review of writing by first-year undergraduates.\n10 Peer feedback on essays by university freshmen.\n11 Peer feedback on university writing by first-year students.\n12 Classmate comments on essays by second-year undergraduates.\n13 Teacher feedback on university essays by freshmen.\n快照二标题相同，按编号降序。"
+    ]
+  }
+}

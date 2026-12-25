@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read a short interview note and distinguish a speaker’s words from a recorder’s interpretation.",
+    "能读简短访谈笔记，区分发言者原话和记录者解读。"
+  ],
+  "outcomes": [
+    [
+      "Write three neutral prompts that reconstruct events between booking and the missed tutorial.",
+      "写三个中性问题，帮助受访者回忆从预约到缺席答疑的经过。"
+    ],
+    [
+      "Link each proposed theme to an approved quote and mark unsupported interpretations across A, B and C.",
+      "为 A、B、C 的每个主题附上获准引用的原话，标出缺乏依据的解读。"
+    ],
+    [
+      "Revise one recommendation after A’s correction, retain C’s contrary account and count unexplained absences.",
+      "根据 A 的更正修订一项建议，保留 C 的不同经历，计算未解释的缺席数。"
+    ]
+  ],
+  "standard": [
+    "Submit three prompts, a quote-to-theme table and a short memo. Show A’s inference and correction, B’s transport issue, C’s cancellation barrier and five unknown cases. Omit third-party details.",
+    "提交三个问题、引文与主题对照表和简短备忘录。说明 A 的推断及更正、B 的交通问题、C 的取消障碍和五次原因未知的缺席，省略第三方信息。"
+  ],
+  "boundary": [
+    "AI may rehearse a fictional interview or suggest codes. You obtain permission, separate quotes from inferences and verify corrections. Mark role-play as practice.",
+    "AI 可模拟虚构访谈或建议编码。你须取得许可，分开记录原话与推断，核实更正，并将角色扮演标为演练。"
+  ],
+  "transfer": [
+    "In a week, a student explains that “required” was their own assumption about a field trip. What would you recode and what would you ask the next student?",
+    "一周后，学生澄清校外考察“必须参加”只是自己的猜测。你会重编哪条记录？之后会怎样问下一位学生？"
+  ],
+  "evidence": {
+    "url": "https://www.gov.uk/service-manual/user-research/using-in-depth-interviews",
+    "title": "GOV.UK Service Manual · Using in-depth interviews",
+    "finding": [
+      "The guide recommends open, neutral questions and concrete accounts of experience. Ask speakers to reconstruct the most recent event.",
+      "指南提倡开放、中性的提问和具体经历。可请发言者还原最近一次事件。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "AI asks B whether bus timing and the booking page were confusing. B answers yes. You need to isolate the travel issue. Choose a follow-up that invites a travel account without assuming confusion.",
+        "AI 问 B 班车时间和预约页面是否令人困惑。B 答是。你要单独弄清交通问题。 选一条不预设困惑、能引出出行经历的追问。"
+      ],
+      "options": [
+        [
+          "Which confusing schedule mattered more?",
+          "哪个令人困惑的时间表影响更大？"
+        ],
+        [
+          "Did the page and the bus both fail?",
+          "网页和班车都出了问题吗？"
+        ],
+        [
+          "How did you plan to get there after work?",
+          "你原本打算下班后怎样过去？"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "A travel narrative isolates the journey. Asking about two topics at once leaves yes ambiguous.",
+        "请对方描述行程可以单独了解出行，同时问两件事会让肯定答案含义不明。"
+      ]
+    },
+    {
+      "stem": [
+        "The tutor wrote “Bring any work so far.” A classmate always finished first. You want A’s understanding of the message itself. Choose the comprehension probe.",
+        "老师写“带上目前做好的任何部分”。一名同学总是先写完。你想知道 A 如何理解消息本身。 选择针对理解的追问。"
+      ],
+      "options": [
+        [
+          "What did “any work” mean to you then?",
+          "当时你怎样理解“任何部分”？"
+        ],
+        [
+          "When did your classmate finish?",
+          "同学什么时候写完的？"
+        ],
+        [
+          "How sure are you about Wednesday?",
+          "你有多确定是周三？"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Asking about meaning probes comprehension. A date or another person’s routine cannot recover A’s interpretation.",
+        "问词义可了解理解过程，日期或同学的习惯无法还原 A 的解读。"
+      ]
+    },
+    {
+      "stem": [
+        "AI matches both human theme names and says all four excerpts must be correct. What is the next check?",
+        "AI 匹配两个主题名称，称四条摘录必然都编码正确。你会怎么核验？"
+      ],
+      "options": [
+        [
+          "Compare labels against each excerpt.",
+          "逐条对照摘录和标签。"
+        ],
+        [
+          "Accept all four based on the names.",
+          "用名称吻合核准四条。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "A model could keep both names but swap two quotes. Only a quote-level audit detects that swap.",
+        "模型可能保留两个名称却对调两条引文，逐条比对才能发现。"
+      ]
+    },
+    {
+      "stem": [
+        "Three of nine missed meetings have explanations. A speaker corrects the same incident. How many remain unexplained?",
+        "九次爽约已有三次说明。同一人更正其中一次的细节。还有几次原因未知？"
+      ],
+      "options": [
+        [
+          "Six.",
+          "六次。"
+        ],
+        [
+          "Five.",
+          "五次。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Count incidents. Correcting an account adds no new incident.",
+        "按事件计数。已有陈述的更正没有新增可解释的事件。"
+      ]
+    }
+  ]
+}

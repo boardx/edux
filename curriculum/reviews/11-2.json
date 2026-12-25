@@ -1,0 +1,33 @@
+{
+  "scores": [
+    6.5,
+    8,
+    7,
+    7,
+    7
+  ],
+  "problem": "读过完整标题，发现我仍容易把“拿不到第八页”直接当“论文造假”。",
+  "source": "https://www.nature.com/articles/s41598-023-41032-5",
+  "finding": "文献研究分别检查虚构引文与真实文献的元数据错误。不能从访问失败直接断定虚构。",
+  "change": "重写开场任务和核验说明，分开存在性与支持程度。",
+  "check": "第 1 和 3 项均可辨别未核验状态。",
+  "next": "能否拆出标题的四个证据问题？",
+  "patch": {
+    "edits": [
+      {
+        "step": 1,
+        "why": [
+          "A counts attendees. B contains self-reports. An inaccessible page is unverified. Neither its existence nor an exam effect follows from these records.",
+          "A 是到场数，B 是自报。无法取得的页面应标为未核验。现有材料既不能判断它是否存在，也不能证明考试效果。"
+        ]
+      },
+      {
+        "step": 3,
+        "transfer": [
+          "If you confirm the DOI but cannot read page 8, which part is still unverified?",
+          "若 DOI 已核实却无法读到第 8 页，还有哪项主张没有核实？"
+        ]
+      }
+    ]
+  }
+}

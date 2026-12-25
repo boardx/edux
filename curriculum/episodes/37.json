@@ -1,0 +1,127 @@
+{
+  "id": 37,
+  "hook": [
+    "How many clinics can run?",
+    "能开几场免费辅导？"
+  ],
+  "scene": [
+    "A workshop earns USD 600 and costs USD 360. Each free clinic costs USD 80 including preparation. Three attendees took a voluntary check with no scores recorded. What follows?",
+    "工作坊收入 600 美元、成本 360 美元。每场免费辅导连同备课共花 80 美元。3 人自愿参加测验但未记录成绩。能得出什么结论？"
+  ],
+  "claim": [
+    "The surplus funds four clinics and the checks prove students learned.",
+    "结余足够办4场辅导，测验也证明学生学会了。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Available funds",
+        "可用资金"
+      ],
+      "text": [
+        "The workshop can contribute USD 240 toward clinics.",
+        "工作坊能拿出240美元资助辅导。"
+      ],
+      "valid": true,
+      "why": [
+        "Deducting USD 360 from USD 600 leaves USD 240 for the clinics.",
+        "600美元扣除360美元，剩240美元可用于辅导。"
+      ]
+    },
+    {
+      "name": [
+        "Clinic capacity",
+        "场次数量"
+      ],
+      "text": [
+        "Three whole clinics fit the current surplus.",
+        "按现有结余可以办3场完整辅导。"
+      ],
+      "valid": true,
+      "why": [
+        "Three clinics cost exactly USD 240 when preparation is included.",
+        "把备课算进去，3场正好花240美元。"
+      ]
+    },
+    {
+      "name": [
+        "Learning",
+        "学习成效"
+      ],
+      "text": [
+        "Completing the check establishes a gain in skill.",
+        "完成测验意味着能力有所提高。"
+      ],
+      "valid": false,
+      "why": [
+        "Participation is recorded, but no scores or baseline are available to measure improvement.",
+        "只记录了参与情况，缺少成绩和基线，无法衡量进步。"
+      ]
+    }
+  ],
+  "twist": [
+    "Translation adds USD 30 per clinic. Five people attend each session. What is the maximum number of visits the surplus can fund?",
+    "每场辅导另需 30 美元翻译费，每场有 5 人到场。现有结余最多可以支持多少人次？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Fifteen visits with no spare funds.",
+        "15人次，资金用完。"
+      ],
+      "why": [
+        "Three translated clinics would cost USD 330, exceeding the USD 240 available.",
+        "三场加翻译后的费用是330美元，超过240美元预算。"
+      ]
+    },
+    {
+      "text": [
+        "Five visits with USD 130 left.",
+        "5人次，剩130美元。"
+      ],
+      "why": [
+        "One clinic leaves enough for another complete USD 110 session.",
+        "一场之后还有足够的钱再办一场110美元的完整辅导。"
+      ]
+    },
+    {
+      "text": [
+        "Ten visits with USD 20 left.",
+        "10人次，剩20美元。"
+      ],
+      "why": [
+        "Two clinics cost USD 220 and offer two sets of five visits.",
+        "两场共220美元，每场5人次，合计10人次。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How could participants help assess learning without penalizing people who decline the check?",
+    "怎样让参与者共同评估学习效果，又不让拒绝测验的人吃亏？"
+  ],
+  "zh": {
+    "seed": "一场虚构的付费工作坊收入600美元，交付成本360美元。每场免费辅导含准备工作成本80美元，不假设志愿者加班。通常每场8人。可用指标包括出席、重复到访和3人完成的自愿技能测验，尚未记录学习成绩。",
+    "sessions": [
+      "先梳理贡献者和无报酬任务，再让 AI 提出辅导成效指标。",
+      "手算复核 AI 工作坊预算，检查备课有报酬且资助得起完整场次。",
+      "翻译成本上升、每场参加人数下降后，测试 AI 的资金计算。",
+      "邀请扮演参与者的同伴修改一项 AI 指标，论证一个扩展条件。"
+    ],
+    "prompts": [
+      "为可及性、重复参与和学习各提一项指标。说明现有观察能证明什么、还有什么未知。",
+      "从工作坊收入、带薪备课到完整辅导场次，起草资金台账。列出余额，标明隐含的人工假设。",
+      "每场另加30美元翻译复核费，参加人数降至每场5人。重算覆盖情况，展示人均数如何掩盖排斥问题。",
+      "假设一位参与者退出技能测验，质疑拟议指标。索取学习与包容性证据，不代选最终指标。"
+    ],
+    "outcome": "以实际人工单位和参与者定义的学习证据检验 AI 设计的交叉补贴。",
+    "artifact": "辅导预算、AI 成效指标原稿与更正稿、社区评审流程",
+    "evidence": "提交 AI 初始预算和指标、修订后的完整辅导场次计算，以及改变衡量计划的一条参与者异议。",
+    "rubric": [
+      "按两种成本计算可资助的完整场次，计入带薪备课。",
+      "用反例和参与者的独立批评质疑 AI 成效指标。",
+      "展示修订指标如何发现无意造成的排斥。"
+    ],
+    "cases": []
+  }
+}

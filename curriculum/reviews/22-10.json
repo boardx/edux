@@ -1,0 +1,31 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    9,
+    8.5
+  ],
+  "problem": "研究助理在编码表里只有 A 一行，A1 与 A2 的修订关系易丢失。三个开放追问也未与工作表逐人对应。",
+  "source": "https://www.gov.uk/service-manual/user-research/sharing-user-research-findings",
+  "finding": "政府研究成果分享指南建议把参与者引文与后续行动提供给团队。示例中的引文仅来自虚构材料。",
+  "change": "用错误报告与修订片段作对照，提供逐人追问及反例报告提纲。",
+  "check": "示例说明一行可并列引文及更正编号，提纲保留未知量和后续测试。",
+  "next": "由同伴遮住研究者解释，只看证据表复原关键结论。",
+  "patch": {
+    "exemplar": [
+      [
+        "Weak note: “The tutor requires complete drafts, so A stayed away.”",
+        "薄弱笔记“老师要求完成初稿，A 所以没来。”"
+      ],
+      [
+        "In row A keep A1 “I thought I had to finish my draft” and A2 “That was my guess.” Code a perceived barrier. The correction limits the claim to A.",
+        "A 行并列 A1“我以为必须写完初稿”和 A2“那是我自己猜的”。编码为自认为有门槛，更正把结论限定在 A 身上。"
+      ]
+    ],
+    "template": [
+      "Neutral follow-ups\nA ___\nB ___\nC ___\nRevision memo\nAI inferred ___. Excerpt IDs ___ support only ___. An exception ___ changes ___. Of ___ absences, ___ remain unexplained. We will test ___ by observing ___.",
+      "中性追问\nA ___\nB ___\nC ___\n修订报告\nAI 推测___。摘录编号___仅支持___。例外___使我修订___。缺席___次，其中___次仍未知。下一步测试___，观察___。"
+    ]
+  }
+}

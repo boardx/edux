@@ -1,0 +1,131 @@
+{
+  "id": 52,
+  "hook": [
+    "Did everyone agree?",
+    "大家真的同意了吗？"
+  ],
+  "scene": [
+    "Noor accepts 16:00 if captions work. Ben has a lab until 16:30. Mei offers to book after the group picks a time.",
+    "Noor 要在字幕可用时才能接受 16:00。Ben 的实验课持续到 16:30。Mei 表示小组定好时间后可以订房。"
+  ],
+  "claim": [
+    "AI reports unanimous agreement on 16:00 and assigns Mei to record the rehearsal.",
+    "AI 纪要称大家一致同意 16:00，还安排 Mei 录制排练。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Caption condition",
+        "字幕条件"
+      ],
+      "text": [
+        "Noor’s acceptance depends on working captions.",
+        "Noor 是否接受取决于字幕能否使用。"
+      ],
+      "valid": true,
+      "why": [
+        "The condition is part of Noor’s response and should travel with the proposed time.",
+        "这是 Noor 回复中的条件，记录所提时间时必须保留。"
+      ]
+    },
+    {
+      "name": [
+        "Attendance",
+        "出席"
+      ],
+      "text": [
+        "Ben can attend the full rehearsal from 16:00.",
+        "Ben 能从 16:00 开始全程参加排练。"
+      ],
+      "valid": false,
+      "why": [
+        "The first half hour conflicts with Ben’s lab.",
+        "最初半小时与 Ben 的实验课冲突。"
+      ]
+    },
+    {
+      "name": [
+        "Recording duty",
+        "录制职责"
+      ],
+      "text": [
+        "Mei volunteered to record the rehearsal.",
+        "Mei 主动提出录制排练。"
+      ],
+      "valid": false,
+      "why": [
+        "Mei offered to book a room once a time was chosen, which gives no recording authorization.",
+        "Mei 只表示确定时间后可以订房，未就录制作出承诺。"
+      ]
+    }
+  ],
+  "twist": [
+    "Mei confirms a 17:00 booking, Ben refuses recording and Noor awaits a caption test. What belongs in the minutes?",
+    "Mei 确认订好 17:00 的房间，Ben 拒绝录制，Noor 仍在等字幕测试。纪要该怎样写？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Room confirmed, captions pending, Ben objects to recording.",
+        "房间已确认，字幕待测，Ben 反对录制。"
+      ],
+      "why": [
+        "Booking, participation conditions and recording preferences remain distinct in this account.",
+        "这份记录分别写明预订状态、参与条件和对录制的意见。"
+      ]
+    },
+    {
+      "text": [
+        "All participants confirmed once the room was booked.",
+        "房间订好即代表全员确认出席。"
+      ],
+      "why": [
+        "A reservation tells us nothing about whether Noor’s condition will be met.",
+        "房间预订不能说明 Noor 的条件是否得到满足。"
+      ]
+    },
+    {
+      "text": [
+        "Recording approved for participants who miss the test.",
+        "批准录制，供错过测试的人使用。"
+      ],
+      "why": [
+        "That introduces permission the group never granted and conflicts with Ben’s objection.",
+        "这凭空增加了小组从未给予的许可，还与 Ben 的异议冲突。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What written confirmation would you request if the caption test fails?",
+    "如果字幕测试失败，你会请参与者书面确认什么？"
+  ],
+  "zh": {
+    "seed": "项目组在安排排练。Noor 说“如果字幕准备好，周二 16:00 可以。”Ben 说“我的实验课到 16:30，如果允许录制，我之后可以看录像。”Mei 说“选好时间后，我可以在明天中午前订房间。”模拟 AI 纪要写道“大家都接受周二 16:00。Mei 将录制并分享排练。”没有人同意录制。",
+    "sessions": [
+      "根据三位发言人的话先记下暂定结论，再检查 AI 摘要是否遗漏异议。",
+      "与同伴交换 AI 转述，请每位发言人指出哪些措辞保留了自己的条件。",
+      "在排练决策中，将只包含口头发言的 AI 摘要与完整的口头和书面记录对照。",
+      "回应 AI 关于房间确认和参与条件的质疑，在课堂上独立公布未解决异议的记录。"
+    ],
+    "prompts": [
+      "只依据三人原话，简要列出提议、条件、异议和决定。每位发言人附一句原话作为依据，不确定项标为未确认。",
+      "用一句话分别转述每位发言人的最新回复供本人审核。将条件与承诺放在一起，不要从有空推断同意。",
+      "模拟一位只收到 10:00 口头更新的语音助手。仅用口头信息拟出简短暂定纪要，注明渠道局限，不要使用书面发言。",
+      "质疑记录草稿，追问订房确认是否就等于确认出席，以及字幕测试失败时谁接受了备选方案。只提问，最终纪要交给主持人。"
+    ],
+    "outcome": "识别 AI 纪要在哪里把有条件出席写成了同意，并向发言人核实更正。",
+    "artifact": "带批注的 AI 纪要对照、发言人确认记录及最终未决事项清单。",
+    "evidence": "展示初始笔记、AI 摘要和发言人修正后的文字，根据回复分别核验订房、字幕测试和录制状态。",
+    "rubric": [
+      "三位发言人均有记录，各自提出的限制得到完整保留。",
+      "AI 声称达成的每项共识在写入最终记录前，都要核对发言人原话或有记录的更正。",
+      "记录包含发言人的更正或确认，并为每项未决事项指定负责人。"
+    ],
+    "cases": [
+      "主持人提议周二 17:00。Noor 回复“如果开始前测试过实时字幕，这个时间可以。事后给文字稿就太晚了。”Ben 说“我可以参加 17:00 到 17:30 这段时间，还没有同意录制。”Mei 补充“我可以在明天中午前申请 3 号房间，办公室还得确认。”模拟 AI 纪要写着“三个人五点都有空，文字稿和 3 号房间均已安排妥当。”",
+      "次日上午 10:00，Mei 口头报告“3 号房间周二 17:00 到 17:30 的时段可以保留到今天中午，我需要大家今天 11:45 前决定。”Ben 写道“这半小时我能参加，请不要录我。”Noor 写道“我周二 16:50 可以测字幕，但需要有人打开字幕。”主持人口头表示可以打开字幕。摘要 A 写“大家都同意五点到 3 号房间，为缺席人员录制。”摘要 B 写“房间已保留。Ben 可在不录制的条件下参加。Noor 将测试字幕。”",
+      "11:15，Mei 写道“如果我 11:45 前回复，就能确认周二 17:00 至 17:30 的 3 号房间，我支持这个时间。”Ben 确认“不录制的话这个时间可以，我只能留到 17:30。”Noor 回复“请预订。16:50 的实时字幕测试通过我才能参加，失败的话我想延期。”Ben 则希望测试失败时改为书面排练。主持人接受 16:50 的设置任务并确认不录制。11:35，Mei 转发办公室对 3 号房间的确认。"
+    ]
+  }
+}

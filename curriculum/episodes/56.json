@@ -1,0 +1,127 @@
+{
+  "id": 56,
+  "hook": [
+    "Yesterday’s deadline",
+    "截止日期怎么提前了一天"
+  ],
+  "scene": [
+    "The receiver works at UTC−5. The sender needs v4 by 16:00 UTC on 5 June. Add three talks on 6 June and leave Room B pending.",
+    "接收方在 UTC−5，发件人 6 月 5 日 16:00 UTC 前需要第四版。添加 6 月 6 日的三场讲座，B 室待定。"
+  ],
+  "claim": [
+    "AI tells the receiver to return the file at 11:00 local time and confirm Room B.",
+    "AI 告诉接收方按当地 11:00 交回文件并确认 B 室。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Local time",
+        "本地时间"
+      ],
+      "text": [
+        "The first deadline is 11:00 locally on 5 June.",
+        "最初期限为当地 6 月 5 日 11:00。"
+      ],
+      "valid": true,
+      "why": [
+        "The receiver subtracts five hours from 16:00 UTC without crossing midnight.",
+        "接收方从 UTC 的 16:00 减去五小时，没有跨过午夜。"
+      ]
+    },
+    {
+      "name": [
+        "Room status",
+        "房间状态"
+      ],
+      "text": [
+        "The receiver may confirm Room B.",
+        "接收方可以确认 B 室。"
+      ],
+      "valid": false,
+      "why": [
+        "The sender explicitly left the room unresolved, so confirming it would add an unauthorized change.",
+        "发件人明确要求房间待定，擅自确认会添加未经授权的变动。"
+      ]
+    },
+    {
+      "name": [
+        "Event date",
+        "活动日期"
+      ],
+      "text": [
+        "The file is due before the talks.",
+        "文件交付早于讲座日期。"
+      ],
+      "valid": true,
+      "why": [
+        "The file deadline falls on 5 June UTC while the talks are dated 6 June UTC.",
+        "按 UTC，文件须在 6 月 5 日交付，讲座安排在 6 月 6 日。"
+      ]
+    }
+  ],
+  "twist": [
+    "The return deadline shifts to 03:00 UTC on 5 June. Which local reminder should the receiver set?",
+    "交回文件的时间改为 6 月 5 日 03:00 UTC，接收方应设置哪个本地提醒？"
+  ],
+  "options": [
+    {
+      "text": [
+        "5 June at 08:00.",
+        "6 月 5 日 08:00。"
+      ],
+      "why": [
+        "Adding five hours moves the wrong way for a UTC−5 receiver.",
+        "接收方处于 UTC−5，加五小时弄反了换算方向。"
+      ]
+    },
+    {
+      "text": [
+        "5 June at 22:00.",
+        "6 月 5 日 22:00。"
+      ],
+      "why": [
+        "The clock reading fits but the date is a full day late.",
+        "钟点对了，日期晚了整整一天。"
+      ]
+    },
+    {
+      "text": [
+        "4 June at 22:00.",
+        "6 月 4 日 22:00。"
+      ],
+      "why": [
+        "Subtracting five hours from 03:00 crosses midnight into the previous date.",
+        "03:00 减去五小时，跨过午夜回到前一天。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "Which fields would you ask the receiver to repeat back before both teams go offline?",
+    "两队离线前，你会请接收方复述哪些字段？"
+  ],
+  "zh": {
+    "seed": "发件人使用 UTC+8，接收人使用 UTC−5，均为固定时差。信息为“使用日程 v3。添加 6 月 6 日的讲座 A、B、C，开始时间依次为 09:00、10:00 和 11:00 UTC。B 室保持待定。请在 6 月 5 日 16:00 UTC 前交回 v4。”交接时团队不能即时聊天。",
+    "sessions": [
+      "计算两地的截止时间，列出关键细节，再由 AI 压缩日程更新说明。",
+      "让同伴不通过聊天仅依据 AI 便条还原 v4，并与原请求比较。",
+      "AI 引入讲座时刻变化和提前至跨日的期限后，修订交接说明。",
+      "借助 AI 对假设的核查为最终措辞辩护，报告修订减少了几次猜测。"
+    ],
+    "prompts": [
+      "把请求压缩为不超过 40 个英文单词，供离线接收方使用。保留 UTC 期限，明确尚未解决的字段。",
+      "扮演只看到压缩信息的接收方，列出看似已获授权的改动和所有需要猜测的细节，不要修改日历。",
+      "讲座 B 改到 6 月 6 日 10:30 UTC，交回时间改为 6 月 5 日 03:00 UTC。修订 40 词以内的交接说明，区分房间和讲座，由接收方自行换算当地时间。",
+      "针对接收方还原的内容提两个质疑，分别询问可能的跨日错误和 B 室状态。不要代写最终交接说明。"
+    ],
+    "outcome": "测试 AI 压缩能否保留远程同伴完成版本交接所需的指令。",
+    "artifact": "原版与修订版 AI 交接说明，附无聊天完成报告和本地期限核算。",
+    "evidence": "提交初始 AI 便条、更新后的交接说明和接收方独立还原的两份日历，附手算核实的当地日期、遗漏项目和猜测次数。",
+    "rubric": [
+      "交接说明标明源版本、输出版本和待定房间。",
+      "两地的截止时间均对应同一 UTC 时刻和正确的日历日期。",
+      "接收方不聊天独立还原两份 AI 交接内容，标出每次猜测，并按当前资料核对三场讲座。"
+    ],
+    "cases": []
+  }
+}

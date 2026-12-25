@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8,
+    7.5,
+    8,
+    7.5
+  ],
+  "problem": "第一项和第八项都有分数格，学生可能把两张图都解释成未回应率。",
+  "source": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+  "finding": "W3C 要求颜色之外提供区分信息的线索。用对象、分母与变量补足格子含义。",
+  "change": "用两句文字说明分母在8次缺席和7个人工主题间切换。",
+  "check": "不依赖颜色也能说出每个分数的分母和分子。",
+  "next": "如何防止 AI 混用主题吻合与逐条准确率？",
+  "patch": {
+    "lens": [
+      [
+        "The right counter tracks unexplained absences out of eight. Each box represents one absence, not a booked appointment that took place.",
+        "右侧显示八次缺席中仍未知的次数。每格一次缺席，已到场预约不在其中。"
+      ],
+      [
+        "Now one box is one human theme. Set how many the model missed out of seven. These are outside study results.",
+        "现在每格一个人工主题。设置七个中未重合的个数。这是外部研究数据。"
+      ]
+    ]
+  }
+}

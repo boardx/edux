@@ -1,0 +1,127 @@
+{
+  "id": 44,
+  "hook": [
+    "Five minutes to print",
+    "离付印还有五分钟"
+  ],
+  "scene": [
+    "Kai approved only “We may extend weekend hours after a vote.” Rewrites require approval. The vote result is unknown. Can the proposed headline run?",
+    "Kai 只批准了“投票后我们可能延长周末开放时间”，改写须再获批准，投票结果未知，拟定的标题能刊发吗？"
+  ],
+  "claim": [
+    "The AI suggests “Weekend hours will increase after the vote.”",
+    "AI 建议写“投票后周末开放时间将延长”。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Certainty",
+        "确定性"
+      ],
+      "text": [
+        "The headline preserves the likelihood expressed by Kai.",
+        "标题保留了 Kai 原话的可能性。"
+      ],
+      "valid": false,
+      "why": [
+        "“Will” removes the uncertainty conveyed by “may” and presents an extension as settled.",
+        "“将”去掉了“可能”所表达的不确定性，把延长时间写成定局。"
+      ]
+    },
+    {
+      "name": [
+        "Approval scope",
+        "批准范围"
+      ],
+      "text": [
+        "The original quotation has permission to run.",
+        "原始引述已获准刊发。"
+      ],
+      "valid": true,
+      "why": [
+        "Kai approved this exact wording, which includes the uncertainty about an extension.",
+        "Kai 批准的是这句准确原话，其中保留了能否延时的不确定性。"
+      ]
+    },
+    {
+      "name": [
+        "Vote status",
+        "投票状态"
+      ],
+      "text": [
+        "The vote has already passed.",
+        "投票已经通过。"
+      ],
+      "valid": false,
+      "why": [
+        "The statement makes a vote relevant but gives no result.",
+        "原话提到了投票这一条件，却没有给出表决结果。"
+      ]
+    }
+  ],
+  "twist": [
+    "At 15:55 Kai rejects “will” and becomes unavailable. You must include Kai’s view by 16:00. What can run?",
+    "15:55，Kai 拒绝用“将”，随后无法联系。16:00 前必须刊出 Kai 的意见，可以用哪版？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Change “will” to “could” in the new headline.",
+        "将新标题里的“将”换成“或许”。"
+      ],
+      "why": [
+        "This fixes some uncertainty, but the new wording still lacks approval.",
+        "语气有所缓和，但新措辞依然没有获批。"
+      ]
+    },
+    {
+      "text": [
+        "Print the exact approved quotation.",
+        "原样刊出获批引述。"
+      ],
+      "why": [
+        "The approved text meets the deadline and preserves Kai’s conditional statement.",
+        "获批文本能按时刊出，并保留 Kai 表达的条件。"
+      ]
+    },
+    {
+      "text": [
+        "Use a back-translation that reads more fluently.",
+        "改用更流畅的回译。"
+      ],
+      "why": [
+        "Fluency cannot establish that Kai authorized a changed sentence.",
+        "表达流畅不能证明 Kai 已批准修改后的句子。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you document a contributor’s approval when two language editions go to press together?",
+    "两种语言的版本同时付印时，你会如何记录供稿人的批准范围？"
+  ],
+  "zh": {
+    "seed": "校报承诺周五 16:00 发刊，每次改写都要得到供稿人批准。15:30，Kai 只批准了这句引文“We may extend weekend hours after a vote.”（投票后我们可能延长周末开放时间。）暂无投票结果。编辑可刊登获准原文、缩减本期内容或延期。",
+    "sessions": [
+      "先承诺发布规则，再让 AI 把周末开放时间提案压缩成八个英文单词的标题。",
+      "对照原话比较两种 AI 改写，请同伴找出确定程度与归属上的变化。",
+      "供稿人临近发刊时质疑一个词，把规则用于修改后的 AI 翻译。",
+      "回应 AI 编辑的截稿压力，独立说明应刊登或暂缓哪些文字。"
+    ],
+    "prompts": [
+      "扮演标题编辑，依据 Kai 的陈述拟出最有力的八个英文单词的标题，只给拟定标题。",
+      "写一版忠实改写和一版吸引读者的改写。指出各自的情态动词，不要声称已获批准。",
+      "15:55，Kai 拒绝用“will”，16:00 前无法再审。将原句译成中文再译回英文，指出确定程度的变化，不要批准发布。",
+      "扮演持怀疑态度的供稿人，就审批记录与错过截稿的风险提两个问题，质疑编辑的备选方案，不要代写最终版。"
+    ],
+    "outcome": "为 AI 改写划定编辑边界，在出版时间与供稿人审批冲突时执行规则。",
+    "artifact": "一份截稿决策备忘录，附批注过的 AI 标题、审批记录和备用版本。",
+    "evidence": "附上原发布规则、AI 标题和回译，标出触发最终批准或暂缓决定的具体字词。",
+    "rubric": [
+      "备忘录指出两项承诺及依赖它们的人。",
+      "编辑对照原文字词和供稿人决定记录，追踪 AI 标题和译文的确定性变化。",
+      "备用方案注明期限、负责编辑及批准条件。"
+    ],
+    "cases": []
+  }
+}

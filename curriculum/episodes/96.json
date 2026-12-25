@@ -1,0 +1,127 @@
+{
+  "id": 96,
+  "hook": [
+    "A missing verb in translation",
+    "译文丢了一个动词"
+  ],
+  "scene": [
+    "The original asks students to compare and defend a water plan under 900 credits. AI translates it as ‘List two plans under 900 credits.’ What changed?",
+    "原题要求比较两项节水方案，在 900 点预算内为其中一项辩护。AI 译为“列出 900 点以内的两个方案”。发生了什么变化？"
+  ],
+  "claim": [
+    "The translated task is equivalent because it keeps the budget.",
+    "译文保留了预算，所以任务等效。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Budget",
+        "预算"
+      ],
+      "text": [
+        "The translation keeps the number 900.",
+        "译文保留了数字 900。"
+      ],
+      "valid": true,
+      "why": [
+        "Both versions use the same number for the budget.",
+        "两种版本的预算都写着 900。"
+      ]
+    },
+    {
+      "name": [
+        "Comparison",
+        "比较"
+      ],
+      "text": [
+        "Listing two options requires comparing them.",
+        "列出两个选项必然要比较它们。"
+      ],
+      "valid": false,
+      "why": [
+        "A reader could name both proposals without identifying any difference.",
+        "读者只需写出两个方案，不必指出区别。"
+      ]
+    },
+    {
+      "name": [
+        "Defense",
+        "论证"
+      ],
+      "text": [
+        "A defense is missing from the translation.",
+        "译文遗漏了论证要求。"
+      ],
+      "valid": true,
+      "why": [
+        "The translated verb asks only for a list, leaving justification unassessed.",
+        "译文中的动词只要求列举，无法考查理由是否成立。"
+      ]
+    }
+  ],
+  "twist": [
+    "The budget falls to 850 and a counterargument is required. Which instruction preserves all tasks?",
+    "预算降到 850 点，另须回应反方意见。哪条指令保留了全部任务？"
+  ],
+  "options": [
+    {
+      "text": [
+        "List options under 850 and mention one objection.",
+        "列举 850 点内的方案并提出一个异议。"
+      ],
+      "why": [
+        "Listing and mentioning leave the comparison and defense unspecified.",
+        "列举方案、提及异议仍未明确要求比较和论证。"
+      ]
+    },
+    {
+      "text": [
+        "Compare, defend one within 850 credits and address an objection.",
+        "比较方案，在 850 点内为一项辩护并回应异议。"
+      ],
+      "why": [
+        "The revised wording keeps the financial constraint and each reasoning action.",
+        "修订表述同时保留了预算约束和各项推理动作。"
+      ]
+    },
+    {
+      "text": [
+        "Compare and defend one under 900 with a counterargument.",
+        "按 900 点预算比较并论证一个方案，同时回应反方意见。"
+      ],
+      "why": [
+        "The reasoning is preserved but the student would be working under the old budget.",
+        "推理要求虽保留，学生却会继续使用旧预算。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How could two fluent readers check equivalent difficulty without simply comparing word counts?",
+    "两位熟练读者怎样在不只比较字数的情况下检验难度是否等效？"
+  ],
+  "zh": {
+    "seed": "模拟研讨题为“比较两个用水方案，在 900 点固定预算内为其中一个辩护”。A 花费 800 点，预计每天节水 120 升。B 花费 900 点，预计每天节水 150 升。两项估计都有不确定性。除非教学团队在备注中指定其他语言，否则目标语言为普通话。",
+    "sessions": [
+      "先独立列出需要完成的推理动作，再审阅 AI 对 900 点预算节水辩题的翻译。",
+      "请语言熟练的审核者对照原任务核查模型回译和三个术语词条。",
+      "把预算降至 850 点，比较两名读者对新增反方论证要求的 AI 修订题的解读。",
+      "利用 AI 对评价标准的质疑试用双语题目，依据读者表现论证统一评分标准。"
+    ],
+    "prompts": [
+      "将研讨题及数据翻译成目标语言，不要解题。保留全部单位和推理要求。",
+      "回译所要求的动作，为固定预算、每日节水量和不确定性拟订词条。标出有多种合理读法的术语。",
+      "预算降至 850 点，研讨新增反方论证要求。修订两个语言版本，指出哪些翻译偏差可能让人只列事实就能作答。",
+      "针对新约束和反方论证质疑拟议的双语评分标准。不要选择方案或给出示范答案。"
+    ],
+    "outcome": "核查两个语言版本中 AI 翻译是否保留学科推理、单位和约束。",
+    "artifact": "标注过的 AI 译文、修订后的双语题目、双语术语表与读者测试。",
+    "evidence": "提交原 AI 译文、审核修改和修订双语题目，附动词、单位、预算和反方论证的独立核查。",
+    "rubric": [
+      "每个版本均保留两项推理动作和预算约束。",
+      "用熟练读者的独立解读核查 AI 选择的三个术语及变更后的预算。",
+      "对任一语言的回答采用相同的评分标准。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,644 @@
+{
+  "id": 50,
+  "comparator": {
+    "name": "Build Your Professional ePortfolio in English · Georgia Institute of Technology on Coursera",
+    "url": "https://www.coursera.org/learn/eportfolio-english",
+    "duration": [
+      "1 week to complete at 10 hours a week",
+      "1 周，每周 10 小时"
+    ],
+    "scope": [
+      "Georgia Tech covers an online portfolio, writing and networking. This compact portfolio documents one skill through two unaided decisions and one AI-assisted revision, without site building.",
+      "佐治亚理工课程涵盖在线作品集、写作与社交。本课只用两次独立决策和一次 AI 辅助修订记录一项能力，无需建站。"
+    ]
+  },
+  "project": [
+    "Submit an unaided allocation, an annotated AI revision and a new rehearsal-room decision made without help. Attach two blind scores, a capacity check, one confound and a follow-up test.",
+    "提交独立分配方案、标注过的 AI 修订稿及独立完成的新排练室方案，附两份盲评分、容量核对、一项混杂因素和后续测试。"
+  ],
+  "projectMinutes": 35,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "Decide what counts",
+        "先定义进步"
+      ],
+      "goal": [
+        "Your portfolio must show two abilities before and after AI feedback. Fit means every assigned group fits, priority means D is placed.",
+        "作品集须展示 AI 反馈前后的两项能力。容量合格要求所有已分配小组都坐得下，优先合格要求安置 D 组。"
+      ],
+      "task": [
+        "Select the two binary checks to freeze before seeing any answer.",
+        "选择看答案前就要固定的两项二元检查。"
+      ],
+      "items": [
+        [
+          "All assigned groups fit",
+          "已分配小组全部坐得下"
+        ],
+        [
+          "Most elegant prose",
+          "文风最优美"
+        ],
+        [
+          "Highest reviewer enthusiasm",
+          "评审最热情"
+        ],
+        [
+          "D receives a room",
+          "D 获得房间"
+        ]
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "hint": [
+        "What can two reviewers independently verify from a seating plan?",
+        "两位评审从座位表上能独立验证什么？"
+      ],
+      "why": [
+        "Capacity and D’s placement can be checked in both samples. Style would change the target midway.",
+        "两份作品都能核查容量及 D 的安置。改评文风会中途更换目标。"
+      ],
+      "transfer": [
+        "Which criterion could capture how clearly you explain unmet requests?",
+        "增加哪条标准能衡量对未满足需求的解释是否清晰？"
+      ],
+      "source": {
+        "name": "EEF · Metacognition and self-regulation",
+        "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-Regulation",
+        "finding": [
+          "The toolkit describes planning, monitoring and evaluating a strategy as parts of self-regulation.",
+          "该工具包把计划、监控与评估策略列为自我调节的组成部分。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 6,
+      "title": [
+        "Reserve four rooms",
+        "分配四间房"
+      ],
+      "goal": [
+        "In a fictional allocation, groups B, C, D and A need 4, 3, 5 and 2 seats respectively. Assign one whole group per room with no overflow.",
+        "模拟分配中 B、C、D、A 组分别需 4、3、5、2 座。每间一整组，不得超员。"
+      ],
+      "task": [
+        "Match all four groups to distinct rooms.",
+        "为四个小组匹配不同房间。"
+      ],
+      "items": [
+        [
+          "B needs four",
+          "B 需 4 座"
+        ],
+        [
+          "C needs three",
+          "C 需 3 座"
+        ],
+        [
+          "D needs five",
+          "D 需 5 座"
+        ],
+        [
+          "A needs two",
+          "A 需 2 座"
+        ]
+      ],
+      "targets": [
+        [
+          "Three seats",
+          "3 座"
+        ],
+        [
+          "Six seats",
+          "6 座"
+        ],
+        [
+          "Four seats",
+          "4 座"
+        ],
+        [
+          "Two seats",
+          "2 座"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which group can fit in only one room?",
+        "哪组只有一间房能坐下？"
+      ],
+      "why": [
+        "D needs six-seat capacity, leaving four for B, three for C and two for A. Giving B the largest room strands D.",
+        "D 只能用 6 座房，余下 B 用 4 座，C 用 3 座，A 用 2 座。若把最大房给 B，D 就无法安置。"
+      ],
+      "transfer": [
+        "What if a five-seat room replaces the six-seat one?",
+        "若将 6 座房换成 5 座房会怎样？"
+      ],
+      "source": {
+        "name": "Google OR-Tools · Assignment problem",
+        "url": "https://developers.google.com/optimization/assignment",
+        "finding": [
+          "The assignment example represents one-to-one worker and task choices as links with explicit restrictions.",
+          "分配示例用有约束的连线表示人员和任务间的一对一选择。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 6,
+      "title": [
+        "One seat may stay empty",
+        "一个座位可能空着"
+      ],
+      "goal": [
+        "Rooms seat 2, 3, 4 and 6. Groups A through F need 2, 4, 3, 5, 2 and 6 seats. D must attend. No splitting or sharing rooms.",
+        "房间容量为 2、3、4、6。A 至 F 依次需 2、4、3、5、2、6 座。D 必须安置，不拆组、不合用房间。"
+      ],
+      "task": [
+        "Set the maximum number of people you can seat.",
+        "调出最多可容纳的实际人数。"
+      ],
+      "range": [
+        6,
+        15,
+        12
+      ],
+      "unit": [
+        "people",
+        "人"
+      ],
+      "answer": [
+        14
+      ],
+      "hint": [
+        "Which group is forced into the six-seat room?",
+        "哪一组必须用 6 座房？"
+      ],
+      "why": [
+        "D uses five of six. The others can fill 4 + 3 + 2, giving 14. Filling all 15 would displace D.",
+        "D 占 6 座中的 5 座，其余可坐 4 + 3 + 2，共 14 人。坐满 15 人会挤掉 D。"
+      ],
+      "transfer": [
+        "How would you choose fairly between A and E for the small room?",
+        "怎样公平决定 A 或 E 谁用小房间？"
+      ],
+      "source": {
+        "name": "Google OR-Tools · Packing problems",
+        "url": "https://developers.google.com/optimization/pack",
+        "finding": [
+          "The packing guide distinguishes capacity limits from objectives such as maximizing the size of a feasible subset.",
+          "装箱指南区分容量限制与最大化可容纳子集规模等目标。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Audit a tempting AI edit",
+        "审查诱人的 AI 改稿"
+      ],
+      "goal": [
+        "AI gives F the only six-seat room. D needs five and must attend. No other room seats more than four. Keep each group intact.",
+        "AI 把唯一的 6 座房给了 F。D 要 5 座且必须安置，其余房间最多 4 座。不得拆组。"
+      ],
+      "task": [
+        "Choose the revision preserving all hard constraints and a traceable critique.",
+        "选择满足硬约束且保留点评依据的修订。"
+      ],
+      "items": [
+        [
+          "Accept F and waitlist D",
+          "接受 F，让 D 候补"
+        ],
+        [
+          "Keep D and annotate why F must wait",
+          "保留 D 并注明 F 候补原因"
+        ],
+        [
+          "Split D between smaller rooms",
+          "拆分 D 到小房间"
+        ]
+      ],
+      "effects": [
+        [
+          "Full occupancy overrides priority.",
+          "满座牺牲了优先要求。"
+        ],
+        [
+          "The log records the binding constraint.",
+          "记录保留了起决定作用的约束。"
+        ],
+        [
+          "Splitting breaks the group rule.",
+          "拆分违反整组规则。"
+        ]
+      ],
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Which condition cannot be traded for occupancy?",
+        "哪项条件不能拿来换满座率？"
+      ],
+      "why": [
+        "Only the largest room fits D. Assigning it to F or splitting D breaks a rule even if more people attend.",
+        "D 只能用最大房。给 F 或拆分 D 都违反规则，即使到场人数更多也不行。"
+      ],
+      "transfer": [
+        "Which AI wording would you preserve in the change log?",
+        "你会在修改日志里保留哪句 AI 原话？"
+      ],
+      "source": {
+        "name": "Stanford Teaching Commons · Integrating AI",
+        "url": "https://teachingcommons.stanford.edu/teaching-guides/artificial-intelligence-teaching-guide/integrating-ai-assignments",
+        "finding": [
+          "Stanford suggests assessing proposed solutions against their feasibility and alignment with the learning goal.",
+          "斯坦福建议按方案可行性和学习目标的一致性评价提案。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "A chain of evidence",
+        "建立证据链"
+      ],
+      "goal": [
+        "A baseline must predate AI critique. The revision must cite the critique, and reflection compares the finished revision with the baseline.",
+        "基线稿须早于 AI 点评。修订稿须引用点评，反思则对照完成的修订稿与基线稿。"
+      ],
+      "task": [
+        "Order the portfolio records by dependency.",
+        "按依赖关系排列作品集记录。"
+      ],
+      "items": [
+        [
+          "Save AI critique",
+          "保存 AI 点评"
+        ],
+        [
+          "Write comparison",
+          "撰写比较"
+        ],
+        [
+          "Archive unaided plan",
+          "存档独立初稿"
+        ],
+        [
+          "Make annotated revision",
+          "制作标注修订稿"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "What has to exist before a change can be attributed?",
+        "要说明修改来源，必须先有什么？"
+      ],
+      "why": [
+        "Archive, critique, revise, compare. Reconstructing the baseline after feedback would erase evidence of unaided performance.",
+        "先存档、点评、修订，再比较。反馈后重建初稿会抹掉独立表现的证据。"
+      ],
+      "transfer": [
+        "How would you record a rejected suggestion?",
+        "如何记录一项被拒绝的建议？"
+      ],
+      "source": {
+        "name": "UC Berkeley · Student reflection",
+        "url": "https://teaching.berkeley.edu/student-reflection",
+        "finding": [
+          "The reflection guide invites students to examine how their learning process, performance and understanding change over time.",
+          "反思指南鼓励学生考察学习过程、表现和理解随时间的变化。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Give each artifact a job",
+        "让作品各司其职"
+      ],
+      "goal": [
+        "A colleague wants evidence of initial reasoning, the effect of feedback, independent transfer and limitations. Each artifact serves one main purpose.",
+        "同事要看初始推理、反馈影响、独立迁移和局限性。每件材料各有主要作用。"
+      ],
+      "task": [
+        "Match each artifact to the question it best answers.",
+        "将材料与最能回答的问题匹配。"
+      ],
+      "items": [
+        [
+          "Sealed first draft",
+          "封存初稿"
+        ],
+        [
+          "Annotated AI edit",
+          "标注 AI 稿"
+        ],
+        [
+          "Fresh unaided case",
+          "新题独立稿"
+        ],
+        [
+          "Confound note",
+          "混杂因素说明"
+        ]
+      ],
+      "targets": [
+        [
+          "Can I repeat the skill?",
+          "能否复现能力？"
+        ],
+        [
+          "What else changed?",
+          "还有什么变化？"
+        ],
+        [
+          "What did feedback change?",
+          "反馈改变了什么？"
+        ],
+        [
+          "Where did I start?",
+          "起点如何？"
+        ]
+      ],
+      "answer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "hint": [
+        "Which artifact contains no exposure to feedback on the first problem?",
+        "哪份材料完全未受首题反馈影响？"
+      ],
+      "why": [
+        "A baseline establishes the start. A revision shows response to help. Only new unaided work addresses transfer. Limits belong in the note.",
+        "初稿确定起点，修订稿反映对帮助的回应，迁移要看新题独立稿。局限写在说明中。"
+      ],
+      "transfer": [
+        "Which artifact would you present first to a hiring panel?",
+        "向招聘评委展示时，你会先拿出哪份材料？"
+      ],
+      "source": {
+        "name": "Washington University in St. Louis · Teaching portfolio",
+        "url": "https://ctl.wustl.edu/resources/teaching-portfolio/",
+        "finding": [
+          "The portfolio guide calls for selected pieces to support a coherent narrative connecting past work with future plans.",
+          "作品集指南建议精选材料，连贯呈现过往工作和未来计划。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "Blind the review",
+        "让评审盲评"
+      ],
+      "goal": [
+        "A reviewer should see two independent room plans, the same criteria and no clues about which was written later or assisted.",
+        "评审须看到两份独立分配方案和相同标准，不能获知哪份较晚或是否受辅助。"
+      ],
+      "task": [
+        "Select both preparations that preserve an independent comparison.",
+        "选择保留独立对照的两项准备。"
+      ],
+      "items": [
+        [
+          "Name the later plan Improved",
+          "把后写的命名为改进版"
+        ],
+        [
+          "Remove author and time labels",
+          "移除作者与时间标签"
+        ],
+        [
+          "Use identical criteria for both",
+          "两份用同一标准"
+        ],
+        [
+          "Attach the AI praise to one plan",
+          "给一份附上 AI 表扬"
+        ]
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "hint": [
+        "Which metadata might influence a reviewer before they read?",
+        "哪些元数据可能在阅读前影响判断？"
+      ],
+      "why": [
+        "Neutral labels and common criteria keep the work comparable. Praise or chronology can prime the reviewer.",
+        "中性标签与共同标准让作品可比。表扬和时间顺序可能预先影响评审。"
+      ],
+      "transfer": [
+        "How could you check two reviewers interpret priority the same way?",
+        "怎样核查两位评审对优先规则的理解一致？"
+      ],
+      "source": {
+        "name": "Cornell · Peer assessment",
+        "url": "https://teaching.cornell.edu/teaching-resources/assessing-student-learning/peer-assessment",
+        "finding": [
+          "Cornell suggests anonymous work for more objective reviews and practice applying rubrics before assessment.",
+          "康奈尔建议使用匿名作品以促进客观评价，并在评分前练习使用量规。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 6,
+      "title": [
+        "A rehearsal wing closes",
+        "排练区临时关闭"
+      ],
+      "goal": [
+        "The three-seat room closes, leaving rooms for 2, 4 and 6. Groups A to F need 2, 4, 3, 5, 2 and 6 seats. Keep D, with no splitting or sharing.",
+        "3 座房关闭后，只剩 2、4、6 座的房间。A 至 F 组依次需 2、4、3、5、2、6 座。必须安置 D，不得拆组或合用房间。"
+      ],
+      "task": [
+        "Set the maximum attendance under the closure.",
+        "调出关闭后的最大到场人数。"
+      ],
+      "range": [
+        5,
+        15,
+        14
+      ],
+      "unit": [
+        "people",
+        "人"
+      ],
+      "answer": [
+        11
+      ],
+      "hint": [
+        "Which earlier assignment can no longer be made?",
+        "之前哪项分配不能再执行？"
+      ],
+      "why": [
+        "D takes five seats in the six-seat room. Fill the other rooms with four and two for 11. A target of 14 ignores the closure.",
+        "D 用 6 座房中的 5 座，其余坐 4 人和 2 人，共 11 人。目标 14 忽略了关闭条件。"
+      ],
+      "transfer": [
+        "What metric stays comparable despite lower capacity?",
+        "即使容量下降，哪项指标仍可比较？"
+      ],
+      "source": {
+        "name": "Carnegie Foundation · Six Improvement Principles",
+        "url": "https://carnegiefoundation.org/six-improvement-principles/",
+        "finding": [
+          "The principles emphasize measuring variation across conditions and watching for unintended outcomes.",
+          "改进原则强调测量条件变化下的表现差异并关注意外结果。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Protect the transfer attempt",
+        "保护独立迁移机会"
+      ],
+      "goal": [
+        "AI should generate a parallel case without a solution. A peer verifies its constraints before you solve it alone. Scoring follows submission.",
+        "AI 须生成无答案的平行题。同伴先核验约束，再由你独立解答。提交后才评分。"
+      ],
+      "task": [
+        "Arrange a transfer test that keeps help out of the solution.",
+        "排序，保证解题阶段没有辅助。"
+      ],
+      "items": [
+        [
+          "Solve independently",
+          "独立求解"
+        ],
+        [
+          "Peer checks comparability",
+          "同伴检查可比性"
+        ],
+        [
+          "Score sealed response",
+          "评定封存答卷"
+        ],
+        [
+          "Generate unsolved case",
+          "生成无解答案例"
+        ]
+      ],
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "hint": [
+        "When could feedback first occur without influencing the submitted answer?",
+        "何时开始反馈才不会影响已交答案？"
+      ],
+      "why": [
+        "Generate, check, solve, score. Scoring hints before submission would turn transfer into another assisted revision.",
+        "先生成、核验、独立求解，最后评分。提交前给评分提示会把迁移题变成又一次辅助修订。"
+      ],
+      "transfer": [
+        "What would you change in a second case a week later?",
+        "一周后第二道题会改变什么？"
+      ],
+      "source": {
+        "name": "Butler · Transfer of learning",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20804289/",
+        "finding": [
+          "Four experiments examined repeated testing and restudy, including later tests with new inferential questions.",
+          "四项实验比较反复测试与重学，并在后测中使用新的推理题。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 6,
+      "title": [
+        "Claim only what survived",
+        "只声称经得住检验的进步"
+      ],
+      "goal": [
+        "An unnamed reviewer scores the baseline 1 of 2 and the fresh unaided plan 2 of 2. The second case also had one fewer room.",
+        "匿名评审给基线 1 分、新题独立稿 2 分，满分均为 2。第二题还少了一间房。"
+      ],
+      "task": [
+        "Choose the portfolio claim best supported by this comparison.",
+        "选择这次比较最支持的作品集陈述。"
+      ],
+      "items": [
+        [
+          "AI permanently doubled my skill",
+          "AI 永久让能力翻倍"
+        ],
+        [
+          "The closure alone produced the gain",
+          "只因关闭房间才进步"
+        ],
+        [
+          "The score rose one point under changed conditions",
+          "条件变化下分数提高了 1 分"
+        ]
+      ],
+      "effects": [
+        [
+          "Two samples cannot establish permanence.",
+          "两份样本无法证明永久提升。"
+        ],
+        [
+          "The comparison does not isolate the closure.",
+          "比较未单独检验关闭的影响。"
+        ],
+        [
+          "This states what was observed and preserves uncertainty.",
+          "准确陈述观察并保留不确定性。"
+        ]
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Which finding needs no assumption about task equivalence?",
+        "哪项发现不需要假设两道题完全等效？"
+      ],
+      "why": [
+        "2 − 1 = 1 point. Both task conditions and feedback exposure changed, so attributing the gain solely to AI would overreach.",
+        "2 − 1 = 1 分。任务条件与反馈经历均有变化，把进步全归功于 AI 会超出证据。"
+      ],
+      "transfer": [
+        "How would you design a matched third task to probe persistence?",
+        "如何设计匹配的第三项任务来检验持续性？"
+      ],
+      "source": {
+        "name": "What Works Clearinghouse · Standards briefs",
+        "url": "https://ies.ed.gov/ncee/WWC/standardsbriefs",
+        "finding": [
+          "The briefs discuss baseline comparability and factors that prevent separating an intervention from another explanation.",
+          "该简报讨论基线可比性与妨碍区分干预和其他解释的混杂因素。"
+        ]
+      }
+    }
+  ]
+}

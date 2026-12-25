@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    7.5,
+    8,
+    7,
+    7
+  ],
+  "problem": "第 5 项的倒序只告诉学生屏幕怎么排，项目中却要独立安排材料和提示，机械反转会让同一材料永远先看原文。",
+  "source": "https://itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+  "finding": "NIST 指出可通过控制无关因素降低实验误差。本课用轮换拆开材料难度和提示顺序，不把这套模拟说成统计检验。",
+  "change": "用两份平行情境演示四种顺序，补足第 5 项迁移要求。",
+  "check": "甲乙两份材料在两种提示位置和两个轮次都有出现。",
+  "next": "遇到看似合理的因果结论时能否找出替代解释？",
+  "patch": {
+    "worked": [
+      [
+        "Two safety cards X and Y. If only X ever gets the cue first, what else could explain better recall?",
+        "有两张安全卡 X 和 Y。如果只有 X 总是先看提示，回忆更好还可能是什么原因？"
+      ],
+      [
+        "X may be easier. Q means cue first, T text first. Rotate XQ→YT, XT→YQ, YQ→XT, YT→XQ across readers. Each card now occurs in both positions and both orders.",
+        "可能是 X 更简单。Q 表示提示在前，T 表示原文在前。分配四种读法 XQ→YT、XT→YQ、YQ→XT、YT→XQ。每张卡在两种位置和两种顺序都出现。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 5,
+        "transfer": [
+          "For A and B, write the other three sequences that balance card and cue order across four readers.",
+          "用 A、B 写出另三种安排，让四名读者平衡材料顺序和提示位置。"
+        ]
+      }
+    ]
+  }
+}

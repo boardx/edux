@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read short English study titles and compare two lists of record identifiers.",
+    "能阅读英文研究标题，并比较两份文献编号清单。"
+  ],
+  "outcomes": [
+    [
+      "Classify titles A–F independently and count eligible hits, missed studies and irrelevant hits for each query.",
+      "独立判定 A 至 F 六条标题，分别统计两版检索式的合格命中、漏检和无关命中。"
+    ],
+    [
+      "Use the population rule to justify screening decisions for records 02 and 05.",
+      "按研究对象标准解释记录 02 和 05 的筛选结论。"
+    ],
+    [
+      "Rerun the 13-title index in both directions and trace each displaced ID across pages.",
+      "对 13 条标题的索引按升降序各复跑一次，追踪每条换页记录。"
+    ]
+  ],
+  "standard": [
+    "Log the human key, both queries and counts, date, service, snapshot, field, filters, sort and page size. Reproduce 12 matches and eight eligible records in each order and explain where 01 and 02 went.",
+    "记录人工答案、两版检索式与计数、日期、平台、快照、字段、过滤、排序和页长。两种排序均复现 12 条命中、8 条合格，说明 01 和 02 的去向。"
+  ],
+  "boundary": [
+    "AI may propose synonyms and challenge exclusions. You set the criteria before searching, check every ID and record reasons for disputes.",
+    "AI 可建议同义词并质疑排除决定。你须先定筛选标准，核对全部编号，记录争议理由。"
+  ],
+  "transfer": [
+    "In a week, a database reranks the same number of hits. Which exports would distinguish a new record replacing an old one from a simple page shift?",
+    "一周后，数据库重新排序，命中总数不变。要区分新旧记录替换和单纯换页，应比较哪些导出数据？"
+  ],
+  "evidence": {
+    "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+    "title": "Cochrane Handbook · Chapter 4, Searching for and selecting studies, C41",
+    "finding": [
+      "Cochrane asks review teams to document selection decisions so the flow of records and exclusions can be reconstructed.",
+      "Cochrane 要求记录筛选决定，以便重建文献从检出到纳入或排除的过程。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "The titles are “Peer feedback on writing” and “Peer review of essays”. Match both, requiring a peer-feedback phrase and a writing term. Choose a query covering both while enforcing both concepts.",
+        "有两个标题：“同伴反馈 写作”和“同伴评阅 文章”。要命中两题，每次必须同时匹配同伴反馈类短语和写作类词语。 选覆盖两题且同时要求两类概念的检索式。"
+      ],
+      "options": [
+        [
+          "All four phrases with AND",
+          "四词全用 AND"
+        ],
+        [
+          "(“peer feedback” OR “peer review”) AND (writing OR essays)",
+          "（同伴反馈 OR 同伴评阅）AND（写作 OR 文章）"
+        ],
+        [
+          "All four terms with OR",
+          "四词全用 OR"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Group alternatives with OR and join concepts with AND. A single OR chain admits titles mentioning only essays.",
+        "同义词用 OR，概念间用 AND。全用 OR 会混入只提文章的标题。"
+      ]
+    },
+    {
+      "stem": [
+        "Our fictional index returns 01–12 both times. Ten per page. Sorting changes from ascending to descending. AI says 01 and 02 vanished. Choose the immediate check.",
+        "模拟索引两次都命中 01 至 12，每页十条，从升序改为降序。AI 说 01 和 02 消失了。 选首要核查动作。"
+      ],
+      "options": [
+        [
+          "Exclude both IDs",
+          "排除两条"
+        ],
+        [
+          "Expand the query first",
+          "先扩写检索式"
+        ],
+        [
+          "Compare both complete ID lists",
+          "比较两次完整编号表"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "Descending order shows 12 through 03 first. Removing 01 and 02 mistakes a page transition for loss.",
+        "降序首页为 12 至 03。剔除 01、02 会把换页误当丢失。"
+      ]
+    },
+    {
+      "stem": [
+        "AI retrieves only A. It claims a perfect search because every returned title qualifies. The manual key is A, B and F.",
+        "AI 只找出 A，认为命中全部合格就是完美检索。人工答案为 A、B、F。"
+      ],
+      "options": [
+        [
+          "Accept because precision is 100%.",
+          "接受，查准率达到 100%。"
+        ],
+        [
+          "Reject because recall is one third.",
+          "反驳，查全率只有三分之一。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "One relevant hit out of one returned gives full precision. Two eligible titles remain missing.",
+        "返回一条且合格，查准率满分。但三条合格标题中的两条仍然漏检。"
+      ]
+    },
+    {
+      "stem": [
+        "New index. Which query excludes a title containing only ‘mentors’ when writing is mandatory?",
+        "新的索引要求标题须含 writing。哪条检索式会排除仅含 mentors 的标题？"
+      ],
+      "options": [
+        [
+          "(peers OR mentors) AND writing",
+          "(peers OR mentors) AND writing，两组相交"
+        ],
+        [
+          "(peers AND writing) OR mentors",
+          "(peers AND writing) OR mentors，末项单列"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "The second query lets mentors alone qualify. Test a distractor before accepting an AI rewrite.",
+        "第二式允许 mentors 单独命中。接受 AI 改写前先试一个干扰标题。"
+      ]
+    }
+  ]
+}

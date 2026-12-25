@@ -1,0 +1,127 @@
+{
+  "id": 19,
+  "hook": [
+    "Can these gains be averaged?",
+    "这两个差值能平均吗？"
+  ],
+  "scene": [
+    "Study A finds 18 of 20 enjoyed a tool. B finds both groups recall 7/10 after a week. C sees one group rise immediately from 5 to 8. What fits together?",
+    "研究 A 中 20 人有 18 人喜欢工具。B 中两组一周后都记得 7/10。C 的单组即时成绩从 5 升至 8。哪些结果可以合并？"
+  ],
+  "claim": [
+    "AI averages B’s zero gap and C’s three-point rise into a 1.5-point treatment effect.",
+    "AI 将 B 的零分差与 C 的三分增长平均，得出工具有 1.5 分的干预效果。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Enjoyment",
+        "喜好"
+      ],
+      "text": [
+        "Study A reports 90% enjoyment among surveyed users.",
+        "研究 A 中受访使用者的喜欢比例为 90%。"
+      ],
+      "valid": true,
+      "why": [
+        "Eighteen of twenty gives 90% for enjoyment, the outcome A measured.",
+        "18 除以 20 等于 90%，A 测量的是喜欢程度。"
+      ]
+    },
+    {
+      "name": [
+        "One-week result",
+        "一周后结果"
+      ],
+      "text": [
+        "B shows a zero difference in observed group means.",
+        "B 中两组实测均分的差为零。"
+      ],
+      "valid": true,
+      "why": [
+        "The groups have the same reported one-week mean of seven.",
+        "两组报告的一周后均分都是 7。"
+      ]
+    },
+    {
+      "name": [
+        "Combined estimate",
+        "合并估计"
+      ],
+      "text": [
+        "The average identifies a common treatment effect.",
+        "这个平均数识别了共同的干预效果。"
+      ],
+      "valid": false,
+      "why": [
+        "An immediate within-group change and a later between-group gap answer different questions.",
+        "即时组内变化与较晚的组间差距回答的是不同问题。"
+      ]
+    }
+  ],
+  "twist": [
+    "A committee wants only comparative one-week recall evidence. Which result should lead the memo?",
+    "委员会只想了解一周后的记忆对照证据。备忘录应以哪项结果为主？"
+  ],
+  "options": [
+    {
+      "text": [
+        "B’s two group means, with the follow-up time stated.",
+        "报告 B 的两组均分，注明随访时间。"
+      ],
+      "why": [
+        "B provides both the requested comparator and the requested time point.",
+        "B 同时符合要求的对照方式和时间点。"
+      ]
+    },
+    {
+      "text": [
+        "C’s three-point improvement as the one-week estimate.",
+        "把 C 提升的三分当作一周后估计。"
+      ],
+      "why": [
+        "C measures immediate change in one group and has no one-week comparison.",
+        "C 只测一组即时变化，没有一周后的对照。"
+      ]
+    },
+    {
+      "text": [
+        "A’s enjoyment rate as a substitute for recall.",
+        "用 A 的喜好率代替记忆成绩。"
+      ],
+      "why": [
+        "Enjoying the tool does not measure how much learners remember.",
+        "是否喜欢工具无法衡量学习者记住了多少。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What additional result would make C more directly comparable with B?",
+    "C 还需提供什么结果，才能与 B 更直接地比较？"
+  ],
+  "zh": {
+    "seed": "三份虚构摘要研究同一学习工具。A 报告 20 名使用者中 18 人喜欢它。B 报告工具组和对照组在一周后的回忆测验中平均均得 7 分，满分 10 分。C 报告单组的即时回忆均分由使用前的 5 分升至使用后的 8 分，满分 10 分。没有其他测量或组别人数信息。",
+    "sessions": [
+      "先区分满意度和表现，再对照三份记录审读 AI 摘要。",
+      "将模型提取的每个字段追溯至 A、B 或 C，明确标出缺失测量。",
+      "检查模型对随访时点和对照组的理解，质疑合并两个差值的要求。",
+      "回应 AI 对综合结论的质疑，请同伴将每句话追溯到矩阵中的对应行。"
+    ],
+    "prompts": [
+      "提出初步综合解释并列出提及的结果类型，标出测量时点不明之处。",
+      "逐份提取结果、时间点、比较对象和缺失信息。使用记录字母，明确标出未提供字段。",
+      "检验委员会将 B 的零组间差与 C 的三分变化平均的提议。解释一项时点差异和一项设计差异如何影响解读。",
+      "对学员的综合结论提出两个问题，一个针对可能的矛盾，另一个针对未测的结果，把最终建议留给委员会。"
+    ],
+    "outcome": "识别 AI 证据综合中不恰当的合并，并说明各研究能支持哪些表述。",
+    "artifact": "三项研究的证据矩阵、带批注的 AI 说法、合并决定和给委员会的 200 词综述。",
+    "evidence": "比较 AI 最初摘要和自己的修订解释，逐项列明来源行、测量时点与比较对象。",
+    "rubric": [
+      "矩阵将喜好与实际回忆表现分开。",
+      "合并任何结果前，对照研究文本核实 AI 提取的时间、比较对象及未报告字段。",
+      "综述解释一个表面矛盾和一个研究尚未解答的问题。"
+    ],
+    "cases": []
+  }
+}

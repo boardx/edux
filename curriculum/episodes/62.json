@@ -1,0 +1,131 @@
+{
+  "id": 62,
+  "hook": [
+    "What did the kitchen weigh?",
+    "食堂到底称了多少？"
+  ],
+  "scene": [
+    "One ticket identifies one collection. The rows read A 1.2 kg, B 800 g, B 800 g, C 0 kg, D 450 unitless, E blank, F 0.5 kg. What can you publish?",
+    "每张票对应一次收集。台账为 A 1.2 kg、B 800 g、B 800 g、C 0 kg、D 450 无单位、E 空白、F 0.5 kg。可以公布多少？"
+  ],
+  "claim": [
+    "AI reports a complete 2.95 kg by treating D as grams and E as zero.",
+    "AI 把 D 当成克，把 E 当成零，报告完整总量为 2.95 千克。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Missing reading",
+        "缺失读数"
+      ],
+      "text": [
+        "Ticket E proves a second empty collection.",
+        "E 票证明还有一次收集量为零。"
+      ],
+      "valid": false,
+      "why": [
+        "A blank contains no measurement, whereas C explicitly records zero.",
+        "空白没有提供测量结果，只有 C 明确记录了零。"
+      ]
+    },
+    {
+      "name": [
+        "Known weight",
+        "已知重量"
+      ],
+      "text": [
+        "Four confirmed tickets contribute 2,500 grams in total.",
+        "四张已确认的票合计 2,500 克。"
+      ],
+      "valid": true,
+      "why": [
+        "A, B, C and F contribute 1,200, 800, zero and 500 grams respectively.",
+        "A、B、C、F 分别为 1,200、800、0 和 500 克。"
+      ]
+    },
+    {
+      "name": [
+        "Ticket count",
+        "票数"
+      ],
+      "text": [
+        "The second B adds another 800 grams.",
+        "第二条 B 记录应再加 800 克。"
+      ],
+      "valid": false,
+      "why": [
+        "The repeated identifier and measurement describe the same collection under the ticket rule.",
+        "按照票据规则，编号和重量相同的两行对应同一次收集。"
+      ]
+    }
+  ],
+  "twist": [
+    "Staff confirm D was 450 g and E was zero. Ticket G appears as 0.8 kg and 800 g. What total do you release?",
+    "员工确认 D 为 450 克、E 为零。新票 G 分别以 0.8 千克和 800 克导入。应发布什么总量？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Report 2,950 g after dropping G as a match for B.",
+        "G 和 B 等重，去掉 G，报告 2,950 克。"
+      ],
+      "why": [
+        "B and G have distinct IDs, so their equal weights still represent separate collections.",
+        "B 与 G 编号不同，重量相同也属于两次收集。"
+      ]
+    },
+    {
+      "text": [
+        "Report 4,550 g by adding both G rows.",
+        "两条 G 都计入，报告 4,550 克。"
+      ],
+      "why": [
+        "Converting kilograms to grams shows the two G entries describe one 800 g collection.",
+        "统一换算为克后，两条 G 记录是同一次 800 克的收集。"
+      ]
+    },
+    {
+      "text": [
+        "Report 3,750 g and retain all seven ticket IDs.",
+        "报告 3,750 克，保留七个票号。"
+      ],
+      "why": [
+        "Confirmed additions are 450, zero and 800 grams, with both measured zeros retained in the count.",
+        "确认新增 450、0 和 800 克，两个实测零值也都计入票数。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How would you handle two different weights attached to one ticket ID?",
+    "同一票号出现两个不同重量时，你会怎样处理？"
+  ],
+  "zh": {
+    "seed": "在虚构的 Lime Street 食堂，每次收集对应一张票，导入时可能重复。七行依次为 A 1.2 kg、B 800 g、B 800 g、C 0 kg、D 450 无单位、E 空白、F 0.5 kg。实测零值有效。只有员工可以补充缺失的单位或读数。",
+    "sessions": [
+      "先自己标注七行数据，再对照 AI 清理助手对重复、空白和零值的处理。",
+      "建立换算为克的单位字典，用 AI 对 P、Q、R 的换算建议测试复核规则。",
+      "用秤的量程检验 AI 给出的三种情境，说明公开报告可以纳入哪些假设。",
+      "应用签字确认的更正，质疑 AI 对重复 G 记录的审计，并请同事独立复算小计。"
+    ],
+    "prompts": [
+      "请扮演数据清理员，保留原始读数，逐行按编号提出处理状态。标出需要食堂员工决定的事项，不要给出总数。",
+      "请拟一张简洁的单位换算表，展示 P、Q、R 的换算或异常情况，并解释用哪些字段识别重复记录。",
+      "请分别模拟排除 D、将 D 视为克和视为千克的结果，单独处理 E。说明 25 千克量程对各情境的影响，不要起草公告。",
+      "请检查修订后的台账，找出重量相同、票号重复以及更正时可能遗漏的零值。指出需要复算的行，不要给出最终小计。"
+    ],
+    "outcome": "将模型建议逐项对照原始食堂台账，说明哪些克数可以计入公开小计。",
+    "artifact": "带版本记录的工作簿，含 AI 处理清单、人工改判、原始行、更正和独立复算的小计。",
+    "evidence": "提交模型最初的逐行分类和更正台账，用票据证据解释 B、C、D、E 及两条 G 记录的处理。",
+    "rubric": [
+      "每个源数据行都保留编号、原始值和处理结果。",
+      "复核人按票号核对 AI 的更改，统一换算成克并确认每张有效票只计一次。",
+      "报告区分实测零值与缺失值，提出具体补正请求。"
+    ],
+    "cases": [
+      "Lime Street 现在接受 g、gram、grams 表示克，kg、kilograms 表示千克。忽略单位两端空格和字母大小写。同一票号、同一重量只计一次。同一票号读数不同，两条均交员工复核。另用三行练习，不计入正式台账。P 为 0.30 KG，Q 为 300 grams，R 为 2 bags。",
+      "报告编辑想用最常见单位补齐 D，并将 E 的空白改成零。每张票的称重上限为 25 千克。D 仍只写着 450，没有单位，E 的记录还未找到。食堂希望在批准公开数字前比较各种解释。",
+      "14:00 值班负责人 Sam 确认 D 为 450 g，E 实测为 0 kg。14:10 新增 G 为 0.8 kilograms。14:15 G 再次以 800 g 导入。复核人拿到原始七行、上述三次更新和你的规则。换算后同票同重只计一次。"
+    ]
+  }
+}

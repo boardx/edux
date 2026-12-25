@@ -1,0 +1,127 @@
+{
+  "id": 15,
+  "hook": [
+    "Thirteen points ahead",
+    "高出十三分的真相"
+  ],
+  "scene": [
+    "Students chose whether to use a revision app. Users went from 80 to 85, others from 65 to 72. What do the scores establish?",
+    "学生自选是否使用复习应用。使用者均分从 80 到 85，其他人从 65 到 72。分数能说明什么？"
+  ],
+  "claim": [
+    "AI claims the app gave users a 13-point advantage.",
+    "AI 声称这款应用让使用者取得了 13 分的优势。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Final gap",
+        "最终分差"
+      ],
+      "text": [
+        "Users finished thirteen points above the others.",
+        "使用者最终均分比其他人高 13 分。"
+      ],
+      "valid": true,
+      "why": [
+        "The final means differ by 85 minus 72, which equals 13.",
+        "最终均分之差为 85 减 72，即 13。"
+      ]
+    },
+    {
+      "name": [
+        "Gain comparison",
+        "进步幅度"
+      ],
+      "text": [
+        "Users improved two points more than nonusers.",
+        "使用者比未使用者多进步 2 分。"
+      ],
+      "valid": false,
+      "why": [
+        "Users gained five and others seven, so the difference favors nonusers.",
+        "使用者进步 5 分，其他人进步 7 分，后者多进步 2 分。"
+      ]
+    },
+    {
+      "name": [
+        "App effect",
+        "应用效果"
+      ],
+      "text": [
+        "The app caused the entire final gap.",
+        "最终分差全部由应用造成。"
+      ],
+      "valid": false,
+      "why": [
+        "Users already led by 15 points before using the app, and participation was voluntary.",
+        "使用者在使用前已领先 15 分，且参与出于自愿。"
+      ]
+    }
+  ],
+  "twist": [
+    "Of 80 learners, 40 receive a random invitation and ten decline. Which comparison estimates the effect of offering access?",
+    "80 人中随机邀请 40 人，10 人拒绝。怎样比较才能估计发出邀请的效果？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Compare the 30 acceptors with the 40 uninvited.",
+        "比较 30 名接受者与 40 名未受邀者。"
+      ],
+      "why": [
+        "Dropping decliners selects participants by a decision made after assignment.",
+        "剔除拒绝者会按分组后的个人决定筛选样本。"
+      ]
+    },
+    {
+      "text": [
+        "Move all ten decliners to the uninvited group.",
+        "把 10 名拒绝者都移到未受邀组。"
+      ],
+      "why": [
+        "Decliners still received the offer, so the reassignment mislabels their exposure.",
+        "拒绝者依然收到过邀请，转组会错误标记他们的经历。"
+      ]
+    },
+    {
+      "text": [
+        "Compare all 40 invited with all 40 uninvited.",
+        "比较全部 40 名受邀者与 40 名未受邀者。"
+      ],
+      "why": [
+        "Original assignment preserves the randomized comparison of offering access, including refusals.",
+        "保留原分组才能比较随机发出邀请的效果，包括拒绝的情况。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What else would you need to learn about students who chose the app voluntarily?",
+    "你还需要了解哪些关于自愿使用该应用学生的信息？"
+  ],
+  "zh": {
+    "seed": "一门虚构课程允许学生自选复习应用。满分 100 分，自愿使用者均分从 80 升至 85，其他人从 65 升至 72。各组参加相同测评，未随机分配。",
+    "sessions": [
+      "先绘制因果图，再与模型对自愿使用应用的解释比较。",
+      "逐对相减虚构的均分，核验 AI 计算的最终分差和进步幅度差。",
+      "40 名受邀者中有 10 人拒绝，检验 AI 提出的随机邀请新方案，决定保留哪些人。",
+      "回应 AI 对营销说法的质疑，向系主任独立解释选择效应。"
+    ],
+    "prompts": [
+      "提出一个可能同时影响应用使用和最终表现的因素，描述它在图中引出的两条箭头。",
+      "分别只用最终成绩和使用成绩变化量作比较，列出减法以供核验。",
+      "新一轮从 80 人中随机邀请 40 人，10 人拒绝。质疑剔除拒绝者的分析，为估计邀请效果提出应保留的组别。",
+      "质疑拟议宣传语是否夸大因果关系。追问先前成绩和拒绝邀请会怎样影响解读，不代写宣传语。"
+    ],
+    "outcome": "比较最终成绩、变化量和随机邀请能够识别的效果，审核 AI 关于应用成效的主张。",
+    "artifact": "带 AI 主张批注的因果图和表格、修订后的邀请设计及更正的宣传语。",
+    "evidence": "提交 AI 原始和修订后的解释、手算的组间差异，以及说明邀请改变了哪条选择路径的图。",
+    "rubric": [
+      "图中显示一个可能同时影响应用使用和结果的原因。",
+      "独立核验 AI 计算的最终 13 分差距，以及未使用者多进步的 2 分。",
+      "比较方案说明分配的内容及能够估计的效果。"
+    ],
+    "cases": []
+  }
+}

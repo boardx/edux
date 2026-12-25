@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    7.5,
+    7,
+    7,
+    7
+  ],
+  "problem": "第八题从访客通行跳至入学数据，误以为 33 人就是工作坊受益人数。",
+  "source": "https://files.eric.ed.gov/fulltext/EJ1194134.pdf#page=2",
+  "finding": "Page 和 Gehlbach 的 3.3 个百分点来自已承诺入学者，不能外推到咨询台。",
+  "change": "给第八项加运营决策背景与两张读图说明。",
+  "check": "滑块区明确 14 是电话需求，1,000 是演算人数。",
+  "next": "排班和授权冲突时如何追问？",
+  "patch": {
+    "lens": [
+      [
+        "Each agent adds four calls. Watch the first moment capacity reaches 14. Spare slots are fine.",
+        "每名专员增加四个电话名额，观察容量何时首次覆盖 14 通，可有余量。"
+      ],
+      [
+        "Dots represent extra timely enrolments among 1,000 hypothetical students. Read the slider as people, not percentage points.",
+        "点阵表示假设的千人中增加的按时入学人数。滑块单位是人，题干差值单位是百分点。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 8,
+        "task": [
+          "A manager wants a projection for this desk. First scale the research result to the hypothetical cohort only. What is the extra count?",
+          "主管想预测服务台成效。先只把研究差值换算到假设的入学群体，新增多少人？"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    7.5,
+    7,
+    7,
+    7
+  ],
+  "problem": "小数换算已有示范，第四题却称 NaN 为原字段，容易被抄回空白的第 6 行。",
+  "source": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isna.html",
+  "finding": "pandas 的 isna 会标出 NaN，空字符串默认不属于缺失值。保留模拟导入器两种表示。",
+  "change": "分开导入器显示和只读原表，补两次秤面说明。",
+  "check": "E 保留空白原件，克数和砝码各有读法。",
+  "next": "需要哪些错误恢复措施？",
+  "patch": {
+    "edits": [
+      {
+        "step": 4,
+        "task": [
+          "Classify each working value before cleanup. E is blank in the source. The importer displays its missing number as NaN.",
+          "给清洗前的工作值分类。原件 E 为空白，导入器用 NaN 显示缺失的数值。"
+        ]
+      }
+    ],
+    "lens": [
+      [
+        "The slider counts weights. The scale shows the same setting in grams. Move one step and check that the display changes by 50 g.",
+        "滑块读枚数，秤面读克数。移动一格，检查秤面是否变化 50 克。"
+      ],
+      [
+        "Read the grams beneath the tickets. Start with the four confirmed before the reply, then add only the change from D using 50 g steps.",
+        "看票据下方的克数。从回执前确认的四票开始，以每步 50 克补入 D 带来的增量。"
+      ]
+    ]
+  }
+}

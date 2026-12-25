@@ -1,0 +1,37 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7.5,
+    8
+  ],
+  "problem": "第 5 题错序后显示 B 重传提示，F 应该预览拆分后的数字与单位。",
+  "source": "https://openrefine.org/docs/manual/cellediting",
+  "finding": "OpenRefine 建议用预览确认转换正确。模拟在工作副本逐行核对原文。",
+  "change": "重写上半程纠错，串起副本、转换、重放。",
+  "check": "从 F 原文能复述换算顺序，D 单格修正可追溯。",
+  "next": "能否发现小计正确却票数有误？",
+  "patch": {
+    "rescue": [
+      [
+        "Leave the source untouched. On a copy check the row ID, reading and unit before changing anything. Look up the multiplier only after finding the unit.",
+        "保留原件。先在副本核行号、读数与单位，找出单位后才能查倍率。"
+      ],
+      [
+        "If the full export has only two rows, clear source filters and check all seven. After S5 only E should remain in the review queue.",
+        "若完整导出只有两行，清除原始视图筛选并核对七行。S5 回执后待核队列只剩 E。"
+      ]
+    ],
+    "bridge": [
+      [
+        "Preview F alongside its source. Which part selects the multiplier and which part gets multiplied?",
+        "将 F 副本与原件并排预览。哪部分决定倍率？哪部分乘上倍率？"
+      ],
+      [
+        "Start the change log from L3. Add the S5 correction as a separate action and recount measured tickets before signing.",
+        "从 L3 开始记变更日志，S5 更正另记一步。签核前重数实测票。"
+      ]
+    ]
+  }
+}

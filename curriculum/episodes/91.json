@@ -1,0 +1,131 @@
+{
+  "id": 91,
+  "hook": [
+    "A ten-point illusion",
+    "十分之差证明了什么？"
+  ],
+  "scene": [
+    "Workshop volunteers went from 78 to 84. Students who stayed away went from 68 to 74. What could you tell a class about the workshop’s effect?",
+    "自愿参加工作坊的学生从 78 分升到 84 分，没参加的从 68 分升到 74 分。你能向全班说明什么效果？"
+  ],
+  "claim": [
+    "The ten-point final gap is the workshop’s effect.",
+    "最后相差 10 分，就是工作坊带来的效果。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Starting gap",
+        "初始差距"
+      ],
+      "text": [
+        "Volunteers already led by ten points.",
+        "参加者原本就领先 10 分。"
+      ],
+      "valid": true,
+      "why": [
+        "Before the workshop, 78 minus 68 was already ten.",
+        "工作坊之前，78 减去 68 已经是 10。"
+      ]
+    },
+    {
+      "name": [
+        "Gains",
+        "进步幅度"
+      ],
+      "text": [
+        "Both groups gained six points on average.",
+        "两组平均都提高了 6 分。"
+      ],
+      "valid": true,
+      "why": [
+        "Subtracting each starting score gives 84 − 78 = 6 and 74 − 68 = 6.",
+        "分别减去初始分数，84 − 78 = 6，74 − 68 = 6。"
+      ]
+    },
+    {
+      "name": [
+        "Counterclaim",
+        "相反判断"
+      ],
+      "text": [
+        "Equal gains prove the workshop had no effect.",
+        "涨幅相等证明工作坊毫无效果。"
+      ],
+      "valid": false,
+      "why": [
+        "Students chose attendance, so we cannot see how the same volunteers would have done without it.",
+        "学生自行决定参加与否，我们看不到同一批参加者如果没去会怎样。"
+      ]
+    }
+  ],
+  "twist": [
+    "App users gained 14, others eight. Only users were offered coaching. What conclusion should earn full credit?",
+    "应用使用者提高 14 分，其他人提高 8 分。只有使用者受邀参加辅导。哪种判断应得满分？"
+  ],
+  "options": [
+    {
+      "text": [
+        "The app caused all 14 points.",
+        "应用带来了全部 14 分提升。"
+      ],
+      "why": [
+        "This assigns every gain to the app and overlooks changes among other students.",
+        "把全部涨幅都归给应用，忽略了其他学生也在进步。"
+      ]
+    },
+    {
+      "text": [
+        "Users gained six more, with coaching a possible explanation.",
+        "使用者多进步 6 分，辅导可能是原因之一。"
+      ],
+      "why": [
+        "The gain difference is observable and coaching remains a rival explanation.",
+        "涨幅差可以直接算出，辅导仍是一种可能的解释。"
+      ]
+    },
+    {
+      "text": [
+        "Coaching caused the six-point difference.",
+        "辅导造成了 6 分差异。"
+      ],
+      "why": [
+        "An invitation does not establish who attended or the effect of coaching.",
+        "发出邀请不能说明谁参加了，也不能确定辅导的效果。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What comparison would help you separate the app’s contribution from coaching?",
+    "怎样设计比较，能帮助你分辨应用与辅导各自的作用？"
+  ],
+  "zh": {
+    "seed": "模拟的杜松大学（Juniper University）有 20 名学生自愿参加图书馆工作坊，另有 20 人未参加。参加者平均分从 78 变为 84，其他人从 68 变为 74。投影上的 AI 解释是“工作坊让分数提高了 10 分，因为参加者最后领先 10 分”。研讨课有一台投影仪和纸张，学生没有登录账号。",
+    "sessions": [
+      "先解释工作坊分差，再根据起始成绩和自愿报名方式检验 AI 导师的提问。",
+      "检查 AI 对提前泄露答案的点评，比较纸面与投影版本要求的推理。",
+      "以 AI 学生误以为“效果为零”的观点教一节 15 分钟的课，记录两名同伴如何修订判断。",
+      "回应 AI 对新应用题的审查，独立评定三份回答并解释一处教学改动。"
+    ],
+    "prompts": [
+      "扮演善于质疑的导师，根据所给数据和报名方式对工作坊效果提出两个短问题。将计算和结论留给学习者。",
+      "检查问题 A、B 和印刷标题有无泄露答案。给出一个适合屏幕和纸面的中立追问。",
+      "扮演坚称两组涨幅相同就证明工作坊效果为零的学习者。用两句话陈述理由供教师追问，不要自行纠正。",
+      "审查应用新案例的离堂题。询问学习者能否只重复数字而不谈辅导邀请，不要给三份回答打分。"
+    ],
+    "outcome": "用 AI 生成的误解教授因果比较，并独立测量向新案例迁移的效果。",
+    "artifact": "计时课程、标注后的 AI 问题、修订后的等效纸质版和已评分的迁移测验。",
+    "evidence": "提交最初教学顺序、标注过的 AI 问题及修订版，附两名学习者的回答和独立评分的迁移测验。",
+    "rubric": [
+      "用独立计算检查 AI 导师措辞，在展示模型论断前记录学习者的判断。",
+      "为没有设备或 AI 账号的参与者提供等效路径。",
+      "用新例子检验学习者能否提出合理的其他解释。"
+    ],
+    "cases": [
+      "杜松大学工作坊组从 78 分升到 84 分，另一组从 68 分升到 74 分。学生自行决定是否参加。投影上的助手给出两道题。A 问“既然两组都涨了 6 分，为什么说效果是 10 分不对？”B 问“利用全部四个数字，可以做哪些比较？”纸质材料当前在表格上方印着“涨幅相同”。教师可在屏幕上分步显示，也可以折叠纸张逐步揭示信息。",
+      "三位同事各教一次工作坊案例。学生必须先作答再看 AI 解释。观察员记录时间并寻找推理证据。两种初始观点为“10 分证明有效”和“自愿参加的人可能本来就领先”。第三位持怀疑态度的学习者说“涨幅相同证明没有任何效果”。各组都须通过投影或纸张检查同一条由 AI 生成的错误论断。",
+      "另一个院系提供自愿使用的记忆卡应用。使用者从 62 分升到 76 分，未使用者从 58 分升到 66 分。只有使用者同时受邀参加周末辅导。AI 标题称应用造成了 10 分优势。三份离堂回答为 A“76 减 66 就证明了 10 分”，B“涨幅是 14 和 8，所以应用贡献了 6 分”，C“使用者多涨了 6 分，但辅导或自主选择都可能解释这一差距”。"
+    ]
+  }
+}

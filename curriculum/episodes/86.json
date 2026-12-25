@@ -1,0 +1,127 @@
+{
+  "id": 86,
+  "hook": [
+    "Where did four hours go?",
+    "省下的四小时去哪了？"
+  ],
+  "scene": [
+    "For 60 replies, drafting drops from six minutes each to two. Review adds three minutes each plus 12 eight-minute corrections. Did labor fall?",
+    "60 条答复的起草时间从每条 6 分钟降到 2 分钟，但每条增加 3 分钟复核，另有 12 次各 8 分钟的返工。总工时降了吗？"
+  ],
+  "claim": [
+    "The team saves four hours per shift.",
+    "全组每班节省 4 小时。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Drafting",
+        "起草"
+      ],
+      "text": [
+        "Drafting takes 240 fewer minutes.",
+        "起草少用了 240 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "Each of 60 drafts saves four minutes.",
+        "60 份草稿每份节省 4 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Review",
+        "复核"
+      ],
+      "text": [
+        "Review and corrections total 276 minutes.",
+        "复核和返工合计 276 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "Review takes 60 × 3 minutes and correction takes 12 × 8 more.",
+        "复核用时 60 × 3 分钟，返工还需 12 × 8 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Shift total",
+        "全班工时"
+      ],
+      "text": [
+        "The new shift takes 300 minutes including corrections.",
+        "新流程连同返工共需 300 分钟。"
+      ],
+      "valid": false,
+      "why": [
+        "Drafting and review alone take 300 minutes, with 96 correction minutes still to add.",
+        "仅起草和复核就需 300 分钟，还要加上 96 分钟返工。"
+      ]
+    }
+  ],
+  "twist": [
+    "Only six replies need correction next shift. What changes against the original 360 minutes, excluding coaching?",
+    "下一班只有 6 条需要返工。不算带教，相比原来的 360 分钟有什么变化？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Save 60 minutes.",
+        "节省 60 分钟。"
+      ],
+      "why": [
+        "This compares 360 to 300 and overlooks the six corrections.",
+        "这样只比较了 360 与 300，忽略了 6 次返工。"
+      ]
+    },
+    {
+      "text": [
+        "Save 12 minutes.",
+        "节省 12 分钟。"
+      ],
+      "why": [
+        "The revised total is 120 + 180 + 48 = 348 minutes.",
+        "新工时为 120 + 180 + 48 = 348 分钟。"
+      ]
+    },
+    {
+      "text": [
+        "Spend 36 more minutes.",
+        "多花 36 分钟。"
+      ],
+      "why": [
+        "That result uses the previous shift’s 12 corrections instead of six.",
+        "这是按上一班 12 次返工算出的结果，本班只有 6 次。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you measure coaching time that the reply ledger leaves out?",
+    "答复台账没有记录带教，你会如何测量这部分工时？"
+  ],
+  "zh": {
+    "seed": "模拟服务台每班处理 60 条答复。初级员工原来每条用 6 分钟。使用 AI 后，初级员工每条起草用 2 分钟，高级顾问每条复核用 3 分钟，另有 12 条各需高级顾问再花 8 分钟纠正。带教时间未测量。",
+    "sessions": [
+      "先预测人员工时变化，再查看 AI 经理只考虑起草时间的估算。",
+      "手工还原 AI 班次台账，计入全部 60 次复核和 12 次纠正，说明工时如何在岗位间转移。",
+      "核查 AI 对 6 次及 18 次返工的估算，采访同伴了解模拟顾问对带教的担忧。",
+      "回应模型对工作量的质疑，论证一周排班试点，分别衡量带教和纠正工时。"
+    ],
+    "prompts": [
+      "作为经理，只依据初级员工起草时间的变化说明节省的工时。展示算式及估算范围。",
+      "将估算扩展为班次台账，列出初级员工起草、高级顾问复核和纠正的工时。标注未测量的工作，不虚构时长。",
+      "分别测试 6 次和 18 次返工的班次。扮演新顾问，提出一项总工时无法回答的培训疑问。",
+      "用一个有关员工负担和一个有关学习机会的问题质疑一周试点方案。保留排班决定给团队。"
+    ],
+    "outcome": "对照不同岗位的劳动核查 AI 节省工时的说法，并检验返工频次的影响。",
+    "artifact": "标注后的 AI 节时判断、修订用工台账和员工咨询计划。",
+    "evidence": "提交初始工时预测、AI 起草时间估算和修订岗位台账，手工核算 6、12、18 次返工的总时长。",
+    "rubric": [
+      "按每班分钟数独立核查 AI 节时估算，计入全部四项时间输入。",
+      "指出各类工作量增加或减少的岗位。",
+      "用一种合理的返工频次变化检验建议。"
+    ],
+    "cases": []
+  }
+}

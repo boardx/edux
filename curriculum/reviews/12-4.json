@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "第七题的八个着色方块看似指 01 至 08，我会误把不合格的 03 计入。",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/help/",
+  "finding": "PubMed 说明排序会改变首先显示的记录。模拟索引以编号排序，需要分清名次和身份。",
+  "change": "标明两张图的单位，要求登记真实合格编号。",
+  "check": "数值区说明色块仅为计数，复盘里可核验两页。",
+  "next": "从一个漏检能否追出关键词缺口？",
+  "patch": {
+    "lens": [
+      [
+        "The dots are a percentage scale, not articles. First count all returned titles, then count the eligible ones among those hits.",
+        "点阵是百分比刻度。先数全部返回的标题，再数其中合格数。"
+      ],
+      [
+        "Shaded boxes count titles. Their positions do not identify eligible records. Check the actual IDs on both pages.",
+        "色块只表示数量，位置不能识别合格编号。请核对两页实际 ID。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 7,
+        "transfer": [
+          "List eligible IDs from both pages. Which ID moves to page two under descending order?",
+          "列出两页合格编号。倒序时哪些编号移到第二页？"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    8.5,
+    7,
+    7.5,
+    7.5
+  ],
+  "problem": "后测图从 70 起绘，容易把很小的分数差看成巨大的倍数变化。",
+  "source": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+  "finding": "英国政府统计图表指南提示截断数轴会影响视觉判断，局部对照可使用点图。",
+  "change": "把定位数、单位换算和解释限制写在图旁。",
+  "check": "第六题调整一个单位，图旁提示等于 0.01 分，并写明起点。",
+  "next": "如何辨别分母更正时两边是否同时扣减？",
+  "patch": {
+    "lens": [
+      [
+        "Each circle is one reply. Count filled circles against all circles before setting the percentage. Attendees include nonrespondents.",
+        "每个圆代表一份回复。用着色圆数对照全部圆数，切勿把未回复者放进这个分母。"
+      ],
+      [
+        "The scale starts at 70. Compare labels by subtraction, not the apparent height ratio. One tick is 0.01 point. Align the adjustable value with the treatment mean.",
+        "数轴从 70 开始。用标注数值相减，不凭图形高度判断倍数。一格是 0.01 分，让可调值对齐干预组均分。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 6,
+        "why": [
+          "75.160 − 71.920 = 3.240 points, or 324 hundredths. The chart zooms above 70. A score difference gives no pass counts or rate.",
+          "75.160 − 71.920 = 3.240 分，即 324 个百分之一分。图中放大了 70 分以上区间。均分差无法提供通过人数或通过率。"
+        ]
+      }
+    ]
+  }
+}

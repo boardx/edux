@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    8.5,
+    7,
+    7,
+    7.5
+  ],
+  "problem": "原题明确后仍不清楚四项核验指哪四项，很可能只查作者、页码等元数据。",
+  "source": "https://www.crossref.org/documentation/retrieve-metadata/simple-text-query/",
+  "finding": "Crossref 查询可能返回多个 DOI 候选项，文献身份匹配仅是核查的一部分。",
+  "change": "开场区分身份、人群、指标、因果证据，并把映射放入第二题反思。",
+  "check": "能指出真实 DOI 不能代替原表。",
+  "next": "怎样练习比较两个来源的适用性？",
+  "patch": {
+    "brief": [
+      "You clear a headline for the student paper. Open four audit lines for source identity, who was observed, what was measured and what supports a causal change. A DOI helps only with the first. Defend the revised slide against each line.",
+      "你负责校报终审。分四栏核查来源身份、实际人群、测量指标、因果变化依据。DOI 只帮你核实第一栏。修订幻灯片后，逐项准备答辩。"
+    ],
+    "edits": [
+      {
+        "step": 2,
+        "transfer": [
+          "Which of your four audit lines can A and B support? Give the exact locations.",
+          "A、B 能支持四栏中的哪些判断？给出确切行号。"
+        ]
+      }
+    ]
+  }
+}

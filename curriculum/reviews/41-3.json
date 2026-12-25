@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    7.5,
+    7,
+    7,
+    7
+  ],
+  "problem": "320 像素下第 4 项的四格是滑块量程，圆环却按整分钟。第 9 项仍有四格，但已变成信息字段。",
+  "source": "https://www.nngroup.com/articles/gui-slider-controls/",
+  "finding": "滑块适合探索范围，精确命中单个刻度较难。明确目标读数、量纲与细调方法可以减少盲拖。",
+  "change": "解释两套刻度并给出逐格核对动作。",
+  "check": "学生知道第 4 项核对总计而第 9 项按整字段，能用加减逐格微调。",
+  "next": "同分情境下能否发现遗漏的关键事实？",
+  "patch": {
+    "lens": [
+      [
+        "Drag for cue seconds, then use + or − to fine-tune. The four strips span the 30-second control. The dial uses a full minute. Check Total with the fixed reading included.",
+        "拖动调提示秒数，用加减微调。四条横格覆盖滑块的 30 秒量程，圆环按整分钟计。核对含固定阅读时间的总计。"
+      ],
+      [
+        "Here each strip is one complete field. Slide until the field count is a whole number. Then name the missing field separately.",
+        "这里每格代表一个完整字段。调到字段数为整数，再单独说出漏掉的字段。"
+      ]
+    ]
+  }
+}

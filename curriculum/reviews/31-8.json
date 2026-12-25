@@ -1,0 +1,41 @@
+{
+  "scores": [
+    8.5,
+    9,
+    8,
+    8,
+    8.5
+  ],
+  "problem": "采购人能算首周提速，但没有分层判断“通过试点”“有权报价”“已收款”的作品自检。",
+  "source": "https://www.nist.gov/itl/ai-risk-management-framework",
+  "finding": "NIST 风险管理框架把可信度贯穿评估与使用。选数据、验结果与移交审批的检查项为本练习所拟。",
+  "change": "把采购建议改为三个可查的交付条件，补审批纠错。",
+  "check": "归档自检能逐项标出可用输入、分项时间和甲乙采购结论。",
+  "next": "换成略有超时的试点，能否坚持逐周审核？",
+  "patch": {
+    "criteria": [
+      [
+        "My revised headline uses approved totals and separates visits from distinct people.",
+        "修正标题只用获准合计数，区分人次与人数。"
+      ],
+      [
+        "I show both weeks against manual time and identify the part saved in drafting for A’s first week.",
+        "两周都与人工计时比较，并标出甲首周起草节省的部分。"
+      ],
+      [
+        "I justify a decision for A and B separately. Quote, order and payment remain distinct.",
+        "分别论证甲乙决策，区分报价、下单和付款。"
+      ]
+    ],
+    "rescue": [
+      [
+        "Find the two published totals first. Label every new number by unit and reporting week.",
+        "先找两项公开总数。给新数字标上单位和统计周。"
+      ],
+      [
+        "Trace the document trail. A timing log can support a request. It cannot serve as a purchase order or a receipt.",
+        "追查单据。计时表能支持提出申请，无法充当订单或收款凭证。"
+      ]
+    ]
+  }
+}

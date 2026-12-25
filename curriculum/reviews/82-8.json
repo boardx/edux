@@ -1,0 +1,31 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "最后一题的8份与120分钟计划的21份、两校200人同时出现在作品里，误当同一样本。",
+  "source": "https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+  "finding": "NIST 指出小样本比例的正态近似可能不准确。区分已有样本和未来计划。",
+  "change": "标记表格口径与独立样本。",
+  "check": "作品可单列两个分母及无法外推的结果。",
+  "next": "哪些证据支撑公平判断？",
+  "patch": {
+    "bridge": [
+      [
+        "Keep a row per campus with all applicants, qualified applicants and qualified admits. Name the skill your labels should measure.",
+        "每校留一行申请人、合格者与合格录取人数。写明标签应测的能力。"
+      ],
+      [
+        "Keep track composition, the eight-file illustration and the future audit separate from the original cohort.",
+        "方向构成、八份样本和拟议复核各自成段，不能混入原队列。"
+      ]
+    ],
+    "template": [
+      "AI claim ___\nAll applicants N ___ S ___\nQualified N ___ S ___\nAfter relabelling ___\nJob sample ___\nFirst and repeat reads ___ minutes\nIndependent small sample and limits ___",
+      "AI 标题___\n全体申请人 北___南___\n合格者 北___南___\n复判后___\n岗位样本___\n初审和复审___分钟\n独立小样本及限制___"
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 13,
+  "hook": [
+    "The absent twelfth learner",
+    "缺席的第十二位同学"
+  ],
+  "scene": [
+    "Two groups enroll twelve each. Eleven paired learners score 88 total and twelve solo learners score 84. The plan uses observed scores. Which comparison holds?",
+    "两组各 12 人。结伴组 11 人共得 88 分，独学组 12 人共得 84 分。方案规定只用实测分数，怎样比较？"
+  ],
+  "claim": [
+    "AI adds a zero for the absent learner and reports a one-third-point gap.",
+    "AI 给缺席者补了零分，并称两组差三分之一分。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Paired mean",
+        "结伴组均分"
+      ],
+      "text": [
+        "The mean of observed paired scores is eight.",
+        "结伴组实测均分为 8 分。"
+      ],
+      "valid": true,
+      "why": [
+        "Eighty-eight points divided among eleven observed learners gives eight.",
+        "88 分除以 11 名实测者，等于 8 分。"
+      ]
+    },
+    {
+      "name": [
+        "Missing quiz",
+        "缺考记录"
+      ],
+      "text": [
+        "The absent learner recalled zero meanings.",
+        "缺席者没记住任何词义。"
+      ],
+      "valid": false,
+      "why": [
+        "An absent quiz supplies no observation of recall.",
+        "缺考没有提供记忆表现的观测值。"
+      ]
+    },
+    {
+      "name": [
+        "Planned gap",
+        "原定比较"
+      ],
+      "text": [
+        "The planned mean difference is one point.",
+        "按原方案两组均分相差 1 分。"
+      ],
+      "valid": true,
+      "why": [
+        "The solo mean is 84 divided by 12, or seven, one below eight.",
+        "独学组 84 除以 12 等于 7，比 8 少 1 分。"
+      ]
+    }
+  ],
+  "twist": [
+    "After seeing results, AI suggests comparing morning learners only. How should this enter the report?",
+    "看过结果后，AI 建议只比较早晨学习的人。报告里该怎么处理？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Keep the planned comparison and label the new idea exploratory.",
+        "保留原定比较，把新想法标为探索性。"
+      ],
+      "why": [
+        "Readers can distinguish the question chosen in advance from one prompted by results.",
+        "读者能区分事前确定的问题和受结果启发的新问题。"
+      ]
+    },
+    {
+      "text": [
+        "Replace the original comparison if the subgroup gap grows.",
+        "子组差距更大时就替换原比较。"
+      ],
+      "why": [
+        "Choosing the target after seeing its size defeats the original commitment.",
+        "看到差异大小后再定目标，违背了原先的约定。"
+      ]
+    },
+    {
+      "text": [
+        "Date the new question as part of the original plan.",
+        "把新问题记成原方案的一部分。"
+      ],
+      "why": [
+        "The timing would conceal that the question emerged after inspection.",
+        "这个时间记录会掩盖问题是在查看结果后才提出的。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How would you design the next trial to investigate the morning-study idea independently?",
+    "如何设计下一轮试验，独立验证早晨学习的想法？"
+  ],
+  "zh": {
+    "seed": "模拟班级有 24 人学习十个新术语。12 人两两结对，12 人独自学习，时长均为 15 分钟。一周后无提示测验，每回忆出一个词义得一分。待检验说法是“学习伙伴能提高学习效果”。尚无全班成绩。",
+    "sessions": [
+      "先明确“有帮助”的含义，再比较 AI 对一周后十个术语测验给出的两个方案。",
+      "给 24 人设计等长的 15 分钟流程，与同伴用 6、8、10 分的样例检验 AI 的质疑。",
+      "引入一名缺席者，比较模型方案，查看结果前写入缺失分数规则并注明日期。",
+      "读 AI 质疑中的模拟总分，按预定规则计算差异并解释预测与探索的区别。"
+    ],
+    "prompts": [
+      "为该研究主张提出两种可测量的解释，指出“提高学习效果”留下的一项未定选择。",
+      "检查方案中有无时长不等、分组偏差或评分不清。用独立练习分数 6、8、10 测试计算。",
+      "假设结伴组少一份测验。解释两种合理的差距报告方式，询问如何在看分数前声明规则。",
+      "给定模拟结果，结伴组 11 人总分 88，独学组 12 人总分 84。质疑缺失值的处理，追问子组问题是否预先计划，不报告最终效应。"
+    ],
+    "outcome": "用练习分数检验 AI 质疑后，事先确定结伴学习实验的评分规则。",
+    "artifact": "带日期的方案、模型质疑、核实过的评分样例、修订日志和独立分析。",
+    "evidence": "保留 AI 最初的质疑、带时间戳的方案及缺失分数修订，让同伴用总分复现比较结果。",
+    "rubric": [
+      "假设明确组别、时间、结果变量和预期方向。",
+      "查看模拟总分前，注明日期的分析通过独立核算练习样例解决一项 AI 质疑。",
+      "变更日志区分至少一个新问题和原预测。"
+    ],
+    "cases": []
+  }
+}

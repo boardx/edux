@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Education X · 整课体验评审</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6fa;color:#112242;line-height:1.65;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;margin:0}header,main{max-width:1340px;margin:auto;padding:26px 4%}
+header{padding-bottom:0}a{color:#1646c2;text-underline-offset:3px}h1{font-size:clamp(26px,3vw,44px);letter-spacing:-.04em;line-height:1.25;margin:9px 0}
+button,select{cursor:pointer;font:inherit;border:0;color:inherit;border-radius:8px;padding:8px}
+header b{display:inline-flex;align-items:center;gap:10px;color:#214ed4}small,.note{color:#55627a;font-size:14px}
+.numbers,.scores{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px;gap:12px}.numbers div,.scores div,.card,nav{background:white;border-radius:15px;padding:18px;border:1px solid #e5e9f2}
+.numbers strong,.scores strong{display:block;font-size:27px;line-height:1.35}
+main{display:grid;grid-template-columns:265px minmax(0,1fr);gap:22px}
+nav{position:sticky;top:15px;max-height:90vh;overflow:auto;align-self:start;padding:8px}
+nav button{display:flex;gap:7px;align-items:baseline;background:white;text-align:left;font-size:14px;width:100%;padding:10px}
+nav button b{flex-shrink:0;margin-left:auto;color:#156653}nav button[aria-pressed=true],nav button:hover,.rounds button[aria-pressed=true]{background:#e8efff;color:#1b48bf}
+.card{padding:22px 24px;margin-bottom:16px}
+.scores{grid-template-columns:repeat(5,1fr);margin:12px 0}.scores div{padding:9px;border:0;border-radius:8px;background:#f2f6ff}
+.scores small{font-size:13px}.scores strong{color:#143fad;font-size:21px}
+.rounds{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}.rounds button{background:#f2f4f9;font-weight:600}
+h2,h3{margin:0}h3{font-size:17px}p{margin:8px 0 16px}article{overflow-wrap:anywhere}details{padding-top:14px;border-top:1px solid #e4e8f2}summary{cursor:pointer}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:15px}.pair section{background:#f7f9fc;border-radius:12px;padding:14px}
+.mini{font-size:13px;color:#52627b}.record{color:#17715c;background:#e5f7ef;border-radius:9px;padding:12px 15px}
+#course{display:none}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px;text-align:left;border-bottom:1px solid #e2e6ec}
+@media(max-width:850px){nav{display:none}main{display:block}#course{display:block;width:100%;margin-bottom:12px;background:white}.scores{grid-template-columns:repeat(2,1fr)}.numbers{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr}.card{padding:16px}.rounds{grid-template-columns:repeat(5,1fr)}}
+</style>
+<header><b>Education X　/　教学质量记录</b><h1>20 门试教课的整课评审</h1><div id="intro" class="note"></div><div class="numbers" id="totals"></div></header>
+<main><nav id="menu" aria-label="选择课程"></nav><article><select id="course" aria-label="选择课程"></select><div id="body"></div></article></main>
+<script>
+const report=/*DATA*/
+const courses=report.courses,$=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]))
+const number=n=>n==null?'—':n.toFixed(1)
+$('#intro').textContent=report.method+' 十轮结束时 '+courses.filter(c=>c.rounds.at(-1).afterScore>=9).length+' 门达到 9 分。盲答有 '+report.blindDifferences+' 题与答案表不一致。学生满意度与学习增益待真实试教。'
+$('#totals').innerHTML=[[courses.reduce((sum,c)=>sum+c.rounds.length,0),'已通过的整课改进'],[report.walked,'完整浏览器体验'],[report.sources,'本轮研究网址去重'],[courses.filter(c=>c.score>=9).length+' / 20','AI 评审均分 ≥ 9']].map(([v,t])=>'<div><strong>'+v+'</strong><small>'+t+'</small></div>').join('')
+$('#course').innerHTML=courses.map(c=>'<option value="'+c.id+'">'+c.id+' · '+esc(c.title)+'</option>').join('')
+const scores=(a,b)=>'<div class="scores">'+report.names.map((t,k)=>'<div><small>'+esc(t)+'</small><strong>'+number(a[k])+' → '+number(b?.[k])+'</strong></div>').join('')+'</div>'
+const describe=c=>typeof c==='string'?esc(c):Object.values(c||{}).map(esc).join(' · ')
+function extra(c){
+ const blind=c.unseen,changes=c.rechecks||[]
+ let info='<div class="card"><h3>独立盲答与编辑核对</h3><p>未提供答案或解析。'+(blind?.disagreement.length?'第 '+blind.disagreement.join('、')+' 题与答案表有分歧，已复核原题与依据。':'十题首次作答与答案表一致。')+(c.clarified?.length?' 另已澄清第 '+[...new Set(c.clarified)].join('、')+' 题有关表述。':'')+'</p><details><summary>试答者观察</summary><p>'+describe(blind?.notes)+'</p></details></div>'
+ return changes.map((v,k)=>'<div class="card"><h3>追加复评 '+(k+1)+'　'+number(v.initial)+' → '+number(v.score)+'</h3>'+scores(v.before,v.scores)+'<p>'+esc(v.problem)+'</p><p>'+esc(v.change)+'</p><p>'+esc(v.finding)+' <a href="'+esc(v.source)+'" target="_blank" rel="noopener">研究依据 ↗</a></p><div class="record">'+esc(v.check)+'</div><p>'+esc(v.reason)+'</p></div>').join('')+info
+}
+function draw(id,n=1){
+ const c=courses.find(x=>x.id===id)||courses[0],r=c.rounds[n-1]||c.rounds[0],a=c.rounds[0]
+ $('#menu').innerHTML=courses.map(x=>'<button data-id="'+x.id+'" aria-pressed="'+(c===x)+'"><small>'+String(x.id).padStart(2,'0')+'</small>'+esc(x.title)+'<b>'+number(x.score)+'</b></button>').join('')
+ $('#course').value=c.id
+ $('#body').innerHTML='<div class="card"><span class="mini">EX'+String(c.id).padStart(3,'0')+'　·　初始 → 第十轮 → 当前　'+number(a.score)+' → '+number(c.rounds.at(-1).afterScore)+' → '+number(c.score)+'</span><h2>'+esc(c.title)+'</h2>'+scores(a.scores,c.scores)+'<p>'+describe(c.reason)+'</p>'+(c.id===71?'<p class="record">复评后已修复汇总重置。中英文分别完成 16 条模拟记录，刷新后保留指令与汇总，新建对比保留先前证据。请保留草稿中的 EX071 记录行。</p>':'')+'<a target="_blank" rel="noopener" href="https://edux.us/?lang=zh#learn-'+c.id+'">打开课程 ↗</a></div>'+
+ '<div class="card"><div class="rounds">'+c.rounds.map(x=>'<button data-round="'+x.number+'" aria-pressed="'+(x===r)+'">'+x.number+'</button>').join('')+'</div><p class="mini">第 '+r.number+' 轮　·　'+r.width+' px　·　'+r.lang.toUpperCase()+'　·　修改前 → 同版复评</p>'+scores(r.scores,r.afterScores)+
+ '<div class="pair"><section><h3>学生遇到了什么</h3>'+esc(r.problem)+'</section><section><h3>修改了什么</h3>'+esc(r.change)+'</section></div><h3 style="margin-top:17px">研究依据</h3><p>'+esc(r.finding)+' <a href="'+esc(r.source)+'" target="_blank" rel="noopener noreferrer">'+esc(new URL(r.source).hostname)+' ↗</a></p><div class="record"><b>验收目标</b>　'+esc(r.check)+'</div><p>下一步　'+esc(r.next)+'</p><details><summary>查看整课流程证据</summary><p class="note">每次体验都从学习中心开始，十项活动全部通过后提交模拟作品，再验证导出、复习入口和恢复。耗时为自动化执行时间。</p>'+[r.before,r.after].map((v,k)=>'<p><b>'+(k?'修改后':'修改前')+'</b>　'+esc(v.start)+'<br>'+v.steps+' 个活动 · '+v.secondTries+' 次刻意错答 · '+v.reviewLinks+' 条复习入口 · 已导出与恢复<br><small>课程摘要 '+esc(v.build)+'<br>作品集摘要 '+esc(v.portfolio)+'</small></p>').join('')+'</details></div>'+extra(c)
+}
+$('#course').onchange=e=>draw(+e.target.value)
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.id)draw(+b.dataset.id);else if(b.dataset.round)draw(+$('#course').value,+b.dataset.round)})
+draw(courses[0].id)
+</script></html>

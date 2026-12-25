@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "两次独立选房即使都正确，也可能把 11:15 的 Sky 报价倒填进 09:30 初选。学生需要带着首次记录走完时间线。",
+  "source": "https://gds-way.digital.cabinet-office.gov.uk/standards/architecture-decisions.html",
+  "finding": "GDS 记录决策时保留当时的背景和推理，以便后续理解变化。迁移到预订日志时分行记录，保留失效决定。",
+  "change": "把第 1 项记录、路线证据与最后的报价时序串起来。",
+  "check": "中途能复核初选，结尾能指出导致改选的证据何时出现。",
+  "next": "如何让接班人快速读出选择与撤销条件？",
+  "patch": {
+    "bridge": [
+      [
+        "Read back the initial choice from step 1. Underline the evidence for the return route. If it is missing, mark the choice provisional without rewriting the first entry.",
+        "重读第一项的初选，划出返程通行证据。若缺证据，另记暂定，保留初始记录。"
+      ],
+      [
+        "Start a new row for 69. Which earlier reason has expired? Which new quote is now admissible? Date both decisions before comparing costs.",
+        "为 69 人另起一行。哪条旧理由失效，哪份新报价此时可用？先为两次决定标注时间，再比较费用。"
+      ]
+    ]
+  }
+}

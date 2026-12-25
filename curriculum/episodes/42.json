@@ -1,0 +1,131 @@
+{
+  "id": 42,
+  "hook": [
+    "Can the cheapest room qualify?",
+    "最便宜的场地符合要求吗？"
+  ],
+  "scene": [
+    "All 56 guests need one step-free room under a $180 cap. Cedar has 60 seats at $170 with step-free entry. River has 90 at $140, stairs only.",
+    "56 人须同处一室且入口无台阶，预算上限 180 美元。Cedar 有 60 座，170 美元，入口无台阶。River 有 90 座，140 美元，只有楼梯。"
+  ],
+  "claim": [
+    "The AI recommends River for its extra capacity and $30 saving.",
+    "AI 看中 River 的余座和 30 美元价差，建议预订。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Price gap",
+        "价差"
+      ],
+      "text": [
+        "River costs $30 less than Cedar.",
+        "River 比 Cedar 便宜 30 美元。"
+      ],
+      "valid": true,
+      "why": [
+        "Subtracting $140 from $170 confirms that part of the recommendation.",
+        "用 170 减去 140，证实了建议中的价差。"
+      ]
+    },
+    {
+      "name": [
+        "Spare seats",
+        "余座"
+      ],
+      "text": [
+        "Cedar has four seats beyond current demand.",
+        "Cedar 比当前需求多 4 个座位。"
+      ],
+      "valid": true,
+      "why": [
+        "Cedar seats 60 and the guest count is 56, leaving four places.",
+        "Cedar 有 60 座，目前 56 人，所以余下 4 座。"
+      ]
+    },
+    {
+      "name": [
+        "Access check",
+        "通行条件"
+      ],
+      "text": [
+        "River meets all three booking requirements.",
+        "River 满足三项预订要求。"
+      ],
+      "valid": false,
+      "why": [
+        "River meets price and capacity limits, but its only entrance requires stairs.",
+        "River 的价格和容量都合适，但唯一的入口必须走楼梯。"
+      ]
+    }
+  ],
+  "twist": [
+    "Attendance reaches 61. Step-free Sky seats 70 at $200, and AI predicts a discount. Which move respects the cap?",
+    "人数升至 61，入口无台阶的 Sky 有 70 座，报价 200 美元。AI 预测会有折扣，怎样做才能守住预算？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Book Cedar and put one guest in the lobby.",
+        "预订 Cedar，让一人在大厅等候。"
+      ],
+      "why": [
+        "The lobby arrangement breaks the requirement that all 61 guests fit together.",
+        "让一人留在大厅违反了 61 人同处一室的要求。"
+      ]
+    },
+    {
+      "text": [
+        "Reserve Sky assuming a 10% discount.",
+        "假设能打九折，立即预订 Sky。"
+      ],
+      "why": [
+        "A 10% reduction would work, but a model prediction gives no confirmed price.",
+        "打九折确实可行，但模型预测无法确认成交价。"
+      ]
+    },
+    {
+      "text": [
+        "Pause and request a written quote of $180 or less.",
+        "暂停预订，索取不高于 180 美元的书面报价。"
+      ],
+      "why": [
+        "Only a confirmed reduction of at least $20 would bring Sky within budget.",
+        "Sky 必须确认至少优惠 20 美元才符合预算。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What evidence would you require before reconsidering River’s entrance?",
+    "重新考虑 River 的入口条件前，你需要看到哪些证据？"
+  ],
+  "zh": {
+    "seed": "学生社团预计有 56 人参加。所有人必须同处一个入口无台阶的房间，预算上限 180 美元。Cedar 有 60 座，入口无台阶，收费 170 美元。River 有 90 座，只有楼梯，收费 140 美元。Sky 有 70 座，入口无台阶，收费 200 美元。先遮住这条模拟 AI 建议，等所有人作出选择再揭晓。“预订 River 吧，余座最多，还比 Cedar 省 30 美元。”",
+    "sessions": [
+      "先封存 56 人的场地选择，再根据三份场地记录核实 AI 推介词。",
+      "交换决策日志，检查 AI 对强制通行要求、期望费用及未经证实的电梯消息的分类。",
+      "跟踪人数从 60 到 68 的变化，质疑模型对折扣何时可用的判断。",
+      "回应 AI 评审关于 5 美元附加费和第 71 位来宾的质询，再独立为最终预订辩护。"
+    ],
+    "prompts": [
+      "只依据已给数字和顾客可获益处，用 50 个英文单词推介最大的房间。标明这是推介词，把预订决定留给组织者。",
+      "按依据的权威程度给主席的两项请求和电梯传闻分类，引用支持分类的原话。标记对当前通行条件的假设，不要推荐房间。",
+      "扮演一位急于安排活动的组织者，人数一到 61 就想采信 10:05 的预测。用 11:15 的报价追问学习者当时掌握证据的时间，不要代做预订决定。",
+      "扮演评审，分别就确认出席 71 人和强制加收 5 美元提问，每次都回到原始条件。再问报价到期后的处理办法，不要给出答案。"
+    ],
+    "outcome": "辨别 AI 建议在何时改变了预订决定，并依据注明时间的场地证据解释每次变化。",
+    "artifact": "注明日期的决策日志，附封存的初选、标注过的 AI 说法和修订后的预订门槛。",
+    "evidence": "保留封存的选择、做过批注的推介词和注明时间的修改，依据书面记录复核余座和折扣首次生效时间。",
+    "rubric": [
+      "接触建议前已记录日期，初选应用全部硬性条件。",
+      "手工核实 AI 所说的节省金额和余座，对所有房间检查容量、通行和费用要求。",
+      "修改说明给出数值门槛和可执行的下一步。"
+    ],
+    "cases": [
+      "社团签署的要求仍是所有人同处一室、入口无台阶、费用最高 180 美元。筹备主席补充“最好能多留十个座位，我希望花费不超过 160 美元。”一位同学发消息称 River 下学期可能有电梯。场地记录仍为 Cedar 60 座、170 美元、无台阶入口；River 90 座、140 美元、只有楼梯；Sky 70 座、200 美元、无台阶入口。目前 56 人。",
+      "预订当天，人数 09:00 达到 60，10:00 达到 61，11:00 达到 68。Cedar 仍是 60 座、170 美元、入口无台阶，River 90 座、140 美元、只有楼梯，Sky 70 座、200 美元、入口无台阶。10:05 的 AI 消息预测 Sky 通常给学生优惠。11:15 场地方为 Sky 出具总价 178 美元的书面报价，有效至 13:00。180 美元上限和同处一室的要求不变。",
+      "现在是 12:30。69 人确认参加，另有 3 人询问加入，尚未承诺他们可以参加。Sky 有入口无台阶的 70 个座位，签署的 178 美元报价 13:00 到期。Cedar 和 River 条件不变。确认出席者均能入场时可以停止报名，团队也可设候补名单。评审可以提出两种质询，人数升至 71，或接受报价前强制加收 5 美元。"
+    ]
+  }
+}

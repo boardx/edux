@@ -1,0 +1,127 @@
+{
+  "id": 39,
+  "hook": [
+    "Before the payment clears",
+    "回款到账之前"
+  ],
+  "scene": [
+    "A studio opens with USD 3,000, pays USD 400 monthly upfront and spends USD 2,400 on delivery in month one. Two USD 2,000 receipts arrive at month three’s end. Can it pay every bill?",
+    "工作室期初3000美元，每月初付400美元，首月另付2400美元交付费。两笔各2000美元的回款在第三个月底到账。每笔账都付得起吗？"
+  ],
+  "claim": [
+    "The positive month-three closing balance proves both contracts are affordable.",
+    "第三个月末余额为正，足以证明两份合同都接得起。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "First close",
+        "首月结余"
+      ],
+      "text": [
+        "Month one ends with USD 200 available.",
+        "首月结束剩200美元。"
+      ],
+      "valid": true,
+      "why": [
+        "Subtracting USD 400 overhead and USD 2,400 delivery from USD 3,000 leaves USD 200.",
+        "从3000美元扣去400美元固定开支和2400美元交付费，剩200美元。"
+      ]
+    },
+    {
+      "name": [
+        "Second opening",
+        "次月月初"
+      ],
+      "text": [
+        "The studio can cover month two’s overhead from its remaining cash.",
+        "工作室能用剩余现金支付第二个月的固定开支。"
+      ],
+      "valid": false,
+      "why": [
+        "USD 200 remains but USD 400 is due before any receipts arrive.",
+        "只剩200美元，回款前却要付400美元。"
+      ]
+    },
+    {
+      "name": [
+        "Cash trough",
+        "现金低点"
+      ],
+      "text": [
+        "The projected funding gap reaches USD 600 before month-three receipts.",
+        "第三个月回款前，预计资金缺口达到600美元。"
+      ],
+      "valid": true,
+      "why": [
+        "Three overhead payments and both delivery costs total USD 3,600 against USD 3,000 initially available.",
+        "3次固定开支加两笔交付费共3600美元，比期初资金多600美元。"
+      ]
+    }
+  ],
+  "twist": [
+    "One payment slips to month four. The buyer can advance part of a contract before month two and deduct it later. What minimum advance prevents a shortfall?",
+    "一笔款延后到第四个月。买方可在第二个月前预付部分合同款，之后抵扣。避免资金缺口至少要预付多少？"
+  ],
+  "options": [
+    {
+      "text": [
+        "USD 200.",
+        "200美元。"
+      ],
+      "why": [
+        "This covers month two but leaves no cash for the next USD 400 bill.",
+        "第二个月能够付清，但下一笔400美元没有着落。"
+      ]
+    },
+    {
+      "text": [
+        "USD 600.",
+        "600美元。"
+      ],
+      "why": [
+        "The advance covers the deepest gap before the first receipt, with the later balance reduced accordingly.",
+        "预付额填平首笔回款前的最大缺口，随后应收余额相应减少。"
+      ]
+    },
+    {
+      "text": [
+        "USD 2,000.",
+        "2000美元。"
+      ],
+      "why": [
+        "A full advance works but exceeds the largest pre-receipt shortage by USD 1,400.",
+        "预付全部合同款可行，但比回款前最大缺口多1400美元。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you redesign the delivery dates if the buyer refuses an advance?",
+    "如果买方拒绝预付，你会怎样重排交付日期？"
+  ],
+  "zh": {
+    "seed": "一家虚构的工作室第一个月初有3000美元。连续5个月每月初须支付400美元固定开支。两份合同在首月固定开支后立即各产生1200美元交付费，并在第三个月末各收到2000美元。若调整交付，在交付两个月后的月底收款。不能借款。",
+    "sessions": [
+      "先预测首次现金短缺的时点，再请 AI 做工作室5个月的预测。",
+      "按时间顺序重建 AI 预测，标出每笔大学付款到账前的余额。",
+      "把一笔回款延后一个月，用手工台账比较 AI 提出的错峰交付和预付款方案。",
+      "AI 检验买方接受预付款的假设后，论证修订排期。"
+    ],
+    "prompts": [
+      "列出5个月的期初余额、费用、回款和期末余额。标明付款时点，不假设借款。",
+      "按交易时间顺序展开汇总，列出每笔月末回款前的余额。标明现金风险判断有何变化。",
+      "一笔回款比排期晚一个月。比较将第二次交付移到第四个月与申请从尾款抵扣的预付款，标明5个月窗口外的收款。",
+      "假设买方拒绝预付，质疑拟议排期。询问哪笔账难以支付、还缺什么协议，不替工作室决定。"
+    ],
+    "outcome": "找出 AI 月度汇总掩盖的现金缺口，协商一份能经受回款延迟的交付排期。",
+    "artifact": "按交易更正的 AI 五个月预测、现金低点和交付决策",
+    "evidence": "将 AI 初始月度数据与交易台账及修订后的付款日历对比，核查回款前的最低余额。",
+    "rubric": [
+      "逐月核对期初现金、支出、回款和期末余额。",
+      "用手工交易台账核查 AI 汇总，包括首次短缺和月内最低余额。",
+      "用延迟回款测试新排期，并指出哪些事项需买方同意。"
+    ],
+    "cases": []
+  }
+}

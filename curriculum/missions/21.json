@@ -1,0 +1,644 @@
+{
+  "id": 21,
+  "comparator": {
+    "name": "Design Thinking for Innovation • University of Virginia, Coursera",
+    "url": "https://www.coursera.org/learn/uva-darden-designbiz",
+    "duration": [
+      "6 hours to complete",
+      "共6小时"
+    ],
+    "scope": [
+      "Virginia uses five modules and multiple organizations. Our shorter studio follows one library from observation through a trial decision.",
+      "弗吉尼亚大学用5个模块讲解多家机构案例。本工作坊只跟进一间图书馆，从现场观察做到试点决策，时间更短。"
+    ]
+  },
+  "project": [
+    "Submit two library plans with AI predictions, a four-person walkthrough log and a trial memo explaining one revision and one stop rule.",
+    "提交两张带 AI 预测的图书馆平面图、四人走查记录及一份解释设计改动和停止规则的试点备忘录。"
+  ],
+  "projectMinutes": 35,
+  "rounds": [
+    {
+      "title": [
+        "The empty library seats",
+        "图书馆的空座"
+      ],
+      "minutes": 4,
+      "goal": [
+        "At noon, 12 of Reed Bay’s 40 seats are empty, nine with bags. Exactly six of ten newcomers leave. AI blames printer noise.",
+        "Reed Bay 正午40个座位有12个空着，其中9个放着包。10名访客中恰好6人离开。AI 归因于打印机噪声。"
+      ],
+      "task": [
+        "Select all defensible log entries.",
+        "选出可以写入记录的全部可靠结论。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Try two subtractions. Which remaining statements require hearing from a person?",
+        "试着做两次减法。其余哪些陈述还需要问当事人？"
+      ],
+      "why": [
+        "12 minus 9 leaves 3 and 10 minus 6 leaves 4. Inferring motives would turn a guess into a finding.",
+        "12减9得3，10减6得4。直接写动机会把猜测当成发现。"
+      ],
+      "transfer": [
+        "Which observable action could challenge the noise explanation?",
+        "哪种可以观察的行为能挑战噪声解释？"
+      ],
+      "source": {
+        "name": "GOV.UK • Contextual research",
+        "url": "https://www.gov.uk/service-manual/user-research/contextual-research-and-observation",
+        "finding": [
+          "Contextual research observes people carrying out activities in their everyday setting.",
+          "情境研究观察人们在日常环境中如何行动。"
+        ]
+      },
+      "items": [
+        [
+          "Three empty seats lack bags",
+          "3个空座没放包"
+        ],
+        [
+          "Six people disliked noise",
+          "6人嫌吵"
+        ],
+        [
+          "Four newcomers remained",
+          "4人留下"
+        ],
+        [
+          "All nine owners will return",
+          "9个包的主人都会回来"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Whose rule applies?",
+        "谁的规则适用？"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Reed Bay staff confirm bags hold seats at noon. Its evening rule is unknown. AI imports a rule from Singapore.",
+        "馆员确认 Reed Bay 午间放包即预留，晚间规则未知。AI 套用了新加坡的规则。"
+      ],
+      "task": [
+        "Match each claim to its proper evidence status.",
+        "配对各项说法的证据状态。"
+      ],
+      "kind": "pair",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which claim depends on another campus, which on a missing time period, and which on a private intention?",
+        "哪些说法涉及另一所学校、缺少信息的时段或个人意图？"
+      ],
+      "why": [
+        "Only noon was confirmed locally. Applying another library’s cutoff could trigger a dispute.",
+        "当地只确认了午间规则。套用别馆时限可能引发争议。"
+      ],
+      "transfer": [
+        "What question should a librarian answer before printing a sign?",
+        "印标牌前应向馆员确认什么？"
+      ],
+      "source": {
+        "name": "NTU Singapore • Library policies",
+        "url": "https://www.ntu.edu.sg/education/libraries/about-ntu-library/policies",
+        "finding": [
+          "During busy periods NTU may remove belongings after a seat has been unoccupied for more than half an hour.",
+          "繁忙时段，南洋理工大学图书馆可移走空置超过半小时的座位上留下的物品。"
+        ]
+      },
+      "items": [
+        [
+          "Noon reservation",
+          "午间预留"
+        ],
+        [
+          "Evening policy",
+          "晚间政策"
+        ],
+        [
+          "NTU removal rule",
+          "南洋理工移物规定"
+        ],
+        [
+          "Bags prove owner motives",
+          "包能证明主人意图"
+        ]
+      ],
+      "targets": [
+        [
+          "Needs local confirmation",
+          "需向本馆核实"
+        ],
+        [
+          "Unsupported inference",
+          "无依据推断"
+        ],
+        [
+          "Local staff evidence",
+          "本馆馆员证实"
+        ],
+        [
+          "External example",
+          "外部实例"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Compare equal capacity",
+        "等容量比较"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Three of eight undivided places are occupied. Model the published twofold density contrast on another eight-place table.",
+        "无隔板桌8个座位坐了3人。用另一张8人桌模拟研究中的两倍就座密度。"
+      ],
+      "task": [
+        "Set the number seated at the divided table to match that ratio.",
+        "调整隔板桌就座人数，达到该比值。"
+      ],
+      "kind": "tune",
+      "answer": [
+        6
+      ],
+      "hint": [
+        "What fraction of the first eight places is occupied?",
+        "第一桌的就座比例是多少？"
+      ],
+      "why": [
+        "Twice 3/8 is 6/8. Filling every place would exaggerate the observed contrast.",
+        "3/8的两倍是6/8。全坐满会夸大差异。"
+      ],
+      "transfer": [
+        "Why might the same ratio fail at Reed Bay?",
+        "为何这个比值在本馆未必成立？"
+      ],
+      "source": {
+        "name": "A library seating census • Journal of Academic Librarianship",
+        "url": "https://www.sciencedirect.com/science/article/pii/S009913332100118X",
+        "finding": [
+          "In this census, seating density at divided tables was twice that at undivided ones.",
+          "此次普查中，有隔板的桌子就座密度是无隔板桌的两倍。"
+        ]
+      },
+      "range": [
+        0,
+        8,
+        4
+      ],
+      "unit": [
+        "readers",
+        "人"
+      ]
+    },
+    {
+      "title": [
+        "Build a falsifiable sign",
+        "让标牌接受检验"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Start by logging a visitor’s confusion. Sketch a response to that observation and predict its effect before testing it.",
+        "先记录访客的困惑，根据观察画出方案，在测试前预测效果。"
+      ],
+      "task": [
+        "Arrange this trial from the initial observation to the first test.",
+        "把从初始观察到第一次测试的步骤排好。"
+      ],
+      "kind": "order",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Could a prediction about a sketch be recorded before the sketch exists?",
+        "草图还没有画出来时，能否针对它记录预测？"
+      ],
+      "why": [
+        "The observation informs a sketch, then a prediction precedes the test. Predicting afterward hides failed expectations.",
+        "先观察，再画图、预测、测试。事后预测会掩盖预期落空。"
+      ],
+      "transfer": [
+        "When should the team return to problem definition?",
+        "什么情况下应回头重新定义问题？"
+      ],
+      "source": {
+        "name": "Stanford d.school • Design Thinking Bootleg",
+        "url": "https://dschool.stanford.edu/tools/design-thinking-bootleg",
+        "finding": [
+          "The toolkit groups design methods into five modes including problem definition, prototyping and testing, allowing different starting points.",
+          "工具集把方法分成5种模式，包括定义问题、制作原型和测试，允许从不同环节入手。"
+        ]
+      },
+      "items": [
+        [
+          "Record AI prediction for sketch",
+          "记录 AI 对草图的预测"
+        ],
+        [
+          "Log confusion over bags",
+          "记录访客对放包的疑惑"
+        ],
+        [
+          "Test the predicted seat choice",
+          "测试预测的座位选择"
+        ],
+        [
+          "Sketch a sign for that confusion",
+          "针对疑惑画标牌"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "A quiet corner",
+        "安静角落"
+      ],
+      "minutes": 5,
+      "goal": [
+        "AI predicts that visitors dislike printer noise. The alcove is quieter but also less crowded. Which test best isolates noise?",
+        "AI 预测访客嫌打印机吵。壁龛更安静，也更少人。哪项测试最能单独考察噪声？"
+      ],
+      "task": [
+        "Choose the strongest comparison.",
+        "选择最有说服力的对比。"
+      ],
+      "kind": "branch",
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Which comparison changes sound without also changing the distance from other readers?",
+        "哪种比较改变声音却不会同时改变与其他读者的距离？"
+      ],
+      "why": [
+        "A fixed location and crowd level help isolate sound. A seat move changes several factors at once.",
+        "固定地点和拥挤度便于单独检验声音，移桌会同时改变多个因素。"
+      ],
+      "transfer": [
+        "What other condition should the mock-up hold constant?",
+        "模拟还需保持哪个条件不变？"
+      ],
+      "source": {
+        "name": "What Matters for Students’ Use of Physical Library Space?",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0099133315000555",
+        "finding": [
+          "A survey of 252 students at Eindhoven University of Technology identified both noise and crowding among factors in space choice.",
+          "埃因霍温理工大学252名学生的调查显示，噪声和拥挤度都影响空间选择。"
+        ]
+      },
+      "items": [
+        [
+          "Compare alcove and printer tables",
+          "比较壁龛桌和打印机旁桌子"
+        ],
+        [
+          "Vary printer sound at the same table with identical crowding",
+          "保持桌子和拥挤度相同，改变打印机声音"
+        ],
+        [
+          "Interview only alcove users",
+          "只访谈壁龛使用者"
+        ]
+      ],
+      "effects": [
+        [
+          "Privacy and crowding also change.",
+          "隐私和拥挤度也变了。"
+        ],
+        [
+          "The sound contrast becomes interpretable.",
+          "声音差异更容易解释。"
+        ],
+        [
+          "People who left are missing.",
+          "漏掉了离开的人。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Four jobs for a sign",
+        "标牌的四项任务"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A visitor needs to identify a place, locate themselves, travel to it and know the rule.",
+        "访客需要辨认地点、确定自己在哪、找到目的地并了解规则。"
+      ],
+      "task": [
+        "Match each message to its primary function.",
+        "为每条信息配对主要功能。"
+      ],
+      "kind": "pair",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Separate a place name from a route, then distinguish a location marker from an instruction about conduct.",
+        "先区分地名和路线，再区分位置标记和行为要求。"
+      ],
+      "why": [
+        "A place name identifies, an arrow directs, a map locates and a rule regulates. A name alone cannot guide a route.",
+        "名称用于辨认，箭头指路，地图定位，规则规范行为。只有名称不足以指路。"
+      ],
+      "transfer": [
+        "What would you remove to test whether an arrow helps?",
+        "要测试箭头是否有用，可以移除什么？"
+      ],
+      "source": {
+        "name": "College & Research Libraries • Inviting Knowledge",
+        "url": "https://crl.acrl.org/index.php/crl/article/download/26326/34248#page=8",
+        "finding": [
+          "The paper discusses four signage roles covering identification, direction, orientation and regulation.",
+          "论文讨论标牌在识别、指路、定位和行为规范上的四种作用。"
+        ]
+      },
+      "items": [
+        [
+          "Reading alcove",
+          "阅读角"
+        ],
+        [
+          "Quiet seats to the left",
+          "安静座位向左"
+        ],
+        [
+          "You are here on level two",
+          "您在二层此处"
+        ],
+        [
+          "Keep held seats clear",
+          "请勿占用预留座"
+        ]
+      ],
+      "targets": [
+        [
+          "Orientation",
+          "定位"
+        ],
+        [
+          "Identification",
+          "识别"
+        ],
+        [
+          "Regulation",
+          "规范"
+        ],
+        [
+          "Direction",
+          "指路"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "No coaching",
+        "避免暗示"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A tester has 15 minutes to read. You need their first action and their own explanation.",
+        "测试者有15分钟阅读。你需要观察第一步行动并听取本人解释。"
+      ],
+      "task": [
+        "Keep only neutral facilitator lines.",
+        "只保留中性的主持用语。"
+      ],
+      "kind": "select",
+      "answer": [
+        1,
+        3
+      ],
+      "hint": [
+        "Which prompts introduce a feature before the tester mentions it?",
+        "哪些提示先于测试者点出了具体特征？"
+      ],
+      "why": [
+        "A neutral task and open follow-up leave the choice free. Naming noise or a seat can steer attention.",
+        "中性任务和开放追问让人自主选择，点出噪声或座位会引导注意。"
+      ],
+      "transfer": [
+        "How would you respond if someone asked where to sit?",
+        "若有人问应该坐哪里，你会怎样回应？"
+      ],
+      "source": {
+        "name": "GOV.UK • Moderated usability testing",
+        "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+        "finding": [
+          "The guidance calls for clear neutral task instructions and observing users attempt specific tasks.",
+          "指南要求任务说明清晰中立，并观察用户尝试完成具体任务。"
+        ]
+      },
+      "items": [
+        [
+          "Can you see that empty seat?",
+          "你看到那个空座了吗？"
+        ],
+        [
+          "Show what you would do first.",
+          "展示你首先会怎么做。"
+        ],
+        [
+          "Did the noise put you off?",
+          "噪声让你不想坐吗？"
+        ],
+        [
+          "What led to that choice?",
+          "是什么促使你这样选择？"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Who sees the sign first?",
+        "谁先看标牌？"
+      ],
+      "minutes": 3,
+      "goal": [
+        "Four testers each see both plans once. Half should see the moved table first, the rest the sign.",
+        "4位测试者各看两个方案一次。一半先看移桌，其余先看标牌。"
+      ],
+      "task": [
+        "Set how many see the sign first.",
+        "设置先看标牌的人数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "How many people, rather than decisions, belong in each of the two presentation orders?",
+        "两种展示顺序各需要多少个人？注意区分人数和决策次数。"
+      ],
+      "why": [
+        "Four divided by two gives two per order. Eight choices still reflect only four people.",
+        "4除以2，每种顺序2人。8次选择仍然只来自4个人。"
+      ],
+      "transfer": [
+        "Which details might carry over to a second trial?",
+        "哪些细节可能影响第二次测试？"
+      ],
+      "source": {
+        "name": "BCcampus • Experimental Design",
+        "url": "https://opentextbc.ca/researchmethods/chapter/experimental-design/",
+        "finding": [
+          "Within-participant designs can suffer carryover effects. Counterbalancing varies condition order across participants.",
+          "被试内设计可能出现顺序影响，平衡法会改变不同参与者接触条件的次序。"
+        ]
+      },
+      "range": [
+        0,
+        4,
+        1
+      ],
+      "unit": [
+        "testers",
+        "人"
+      ]
+    },
+    {
+      "title": [
+        "Two busy lunch periods",
+        "两个繁忙午间"
+      ],
+      "minutes": 5,
+      "goal": [
+        "AI compares a sign on Monday with no sign during Tuesday’s exam rush. You can alternate between having a sign and having none on each day.",
+        "AI 将周一设牌与周二考试高峰无牌的表现对比。每天均可交替测试有牌与无牌。"
+      ],
+      "task": [
+        "Choose the design that separates day from signage.",
+        "选择能把日期与标牌影响分开的设计。"
+      ],
+      "kind": "branch",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Could a day difference explain the entire contrast?",
+        "日期差异能否解释全部结果差异？"
+      ],
+      "why": [
+        "Both conditions on each day allow within-day comparisons. More Tuesday visitors alone preserve the confound.",
+        "每天均试两种条件才可当天比较，只增加周二人数仍无法分离两种影响。"
+      ],
+      "transfer": [
+        "How would you account for people who return twice?",
+        "怎样处理重复到访的人？"
+      ],
+      "source": {
+        "name": "NIST • Randomized block designs",
+        "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+        "finding": [
+          "Blocking permits comparisons of the factor of interest within groups sharing a nuisance condition.",
+          "分区组设计让研究者能在共享同一干扰条件的组内比较目标因素。"
+        ]
+      },
+      "items": [
+        [
+          "Keep one condition per day",
+          "每天只试一种"
+        ],
+        [
+          "Add more visitors on Tuesday only",
+          "只增加周二样本"
+        ],
+        [
+          "Randomize both conditions within each day",
+          "每天内部随机安排两种条件"
+        ]
+      ],
+      "effects": [
+        [
+          "Day and sign remain linked.",
+          "日期和标牌仍然捆绑。"
+        ],
+        [
+          "Tuesday dominates the sample.",
+          "周二样本占比更高。"
+        ],
+        [
+          "Each day yields its own contrast.",
+          "每天都有自己的对比结果。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Keep or revise?",
+        "保留还是改版？"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Precommit to extending a dispute-free test only if at most nine of twenty leave. Two days yield four and five departures with no disputes.",
+        "预先约定无争议且20人中最多9人离场才延长试验。两天分别4人和5人离场，无争议。"
+      ],
+      "task": [
+        "Arrange the decision cycle from rule to next action.",
+        "从规则到下一步行动排列决策循环。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which step requires both a prewritten limit and a completed record of the two days?",
+        "哪一步要同时用到预先写好的上限和两天的完整记录？"
+      ],
+      "why": [
+        "Four plus five equals nine, exactly the limit. Extending a test is justified, while declaring a proven cure would overreach.",
+        "4加5等于9，恰好达标。可以延长试验，宣称已解决问题则证据不足。"
+      ],
+      "transfer": [
+        "What would one dispute do to your recommendation?",
+        "如果出现一次争议，你会怎么改建议？"
+      ],
+      "source": {
+        "name": "Institute for Healthcare Improvement • PDSA",
+        "url": "https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet",
+        "finding": [
+          "The improvement cycle asks teams to plan a test, carry it out, study the effects and decide what to change next.",
+          "改进循环要求团队计划并执行测试、研究效果，再决定下一步改动。"
+        ]
+      },
+      "items": [
+        [
+          "Run both lunch trials",
+          "开展两次午间试验"
+        ],
+        [
+          "Propose a longer test",
+          "建议延长试验"
+        ],
+        [
+          "Write the stop rule",
+          "写下停止规则"
+        ],
+        [
+          "Check totals and disputes",
+          "核查总数和争议"
+        ]
+      ]
+    }
+  ]
+}

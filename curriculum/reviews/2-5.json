@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    8,
+    7.5,
+    7,
+    7.5
+  ],
+  "problem": "读图时我将每版 5 次误作共 5 次，没看出每多一次要审六稿。",
+  "source": "https://aclanthology.org/2022.acl-long.556/",
+  "finding": "Lu 等发现少样例提示的排列顺序会影响模型表现。每组重复次数相同便于课堂比较，30 稿是模拟预算。",
+  "change": "给词数条与审核预算条配单位和增量，重写题 9 的提示。",
+  "check": "移动一个刻度后能说出本次影响 1 词或 6 份稿件。",
+  "next": "能否识别无关变量混入的提示测试？",
+  "patch": {
+    "lens": [
+      [
+        "The bar already contains 23 words. Add one word at a time and watch the total against 35.",
+        "条形已包含 23 词。滑块多一格就多一词，观察总数距离 35 还有多远。"
+      ],
+      [
+        "The slider counts runs per combination. Each tick adds a complete set of three briefs in two orders to the review pile.",
+        "滑块表示每组次数。每多一格就多出三份简报各两种顺序的一整组待审稿件。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 9,
+        "hint": [
+          "Draw a three-by-two grid. How many notices are needed to put one in every cell?",
+          "画三行两列的表。每格放一份通知，总共用几份？"
+        ]
+      }
+    ]
+  }
+}

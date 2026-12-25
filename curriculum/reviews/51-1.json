@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6.5,
+    7,
+    7,
+    6,
+    5.5
+  ],
+  "problem": "练习分散出现 P1、P2、A、B，归档要求签核却没交代独学者如何模拟，更容易把第 7 项复述当成正式放行。",
+  "source": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html",
+  "finding": "AHRQ 的复述核对要求信息接收者复述并由发送者确认。模拟公告要在内容核准和实际渠道发布之间保留责任边界。",
+  "change": "加入 P1 到 P2 双渠道演练卡和独学替代签核标识。",
+  "check": "能列出更新前后时间、房间与人数，并明确资料确认人、替补核验人、发布人。",
+  "next": "怎样让初学者在第一页分清来源、稿件、队列？",
+  "patch": {
+    "resources": [
+      "Simulation file. P1 · Fri 14:00, B, 40 seats → draft A. P2 at 11:07 · Fri 15:00, D, 70 seats → draft B. Sam drafts, Lou is absent. Inez checks at 11:12. As source owner, confirm her read-back. Ren finds B on the web but A scheduled for 12:05 by email. Solo? Log each role on its own line. Mark signatures simulated, never send the notices.",
+      "模拟档案。P1 周五 14:00、B 室、40 座，对应 A 稿。11:07 到达 P2，周五 15:00、D 室、70 座，对应 B 稿。Sam 起草，Lou 缺席，Inez 在 11:12 核查。请扮演来源人，确认她的复述。Ren 看到网页排了 B 稿，12:05 邮件仍是 A 稿。独学时分行记录各角色，签核标明模拟，不实际发送。"
+    ]
+  }
+}

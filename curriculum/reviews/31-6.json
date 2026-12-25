@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    8,
+    7.5
+  ],
+  "problem": "第三项只知道独立访客未知，还缺一条能把人次转成人数的新证据来检验理解。",
+  "source": "https://support.google.com/analytics/answer/12253918",
+  "finding": "Google Analytics 明确总用户按指定时段内的独立用户计数。活动交集为模拟新增条件。",
+  "change": "加入两个集合有重合时的覆盖人数核查。",
+  "check": "更改重叠事实后可以独立复算独立人数。",
+  "next": "写错量纲时，提示能否指导学生自行定位错误？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "A lecture has 55 distinct attendees and a workshop has 65. Ten attended both. AI claims 120 people.",
+        "讲座有55名不同参加者，工作坊65名，两场重合10人。AI 报告覆盖120人。"
+      ],
+      "choices": [
+        [
+          "Keep 120 distinct people.",
+          "保留120名不同参加者。"
+        ],
+        [
+          "Report 110 distinct people.",
+          "改为110名不同参加者。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "The ten appear twice. Subtract the overlap once. The original visit totals did not supply this information.",
+        "十人各计两次，交集只减一次。原人次表并未提供这些条件。"
+      ]
+    }
+  }
+}

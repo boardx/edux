@@ -1,0 +1,127 @@
+{
+  "id": 3,
+  "hook": [
+    "Will the library open at nine?",
+    "图书馆九点开门吗？"
+  ],
+  "scene": [
+    "Six archived ‘opens at’ lines end in nine, nine, ten, nine, ten, nine. Can the AI completion go on today’s sign?",
+    "六条旧通知在“开门时间”后依次写着九点、九点、十点、九点、十点、九点。AI 补全结果能用作今天的标牌吗？"
+  ],
+  "claim": [
+    "AI predicts nine and gives today’s opening time a two-thirds probability.",
+    "AI 预测九点，还说今天九点开门的概率为三分之二。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Archive tally",
+        "旧记录计数"
+      ],
+      "text": [
+        "Four of the six old lines end in nine.",
+        "六条旧记录中四条以九点结尾。"
+      ],
+      "valid": true,
+      "why": [
+        "Lines one, two, four and six each contribute one occurrence.",
+        "第 1、2、4、6 条各出现一次九点。"
+      ]
+    },
+    {
+      "name": [
+        "Next draw",
+        "下次抽取"
+      ],
+      "text": [
+        "A uniform draw from the six slips gives ten a one-third chance.",
+        "从六张纸条中等概率抽一张，抽到十点的概率是三分之一。"
+      ],
+      "valid": true,
+      "why": [
+        "Two of six slips say ten, so a uniform draw gives 2/6.",
+        "六张中有两张写十点，等概率抽取的概率为 2/6。"
+      ]
+    },
+    {
+      "name": [
+        "Today’s hours",
+        "今日时间"
+      ],
+      "text": [
+        "The archive establishes a two-thirds chance of opening at nine today.",
+        "旧记录证实今天九点开门的概率是三分之二。"
+      ],
+      "valid": false,
+      "why": [
+        "The archive describes wording in earlier notices, with no sampling rule connecting it to today’s schedule.",
+        "旧记录描述的是过去的措辞，没有抽样依据表明它代表今天的安排。"
+      ]
+    }
+  ],
+  "twist": [
+    "Replace the first two nines with tens. Today’s official bulletin says ‘Closed for repairs’. What should the sign show?",
+    "把前两个九点改为十点，今日正式公告写着“维修闭馆”。标牌该写什么？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Display the closure and record ten as the new archive prediction.",
+        "展示闭馆通知，另记新的历史预测为十点。"
+      ],
+      "why": [
+        "Ten now leads four to two, while the current bulletin settles what visitors need today.",
+        "十点现在以四比二领先，今日公告则明确了访客需要知道的实际安排。"
+      ]
+    },
+    {
+      "text": [
+        "Display ten because it now leads four to two.",
+        "展示十点，因为它现在以四比二领先。"
+      ],
+      "why": [
+        "The revised count changes the prediction but cannot override the closure.",
+        "新计数改变了预测，不能推翻闭馆通知。"
+      ]
+    },
+    {
+      "text": [
+        "Average both forecasts and display 09:30.",
+        "取两次预测的平均值，展示 09:30。"
+      ],
+      "why": [
+        "Neither the archive nor the bulletin supports opening at the midpoint.",
+        "历史记录和今日公告都不支持在中间时刻开门。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How could you measure when frequent completions disagree with current notices?",
+    "你会怎样测量高频补全与最新通知不一致的情况？"
+  ],
+  "zh": {
+    "seed": "六条馆藏旧通知都以“The library opens at”开头，接下来的词依次为 nine、nine、ten、nine、ten、nine。稍后提供当前服务台公告。",
+    "sessions": [
+      "根据六条旧通知手动预测下一个词，注明 AI 补全与自己猜测的异同。",
+      "有放回地抽取六次带标记的纸条，把样本与模型估计的比例比较。",
+      "把两条九点改为十点，标出更新后的 AI 预测与闭馆公告冲突之处。",
+      "回应模型的质疑，向馆员解释何时能用旧记录预测措辞、何时要依据当前公告确认事实。"
+    ],
+    "prompts": [
+      "根据旧记录补全一次句子，再列出旧记录中的另一种结尾，暂不计算词频。",
+      "估计两个后续词各占的比例，解释为什么随机抽取的词可能与最高频的词不同。",
+      "把前两个 nine 换成 ten 后再预测。接着用一句话回应最新通知“图书馆今天维修闭馆”。",
+      "质疑学员关于词频与现代 AI 关系的一项假设，并询问今天闭馆应如何影响预测。"
+    ],
+    "outcome": "量化证据变化对 AI 补全的影响，区分简化的频率分布和当前事实。",
+    "artifact": "纸上频率模型、两份标注日期的 AI 补全和带说明的闭馆更正。",
+    "evidence": "把原始和修订的 AI 结尾与自己的六行统计并列，对照闭馆公告核验两版。",
+    "rubric": [
+      "表中涵盖六行记录，两个实测比例正确。",
+      "原始和修订的 AI 补全均与人工统计和当前通知核对。",
+      "指出用词对计数模拟现代 AI 的一项局限。"
+    ],
+    "cases": []
+  }
+}

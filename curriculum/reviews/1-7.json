@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8,
+    8
+  ],
+  "problem": "交班格式齐了，服务台仍可能把个案信息和完整名单放进生成器。",
+  "source": "https://privacy.gwu.edu/privacy-guidance-use-artificial-intelligence",
+  "finding": "乔治华盛顿大学建议限制 AI 输入中的个人信息，仅保留完成任务所需部分。演练使用虚构编号。",
+  "change": "增加最少输入的旁例和第六项练笔，避免只做多选。",
+  "check": "能重写一个不含学生资料的提示，不让模型裁决资格。",
+  "next": "如何在交班前检验用词是否让人误认入场已获批？",
+  "patch": {
+    "worked": [
+      [
+        "An email contains a student ID, a family explanation and a request to simplify the public waiting rule. What should your AI task contain?",
+        "一封邮件包括学号、家庭情况和简化公开候补规则的请求。给 AI 的输入该写什么？"
+      ],
+      [
+        "Supply only the public rule. Ask for a short explanation of who approves places and what proof is required. A staff member handles the individual case.",
+        "只提供公开规则。请模型简述谁有权批准、入场需要什么证明。个人情况另交员工处理。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 6,
+        "transfer": [
+          "Write a public-only prompt for W1. Remove even the queue position. Which decision stays with staff?",
+          "只用 W1 公开信息写提示，连排队序号也删掉。什么决定须留给员工？"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 38,
+  "hook": [
+    "Ten referrals, eight seats",
+    "十位客户，八个名额"
+  ],
+  "scene": [
+    "Direct outreach costs USD 900 for six buyers. A partner supplies ten for USD 300 plus USD 80 each. Orders earn USD 400 and cost USD 170 to deliver. Compare contributions.",
+    "直销获6位买家花900美元。合作方带来10位，收费300美元加每人80美元。每单收入400美元，交付成本170美元。比较两条渠道的结余。"
+  ],
+  "claim": [
+    "Direct outreach leaves more per order because the partner takes a fee on each sale.",
+    "合作方逐单收费，因此直销每单留下的钱更多。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Before acquisition",
+        "获客前"
+      ],
+      "text": [
+        "Each delivered order contributes USD 230 before acquisition costs.",
+        "每单扣除交付费用后、获客费用前贡献230美元。"
+      ],
+      "valid": true,
+      "why": [
+        "Delivery consumes USD 170 of the USD 400 price.",
+        "每单400美元收入扣去170美元交付成本，剩230美元。"
+      ]
+    },
+    {
+      "name": [
+        "Direct channel",
+        "直销渠道"
+      ],
+      "text": [
+        "Direct acquisition costs USD 150 per buyer.",
+        "直销每位买家的获客成本为150美元。"
+      ],
+      "valid": true,
+      "why": [
+        "Dividing the USD 900 expense among six buyers gives USD 150 each.",
+        "900美元获客支出分摊给6位买家，每位150美元。"
+      ]
+    },
+    {
+      "name": [
+        "Network fee",
+        "合作渠道费"
+      ],
+      "text": [
+        "Serving ten network buyers costs USD 80 each in total acquisition expense.",
+        "服务10位合作渠道买家时，全部获客费用平均每人80美元。"
+      ],
+      "valid": false,
+      "why": [
+        "The fixed USD 300 adds another USD 30 per buyer when spread over ten orders.",
+        "固定的300美元平摊到10单，每位还需加30美元。"
+      ]
+    }
+  ],
+  "twist": [
+    "Only eight partner orders can be delivered, but fees apply to all ten referrals. What is the partner’s total contribution after acquisition?",
+    "合作渠道只能交付8单，却须支付全部10位推荐客户的费用。扣除获客费用后共剩多少？"
+  ],
+  "options": [
+    {
+      "text": [
+        "USD 740.",
+        "740美元。"
+      ],
+      "why": [
+        "Eight orders contribute USD 1,840 before the USD 1,100 fee for ten referrals and the fixed charge.",
+        "8单先贡献1840美元，再扣含固定费在内的1100美元渠道费。"
+      ]
+    },
+    {
+      "text": [
+        "USD 900.",
+        "900美元。"
+      ],
+      "why": [
+        "That would be correct if the variable fee applied only to eight completed orders.",
+        "只有按8个交付订单支付浮动费用时才会是这个数。"
+      ]
+    },
+    {
+      "text": [
+        "USD 1,200.",
+        "1200美元。"
+      ],
+      "why": [
+        "That calculation assumes revenue from all ten orders, exceeding the delivery cap.",
+        "这个算法计入了10单的收入，超过了交付上限。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "Which billing term would you confirm before promising a partner trial?",
+    "承诺渠道试点之前，你最想确认哪一条计费约定？"
+  ],
+  "zh": {
+    "seed": "一位虚构的教师培训师直销获6位买家花费900美元。合作网络带来10位买家，收取300美元加每人80美元。每个已交付订单收入400美元、交付成本170美元。起初能服务全部订单。假设没有其他费用，在同一个月内分别比较两条渠道。",
+    "sessions": [
+      "先估计哪条获客路线更便宜，再请 AI 比较直销和合作渠道。",
+      "独立重算总贡献和每单贡献，批注 AI 比较中的不一致。",
+      "把订单上限定为8单，在两种合作费解释下质疑 AI 预测。",
+      "回应 AI 对计费时点和闲置交付名额的质疑，论证一个月的试验。"
+    ],
+    "prompts": [
+      "在交付不限时，根据获客支出和总贡献推荐一条渠道。列出每项成本。",
+      "并列展示两条路线的总贡献和每个已交付订单的贡献。标出依赖衡量方式的排名。",
+      "现在最多交付8单。保持直销情况不变，比较合作渠道按8个已交付订单收费与按全部10个推荐收费。",
+      "假设有一个交付名额闲置且合作方计费方式未定，质疑所选路线。询问观察到什么结果会触发切换，不代选渠道。"
+    ],
+    "outcome": "核对获客成本、贡献与有限交付名额，修订 AI 的渠道建议。",
+    "artifact": "两份 AI 渠道建议、审核过的逐单成本表及月度试验计划",
+    "evidence": "附上不限量和限量时的 AI 建议，用手工核查的台账将两种合作费规则与实际交付量对齐。",
+    "rubric": [
+      "分开列出固定和按买家收取的获客成本。",
+      "按两种收费解释下的交付数量核查 AI 总贡献和每单贡献。",
+      "说明哪种月度观察结果会让你改变建议。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "第5题写好公告，切到岗位配对后不再追问交班时学生实际能核对什么。",
+  "source": "https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government/",
+  "finding": "GOV.UK Chat 的测试强调让用户核实原始来源。给模拟公告留出依据与触发条件。",
+  "change": "把公告和交班书串联。",
+  "check": "编辑器可填关闭时间、依据、复核与重启证据。",
+  "next": "如何自评拟议公告？",
+  "patch": {
+    "bridge": [
+      [
+        "Keep one disputed sentence. Write the portal time and one action the applicant can take now.",
+        "保留一句有争议的原话，记下系统时间和申请人现在可做的一件事。"
+      ],
+      [
+        "Attach each action to its authorised owner. Decide what evidence would let you reopen.",
+        "把每项行动连到有权执行的岗位，写出什么证据才能重启。"
+      ]
+    ],
+    "template": [
+      "Shift decision ___\nErrors overall ___ / ___ and by date ___ / ___\nOriginal → correction ___\nSource and fallback ___\nPause trigger and owner ___\nRestart test and sign-off ___\nRead-back result ___",
+      "交班决定___\n总体错误___/___，日期错误___/___\n原话→修正___\n依据与备用求助___\n暂停触发及负责人___\n复测与签字___\n回读结果___"
+    ]
+  }
+}

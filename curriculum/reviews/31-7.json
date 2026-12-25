@@ -1,0 +1,30 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8.5,
+    8,
+    7.5
+  ],
+  "problem": "模拟采购人核对到一个未解释的矛盾，核对排版审批固定80分钟，试点74分钟缺少分项日志。第六项访谈无法还原提速环节。",
+  "source": "https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service",
+  "finding": "GOV.UK 绩效度量强调从目标及所需数据定义指标。下列分项为课程模拟补证，不代表真实效率。",
+  "change": "在第九项给出同一周人工和甲组的分项记录，要求将净节省与写作节省分开。",
+  "check": "学生能核算第一周少16分钟，其中起草只省8分钟。",
+  "next": "能否把审批边界放在简报而不是最后一道题？",
+  "patch": {
+    "edits": [
+      {
+        "step": 9,
+        "goal": [
+          "Each weekly report must take at most 75 minutes and have no errors. Match both weeks. Simulation detail for A in week one, in order of reconciliation, layout, drafting and approval: manual 45/20/10/15, assisted 39/18/2/15 minutes.",
+          "每周每份最多75分钟且零错误，核对两周记录。模拟甲组首周分项，按核对、排版、起草、审批排列，人工45/20/10/15，辅助39/18/2/15分钟。"
+        ],
+        "why": [
+          "Check both weeks and errors separately. A saved 16 minutes in week one: 6 in checks, 2 in layout, 8 in drafting. Only half the observed saving was drafting time.",
+          "分周核查再查错误。甲首周省16分钟，核对省6、排版省2、起草省8。观察到的节省只有一半来自起草。"
+        ]
+      }
+    ]
+  }
+}

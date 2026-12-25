@@ -1,0 +1,31 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "重投原题和独立离堂题均要求修订，但作品中缺少保存不同证据的位置。",
+  "source": "https://www.nationalacademies.org/read/9853/chapter/6",
+  "finding": "美国国家研究委员会讨论知识向新情境迁移。原题与未见题分栏保存。",
+  "change": "增加微课编排与匿名演练框架。",
+  "check": "能单列两种修订、无提示新题与评分。",
+  "next": "如何验证离堂题没有复制原题？",
+  "patch": {
+    "bridge": [
+      [
+        "Sketch four reveal panels. Mark exactly when private answers are collected.",
+        "草拟四个揭示栏，标清何时收取个人作答。"
+      ],
+      [
+        "Reserve the last two minutes for new data. Remove peer prompts and keep the answer key separate.",
+        "最后两分钟留给新数据，撤下同伴提示，另存评分答案。"
+      ]
+    ],
+    "template": [
+      "15-minute plan ___\nPanel order and AI claim ___\nOpening question → revision ___\nAnonymous or simulated revisions A ___ B ___\nNew unaided case ___\nKey, points and observed or simulated result ___",
+      "15分钟安排___\n折页顺序和AI断言___\n原提问→修改___\n匿名或模拟修订甲___乙___\n新无提示案例___\n答案、分值与实测或模拟结果___"
+    ]
+  }
+}

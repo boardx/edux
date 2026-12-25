@@ -1,0 +1,182 @@
+[
+  {
+    "id": 41,
+    "guide": "A preview gives the reader a starting point. It can also determine which details the reader thinks are worth remembering. Imagine seeing ‘Bring your sketch on Thursday’ before reading a notice. You might look for the room and overlook the requirement to register on Tuesday. To investigate timing, keep the words and reading time fixed and change when the preview appears. Write down what counts as a correct answer before testing. Keep a separate tally for facts whose omission makes attendance impossible. Someone can remember three of four facts and still miss the workshop. Treat a small trial as a reason to test a rule again.",
+    "worksheet": [
+      "Fold the notice away and predict a fact that a preview might lose. Save the AI’s 12-word preview, compare its four complete facts with the supplied preview and the notice, then calculate minutes per recalled fact for Jo, Lee and Ari.",
+      "Write notices A and B, get one AI preview per notice and check the six-word limit and field parity. Submit both drafts, any corrected previews and concealed four-row keys with exact, acceptable and incomplete answers.",
+      "Log reader, order, notice, AI preview timing, seconds, four binary scores and missed deadlines. Answer the model’s order objection with the difference between timing averages and one comparison across readers.",
+      "Write your preview rule before the gallery notice, then complete a closed-book trial. Respond to the AI exhibitor’s challenge with your predicted and actual scores, corrected calendar entry, timing rule and one limitation."
+    ],
+    "more": [
+      {
+        "case": "The workshop office now needs parallel trials. For A, use Studio 2, Monday at 09:00, a printed map and registration by Friday at 12:00 the previous week. For B, use Studio 8, Wednesday at 15:00, a printed ticket and registration by Monday at 12:00 that week. Give both notices the same sentence structure. A preview may mention only the place, meeting day and general item. Keep keys away from prospective readers. For a fresh class trial, privately replace room numbers and clock times in both notices before exchanging packets.",
+        "agenda": [
+          "Agree on full credit for a paper map and zero for a map with no format. Ask writers to predict which detail AI will omit from each preview.",
+          "Write the two studio notices. Ask AI for six-word previews in the same order and count words and disclosed facts side by side.",
+          "Exchange the keys with editors who test incomplete answers. Have writers privately change times and room numbers and make the matching substitutions on their AI previews, recording any further edits needed for parity.",
+          "Seal the matched versions and keys. Assign readers who have seen neither version and collect a record of what changed from the model originals."
+        ],
+        "example": "Notice A can read ‘Meet in Studio 2 on Monday at 09:00. Bring a printed map. Register by the preceding Friday at 12:00.’ A six-word preview is ‘Studio 2 Monday, bring your map.’ The item earns one point for ‘paper copy of the map’ and zero for ‘map’. A time without the day earns zero for the meeting field.",
+        "debrief": "What advantage would a reader get if only one preview included the required format? Check both packets for an accidental clue."
+      },
+      {
+        "case": "Give a reader 15 seconds with the preview and 45 seconds with the notice, shown separately. Immediate means preview first. Delayed means notice first. Allow 60 seconds of closed-book recall after each trial. Assign four orders across readers. Use A immediate then B delayed, B delayed then A immediate, A delayed then B immediate, and B immediate then A delayed. If fresh packets are unavailable, use these fictional scores in that order. Reader 1 scored 2 then 4, reader 2 scored 3 then 3, reader 3 scored 4 then 2 and reader 4 scored 3 then 3. Readers 1 and 3 missed the deadline only on their immediate trials.",
+        "agenda": [
+          "Demonstrate the preview and notice intervals using blank cards. Ask observers to predict whether the first or second trial will favor recall.",
+          "Assign the four orders and conceal the scoring keys. Keep each edited AI preview paired with its source notice.",
+          "Run two unaided recall trials per reader with no feedback between them. Score by key, then use AI to challenge the class interpretation of timing and order.",
+          "Calculate the mean gap and deadline misses. Test the model’s concern against the order groups and identify a reader whose results tied."
+        ],
+        "example": "In the fallback data the immediate totals are 2, 3, 2 and 3. Delayed totals are 4, 3, 4 and 3. With 60 seconds of exposure in both conditions the means are 2.5 and 3.5 out of four. Immediate readers missed two deadlines and delayed readers missed none. Readers 2 and 4 tied across conditions.",
+        "debrief": "The last thing readers see also changes with timing. How could a second trial help distinguish the influence of seeing the notice last from the influence of opening with a preview?"
+      },
+      {
+        "case": "Keep the new notice covered until readers choose a rule. The preview reads ‘Tuesday exhibition at Gallery 6, bring a photo.’ The full notice reads ‘Meet in Gallery 6 on Tuesday at 11:30. Bring a printed photo. Register by Sunday at 18:00. The gallery opens to the public at 12:00.’ Use the original four-field scoring rule. At the end of the trial, the registration desk asks which time must appear in an exhibitor's calendar.",
+        "agenda": [
+          "Ask readers to predict a score and select an order for the gallery preview based on one row of the earlier log.",
+          "Run the chosen order under the same limits. Collect unaided responses before giving the model the proposed reading rule for critique.",
+          "Introduce the AI exhibitor’s objection. Have pairs compare each plan with the full notice and correct the exhibitor arrival and registration times independently.",
+          "Collect the before-and-after reading rule with scores, a response to the model challenge and a suggested next trial."
+        ],
+        "example": "I read the full notice first, then look at the preview. My unaided answer ‘Gallery 6, Tuesday noon, printed photo, Sunday at 18:00’ earns 3/4. Noon is the public opening. I correct my arrival to Tuesday at 11:30 and add a check for whom each time applies to before making a calendar entry.",
+        "debrief": "Would a perfect recall score on one new notice justify using the same rule for every course? Ask for a setting in which a preview might serve a different purpose."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "guide": "A requirement determines whether an option is eligible. A preference helps rank the options that survive. If every participant needs step-free access, a cheaper room with stairs alone cannot qualify through a high score on price. Draw one column per requirement. Treat a missing answer as a question to resolve before booking. Once the eligible rooms are clear, compare their advantages. Keep the first choice visible in a dated record. When advice arrives, identify the smallest piece of new evidence that would change the result. A discounted quote can change eligibility. A forceful restatement of an old price adds no evidence.",
+    "worksheet": [
+      "Date and seal a note listing your first choice, three required checks and confidence from 0 to 100. Annotate the fresh AI pitch and the simulated advice separately, then record a second choice and the evidence that mattered.",
+      "Trade your journal and classify the signed rules, chair’s requests and rumor before comparing with AI. Correct one uncertain classification and check the $30 saving and spare seats using all three room records.",
+      "At 60, 61 and 68 attendees log eligible rooms and next actions before revealing the new quote. Answer the AI organizer’s challenge with the earliest time that written evidence supports the discount.",
+      "Make a one-minute case with count, access evidence, fee and expiry. Answer the two AI panel questions separately, documenting a numerical limit and next action for each."
+    ],
+    "more": [
+      {
+        "case": "The society's signed instructions still require one room for everybody, step-free entry and a maximum fee of $180. The planning chair adds ‘Ten empty seats would be helpful, and I prefer spending no more than $160.’ A message from a classmate says River might have a lift next term. The venue records remain Cedar, 60 seats for $170 with step-free entry, River, 90 seats for $140 with stairs only, and Sky, 70 seats for $200 with step-free entry. The current count is 56.",
+        "agenda": [
+          "Read the chair’s note and ask students to mark words showing how firmly each condition applies before seeing AI classifications.",
+          "Exchange journals, request the model’s authority labels and trace each label to the signed record, a preference or a rumor.",
+          "Calculate spare seats and fee differences. Ask one partner to defend the model’s strongest disputed label while the other challenges it with the original wording.",
+          "Return the journals with one correction or confirmed label. Ask which new evidence could change the current access check."
+        ],
+        "example": "Cedar, River and Sky leave 4, 34 and 14 spare seats respectively. River would save $30 against Cedar, but its current entry fails. Cedar exceeds the preferred fee by $10 and stays $10 under the actual limit. It remains eligible. I would ask the venue to confirm step-free access for the specific event date before reconsidering River.",
+        "debrief": "If the chair made ten spare seats mandatory through an approved change, would any current option qualify? Have students explain why an empty list is a useful result."
+      },
+      {
+        "case": "On booking day the count reaches 60 at 09:00, 61 at 10:00 and 68 at 11:00. Cedar still seats 60 for $170 with step-free entry, River seats 90 for $140 with stairs only and Sky seats 70 for $200 with step-free entry. A 10:05 AI message predicts that Sky usually discounts student events. At 11:15 the venue issues a written offer for Sky at $178 total, valid until 13:00. The $180 cap and one-room requirement remain unchanged.",
+        "agenda": [
+          "Show the 09:00 update only. Ask organizers to calculate how many additional registrations Cedar can accept.",
+          "Reveal the 10:00 count and 10:05 prediction. Record a hold or proceed decision and a precise request for evidence.",
+          "Reveal the two later records in order. Invite the AI organizer to challenge the delay, then have pairs mark when each room actually qualified and calculate the remaining margins.",
+          "Exchange timelines and reject any use of later evidence in earlier decisions. Collect a response to the AI challenge citing the first supportable booking time."
+        ],
+        "example": "Cedar qualifies at exactly 60. At 61 I pause because Cedar is full, River still has only stairs and Sky costs $20 over the cap. The prediction changes no price. The 11:15 offer makes Sky eligible for 68, with two seats and $2 to spare. I would request a final headcount before accepting the time-limited offer.",
+        "debrief": "Why would citing the $178 quote in a 10:00 journal entry hide an important part of the decision process?"
+      },
+      {
+        "case": "It is 12:30. There are now 69 confirmed attendees, and three other people have asked about joining. No one on the inquiry list has been promised admission. Sky's signed $178 offer for 70 seats with step-free entry expires at 13:00. Cedar and River are unchanged. Registration may close once the confirmed group fits, and the team may keep a waiting list. The panel can challenge the decision with a new count of 71 or a compulsory fee of $5 added before acceptance.",
+        "agenda": [
+          "Ask presenters to record a provisional decision and a condition for reversing it before the panel speaks.",
+          "Generate the AI panel questions. Assign panelists to check headcount, access, fees and expiry and add one preference disguised as a requirement.",
+          "Rotate one-minute defenses. Reset to 69 attendees and $178 between the model’s 71-person and compulsory-fee challenges, recording the arithmetic each time.",
+          "Open the first note, explain what changed and submit a final independent booking decision with a response to the three inquiries."
+        ],
+        "example": "At 12:30 I would confirm Sky for the 69 registered attendees before 13:00, close registration and put the three inquiries on a waiting list. One seat remains. If 71 people had already been confirmed, Sky would be short by one. A $5 compulsory fee would bring the total to $183, so I would seek a revised written price before booking.",
+        "debrief": "Which panel question supplied a new fact, and which merely made an existing preference sound urgent?"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "guide": "A team needs to know exactly what a signature covers. A reviewer who approves a 14:00 start has checked a particular sentence against a particular record. A later change to 15:00 creates a new claim even if the rest of the message stays identical. Give each draft a version, attach the supporting records and identify the person who can release it. Anyone who spots a conflict can call for a pause. The publisher records the reason and the evidence needed to resume. A backup reviewer must have access to the records and remain independent of the person who drafted that version.",
+    "worksheet": [
+      "Record a hold or release decision before AI drafts. Compare the new AI copy, supplied draft and signed program claim by claim, attaching evidence, correction, checker and earliest review time.",
+      "Write owner and backup assignments for drafting, verification and release. Compare them with the AI roster, simulate four absences and record any reassignment alongside the rule for permitted inputs.",
+      "Mark each change in AI draft B against the signed amendment. At 11:05, 11:07 and 11:12 record source, version, verifier, queue state and next action, then attach both drafts.",
+      "Compare the two earlier holds, answer the AI queue challenge and replay the release. Submit the revised charter and a log of detection, responsible person, corrected previews and final wording."
+    ],
+    "more": [
+      {
+        "case": "The conference team now has four items. P1 is the signed public program for Friday, Room B, 14:00, 40 seats. N1 is the internal Room D request awaiting approval. R1 is a private registration list. T1 is the approved public phrase ‘Student conference’. The team permits only signed public facts and approved public wording in an AI drafting tool. Sam, Lou, Ren and Inez can all draft and publish. Only Lou and Inez may verify. A drafter cannot verify their own work. Plan for any one absence.",
+        "agenda": [
+          "Sort P1, N1, R1 and T1 into permitted and excluded drafting materials. Have teams propose a human sign-off chain before consulting AI.",
+          "Generate an AI roster using only the fictional permissions. Compare it with the team roster, marking any person who could end up checking their own draft.",
+          "Remove one person per round and run four rehearsal chains. Require a valid verifier and publisher each time or a documented hold with an owner.",
+          "Challenge the charter with an unsupported lunch claim and collect the revised role assignments, model discrepancy and exact evidence required to resume."
+        ],
+        "example": "Sam drafts with Ren as backup. Lou verifies with Inez as backup. Ren publishes with Inez as backup. With Lou away, Sam sends a draft based only on P1 and T1 to Inez, who checks and signs its version before Ren releases it. If Sam is absent, Ren drafts, Lou verifies and Inez publishes. Lunch stays out without a signed public record.",
+        "debrief": "Can another group follow the charter during Sam's absence without inventing a role assignment? Which pair of simultaneous absences would leave the team without a qualified verifier?"
+      },
+      {
+        "case": "For the second rehearsal, Ren drafts, Inez verifies, Sam publishes and Lou observes as backup verifier. At 11:05 Inez signs draft A based on P1, ‘Student conference, Friday at 14:00 in Room B, 40 seats.’ Publication is scheduled for 11:10. At 11:07 a signed public amendment P2 replaces P1 with Friday at 15:00 in Room D, 70 seats. Inez goes offline at 11:08. Lou can check a new draft at 11:12. No catering information has been approved.",
+        "agenda": [
+          "Rotate roles and record who owns the signed draft at 11:05. Ask each person which evidence protects their step.",
+          "Reveal P2 and ask the publisher to decide the fate of the 11:10 queue before inviting AI to draft a replacement.",
+          "Generate AI version B and compare every changed field with P2. Rehearse Inez going offline and Lou checking B, then request a neighboring team’s independent comparison of both versions.",
+          "Collect the release log. Ask the team which changes in the AI draft required a new signature and replay any interval that left an old version queued."
+        ],
+        "example": "At 11:05 Inez signs A against P1. At 11:07 Sam stops the scheduled copy and Ren drafts B from P2, changing time, room and capacity. At 11:12 Lou verifies ‘Student conference, Friday at 15:00 in Room D, 70 seats’ against P2 and signs B. Sam can then release B and records that A has been withdrawn.",
+        "debrief": "What would go wrong if the team changed the draft in its shared document but left the earlier text in a publication queue?"
+      },
+      {
+        "case": "Compare the 10:00 hold for an absent reviewer with the 11:07 hold for a changed program. A third rehearsal starts at 12:00. The web queue contains verified B for Friday, 15:00, Room D, 70 seats. The email queue still contains A for Friday, 14:00, Room B, 40 seats. P2 remains current. Both queues are scheduled for 12:05. Sam can pause both now. Ren can copy B to email at 12:03 and Lou can compare both previews with signed B at 12:04.",
+        "agenda": [
+          "Compare the first two holds and write down which event and evidence changed each release state.",
+          "Reveal both queued copies and propose a check. Ask the AI auditor how a stale email could pass when the website is current.",
+          "Run the paper replay with Sam pausing, Ren replacing and Lou verifying each preview against P2 and B. Repeat with a changed seat count to test the model’s challenge.",
+          "Ask another team to decide from the log alone. Collect its decision, amended charter and evidence for every AI-generated fact still present."
+        ],
+        "example": "At 12:00 Sam holds both queues because email still shows A. Ren replaces it with signed B at 12:03. At 12:04 Lou checks Friday, 15:00, Room D and 70 seats on both previews against P2 and B. Sam can release both at 12:05. If a preview says 40, the hold continues until a corrected preview is checked.",
+        "debrief": "Which line of the new charter prevents a queue from being treated as current just because its title matches the approved announcement?"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "guide": "A meeting record can change the meaning of a conversation by losing a single word. In ‘I can attend if captions work’, the word ‘if’ carries a condition that affects the plan. Write the speaker's proposal and its condition together. Read your paraphrase back and offer an easy way to correct it in writing. A speaker can confirm that the record is accurate while still disagreeing with the proposal. Track those two decisions separately. When a person has yet to reply, name the open question, someone who will ask it and the time by which the answer matters.",
+    "worksheet": [
+      "Write one initial conclusion from the three remarks before opening the AI table. For each speaker copy a limiting phrase, compare both summaries and write a confirmation question with an owner.",
+      "Save each AI paraphrase, obtain a written speaker correction and produce a revised line. Mark accuracy and acceptance of a meeting time in separate fields.",
+      "Compare the audio-only AI draft with summaries A and B. For each time, room, caption or recording claim supply a source phrase, channel and corrected wording.",
+      "Return each line to its speaker and record the response. Answer the AI challenge with the room confirmation, participation conditions and an owner and deadline for each unresolved disagreement."
+    ],
+    "more": [
+      {
+        "case": "The facilitator proposes Tuesday at 17:00. Noor replies ‘That time works if live captions are tested before we begin. A transcript afterwards would be too late.’ Ben says ‘I can join from 17:00 until 17:30, and I have not agreed to recording.’ Mei adds ‘I can request Room 3 by noon tomorrow. The office has to confirm it.’ A simulated AI note reads ‘All three are free at five, with a transcript and Room 3 arranged.’",
+        "agenda": [
+          "Read Noor’s reply twice. Underline the phrase that changes the facilitator’s task and write a first paraphrase alone.",
+          "Ask AI for three concise paraphrases. Have each role-player compare a model line with the original and point to the exact condition it captures or misses.",
+          "Rotate through all replies. Collect a written correction or confirmation of each AI line and return the edited wording to the speaker for a second check.",
+          "Compare the checked lines with the simulated note. Vote separately on whether the wording is faithful and whether a time is settled."
+        ],
+        "example": "A listener first writes ‘Noor is happy with a transcript.’ Noor corrects this to ‘I need live captions tested before we start.’ The listener records ‘Noor can attend at 17:00 if the live caption test succeeds beforehand.’ Noor can confirm this wording even though the test has yet to happen.",
+        "debrief": "Which words in Mei's reply distinguish the power to request a room from the power to confirm it?"
+      },
+      {
+        "case": "At 10:00 the next morning, Mei reports aloud ‘Room 3 is held until noon for Tuesday 17:00 to 17:30. I need a decision by 11:45 today.’ Ben writes ‘I can attend that half hour. Please do not record me.’ Noor writes ‘I can test captions at 16:50 on Tuesday, but need someone to switch them on.’ The facilitator offers aloud to enable captions. Summary A reads ‘Everyone agreed to Room 3 at five, with recording for absences.’ Summary B reads ‘Room held. Ben can attend without recording. Noor will test captions.’",
+        "agenda": [
+          "Read Mei’s and the facilitator’s contributions aloud and deliver Noor’s and Ben’s on paper. Offer accessible copies of all four contributions labeled by channel.",
+          "Collect independent notes before generating the audio-only AI draft. Reveal summaries A and B and mark the source channel for each claim.",
+          "Audit all three summaries against the four statements. Rehearse a clarification round about the deadline, recording objection and responsibility for enabling captions.",
+          "Ask a fresh reader who must act before noon and before Tuesday’s rehearsal. Collect a corrected record identifying which written contributions the model omitted."
+        ],
+        "example": "A invents agreement and conflicts with Ben's request. B preserves more detail but omits two deadlines and Noor's dependency. A corrected record says ‘Mei needs a decision by 11:45 today to secure the 17:00–17:30 hold. Ben asks for no recording. The facilitator offers to enable live captions for Noor's Tuesday 16:50 test.’ The room still awaits confirmation.",
+        "debrief": "Which message would disappear if the facilitator used only an audio transcript? Ask how the team could check written contributions without sending the conversation to a tool."
+      },
+      {
+        "case": "At 11:15 Mei writes ‘Room 3 can be confirmed for Tuesday 17:00–17:30 if I reply by 11:45. I support that time.’ Ben confirms ‘Yes to that slot without recording. I can stay only until 17:30.’ Noor replies ‘Reserve it. I can participate only if our 16:50 live caption test passes. If it fails I want to postpone.’ Ben prefers a written rehearsal if the test fails. The facilitator accepts the 16:50 setup task and confirms there will be no recording. At 11:35 Mei forwards the office's confirmation of Room 3.",
+        "agenda": [
+          "Check the provisional record against the new replies while withholding the office confirmation until the first correction round.",
+          "Return each speaker’s sentence for written review. Record which wording they accept and which action they personally agree to take.",
+          "Reveal the 11:35 confirmation, then ask AI to challenge the distinction between booking and participation. Trace the two fallback proposals to their speakers and propose an owner and deadline for a decision.",
+          "Exchange class records and require an independent explanation of what is booked, what remains conditional and how the model’s challenge changed the wording."
+        ],
+        "example": "Mei confirms the Tuesday 17:00–17:30 room booking at 11:35. Ben agrees to the slot without recording and will leave at 17:30. The facilitator confirms no recording and will enable captions for Noor's 16:50 test. Noor's participation depends on success. Postponement and written rehearsal remain competing options. I propose that the facilitator seek a joint fallback decision by Tuesday 16:30 and record any unresolved objection.",
+        "debrief": "Why can the room be confirmed while attendance remains conditional? Ask students to identify the difference between an assigned task and a proposed next step in their record."
+      }
+    ]
+  }
+]

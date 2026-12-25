@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Compute a before-to-after change and identify whether learners chose their own group.",
+    "能计算前后变化量，并判断学习者是否自行选择组别。"
+  ],
+  "outcomes": [
+    [
+      "Compute both groups’ gains and their difference. Explain why the AI’s ten-point causal claim is unsupported.",
+      "计算两组各自的涨幅及涨幅差，解释为什么不能像 AI 那样把 10 分差距归因于工作坊。"
+    ],
+    [
+      "Run a 15-minute lesson with an initial private vote, the AI claim, peer discussion and a revote. Match the reveal order on folded paper and screen.",
+      "开展 15 分钟微课，依次独立投票、展示 AI 论断、同伴讨论、再次投票。折页和屏幕按相同顺序揭示信息。"
+    ],
+    [
+      "Score a fresh solo exit response separately for the gain comparison and one plausible rival explanation.",
+      "用新的独立离堂题，分别评定学生的涨幅比较和一种合理的替代解释。"
+    ]
+  ],
+  "standard": [
+    "Submit a 15-minute plan, folded handout, revised prompt and two anonymous revisions. Include a new unhinted item, its two-part key and a scored response. Identify any simulated responses.",
+    "提交总计 15 分钟的方案、折页、修改前后的问题和两份匿名修订，附无提示新题、两项评分依据及一份已评分回答。模拟回答须注明。"
+  ],
+  "boundary": [
+    "AI may generate a misconception and competing prompts. You check the arithmetic, remove clues, collect the first vote before revealing the claim and score the new item independently.",
+    "AI 可生成有误的论断和备选问题。你负责验算、消除提示，在展示论断前收取初投，并独立批改新题。"
+  ],
+  "transfer": [
+    "Next week volunteers try a writing app and receive extra tutoring. How would you build a four-number exit item that checks both the gain gap and a rival explanation without naming either in the prompt?",
+    "一周后，志愿者试用写作应用并额外接受辅导。如何用四个数字设计离堂题，既考涨幅差和替代解释，又不在题干中直接点明这两项？"
+  ],
+  "evidence": {
+    "url": "https://www.colorado.edu/sei/sites/default/files/attached-files/combining_peer_discussion_with_instructor_explanation_increases_student_learning.pdf",
+    "title": "Smith et al. · Combining Peer Discussion with Instructor Explanation Increases Student Learning from In-Class Concept Questions",
+    "finding": [
+      "Smith and colleagues used pairs of similar questions in genetics courses. Students answered individually before the activity and again on a second item, a way to check understanding beyond a revote.",
+      "Smith 等在遗传学课程中使用成对的同类题，学生在活动前独答首题，之后独答另一题。这种设计能在原题重投之外检验理解。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "Volunteers went from 78 to 84, others from 68 to 74. The AI opening gives both gains away. Preserve one question that leaves the arithmetic to your class. Choose the prompt preserving the calculation and judgment.",
+        "自愿参加组78到84，另一组68到74。AI 导语提前给出了涨幅。只留一句让学生亲自计算的开场问题。 选择保留计算和判断机会的提问。"
+      ],
+      "options": [
+        [
+          "Why do equal gains prove zero effect?",
+          "相同涨幅为何证明零效果？"
+        ],
+        [
+          "Both gained six, so what next?",
+          "两组都涨 6 分，接下来呢？"
+        ],
+        [
+          "How did each group change from its start?",
+          "各组相对自身起点有何变化？"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "The open comparison preserves subtraction and interpretation. Giving the gains first masks whether the learner could calculate them.",
+        "开放的比较题保留计算与解读。先给涨幅会掩盖学生能否自己算出结果。"
+      ]
+    },
+    {
+      "stem": [
+        "Eight students report confidence but only three correctly compare both gains. The instructor must report what the exit check demonstrated. Choose the statement that keeps the measures distinct.",
+        "8 位学生自称有信心，仅 3 位正确比较两组涨幅。教师须报告离堂测验实际显示的结果。 选择区分两项指标的表述。"
+      ],
+      "options": [
+        [
+          "Three demonstrated the comparison",
+          "3 人展示了正确比较"
+        ],
+        [
+          "Eight mastered the skill",
+          "8 人已掌握技能"
+        ],
+        [
+          "Confidence caused five errors",
+          "信心导致 5 个错误"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Three answers met the criterion. Treating confidence as achievement would report five additional unverified successes.",
+        "3 份回答达标。把信心当作成就会多报 5 个未经核实的成功案例。"
+      ]
+    },
+    {
+      "stem": [
+        "Of 12 learners, eight report confidence and three solve a new item. The two anonymous lists cannot be linked. AI says exactly five confident learners failed.",
+        "12人中8人自信，3人做对新题。两张匿名表无法配对。AI 称恰有5名自信者答错。"
+      ],
+      "options": [
+        [
+          "Exactly five is certain.",
+          "一定恰好5人。"
+        ],
+        [
+          "At least five, possibly eight.",
+          "至少5人，可能8人。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "If all three successes are confident, five confident learners failed. If all are outside that group, eight failed. The overlap is unknown.",
+        "若3名答对者全在自信组，组内错5人。若全在组外，组内错8人。交集未知。"
+      ]
+    },
+    {
+      "stem": [
+        "A library with an AI display went from 40 to 55 loans. Another went from 50 to 60. Only the first extended its hours. Which exit response earns both marks?",
+        "有AI展台的图书馆借阅从40增至55，另一馆从50增至60。只有第一馆延时开放。哪份离堂答案能得两分？"
+      ],
+      "options": [
+        [
+          "The display caused 15 extra loans.",
+          "展台造成新增15次借阅。"
+        ],
+        [
+          "Growth differed by five. Hours could also matter.",
+          "增量相差5次，开放时间也可能有影响。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "15 − 10 = 5. The changed hours supply a competing explanation. Give one mark for each point.",
+        "15−10=5。开放时间变动提供另一解释。各给一分。"
+      ]
+    }
+  ]
+}

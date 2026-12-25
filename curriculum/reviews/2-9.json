@@ -1,0 +1,31 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "导出稿能记录得分，但对照 F、G、H 时高均分会掩盖致命错误。",
+  "source": "https://teaching.cornell.edu/teaching-resources/assessing-student-learning/using-rubrics",
+  "finding": "康奈尔大学建议量规明确作业的具体要素与表现预期。场地和期限停发条件是本课的编辑判断。",
+  "change": "增加三项检查，覆盖盲评完整性、关键编造、修改证据。",
+  "check": "三项检查能发现只提交均分的低质量稿件。",
+  "next": "读者角色与申请时间是否都能回填到提示？",
+  "patch": {
+    "criteria": [
+      [
+        "I kept six original notices, the two locked prompts and the reviewer setup, including whether this was simulated.",
+        "保留六份原稿、两版锁定提示、评审安排，并注明是否模拟。"
+      ],
+      [
+        "Every draft has four field scores. An invented room or wrong deadline is flagged even if the average is high.",
+        "每稿有四项得分，即使均分高也标出虚构地点或错误期限。"
+      ],
+      [
+        "For each of two edits I quote a failure, the altered instruction and the matched retest result.",
+        "两次修改各引用失误、变更指令和配对复测结果。"
+      ]
+    ]
+  }
+}

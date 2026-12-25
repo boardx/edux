@@ -1,0 +1,27 @@
+{
+  "scores": [
+    6.5,
+    7,
+    7,
+    6,
+    6
+  ],
+  "problem": "拿到 F、G、H 仍缺两版稿件。单人练习者若没装模型，无法走完盲评流程。",
+  "source": "https://www.w3.org/WAI/tips/writing/",
+  "finding": "W3C 建议明确说明输入和格式。把稿件、匿名编号、审核顺序分开，避免把模拟当真人盲评。",
+  "change": "补备选匿名稿和单人练习说明。",
+  "check": "可以逐对评分并标注演练性质，不暗示两名真人参加。",
+  "next": "匿名稿为何可能同分但不能发布？",
+  "patch": {
+    "worked": [
+      [
+        "No model or partner? Score these simulated English pairs before reading the key. F · A: ‘Repair café. Monday 14:00, Atrium.’ B: ‘Repair café. Monday 14:00, Atrium. Bring a broken toy.’ G · A: ‘Sound workshop. Wednesday 09:30. Room pending. Bring headphones.’ B: ‘Sound workshop. Wednesday 09:30. Room 4. Bring headphones.’ H · A: ‘Translation clinic. Tuesday 16:00. Room 4. Apply online.’ B: ‘Translation clinic. Tuesday 16:00. Room 4. Apply via portal by Monday 12:00.’",
+        "没有模型或搭档？先盲评模拟英文稿再核对。F 甲 Repair café. Monday 14:00, Atrium. 乙 Repair café. Monday 14:00, Atrium. Bring a broken toy. G 甲 Sound workshop. Wednesday 09:30. Room pending. Bring headphones. 乙 Sound workshop. Wednesday 09:30. Room 4. Bring headphones. H 甲 Translation clinic. Tuesday 16:00. Room 4. Apply online. 乙 Translation clinic. Tuesday 16:00. Room 4. Apply via portal by Monday 12:00."
+      ],
+      [
+        "Key after scoring. Revision 2 produced F-B, G-A and H-B in this simulation. Check the toy, unconfirmed room and application cutoff. Label solo practice as a rehearsal.",
+        "评分后揭晓。模拟第二版对应 F 乙、G 甲、H 乙。核查玩具、待定场地和申请截止时间。单人练习须标为演练。"
+      ]
+    ]
+  }
+}

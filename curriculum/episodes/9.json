@@ -1,0 +1,127 @@
+{
+  "id": 9,
+  "hook": [
+    "When optional becomes required",
+    "“可选”变成了“必交”"
+  ],
+  "scene": [
+    "The brief requires two sketches by 17:00 UTC on 6 May, permits a video and forbids names. Is the AI translation equivalent?",
+    "原文要求在 5 月 6 日 17:00 UTC 前交两幅草图，视频可选，禁止署名。AI 译文是否等义？"
+  ],
+  "claim": [
+    "The AI version requires two sketches and a video by 17:00 on 6 May, with no names.",
+    "AI 译文要求在 5 月 6 日 17:00 前交两幅草图和一段视频，不得署名。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Video",
+        "视频"
+      ],
+      "text": [
+        "Submitting only two anonymous sketches misses a required video.",
+        "只交两幅匿名草图会漏掉必交视频。"
+      ],
+      "valid": false,
+      "why": [
+        "The original permits a video but sets no obligation to provide one.",
+        "原文允许提交视频，但没有要求必须提交。"
+      ]
+    },
+    {
+      "name": [
+        "Time zone",
+        "时区"
+      ],
+      "text": [
+        "The translation fixes the same instant for readers worldwide.",
+        "译文让全球读者都能确定同一个截止时刻。"
+      ],
+      "valid": false,
+      "why": [
+        "Dropping UTC leaves readers uncertain which local clock governs submission.",
+        "去掉 UTC 后，读者无法确定应按哪个时区的时钟提交。"
+      ]
+    },
+    {
+      "name": [
+        "Anonymity",
+        "匿名要求"
+      ],
+      "text": [
+        "Both versions prohibit including names.",
+        "两个版本都禁止署名。"
+      ],
+      "valid": true,
+      "why": [
+        "The translated anonymity instruction preserves the original prohibition.",
+        "译文中的匿名要求保留了原文的禁令。"
+      ]
+    }
+  ],
+  "twist": [
+    "An editor restores UTC but retains the required video. Which review can confirm a faithful repair?",
+    "编辑补上了 UTC，却仍要求交视频。怎样复核才能确认修复准确？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Approve the time correction and publish immediately.",
+        "确认时间修复后立即发布。"
+      ],
+      "why": [
+        "The changed video obligation still affects what students must submit.",
+        "视频义务依旧有误，会改变学生必须提交的内容。"
+      ]
+    },
+    {
+      "text": [
+        "Require the video in both versions for consistency.",
+        "统一改成两个版本都必须交视频。"
+      ],
+      "why": [
+        "Altering the original introduces a new assignment requirement without authorization.",
+        "修改原文会擅自增加作业要求。"
+      ]
+    },
+    {
+      "text": [
+        "Restore optional wording and have a bilingual reader check all four constraints.",
+        "恢复“可选”，请双语读者核对四项约束。"
+      ],
+      "why": [
+        "Independent checking covers quantity, deadline, choice and anonymity together.",
+        "独立核对可以同时覆盖数量、期限、选择权和匿名要求。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How would you test whether students interpret the revised deadline consistently across time zones?",
+    "如何测试不同时区的学生对修订后的截止时刻理解一致？"
+  ],
+  "zh": {
+    "seed": "英文原文：“Submit two sketches by 17:00 UTC on 6 May. A video is optional. Do not include names.”即 5 月 6 日 17:00 UTC 前提交两幅草图，视频可选，禁止署名。独立教学对照表：“数量”对应 quantity，“两幅”在这里指两幅草图，“可选”对应 optional，“禁止”对应 prohibited，“世界协调时”指 UTC。",
+    "sessions": [
+      "标出英文中的各项义务，再与模型为来访学生生成的译文对照。",
+      "将 AI 为协调员写的版本与首份译文逐句对齐，按教学对照表核对数量和义务用语。",
+      "删掉 UTC 并把视频改成必交，再请读者按原文检验 AI 的修复。",
+      "回应模型质疑，说明一项术语选择的依据，并标出仍需语言复核的条款。"
+    ],
+    "prompts": [
+      "把作业要求翻译成面向来访学生的简体中文。准确保留数量，区分义务与选项。",
+      "为课程协调员写第二版中文译文，逐项与英文对齐，保持 UTC 原样。",
+      "编辑把“视频可选”改为“必须提交视频”，并删除 UTC。用英文解释义务的变化，分别给出最小幅度的中文修正。",
+      "质疑拟议的术语表与审核状态，追问哪些约束已获独立验证、哪些仍需熟练掌握该语言的读者复核。"
+    ],
+    "outcome": "通过独立的语言核验，识别并修复 AI 译文对四项作业约束的改动。",
+    "artifact": "双语作业说明，附两份 AI 翻译、修改记录、术语表及独立审核状态。",
+    "evidence": "附两份 AI 译文和修复后的条款，展示两幅草图、UTC 截止时间、视频可选和匿名要求的独立核验。",
+    "rubric": [
+      "每版 AI 翻译都对照英文原文逐项核验四项约束，并由双语读者或教学对照表复核。",
+      "至少一项术语选择有独立读者反馈或经核实的平行文本支持。",
+      "说明中记录审核状态并标出未解决的歧义。"
+    ],
+    "cases": []
+  }
+}

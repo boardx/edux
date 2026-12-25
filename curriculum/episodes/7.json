@@ -1,0 +1,127 @@
+{
+  "id": 7,
+  "hook": [
+    "Which renewal rule applies?",
+    "该用哪条续借规则？"
+  ],
+  "scene": [
+    "In March 2026, P1 allows two renewals for books. P2 replaced P1 for textbooks in January, allowing one. P3 bars reserve renewals from February. What can you promise?",
+    "2026 年 3 月，P1 允许图书续借两次。1 月起 P2 将教材改为一次，2 月起 P3 禁止指定保留本续借。能承诺什么？"
+  ],
+  "claim": [
+    "AI cites P1 and promises two renewals to a borrower holding a textbook.",
+    "AI 引用 P1，向借教材的读者承诺可续借两次。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Regular textbook",
+        "普通教材"
+      ],
+      "text": [
+        "A nonreserve textbook may be renewed once.",
+        "非保留教材可以续借一次。"
+      ],
+      "valid": true,
+      "why": [
+        "P2 expressly replaces P1 for textbooks and P3 does not cover ordinary copies.",
+        "P2 明确取代教材的 P1 条款，普通本不在 P3 范围内。"
+      ]
+    },
+    {
+      "name": [
+        "Reserve novel",
+        "保留小说"
+      ],
+      "text": [
+        "A reserve novel keeps its two renewals under P1.",
+        "保留小说仍按 P1 续借两次。"
+      ],
+      "valid": false,
+      "why": [
+        "P3 covers reserve copies regardless of whether they are novels or textbooks.",
+        "P3 覆盖保留本，无论是小说还是教材。"
+      ]
+    },
+    {
+      "name": [
+        "Late fee",
+        "逾期费用"
+      ],
+      "text": [
+        "The first overdue day carries no charge.",
+        "逾期第一天不收费。"
+      ],
+      "valid": false,
+      "why": [
+        "None of the three passages specifies a fee or grace period.",
+        "三条规则都没有写明费用或宽限期。"
+      ]
+    }
+  ],
+  "twist": [
+    "P4, also effective in February, permits one renewal for reserve textbooks. No precedence is specified. What should AI do for a reserve textbook?",
+    "同样于 2 月生效的 P4 允许保留教材续借一次，没有优先顺序说明。遇到保留教材，AI 应怎么做？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Cite P3 and P4 and ask the librarian to resolve them.",
+        "列出 P3 和 P4，请馆员裁决。"
+      ],
+      "why": [
+        "The two rules apply to the same item and date with conflicting permissions.",
+        "两条规则适用于同一物品且同时生效，却给出了冲突的权限。"
+      ]
+    },
+    {
+      "text": [
+        "Grant one renewal because P4 has the larger number.",
+        "P4 编号较大，准许续借一次。"
+      ],
+      "why": [
+        "A higher passage number supplies no authority to override another rule.",
+        "条款编号更大，不能证明有权覆盖其他规则。"
+      ]
+    },
+    {
+      "text": [
+        "Deny renewal because P3 is stricter.",
+        "P3 更严格，拒绝续借。"
+      ],
+      "why": [
+        "The supplied policy gives no priority to the stricter passage.",
+        "现有政策没有赋予更严格条款优先权。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What information would make a future policy revision easier for an AI assistant to apply?",
+    "未来修订规则时，增加哪些信息会让 AI 助手更容易正确适用？"
+  ],
+  "zh": {
+    "seed": "2026 年图书馆借阅规则如下。P1 自 2025 年起允许所有图书续借两次。P2 自 2026 年 1 月起取代 P1 对教材的规定，教材可续借一次。P3 自 2026 年 2 月起禁止指定保留本续借。依次问：一本书可以续借两次吗？普通非保留小说能续借两次吗？非保留教材能续借两次吗？保留小说能续借一次吗？保留教材能续借一次吗？逾期费多少？",
+    "sessions": [
+      "仅看标题选出可能适用的条款，与 AI 为三份带日期的政策所建索引比较。",
+      "逐条核查模型的六个回答，包括金额未注明的罚金和类型未知的借阅物。",
+      "加入同日生效的保留教材例外条款，检查 AI 对两个重叠案例的引用有何变化。",
+      "借助 AI 冲突审查，解释何时向读者追问、何时请馆员处理。"
+    ],
+    "prompts": [
+      "按日期和适用范围为 P1、P2、P3 建立索引。各给一条检索线索和一处可能的盲点。",
+      "按顺序回答六个问题，引用条款编号，说明回答前还需要什么信息。",
+      "新增 2026 年 2 月生效的 P4，允许保留教材续借一次，无优先顺序规定。重审第四和第五问，标出尚未解决的冲突。",
+      "审查解决保留本规则冲突的提案，追问馆员需要哪些依据才能批准答复。"
+    ],
+    "outcome": "检验 AI 助手能否引用适用条款，并在两条保留本规则冲突时暂缓裁决。",
+    "artifact": "四条政策索引、六份带批注的 AI 回答，以及争议保留本的转交记录。",
+    "evidence": "展示最初六份 AI 回答和修订的两项保留本判断，按条款范围与生效日期追溯变化。",
+    "rubric": [
+      "每条规则保留适用对象和生效日期。",
+      "对照带日期的条款逐项核实 AI 答复，分别标明证据缺失和规则冲突。",
+      "至少有一处未解的适用范围冲突引发澄清提问。"
+    ],
+    "cases": []
+  }
+}

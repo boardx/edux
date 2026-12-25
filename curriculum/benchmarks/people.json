@@ -1,0 +1,210 @@
+[
+  {
+    "id": 53,
+    "name": "Peking University · Principles and Practice of Computer-Aided Translation",
+    "url": "https://www.coursera.org/learn/fanyi-ruanjian",
+    "duration": [
+      "4 weeks at 10 hours a week",
+      "4 周，每周 10 小时"
+    ],
+    "scope": [
+      "Peking University teaches computer-assisted translation methods and tools. Education X asks two readers to rebuild task calendars from an AI translation and check what became mandatory.",
+      "北京大学讲解计算机辅助翻译的方法与工具。Education X 请两位读者根据 AI 译文分别还原任务日历，核对哪些事项被改成了必须完成的任务。"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "University of Michigan · Successful Negotiation: Essential Strategies and Skills",
+    "url": "https://www.coursera.org/learn/negotiation-skills",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Michigan covers preparation, negotiation and closing an agreement. Education X tests two AI proposals for sharing a studio when the equipment arrives late.",
+      "密歇根大学涵盖谈判准备、磋商和达成协议。Education X 要求双方在设备延误后，检验两份 AI 共享工作室排期并协商调整。"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Coursera · Psychological Safety",
+    "url": "https://www.coursera.org/learn/psychological-safety",
+    "duration": [
+      "3 hours to complete",
+      "共 3 小时"
+    ],
+    "scope": [
+      "The reference course examines how leaders create conditions for people to speak up. Education X compares private votes before and after an AI forecast and traces the objections that changed the decision.",
+      "对照课研究领导者如何营造便于发言的环境。Education X 比较听取 AI 预测前后的私下投票，追踪哪些异议影响了决定。"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Madecraft · Smart Operations for Remote Teams",
+    "url": "https://www.coursera.org/learn/smart-operations-for-remote-teams",
+    "duration": [
+      "2 hours to complete",
+      "共 2 小时"
+    ],
+    "scope": [
+      "Madecraft covers asynchronous workflows and project documentation. Education X asks an offline partner to reconstruct a schedule from an AI handoff across a date change.",
+      "Madecraft 讲解异步流程和项目文档。Education X 让离线伙伴依照 AI 交接说明还原日程，核实跨日后的本地截止时间。"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "University of California, Davis · Coaching Conversations",
+    "url": "https://www.coursera.org/learn/coaching-conversations",
+    "duration": [
+      "1 week at 10 hours a week",
+      "1 周，每周 10 小时"
+    ],
+    "scope": [
+      "UC Davis demonstrates coaching conversations in management scenarios. Education X compares AI questions across six turns and records who actually chose how to shorten a workshop.",
+      "加州大学戴维斯分校通过管理情境示范辅导对话。Education X 在六轮谈话中比较 AI 提问，记录究竟是谁决定怎样缩短工作坊。"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Utrecht University · Responsible Conduct of Research",
+    "url": "https://www.coursera.org/learn/research-integrity",
+    "duration": [
+      "8 hours to complete",
+      "共 8 小时"
+    ],
+    "scope": [
+      "Utrecht includes authorship within research integrity. Education X audits AI attribution against revision logs, including two overlapping reviews and work omitted from a slide count.",
+      "乌得勒支大学在科研诚信课程中讲授署名。Education X 对照修订日志核查 AI 的贡献归属，处理两项共同核验和幻灯片计数中遗漏的工作。"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "IESE Business School · Crisis Communications",
+    "url": "https://www.coursera.org/learn/crisis-communications",
+    "duration": [
+      "7 hours to complete",
+      "共 7 小时"
+    ],
+    "scope": [
+      "IESE covers organizational communication during a crisis. Education X follows an incorrect AI deadline through two channels and checks what readers understand after a correction.",
+      "IESE 商学院讲授危机中的组织沟通。Education X 追踪 AI 误报的截止时间如何经两个渠道传播，并检验更正后读者的理解。"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Lund University · Transforming higher education with Generative AI",
+    "url": "https://www.coursera.org/learn/transforming-he-with-genai",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Lund examines teaching applications and ethical implications of generative AI. Education X asks a faculty committee to compare matched review times and errors against a pilot’s predeclared stopping rule.",
+      "隆德大学讨论生成式 AI 的教学应用和伦理影响。Education X 要求教师委员会把成对的审核用时和错误数与试点预设的停止规则对照。"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Macquarie University · Cyber Security: Data Privacy",
+    "url": "https://www.coursera.org/learn/cyber-security-data-privacy",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Macquarie covers privacy safeguards across systems and services. Education X asks learners to justify every field in an AI booking form and test what happens to copies after cancellation.",
+      "麦考瑞大学讲解系统和服务中的隐私保护设计。Education X 要求逐项说明 AI 预约表收集字段的理由，并测试取消后各份副本的去向。"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Edureka · Responsible AI in Practice: Fairness, Bias & Explainability",
+    "url": "https://www.coursera.org/learn/responsible-ai-fairness-bias-explainability",
+    "duration": [
+      "8 hours to complete",
+      "共 8 小时"
+    ],
+    "scope": [
+      "Edureka examines model fairness, interpretability and accountability. Education X tests whether readers of an AI waitlist explanation can reach a human reviewer before the deadline.",
+      "Edureka 探讨模型公平性、可解释性与问责。Education X 测试读者能否看懂 AI 候补通知，并在期限内找到人工复核渠道。"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Arizona State University · Indigenous Knowledges and Data Sovereignty",
+    "url": "https://asuforlife.asu.edu/catalog/indigenous-knowledges-and-data-sovereignty",
+    "duration": [
+      "15 hours to complete",
+      "共 15 小时"
+    ],
+    "scope": [
+      "ASU examines Indigenous data governance in conservation partnerships. Education X tests an AI reading of archive permissions and traces who may authorize a new use or withdraw consent.",
+      "亚利桑那州立大学讨论自然保护合作中的原住民数据治理。Education X 核验 AI 对档案许可的解读，追踪谁可以授权新用途或撤回同意。"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Lund University · AI, Business & the Future of Work",
+    "url": "https://www.coursera.org/learn/ai-business-future-of-work",
+    "duration": [
+      "1 week at 10 hours a week",
+      "1 周，每周 10 小时"
+    ],
+    "scope": [
+      "Lund studies how AI changes jobs and business. Education X checks a time-saving claim by counting staff effort by role and varying how often corrections are needed.",
+      "隆德大学研究 AI 对工作岗位和企业的影响。Education X 分角色统计工时，调整纠错频率，检验 AI 节省时间的说法。"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Starweaver · Gen AI For Sustainability",
+    "url": "https://www.coursera.org/learn/gen-ai-for-sustainability",
+    "duration": [
+      "7 hours to complete",
+      "共 7 小时"
+    ],
+    "scope": [
+      "Starweaver covers digital carbon footprints and greener AI models. Education X compares library summary requests and identifies the environmental claims those counts can support.",
+      "Starweaver 讲解数字碳足迹与更环保的 AI 模型。Education X 比较图书馆摘要请求数量，辨别这些数据能支持哪些环境影响结论。"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Google News Initiative · Safeguarding Information Integrity in the AI Era",
+    "url": "https://www.coursera.org/learn/google-safeguarding-information-integrity-in-the-ai-era",
+    "duration": [
+      "3 hours to complete",
+      "共 3 小时"
+    ],
+    "scope": [
+      "Google News Initiative covers provenance and verification tools for digital media. Education X checks dated evidence behind an AI headline and writes a bulletin and correction without assuming fabrication.",
+      "谷歌新闻倡议介绍数字媒体溯源与核查工具。Education X 对照注明日期的证据核查 AI 标题，在未证实造假时审慎撰写简讯和更正。"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "The Skill Valley · Autonomous Procurement and AI Sourcing",
+    "url": "https://www.coursera.org/learn/autonomous-procurement-ai-sourcing",
+    "duration": [
+      "4 hours to complete",
+      "共 4 小时"
+    ],
+    "scope": [
+      "The Skill Valley examines AI-assisted supplier selection and procurement risk. Education X tests an AI vendor ranking against changing language requirements and designs local acceptance tests.",
+      "The Skill Valley 研究 AI 辅助供应商选择与采购风险。Education X 在语言门槛变化后复核 AI 供应商排名，并设计本地试点验收测试。"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "SkillUp · Handle AI Incident Response & Board Reporting",
+    "url": "https://www.coursera.org/learn/handle-ai-incident-response-and-board-reporting",
+    "duration": [
+      "3 hours to complete",
+      "共 3 小时"
+    ],
+    "scope": [
+      "SkillUp covers AI incident severity, escalation and board reporting. Education X audits the incident timeline and sets separate reopening checks for an assistant and a translated FAQ.",
+      "SkillUp 讲授 AI 事件分级、升级处理和董事会报告。Education X 核查事件时间线，并为助手和翻译版常见问题分别制定恢复开放的检查条件。"
+    ]
+  }
+]

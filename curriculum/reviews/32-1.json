@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6,
+    7,
+    7,
+    6.5,
+    6
+  ],
+  "problem": "第五、七、十项轮流给单价、原套餐和新报价，交付物却需要两个保本点。把690美元除以120后容易拿来重算基线。",
+  "source": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+  "finding": "OpenStax 的本量利模型假定在适用范围内单位售价及变动成本稳定。虚构的固定价合同应另作总收支检验。",
+  "change": "在项目资料中分开三种计价口径和月固定成本。",
+  "check": "两组保本计算都用5美元单价，另对120段包单独核算。",
+  "next": "能否理解人工分钟与音频分钟的不同单位？",
+  "patch": {
+    "resources": [
+      "Three separate quotes in USD. Baseline: $5 per clip. Calculate break-even here with 3 and 6 minutes of review. Legacy plan: $520 for 100 plus $4 per extra clip. New offer: $690 for 120. Stress-test this fixed offer at 7 minutes. All use $330 monthly overhead, $0.50 transcription per clip and $24 per review hour.",
+      "三种独立报价，单位美元。基线每段5，分别按3分钟和6分钟复核求保本点。旧套餐520含100段，超额每段4。新报价690含120段，用7分钟复核检验这份固定报价。三者均按月固定成本330、每段转写0.50、每小时复核24计算。"
+    ]
+  }
+}

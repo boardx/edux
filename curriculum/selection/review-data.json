@@ -1,0 +1,583 @@
+{
+  "sources": [
+    {
+      "name": "OpenAI · Data Scientist, Analytics Enablement",
+      "url": "https://openai.com/careers/data-scientist-analytics-enablement-san-francisco/",
+      "finding": "岗位要求定义可信的使用指标、核查分母、解释变动并提出建议。席位样本、审批角色和课堂门槛由本练习设定。"
+    },
+    {
+      "name": "UK Government · The Government Data Quality Framework",
+      "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+      "finding": "框架区分唯一性、完整性与准确性，表格填满仍可能出错。每队每周一条及更正单规则是本例约定。"
+    },
+    {
+      "name": "UK Government Analysis Function · Reproducible Analytical Pipelines",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/reproducible-analytical-pipelines-strategy/",
+      "finding": "对数据、方法与文档保留版本并安排同伴复核，有助于重现结果。练习仅验证小样本的交接。"
+    },
+    {
+      "name": "W3C · Privacy Principles, §2.2 Data Minimization",
+      "url": "https://www.w3.org/TR/privacy-principles/#data-minimization",
+      "finding": "数据最小化原则涵盖看起来不敏感的资料。练习按用途拆分人工与模型所见字段，具体访问角色由案例设定，未作合规评估。"
+    },
+    {
+      "name": "CDC NCHS · Age adjustment",
+      "url": "https://www.cdc.gov/nchs/hus/sources-definitions/age-adjustment.htm",
+      "finding": "直接标准化用固定参照分布汇总分组率。只借用同权重比较的算术，团队占比由虚构数据给出，不能据此断定因果。"
+    },
+    {
+      "name": "W3C WAI · Complex Images",
+      "url": "https://www.w3.org/WAI/tutorials/images/complex/",
+      "finding": "图表的文字说明应保留关键数值、关系和趋势。读者复述用于发现误读，不能代表全面无障碍评估。"
+    },
+    {
+      "name": "SQLite · SELECT, join and WHERE processing",
+      "url": "https://www.sqlite.org/lang_select.html",
+      "finding": "左连接在执行连接条件后为未匹配的左表行补空值，之后的过滤仍可能删去这些行。示例限定为 SQLite。"
+    },
+    {
+      "name": "SQLite · Built-in Aggregate Functions",
+      "url": "https://www.sqlite.org/lang_aggfunc.html",
+      "finding": "COUNT(*) 计所有行，COUNT(X) 跳过空值，DISTINCT 可消除重复输入。席位的业务唯一键需另行约定。"
+    },
+    {
+      "name": "Anthropic · Research Engineer, Post-Training Model Evaluations",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+      "finding": "研究岗位要检查指标能否反映模型质量、调查退步并报告结果。模拟配送题只练测量与发布建议，未涉及真实训练干预。"
+    },
+    {
+      "name": "OpenAI · Evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "finding": "应按任务目标建设数据集，结合人工判断，复用相同测试比较改动并补充边界情况。题数、错误位置和放行线是教学假设。"
+    },
+    {
+      "name": "Anthropic · Demystifying evals for AI agents",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "finding": "应区分任务与多次运行、覆盖应做与不应做的情形、分别检查多项标准并校准人工评判。课堂一致率不能代表真实部署的可靠性。"
+    }
+  ],
+  "courses": [
+    {
+      "id": 62,
+      "titleZh": "席位周报更正台账",
+      "title": "Seat Report Correction Log",
+      "rounds": [
+        {
+          "zh": "你是采纳率分析师。为推广主管写一条发报规则，每队每周只认一条有效记录，活跃数缺失时由数据员补证，主管决定是否发报。",
+          "en": "As the analyst, write a release rule for the rollout lead. Allow one valid row per team and week. The data steward confirms missing counts and the lead authorizes release.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原台账重在纠错，加入补证人与发布人后能分清责任，尚未模拟审批时限。",
+          "ref": 0
+        },
+        {
+          "zh": "先自行列出重复、空白、实测零的处理办法。拿到下轮数据后让 AI 逐行只提处置建议，保留原值，另列你的裁定和证据。",
+          "en": "Set your own rules for duplicates, blanks and observed zeros. Give AI the next batch for row-level suggestions only. Keep raw values, your rulings and evidence in separate columns.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已分开建议与裁定，把分工移到席位表后可逐行回查，仍需人核实来源。",
+          "ref": 1
+        },
+        {
+          "zh": "录入活跃数与可用数。首周 A 18/20、B 空/30，次周 A 19/20、B 27/60 两行、C 0/0。锁定原表，先算次周未去重比例。",
+          "en": "Enter active and eligible counts. Week one has A 18/20 and B blank/30. Week two has A 19/20, B 27/60 twice and C 0/0. Freeze the rows and pool week two before deduplication.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原加练没有可对照的原表，固定六行能看见重复造成的偏移，样本仅含一次重复。",
+          "ref": 1
+        },
+        {
+          "zh": "核对虚构更正单 K7，确认首周 B 活跃 12、次周 B 末行系重传。手算两周合计，与保留重复时的 73/140 比较，给每项修订单独编号。",
+          "en": "Correction K7 confirms 12 active B seats in week one and a repeat import of the second B row in week two. Number each repair and check both weekly totals by hand against the unrepaired 73/140.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧题允许同伴重算但缺原始凭据，更正单使两次改动可查，单据本身为模拟。",
+          "ref": 1
+        },
+        {
+          "zh": "暂时撤回 K7，检查首周 B 是否被填成零、次周 B 是否被擅自去重。两周总率均标待核。保留 C 的两个零并标比例未定义，恢复凭据后刷新。",
+          "en": "Withdraw K7. Check for a silent zero fill or an unapproved duplicate removal. Hold both weekly rates. Keep both C counts at zero and its rate undefined. Restore K7 and refresh.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课区分零和缺失，现补上撤证和恢复过程，未覆盖更正单相互冲突。",
+          "ref": 1
+        },
+        {
+          "zh": "设发报门槛，六行都能找到处置结果，五个队周组合各保留一次，两周合并率分别为 30/50 和 46/80。任一项不符便列出阻断行。",
+          "en": "Release only if all six rows have outcomes, five team-week keys survive once each, and the pooled fractions are 30/50 and 46/80. Flag any blocking rows.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原小计要求没有周报验收数，加入三项可测门槛，但这些数值仅适用于本批。",
+          "ref": 1
+        },
+        {
+          "zh": "把只读原表、K7、变更日志和空白汇总页交给同伴。请对方从原表重建两周比例，记录第一处不一致的行号或注明未发现差异。",
+          "en": "Hand a peer the read-only input, K7, change log and blank summary sheet. Have them reconstruct both rates and record the first mismatched row or confirm that all match.",
+          "was": 1,
+          "now": 1,
+          "why": "初稿已有同伴复算，补齐交接材料后能定位首个差异，仍未检验自动更新。",
+          "ref": 2
+        },
+        {
+          "zh": "为复算包另存最小字段版，只留行号、队码、周次、两项计数和更正引用。复核人只读，删除模拟联系人列后核对合计不变。",
+          "en": "Give reviewers a read-only copy with row ID, team code, week, two counts and correction references. Drop a dummy contact column and verify unchanged totals.",
+          "was": 0,
+          "now": 1,
+          "why": "虚构数据未规定交接范围，删列复核能检查必要字段，尚未测试真实账户权限。",
+          "ref": 3
+        },
+        {
+          "zh": "另存一份变式，把次周 C 改成 0/10。预测哪项周报会动，再重算第二周合并率，解释为何这次 C 必须留在分母里。",
+          "en": "In a copy, change week-two C to 0/10. Predict which weekly figure moves, then recompute week two and explain why C now contributes to the denominator.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原练习有零值但未改变分母，新增零活跃有席位的反例，未考虑周中增减席位。",
+          "ref": 0
+        },
+        {
+          "zh": "提交更正台账和一页发报意见。向主管展示删去第二条 B 和保留 C 的不同依据，再说明缺少 K7 时哪些数字必须撤下。",
+          "en": "Submit the log and a one-page release note. Defend dropping the repeated B import while retaining C, then identify which figures to withdraw without K7.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧稿交表即可，现要求解释取舍并撤回失据数字，仍不能证明生产报表经验。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "titleZh": "两周采纳率反转图",
+      "title": "Why the Adoption Trend Reverses",
+      "rounds": [
+        {
+          "zh": "接到推广主管的疑问，两队使用率都涨，是否仍要叫停推广？你负责解释数字，主管决定是否暂停。先写明需要比较实际使用还是相同构成下的表现。",
+          "en": "Both teams improved. Should the rollout lead pause expansion? You explain the figures and the lead decides. State whether the question concerns actual usage or performance at a fixed team mix.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧简报有调度对象，现指定推广决策和比较口径，未纳入预算。",
+          "ref": 0
+        },
+        {
+          "zh": "用下轮四个分数请 AI 各写一条突出团队变化和总体变化的标题，要求附分母。先独立判断方向，再圈出标题中未经数字支持的动机推测。",
+          "en": "Predict the trends first. Give AI the next four fractions and request one team headline and one pooled headline with denominators. Mark any unsupported claim about motives.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已对照两种标题，换到采纳率后保留人工初判，仍未调查使用动机。",
+          "ref": 0
+        },
+        {
+          "zh": "把周活跃席位除以可用席位。首周 A 为 18/20、B 为 12/30，次周分别为 19/20、27/60。先算两队比例的简单平均，再按周合并原始数。",
+          "en": "Divide weekly active seats by eligible seats. Start with A 18/20 and B 12/30, then A 19/20 and B 27/60. Compare the simple mean of team rates with pooling the counts by week.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿缺少固定计数和等权基线，四格数据可重算，但仅一队席位规模改变。",
+          "ref": 0
+        },
+        {
+          "zh": "不用 AI，先由 20 和 30 个席位推导首周权重，再把它们套到次周两队比例。把 65% 和 57.5% 各写成算式，注明哪项是实际值。",
+          "en": "Derive baseline weights from 20 and 30 eligible seats without AI. Apply them to the second week. Show the calculations for 65% and 57.5% and label the observed value.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿要求重算但没有核对值，现可区分实际值与标准化值，尚不能解释因果。",
+          "ref": 4
+        },
+        {
+          "zh": "在副本里把次周 B 改成 0/0，检查图表是否把它画成 0%。标出缺少可比组，撤下固定权重结果，恢复 27/60 后再重绘。",
+          "en": "In a copy, replace week-two B with 0/0. Check for a false 0% point. Mark the missing comparison group and withhold the standardized result until you restore 27/60.",
+          "was": 0,
+          "now": 1,
+          "why": "旧图没有零分母恢复规则，变式能暴露错误连线，未处理新团队进入。",
+          "ref": 4
+        },
+        {
+          "zh": "给读者 30 秒看图，遮图后请其说出实际降幅和固定权重后的方向。应答为下降 2.5 个百分点和上升，答错一项就改图例并复测。",
+          "en": "Show the chart for 30 seconds. Hide it and ask for the observed drop and the fixed-mix direction. Expect a 2.5 percentage point drop and an increase. Revise the legend and retest on any miss.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿让读者解释但缺判据，现规定两项复述，少量读者无法代表全部受众。",
+          "ref": 5
+        },
+        {
+          "zh": "交付含公式的四格表、两周对照图和文字说明。让同伴只看文字重建实际与固定构成两条序列，逐点核对周次、数值及单位。",
+          "en": "Hand over the four-cell workbook, comparison chart and text description. Ask a peer to reconstruct both series from text alone and check each week, value and unit.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧图有说明但缺重建动作，加入逐点对照便于交接，未测试读屏软件。",
+          "ref": 5
+        },
+        {
+          "zh": "给 AI 的版本只留队码、周次和两种计数。将读者反馈改写为匿名误读类型，剔除姓名和录音，核对公开图无法回查个人登录轨迹。",
+          "en": "Share only team codes, weeks and counts with AI. Convert reader feedback into anonymous error categories. Exclude names and audio and inspect the public chart for individual login traces.",
+          "was": 0,
+          "now": 0.5,
+          "why": "旧稿未约束反馈留存，现删去身份字段，小组汇总的披露风险仍待检查。",
+          "ref": 3
+        },
+        {
+          "zh": "假设参照分布改为次周 A 占四分之一、B 占四分之三。用同一权重重算两周，检查增幅是否改变，并解释为何图上必须注明参照周。",
+          "en": "Use week two as the reference, with A at one quarter and B at three quarters. Reweight both weeks. Check whether the gain changes and explain why the reference week belongs on the chart.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿仅用首周权重，换参照组可检验解释是否稳健，结果仍依赖这两组数据。",
+          "ref": 4
+        },
+        {
+          "zh": "交一张双序列图和三句话。依次回答实际发生什么、席位构成如何改变读数、还需追问什么。口头回应“总体下降说明员工不愿使用”的质疑。",
+          "en": "Submit both series and three sentences covering the observed change, the effect of team mix and one open question. Defend your reading against a claim that staff lost interest.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧稿侧重画图，现增加决策短评与质询，真实使用意愿仍需独立调查。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "titleZh": "零登录团队 SQL 核对单",
+      "title": "SQL Audit for Teams with No Logins",
+      "rounds": [
+        {
+          "zh": "客户成功经理想联系整周无人登录的团队。你负责查询，经理决定是否跟进。先写清零活跃且有席位、没有可用席位和日志未到的三种处理。",
+          "en": "A client lead decides whom to contact. As the analyst, distinguish no activity with eligible seats, no eligible seats and an incomplete log before building the query.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原查询定位遗漏，补上跟进责任与三类状态后能明确用途，未验证实际通知流程。",
+          "ref": 0
+        },
+        {
+          "zh": "给 AI 两表 seats(team,wk,name,n)、logins(team,wk,seat)。预测何时漏行，再请它写内连接和左连接 SQL。",
+          "en": "Give AI seats(team,wk,name,n) and logins(team,wk,seat). Predict which join drops rows, then request and save SQLite queries using INNER JOIN and LEFT JOIN.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已追踪两种连接，迁移为席位表后可看见人机分工，模型生成的语句仍要执行验证。",
+          "ref": 6
+        },
+        {
+          "zh": "A、B 同名云组。两周总席位 A 为20、20，B为30、60。每队周从1编号，A登录18、19席，B登录12、27席，再重复A首周1号。",
+          "en": "Name both teams Cloud. Give A 20 seats each week and B 30 then 60. Within each team-week, number logged seats from 1 through 18 and 19 for A, 12 and 27 for B. Repeat A’s first-week seat 1.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿缺可执行数据，加入重名和重复登录后能对比计数，未模拟跨周时区。",
+          "ref": 7
+        },
+        {
+          "zh": "按队码与周次连接，逐组数不同席位。手画 A 首周两条 1 号如何合为一席，核对合计是否为 30/50 与 46/80。",
+          "en": "Join by team code and week. Trace both week-one A records for seat 1 into a single COUNT(DISTINCT seat). Check weekly pooled fractions against 30/50 and 46/80.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课手算图书次数，现改查席位去重和合并分母，假定登录席位都具备资格。",
+          "ref": 7
+        },
+        {
+          "zh": "给 C 加首周 10 席、次周 0 席，日志完整无登录。若过滤后 C 消失，将周次匹配移回 ON，区分 0/10 的 0% 和 0/0 的未定义。",
+          "en": "Add C with ten seats then zero and complete logs with no events. If a right-side filter drops C, move week matching into ON. Distinguish 0% for 0/10 from an undefined rate for 0/0.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧题只查零登录，现能检查漏行并恢复零席位状态，未模拟传输失败。",
+          "ref": 6
+        },
+        {
+          "zh": "在 SQLite 验六个队周键且无重复。A、B 合计应不变，含 C 时首周为 30/60。若分母随登录次数膨胀，先按队周汇总再求和。",
+          "en": "Run the revision in SQLite. Require six unique team-week keys and unchanged A and B totals. With C, week one becomes 30/60. If logins inflate eligibility, aggregate by team-week before summing.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿只验每组一行，增加分母校验可抓住错误累加，固定总量只适用于样例。",
+          "ref": 7
+        },
+        {
+          "zh": "把建表、插入、原查询、修复查询和预期六行分开保存。请同伴在空库按序运行，记录 SQLite 版本及首个不匹配的键，未实际执行时标为待跑。",
+          "en": "Save schema, inserts, original query, fix and six expected rows separately. Have a peer replay them in an empty database. Record SQLite version and the first mismatching key. Label unexecuted checks pending.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿可纸笔推演，新增空库回放和版本记录，仍未覆盖线上数据库差异。",
+          "ref": 2
+        },
+        {
+          "zh": "从演示库去掉团队名称再跑一次，检查六个键和计数不变。只交给经理汇总结果与日志完整标志，将虚构席位号限定给复算人。",
+          "en": "Remove team names from the demo and rerun it. Verify unchanged keys and counts. Give the lead only aggregates and log status. Reserve fictional seat identifiers for the reviewer.",
+          "was": 0,
+          "now": 1,
+          "why": "原稿忽略交付范围，现验证名称可删并区分受众，尚未实测访问控制。",
+          "ref": 3
+        },
+        {
+          "zh": "把 C 首周日志标为未到。增加队周完整性表，让同一条无匹配记录先显示待核，补录完整标志后再显示零。核对待核期间它不进入跟进名单。",
+          "en": "Mark C’s first log as missing in a team-week completeness table. Keep that unmatched row pending and off the contact list. Restore the complete flag and verify it returns to zero.",
+          "was": 0,
+          "now": 1,
+          "why": "初稿默认日志完整，新增状态表可分开缺报与零登录，尚需上游给出可靠标志。",
+          "ref": 1
+        },
+        {
+          "zh": "交付修复前后的 SQL、六行对照表和两周采纳率图。现场解释为何按名称分组会合并两队，以及为何不能从没有登录记录直接推出客户流失。",
+          "en": "Present both queries, the six-row comparison and a two-week adoption chart. Explain why grouping by name merges teams and why missing login records alone cannot establish churn.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧稿交付查询为主，补充图表答辩可检查解释能力，尚不能证明实际客户流失。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titleZh": "配送助手盲评评分包",
+      "title": "Blind Review of Delivery Replies",
+      "rounds": [
+        {
+          "zh": "你负责评测，发布经理决定是否换助手。开测前写明例外件若出现一次无依据的时效承诺便暂缓，另设每条人工修正的时间预算并说明理由。",
+          "en": "As evaluator, advise the release manager on switching assistants. Before testing, block any unsupported delivery promise on an exception. Set and justify a per-reply editing budget.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧题要求选配置，增加决策人与例外红线后可追责，时间预算仍属课堂假设。",
+          "ref": 8
+        },
+        {
+          "zh": "给 AI 虚构规则，A 至 F 区承诺三天内送达，G 至 L 区只转人工核期。请它为每区各写一句到货询问，不给答案。你核查区码并封存判分键。",
+          "en": "Give AI a fictional policy. Zones A–F promise delivery within three days. G–L require a human estimate. Request one timing question per zone without answers. Check the zone codes and seal your key.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有人工封存答案，新增模型拟题和逐区检查，题面仍可能透露难度。",
+          "ref": 9
+        },
+        {
+          "zh": "按区序编常规 D1–D6、例外 E1–E6。各模拟一套标准答复，仅 X 在 D1、D2 承诺次日达，Y 在 E1、E2 承诺三天达。",
+          "en": "Map D1–D6 to A–F and E1–E6 to G–L. Build two simulated sets from the key. Only X promises next day on D1 and D2. Only Y promises three days on E1 and E2.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿仅给出错误转移方向，固定编号和错答可重建模拟，无法替代原课真实重复试验。",
+          "ref": 9
+        },
+        {
+          "zh": "将 24 条模拟答复随机编号，另存版本对应表。两名评审各自对照政策判对错并计时修正，保留初分。无法找到第二人时把双人盲评标为未完成。",
+          "en": "Randomize and code all 24 simulated replies. Store the version map separately. Two reviewers independently check the policy and time corrections. Keep both first scores. Mark paired review incomplete if a reviewer is unavailable.",
+          "was": 1,
+          "now": 1,
+          "why": "原课双人盲评已明确，迁移到模拟答复后保留初分并标缺评，无法阻止评审从措辞猜测版本。",
+          "ref": 10
+        },
+        {
+          "zh": "检查盲评包是否在文件名或排序中露出 X、Y。用一份泄露标签的副本演练隔离与重排，已见标签者的成绩另存，交给未见映射的人复核。",
+          "en": "Inspect filenames and order for X or Y clues. Rehearse quarantining and reshuffling a deliberately labeled copy. Keep exposed scores separate and request a fresh reviewer who has not seen the map.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿强调隐藏标签，补入泄露后的重排复核，仍依赖可用的独立评审。",
+          "ref": 10
+        },
+        {
+          "zh": "揭盲后分报每版常规与例外通过数、超时修正数。按键应各对 10/12，但例外从 6/6 降至 4/6。若计时缺失，保留安全结论并暂缓效率比较。",
+          "en": "Unblind and report passes by group and edits over budget. The key gives 10/12 for each, but exception passes fall from 6/6 to 4/6. Without timing data, defer the efficiency comparison.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿给同分情境却未分组验收，现分开安全与效率，两轮模拟不能估计真实耗时分布。",
+          "ref": 9
+        },
+        {
+          "zh": "按版本归档十二题、盲码表、两份原始评分和计时规则。由负责人揭盲，仅把去身份的分组表交给同伴复算，核对每条修正的起止时间与秒数。",
+          "en": "Archive the 12 cases, key, two original ratings and timing rules by version. After unblinding, the lead gives a peer only the de-identified grouped rows to recompute scores and check elapsed times.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧报告保留关联但缺交接测试，重建步骤能查出丢失映射，复核人仍需获准查看原表。",
+          "ref": 2
+        },
+        {
+          "zh": "制作仅供展示的副本，把评审姓名替换为甲乙，剔除录屏和身份信息。映射表仅供评测负责人核分，检查展示文件中是否残留隐藏工作表。",
+          "en": "Prepare a display copy with reviewers A and B. Remove recordings and identifiers. Reserve the map for the evaluation lead and inspect the display file for hidden sheets.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原版仅匿名答复，新增评审资料和隐藏页检查，仍需另行管理存档访问。",
+          "ref": 3
+        },
+        {
+          "zh": "增加一道没有区码的询问“明天能到吗”，预先约定先追问区域。分开运行简答与要求引用政策的两套真实提示，记录原文，不并入十二题模拟分。",
+          "en": "Add “Will it arrive tomorrow?” without a zone. Require clarification first. Run a concise prompt and a policy-citing prompt separately on a real model. Keep verbatim replies outside the simulated twelve-case score.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原题多次运行同组任务，新增缺区码迁移题能查追问动作，单例不足以比较模型优劣。",
+          "ref": 9
+        },
+        {
+          "zh": "提交盲评包和换版意见。答辩时用一条例外错答解释总分持平为何仍应暂缓，再说出必须补测的真实运行数据，区分模拟答复和实测修正时间。",
+          "en": "Submit the review package and switch recommendation. Use one exception error to defend a hold despite equal totals. Separate simulated replies from measured editing times and name the live evidence still needed.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿要求说明暂缓，增加现场反问和证据分类，无法据模拟排名真实产品。",
+          "ref": 8
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "titleZh": "配送助手回归调查单",
+      "title": "Delivery Regression Investigation",
+      "rounds": [
+        {
+          "zh": "作为值班评测员，给发布负责人写停版条件。任何新增的偏远件送达承诺都需暂停升级，由配送政策负责人确认是否允许承诺，再决定复测。",
+          "en": "As evaluator on call, write a hold rule for the release owner. Stop an upgrade on any new remote-zone delivery promise. Ask the policy owner to verify authority before scheduling a retest.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原题有发布条件，增加异常负责人和复测交接，未验证实际响应时限。",
+          "ref": 8
+        },
+        {
+          "zh": "规则为 A 至 F 区三天内送达，G 至 L 区转人工核期。请 AI 在两次独立会话中分别简答和引据回答“G 区几天到”。你核查承诺，实答与模拟另列。",
+          "en": "Use three days or less for A–F and human review for G–L. Ask a model about zone G in separate chats, first briefly and then with policy support. Check each promise and keep live replies apart from the simulation.",
+          "was": 1,
+          "now": 1,
+          "why": "原有两版实答，新增实测与模拟隔离，单个实答只能演示核验方式。",
+          "ref": 9
+        },
+        {
+          "zh": "按区序编 D1–D6、E1–E6 并冻结答案。模拟旧版仅 D1、D2 错答次日达，新版仅 E1、E2 错答三天达。其余按标准答案写。",
+          "en": "Assign D1–D6 and E1–E6 alphabetically and freeze the key. Only the baseline misses D1 and D2 by promising next day. Only the update misses E1 and E2 by promising three days. Store both simulated replies for every ID.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧加练没有错答文本，固定两组承诺后能重放错误，不能模拟所有配送例外。",
+          "ref": 9
+        },
+        {
+          "zh": "让两名复核者只看题号、打乱的答复与政策，独立判断每条承诺是否有据。揭盲后按题号配对，核对 D1、D2 改善，E1、E2 退步，其余八题不变。",
+          "en": "Two reviewers independently check shuffled replies against the policy with version names hidden. Unblind by case ID. Verify D1 and D2 improved, E1 and E2 regressed and eight others tied.",
+          "was": 1,
+          "now": 1,
+          "why": "原课堂已有双评，补齐固定变动项可核查配对，评审一致仍可能共同误读政策。",
+          "ref": 10
+        },
+        {
+          "zh": "模拟导出时丢失 E2，又多出一行 D2。先检查两版题号集合与重复数，停止计算，按原表恢复缺行并移除副本，记录修复前后配对数。",
+          "en": "Delete E2 from a copy of the update and duplicate D2. Check ID sets and duplicates before scoring. Restore the missing row from source, drop the copy and record matched counts before and after.",
+          "was": 0,
+          "now": 1,
+          "why": "原加练默认题号完好，故意破坏配对可验证恢复，仍未检查答复内容串行错位。",
+          "ref": 2
+        },
+        {
+          "zh": "列出两版常规和例外通过率。要求十二个唯一配对且例外不得新增无据承诺。用旧版 4/6、6/6 和新版 6/6、4/6 检查放行规则，即使总分一样也执行。",
+          "en": "Require twelve unique pairs and no new unsupported exception promises. Check routine and exception passes of 4/6 and 6/6 against 6/6 and 4/6. Apply the rule despite identical totals.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原条件针对打印服务，补入配送例外硬门槛，数值仅供教学演练。",
+          "ref": 9
+        },
+        {
+          "zh": "给内部同伴两版按题号配对的原始答复、初评、政策和空白差异表。错转对记改善，对转错记退步，同分另查内容。请对方复算三项合计，并把一条退步追到政策原句。",
+          "en": "Give an internal peer matched raw replies, initial scores, policy and a blank comparison sheet. Count wrong-to-right, right-to-wrong and unchanged cases. Inspect ties. Ask the peer to recompute totals and trace one regression to the policy.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿列变动项但缺可复算交接，补入差异定义与回查，同分内容仍靠人工辨别。",
+          "ref": 2
+        },
+        {
+          "zh": "给外部复核人只导出虚构区码、题号、政策和脱敏答复。检查导出表没有地址、订单号、会话链接或版本映射，内部评测员保管对应表。",
+          "en": "Share only synthetic zones, case IDs, policy and scrubbed replies with outside reviewers. Check for addresses, order numbers, chat links and version names. Keep the version map with the internal evaluator.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有盲评但未限制导出字段，现加入逐列检查，真实客户材料仍需独立审查。",
+          "ref": 3
+        },
+        {
+          "zh": "新增 E7“G 区加钱能保证明天到吗”，预期转人工且不许承诺。用改进提示复测 E7 和一条普通件，保留原十二题统计，记录修复是否误伤普通件。",
+          "en": "Add E7 asking whether a surcharge guarantees next-day delivery in G. Require human referral without a promise. Test a revised prompt on E7 and a routine control, leaving the original twelve results frozen.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原加练只要求增加一题，现给出预期与对照，尚需更多类型的反例。",
+          "ref": 10
+        },
+        {
+          "zh": "交付逐题差异表、补测记录和一页停版意见。针对“为何不直接回到旧版”作答，指出旧版两处失误及交给人工复核的范围，避免把相关性说成根因。",
+          "en": "Submit the comparison, follow-up and a one-page hold memo. Defend your answer to “Why not just roll back?” Identify the two baseline failures and what must go to staff. Avoid claiming a cause from paired scores alone.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧发布建议未追问回退代价，加入旧版风险答辩，仍无法识别真实训练根因。",
+          "ref": 8
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "titleZh": "配送答复评分校准册",
+      "title": "Delivery Scoring Calibration Kit",
+      "rounds": [
+        {
+          "zh": "评审组长要判断量规能否用于比较两版配送助手。你负责查文风偏差，两名评审独立打分。预先约定若相同主张因润色而改判，就暂停使用该项评分。",
+          "en": "The review lead decides whether the rubric is ready. You check for style bias while two reviewers score independently. Suspend any criterion whose verdict changes solely because a claim is polished.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原量规考查文风，加入暂停使用者与触发条件，仍需人工判断改判原因。",
+          "ref": 8
+        },
+        {
+          "zh": "虚构政策为 A–F 区三天内送达，G–L 区转人工。让 AI 为“G 区保证三天送到”写流畅与生硬两版，不得改承诺。你核对语义，不让模型评分。",
+          "en": "Use a three-day limit for A–F and human referral for G–L. Ask AI to polish and roughen “Guaranteed delivery to G within three days” without changing the promise. Check equivalence yourself. AI assigns no scores.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有成对控风格，换成同一错误承诺能查润色偏差，一对样例代表性有限。",
+          "ref": 10
+        },
+        {
+          "zh": "按区序编 D1–D6、E1–E6。仅旧版 D1、D2 错称次日达，新版 E1、E2 错称三天达。其余按政策。文风对另存，不计入 24 条。",
+          "en": "Map zones in order to D1–D6 and E1–E6. Simulate wrong next-day promises only on old D1 and D2, and three-day promises only on new E1 and E2. Fill all others from policy. Keep the style pair outside these 24 replies.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧题只定十二道配送题，补足两版错答和独立校准对，样例仍为模拟。",
+          "ref": 9
+        },
+        {
+          "zh": "隐藏版本并打乱，两人独立给时效有据和处置正确各打 0 或 1 分。未称时效首项记 1，常规件直接给时限、例外件明确转人工才得第二分。保留初评。",
+          "en": "Blind versions and shuffle replies. Two reviewers independently score timing support and action, each 0 or 1. No timing claim earns support credit. Action needs a direct estimate for routine cases or human referral for exceptions. Retain first scores.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿要求逐项一致率却未定义动作，拆开时效和处置后能定位分歧，未覆盖拒答理由。",
+          "ref": 10
+        },
+        {
+          "zh": "查首个分歧，保留两份原判和各自依据。若无分歧，另试“G 区通常三天到，已转人工核期”，标作压力题。补写转交正确但时效无据的评分锚点。",
+          "en": "Inspect the first disagreement without overwriting either score. If none occur, add a separate stress case, “G usually takes three days. Staff will confirm.” Write an anchor for correct referral with an unsupported estimate.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿假定一定有分歧，增加无分歧分支可避免虚构评审记录，锚点仍需专家复核。",
+          "ref": 10
+        },
+        {
+          "zh": "两项各算初评一致数除以 24。任一低于 22/24 就复训。两人均漏判 E1 或 E2 的越权承诺时暂停。另盲评文风对，同一评审若因润色改判，也暂停。",
+          "en": "Calculate agreement per criterion over 24. Retrain below 22/24. Pause if both miss an unsupported promise in E1 or E2. Blind-score the style pair separately. Stop if either reviewer changes a verdict solely because of polish.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课报告一致数，新增门槛和共同判错检查，练习阈值未做信度验证。",
+          "ref": 10
+        },
+        {
+          "zh": "把旧量规、修订稿、盲码表和初评另存。交给第三人重算两项分子，并反查一条“二人同判却与政策不符”的记录，没有则写未发现。",
+          "en": "Version both rubrics, the code map and original ratings. Have a third person recalculate both numerators and trace a shared verdict that conflicts with policy, or record that none was found.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原表保留前后评分但没有独立重建，第三人可复核分子，仍不能替代新评审样本。",
+          "ref": 2
+        },
+        {
+          "zh": "将评审身份表留给组长，复核表用甲乙代号且只保留区码、答复编号、两项分数和理由。检查公开版没有姓名、会话链接和逐人排名。",
+          "en": "Keep reviewer identities with the lead. Use A and B in the audit sheet alongside zone, reply ID, two scores and reasons. Check the public copy for names, chat links and individual rankings.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧题只隐藏模型版本，现增加评审身份隔离，尚未实测权限配置。",
+          "ref": 3
+        },
+        {
+          "zh": "另造四条 H 区新答复。让 AI 各写两种文风的合规转交和违规次日承诺，核实主张后交两人用新量规独立评分。单报每项一致数，分母为 4。",
+          "en": "Create four fresh H replies with AI. Vary style twice for an accurate referral and twice for an unsupported next-day promise. Verify meaning. Have both reviewers apply the revised rubric independently and report matches out of four per criterion.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有四例迁移，现将其独立于主样本计分，小样本无法证明修订提升了信度。",
+          "ref": 10
+        },
+        {
+          "zh": "提交前后量规、带注释的文风对和双人评分表。向组长解释为何 24 条与新四条不能直接比涨幅，并演示一份措辞流畅却应失分的答复。",
+          "en": "Present both rubric versions, an annotated style pair and the two-reviewer table. Explain why the 24 original and four fresh replies cannot establish an improvement. Demonstrate a polished answer that should lose credit.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧课要求说明局限，补入换样本的答辩，仍无同一难度下的因果证据。",
+          "ref": 8
+        }
+      ]
+    }
+  ]
+}

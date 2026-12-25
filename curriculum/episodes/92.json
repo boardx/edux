@@ -1,0 +1,131 @@
+{
+  "id": 92,
+  "hook": [
+    "The memo hides the math",
+    "建议书藏起的算式"
+  ],
+  "scene": [
+    "Shuttle A costs $240 for 40 trips, B $210 for 30. An AI memo recommends A without workings. What check would reveal understanding?",
+    "班车 A 跑 40 趟花 240 美元，B 跑 30 趟花 210 美元。AI 建议选 A，却没有算式。怎样检验理解？"
+  ],
+  "claim": [
+    "A polished memo choosing A proves the writer can adapt when usage changes.",
+    "能写出推荐 A 的漂亮建议书，就证明作者能应对用量变化。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Unit cost",
+        "单趟成本"
+      ],
+      "text": [
+        "A costs one dollar less per trip.",
+        "A 每趟便宜 1 美元。"
+      ],
+      "valid": true,
+      "why": [
+        "A costs $240/40 = $6 per trip and B costs $210/30 = $7.",
+        "A 每趟 240/40 = 6 美元，B 每趟 210/30 = 7 美元。"
+      ]
+    },
+    {
+      "name": [
+        "Total cost",
+        "总成本"
+      ],
+      "text": [
+        "A also has the lower total bill.",
+        "A 的总费用也更低。"
+      ],
+      "valid": false,
+      "why": [
+        "The $240 bill exceeds B’s $210 despite the lower cost per trip.",
+        "尽管单趟更低，240 美元的总价仍高于 B 的 210 美元。"
+      ]
+    },
+    {
+      "name": [
+        "Skill evidence",
+        "能力证据"
+      ],
+      "text": [
+        "The recommendation demonstrates an independent recalculation under changed usage.",
+        "该建议证明作者能在用量变化后独立重算。"
+      ],
+      "valid": false,
+      "why": [
+        "The original memo contains neither a changed case nor an observable recalculation.",
+        "原建议书没有变化后的案例，也看不到重算过程。"
+      ]
+    }
+  ],
+  "twist": [
+    "A now runs 24 trips for $240. B is unchanged. Which task best tests independent adaptation?",
+    "A 现在以 240 美元跑 24 趟，B 不变。哪项任务最能检验独立应变？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Ask each student to compute both rates and defend a choice unaided.",
+        "要求每人独立计算两种单价并论证选择。"
+      ],
+      "why": [
+        "The new $10 versus $7 comparison reveals whether the learner updates the denominator and switches to B.",
+        "新单价是 10 与 7 美元，可以看出学生是否更新分母并改选 B。"
+      ]
+    },
+    {
+      "text": [
+        "Ask teams to polish the original recommendation.",
+        "请小组润色原建议。"
+      ],
+      "why": [
+        "A polished group response leaves each student’s independent calculation unobserved.",
+        "小组润色后的文字无法呈现每个人的独立计算。"
+      ]
+    },
+    {
+      "text": [
+        "Show the new rates and ask students to copy the cheaper one.",
+        "给出新单价，请学生抄下较低的一个。"
+      ],
+      "why": [
+        "Copying a supplied figure bypasses the calculation the task intends to assess.",
+        "抄写现成数字绕过了需要考查的计算过程。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How would you score a correct choice supported by an outdated trip count?",
+    "如果学生选对了班车却用了过时的趟数，你会如何评分？"
+  ],
+  "zh": {
+    "seed": "模拟班级有 60 人，现有作业是写一份措辞精炼的 600 词建议书，推荐班车 A 或 B。A 跑 40 趟花 240 美元，B 跑 30 趟花 210 美元。学习目标是计算单趟成本，并在用量变化后论证选择。每人必须点评以电子或纸质形式提供的 AI 论证。教师有 300 分钟批改全部作业，另有 30 分钟课堂时间进行个人测验。一些学生需要用书面作答代替口头表达。",
+    "sessions": [
+      "先预测建议书能证明什么，再审阅 AI 的流畅论证，计算两种单价并设计一道未见过的变化题。",
+      "检验 AI 学生对作业说明的理解，确保电子和纸质读者能平等获得同一份模型答复。",
+      "先独立给两份答案打分，再用 AI 对缺失步骤的质疑改进共同评分量规。",
+      "回应模型对设计的异议，独立解答费用变化题并论证 60 人的评分计划。"
+    ],
+    "prompts": [
+      "按原班车数字，用三句流畅的话为单趟成本较低的方案辩护。隐去算式，让教师分析文字呈现了哪些推理。",
+      "扮演解读作业说明的学生。举例说明如何披露自己对生成文本的点评，并指出纸面 AI 答复读者可能误解的规则。",
+      "用“A 10 美元，B 7 美元，选 B”这条简答检验评分描述，指出对缺少步骤的两种解释。P、Q 和这条回答都留给人工评分。",
+      "就费用变化场景的新分母、口头作答等效性和批改能力提出质疑。不要透露单价、班车选择或评分答案。"
+    ],
+    "outcome": "将 AI 建议书转为两部分考核，区分点评能力与独立计算及论证能力。",
+    "artifact": "标注过的 AI 建议书、修订后的学生说明、迁移测验、校准后的评分量规与批改预算。",
+    "evidence": "展示原 AI 论证、由此产生的考核变化及修订量规，附两位评分者的独立分数和核查后的 300 分钟预算。",
+    "rubric": [
+      "将 AI 建议书的一处证据缺口对应到一道独立求解的迁移题及一条评分标准。",
+      "设置需要重新决策的个人任务，允许使用便于参与的作答形式。",
+      "给出覆盖每名学生和评分复核的可行时间表。"
+    ],
+    "cases": [
+      "所有学生通过电子或纸质形式收到同一份 AI 班车论证。他们须标出一个隐含假设，自行验证算术并写出自己的建议。规划表有三个栏目，分别为单趟成本、选择、什么变化可能改变选择。一名学生使用纸质模型摘录，另一名更愿意口头解释课堂决策。原数据为 A 跑 40 趟花 240 美元，B 跑 30 趟花 210 美元。",
+      "练习测验中，A 现为 24 趟花 240 美元，B 仍是 30 趟花 210 美元。量规初稿给“计算正确”和“建议有说服力”各 1 分。P 回答“选 A。它可靠，每趟 240 除以 40 等于 6 美元，相比之下 B 每趟 210 除以 30 等于 7 美元。”Q 回答“A 240/24 = 10。B 210/30 = 7。改选 B，每趟更便宜。”",
+      "最后练习开始前，交通部门通知 B 需另付 30 美元。A 跑 30 趟花 240 美元，B 跑 32 趟花 210 美元另加附加费。每趟效用相同，唯一目标是降低单趟成本。课后作业中 A 更便宜。课堂测验共 30 分钟，含口头或书面回答。全班 60 人的评分与复核必须在 300 分钟内完成。"
+    ]
+  }
+}

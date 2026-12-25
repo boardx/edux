@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6,
+    7,
+    6.5,
+    6,
+    6
+  ],
+  "problem": "第一关只有60/100的指标，直到第三关才发现“合格”要换分母，初学者缺少比较目标。",
+  "source": "https://fairlearn.org/main/api_reference/generated/fairlearn.metrics.equal_opportunity_ratio.html",
+  "finding": "Fairlearn 的机会比率比较真实正例中的各组真正率。本课用这些条件率的差值，和总体率分开。",
+  "change": "明确受托复核的 AI 结论和要分开的分母。",
+  "check": "学生知道要分别问总体与合格者录取情况。",
+  "next": "重分类时如何恢复完整分母？",
+  "patch": {
+    "brief": [
+      "Audit the AI headline “Both campuses admit 60%, so access is equal.” Bring the panel two separate comparisons. One starts with everyone who applied, the other with only those judged qualified. Keep the label audit beside your figures.",
+      "你受托复核 AI 标题“两校区录取率均为60%，所以机会均等”。给委员会两张比较表，先看全体申请人，再看被评为合格者。把资格标签审查结果放在数字旁。"
+    ]
+  }
+}

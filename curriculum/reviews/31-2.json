@@ -1,0 +1,37 @@
+{
+  "scores": [
+    7,
+    7,
+    7.5,
+    7,
+    7
+  ],
+  "problem": "第七项80分钟下限与试点74分钟看似矛盾，容易误以为记录出错或 AI 单独节约16分钟。",
+  "source": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri331.htm",
+  "finding": "NIST 把随机化定义为随机决定试验单元的运行顺序。用该原则在固定模板的模拟中减小练习效应。",
+  "change": "明确第七项只改写作，并在第八项加入核查其他耗时和运行顺序的要求。",
+  "check": "答对后能解释低于80分钟还需要查何种变化。",
+  "next": "学生能否在一开始就区分演示与有效采购依据？",
+  "patch": {
+    "edits": [
+      {
+        "step": 7,
+        "goal": [
+          "Baseline minutes: reconcile 45, format 20, write 10, approve 15. For this forecast, hold every nonwriting step fixed. AI promises 60 minutes through writing alone.",
+          "基线分钟数为核对45、排版20、写作10、审批15。此预测固定其余环节，AI 声称仅自动写作可降到60分钟。"
+        ],
+        "why": [
+          "45 + 20 + 15 = 80 even with free drafting. A 74-minute run demands at least six minutes elsewhere. Inspect other steps before assigning credit.",
+          "即使起草归零，45+20+15仍为80。若实测74分钟，至少另有6分钟来自其他环节，先查日志再归因。"
+        ]
+      },
+      {
+        "step": 8,
+        "hint": [
+          "Hold template and totals constant. Randomise which run goes first so practice does not always favour AI.",
+          "固定模板和总数，随机决定哪次先做，避免练习效应总偏向 AI。"
+        ]
+      }
+    ]
+  }
+}

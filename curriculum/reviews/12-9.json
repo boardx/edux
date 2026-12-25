@@ -1,0 +1,31 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "检索记录已可复跑，但可能把从未命中的 13 与命中后被排除的 12 都写进筛除统计。",
+  "source": "https://www.prisma-statement.org/s/PRISMA_2020_expanded_checklist-rp3l.pdf#page=6",
+  "finding": "PRISMA 2020 扩展清单要求区分发现、筛选、排除和最终纳入记录，说明排除原因。",
+  "change": "新增复跑清单检查数量守恒与分页证据。",
+  "check": "能从作品重建 13 标题、12 命中、8 纳入的不同集合。",
+  "next": "在新排序下能否独立说明差异原因？",
+  "patch": {
+    "criteria": [
+      [
+        "My six manual decisions include reasons. Each query preserves its exact phrases, Boolean groups and run date.",
+        "六条人工判断有理由，两条检索式保留原短语、布尔分组和执行日期。"
+      ],
+      [
+        "For both snapshots I list page IDs, order and the complete returned set. I separate never retrieved from screened out.",
+        "两个快照列清每页编号、排序及完整命中集，分开记录未命中和筛后排除。"
+      ],
+      [
+        "Included plus excluded matches all screened hits. Every suspected loss has an ID and a rerun check.",
+        "纳入与排除数之和等于筛查的命中数。每条疑似漏检均有编号与复跑核查。"
+      ]
+    ]
+  }
+}

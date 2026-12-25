@@ -1,0 +1,127 @@
+{
+  "id": 95,
+  "hook": [
+    "A description that gives too much away",
+    "描述里藏着答案"
+  ],
+  "scene": [
+    "A chart shows 120 bicycle trips in May, 90 in June and 150 in July. Learners must infer the trend. Which narration preserves that task?",
+    "图表显示骑行次数为 5 月 120、6 月 90、7 月 150。学生须推断趋势。怎样口述才保留这一任务？"
+  ],
+  "claim": [
+    "Open with ‘Trips fell and then rose’ so listeners can identify the trend themselves.",
+    "先说“骑行次数先降后升”，帮助听者自行识别趋势。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "June",
+        "六月"
+      ],
+      "text": [
+        "June records 90 bicycle trips.",
+        "6 月有 90 次骑行。"
+      ],
+      "valid": true,
+      "why": [
+        "The value and unit match the chart exactly.",
+        "数值和单位与图表完全一致。"
+      ]
+    },
+    {
+      "name": [
+        "Weather",
+        "天气"
+      ],
+      "text": [
+        "Rain caused June’s lower count.",
+        "降雨造成 6 月次数减少。"
+      ],
+      "valid": false,
+      "why": [
+        "No weather observations or causal evidence are supplied.",
+        "没有提供天气记录或因果证据。"
+      ]
+    },
+    {
+      "name": [
+        "Task design",
+        "任务设计"
+      ],
+      "text": [
+        "The proposed opening leaves the trend to infer.",
+        "建议中的开场白让听者自行推断趋势。"
+      ],
+      "valid": false,
+      "why": [
+        "‘Fell and then rose’ already states the pattern learners should identify.",
+        "“先降后升”已经说出了学习者应识别的规律。"
+      ]
+    }
+  ],
+  "twist": [
+    "June is corrected to 95. Which replacement gives both readers and listeners equal evidence?",
+    "6 月修正为 95 次。哪种修改能给阅读者和听者同等的证据？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Give both formats the three labeled counts 120, 95, 150 without commentary.",
+        "两种形式均按月份标注 120、95、150 次，不加解读。"
+      ],
+      "why": [
+        "Both routes preserve units, corrected data and the learner’s independent comparison.",
+        "两种途径都保留单位、修正数据和学习者独立比较的机会。"
+      ]
+    },
+    {
+      "text": [
+        "Update text to 95 but keep the original narration.",
+        "文字改为 95，保留原口述稿。"
+      ],
+      "why": [
+        "Listeners would still receive 90 and face a different retrieval question.",
+        "听者仍会听到 90，两组实际提取的数值不同。"
+      ]
+    },
+    {
+      "text": [
+        "Describe the trend aloud and remove June’s number.",
+        "口述趋势，删除 6 月数值。"
+      ],
+      "why": [
+        "Listeners lose the retrieval task and receive the interpretation in advance.",
+        "听者无法提取 6 月数值，却提前得到了趋势结论。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How could you test whether a listener needs repetition to retrieve a value accurately?",
+    "怎样检验听者是否需要重复收听才能准确提取数值？"
+  ],
+  "zh": {
+    "seed": "模拟校园图表列出骑行次数，5 月 120、6 月 90、7 月 150。任务要求学习者找到 6 月数值并描述随时间的变化。未提供变化原因。一名学生阅读文本，另一名听人朗读口述稿。",
+    "sessions": [
+      "先独立列出提取数值与解读趋势两项任务，再检查 AI 图表描述有无泄露结论。",
+      "对照 AI 文本表和口述稿，朗读并逐一核对三个月的次数。",
+      "用修正后的 6 月 95 次测试 AI 的两种版本，观察同伴提取数值和描述规律。",
+      "依据模型对公平性的提问消除一处障碍，独立复测后论证标准等效。"
+    ],
+    "prompts": [
+      "撰写图表口述稿，保留日期、数值和单位。把比较留给听者。",
+      "把相同次数转换为标明单位的线性文本表。找出先前描述中可能泄露答案的语句。",
+      "测试只能听一遍的情形，6 月数值更正为 95。生成使用新数值的对应文本与口述稿，不解释趋势。",
+      "质疑拟议的阅读与收听比较是否公平。询问学习者如何要求重复、怎样在不泄露趋势时核对答案。"
+    ],
+    "outcome": "验证两种 AI 图表描述形式，展示是否都保留独立解读的机会。",
+    "artifact": "标注过的 AI 口述稿、修订文本表、口述版及任务观察结果。",
+    "evidence": "附模型首稿和修订版本，手工核对数值并记录两种形式的提取与解读表现。",
+    "rubric": [
+      "手工核对两种 AI 形式的全部日期、单位与数值，包括 6 月修正。",
+      "用相同标准评价变化解读，不泄露结论。",
+      "记录实测障碍及一次修改的影响。"
+    ],
+    "cases": []
+  }
+}

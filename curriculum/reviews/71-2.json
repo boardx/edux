@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7,
+    7,
+    6,
+    6.5
+  ],
+  "problem": "六张请求可用，但第 1 题未说明为何工具分成两项，容易误以为已含容量。",
+  "source": "https://developers.cloudflare.com/agents/concepts/tools/",
+  "finding": "Cloudflare 将工具说明分为输入、输出和行为。模拟把查余量和查容量拆开。",
+  "change": "在开场交代测试方式和接口输出。",
+  "check": "可描述两个不同读取操作，并解释锁定的影响。",
+  "next": "缺字段时怎样判断首步？",
+  "patch": {
+    "brief": [
+      "Test a lending adviser against a paper list. Keep a record of what it asks first and what it recommends last. You play the inventory operator. Only staff can change reservations.",
+      "用纸质清单对照测试借用顾问。记下它先问什么、最后推荐什么。你扮演库存操作员，只有工作人员能改预约。"
+    ],
+    "edits": [
+      {
+        "step": 1,
+        "goal": [
+          "At Harbour Arts one lookup takes a day and returns available kit names. A second takes a name and returns microphone count. The adviser may read both. Staff alone can reserve or hold kits.",
+          "Harbour Arts 的一个查询按日期返回可借套装名，另一个按名称返回麦克风数量。顾问可读取这两项，只有工作人员能预约或锁定设备。"
+        ]
+      }
+    ]
+  }
+}

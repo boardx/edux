@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8.5,
+    7,
+    7.5
+  ],
+  "problem": "第7题按岗位配对正确后，遇到求助回执与批准权限混在一个 AI 答复里仍缺少练习。",
+  "source": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html",
+  "finding": "加拿大 AIA 关注自动化决策造成的影响及缓解措施。模拟中将记录争议与作出延期决定分开。",
+  "change": "加入07:58受理回执的反事实分支。",
+  "check": "要区分受理时间和批准权限。",
+  "next": "第二次出错能否得到具体恢复线索？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "At 07:58 an adviser logs an appeal. AI says “Your extension is confirmed.” Only the registrar may approve one. What can you send?",
+        "07:58顾问登记申诉。AI 回“延期已确认”。仅注册主任能批准，你可以发哪一句？"
+      ],
+      "choices": [
+        [
+          "Use 07:58 as the approval time.",
+          "以07:58作为批准时间。"
+        ],
+        [
+          "Appeal logged. No extension is confirmed. Keep the receipt.",
+          "申诉已登记，延期尚未确认，请保留回执。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "A timestamp establishes receipt, not authority. Escalate to the registrar and keep the earlier portal warning visible.",
+        "时间戳证实已受理，无法证明有权批准。转注册主任，并保留原关窗提醒。"
+      ]
+    }
+  }
+}

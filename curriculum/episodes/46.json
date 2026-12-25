@@ -1,0 +1,127 @@
+{
+  "id": 46,
+  "hook": [
+    "More visitors or more scans?",
+    "人多了，还是刷卡次数多了？"
+  ],
+  "scene": [
+    "Library records show 60 entries and 40 loans in week one, then 90 entries and 30 loans. What could the gate count establish?",
+    "图书馆首周有 60 次进馆记录、40 次借阅，次周有 90 次进馆记录、30 次借阅。门禁数据能证明什么？"
+  ],
+  "claim": [
+    "AI says more people came to study without borrowing.",
+    "AI 说来馆自习又不借书的人增多了。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Gate change",
+        "门禁变化"
+      ],
+      "text": [
+        "Recorded entries rose by 50%.",
+        "记录的进馆次数增加了 50%。"
+      ],
+      "valid": true,
+      "why": [
+        "Entries grew by 30 from a base of 60, a rise of one half.",
+        "以 60 次为基数增加 30 次，增幅正好是一半。"
+      ]
+    },
+    {
+      "name": [
+        "Visitor identity",
+        "访客身份"
+      ],
+      "text": [
+        "Thirty additional people visited the library.",
+        "多了 30 名访客。"
+      ],
+      "valid": false,
+      "why": [
+        "A person might pass the gate repeatedly, so 30 extra entries need not mean 30 new people.",
+        "同一个人可能多次过闸，多 30 次进馆记录不一定多 30 个人。"
+      ]
+    },
+    {
+      "name": [
+        "Study motive",
+        "自习动机"
+      ],
+      "text": [
+        "More visitors chose study tables over borrowing.",
+        "更多访客选择在自习桌学习而不借书。"
+      ],
+      "valid": false,
+      "why": [
+        "Neither table use nor the reasons for visiting appear in these totals.",
+        "这些总数既没有反映自习桌使用情况，也没有记录到访动机。"
+      ]
+    }
+  ],
+  "twist": [
+    "An audit removes 30 duplicate entries in week two and none in week one. What remains unexplained?",
+    "核查剔除第二周 30 条重复记录，第一周没有重复，什么问题仍待解释？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Why loans fell by ten despite equal corrected entry counts.",
+        "为什么修正后的入馆次数相同，借阅却少了 10 次。"
+      ],
+      "why": [
+        "Both corrected counts are 60, yet loans still fell from 40 to 30.",
+        "修正后两周均为 60 次进馆，借阅仍从 40 次降至 30 次。"
+      ]
+    },
+    {
+      "text": [
+        "Why corrected entries still rose by 50%.",
+        "为什么修正后的进馆次数仍增长 50%。"
+      ],
+      "why": [
+        "Removing 30 duplicates eliminates the observed increase in gate entries.",
+        "去掉 30 条重复记录后，门禁记录的增幅消失了。"
+      ]
+    },
+    {
+      "text": [
+        "Why each visitor borrowed exactly half a book.",
+        "为什么每位访客都恰好借了半本书。"
+      ],
+      "why": [
+        "An average per entry reveals no individual visitor’s borrowing behavior.",
+        "每次进馆的平均值不能说明个人借阅行为。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "Which two-hour observation could help distinguish a stock shortage from increased use of study tables?",
+    "你会如何用两小时的观察来区分书籍短缺和自习桌使用增加这两种解释？"
+  ],
+  "zh": {
+    "seed": "图书馆第一周记录 60 次进馆、40 次借阅，第二周记录 90 次进馆、30 次借阅。进馆次数不一定等于访客人数。你可用两小时观察门禁、核查库存或统计自习桌使用情况，不收集姓名。",
+    "sessions": [
+      "先写下自己对图书馆数据的解释，再邀请 AI 提出不同机制。",
+      "把 AI 的预测整理成表格，独立计算每周每次进馆的平均借阅量。",
+      "AI 引入重复进馆后，修订探究图，区分进馆次数和访客人数。",
+      "回应 AI 的质疑，为两小时测试辩护，说明什么结果会推翻你最看好的解释。"
+    ],
+    "prompts": [
+      "围绕自习空间、书籍可借情况和门禁计数，提出三种相互竞争的假设。标明它们是假设，不作定论。",
+      "针对每种假设，预测门禁观察者、书架核查员或自习桌观察者可能看到什么。避免从总体比率推断个人行为。",
+      "假设门禁核查发现第二周有 30 条重复记录，第一周没有。用此变化质疑先前预测，追问尚未解释的现象，不要计算修正比率。",
+      "扮演审核两小时测试的图书馆员，追问哪两种假设仍预示相同现象，以及什么结果会让学习者改变偏好。"
+    ],
+    "outcome": "区分 AI 对借阅量下降给出的三种解释，选择能在两小时内分辨竞争解释的测试。",
+    "artifact": "分支探究图，附未采纳的模型说法和两小时观察计划。",
+    "evidence": "提交初始解释及修订后的 AI 假设图，手工核算原始与去重后的比率，标注测试能区分的预测。",
+    "rubric": [
+      "三种 AI 解释产生不同预测，用两项手算比率区分观察数据与假设。",
+      "探究图区分记录的次数与推测的动机。",
+      "测试可在两小时内完成，且指出两种假设各自预期的相反结果。"
+    ],
+    "cases": []
+  }
+}

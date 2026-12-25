@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8,
+    7.5,
+    8
+  ],
+  "problem": "读到同义词和排除理由后，复跑时我仍可能只留一张首页截图，无法查证漏检。",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/",
+  "finding": "PRISMA-S 第 8 项建议精确保留实际执行的检索策略，便于复核差异。",
+  "change": "双阶段错误诊断和第九项日志修正。",
+  "check": "学员会保留执行字符串、排序、页数和全量集合。",
+  "next": "怎样检验检索式表面相似却语义不同？",
+  "patch": {
+    "rescue": [
+      [
+        "Pick one missed title. Circle exactly what matched each phrase group, then change only the empty group and try again.",
+        "挑一条漏检标题，逐组圈出匹配短语。先改一个空组再试，观察是否还有空组。"
+      ],
+      [
+        "Recover the exact query and limits before comparing numbered records across every page. A screenshot of page one cannot rule out a page move.",
+        "先找回实际执行的式子和限制，再核对所有页编号。仅凭第一页截图无法排除换页。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 9,
+        "transfer": [
+          "Save the executed string verbatim. If a rerun changes only sort order, which fields and IDs would let you prove that?",
+          "原样保存执行式。若复跑只改变排序，保留哪些设置和编号可以证实？"
+        ]
+      }
+    ]
+  }
+}

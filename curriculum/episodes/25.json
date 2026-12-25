@@ -1,0 +1,127 @@
+{
+  "id": 25,
+  "hook": [
+    "A keyboard dead end",
+    "键盘走到死胡同"
+  ],
+  "scene": [
+    "The form accepts June dates and requires city and country. “1 July” and “Lima” trigger errors, but focus stays on Submit. What needs repair?",
+    "表单只接受6月日期，目的地要填城市和国家。“1 July”和“Lima”报错后焦点仍停在提交按钮。该改哪里？"
+  ],
+  "claim": [
+    "Replacing “Invalid” with “Enter a valid date” makes the form keyboard accessible.",
+    "把“无效”改成“请输入有效日期”，表单就能用键盘无障碍操作了。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Date field",
+        "日期栏"
+      ],
+      "text": [
+        "The submitted date falls outside the permitted month.",
+        "提交的日期不在允许月份内。"
+      ],
+      "valid": true,
+      "why": [
+        "The rule accepts June, but the trial uses July.",
+        "规则限6月，测试填写的是7月。"
+      ]
+    },
+    {
+      "name": [
+        "Destination",
+        "目的地"
+      ],
+      "text": [
+        "The destination entry is missing the required country.",
+        "目的地缺少必填的国家。"
+      ],
+      "valid": true,
+      "why": [
+        "Lima supplies a city, while the form asks the user to enter a country too.",
+        "Lima 只提供城市，表单还要求填写国家。"
+      ]
+    },
+    {
+      "name": [
+        "Focus path",
+        "焦点路径"
+      ],
+      "text": [
+        "The revised wording demonstrates that keyboard focus reaches both fields.",
+        "新文案证明键盘焦点可以到达两个字段。"
+      ],
+      "valid": false,
+      "why": [
+        "Text alone supplies no observation of focus order after submission.",
+        "只改文案没有提供提交后焦点顺序的观察证据。"
+      ]
+    }
+  ],
+  "twist": [
+    "Correcting the date now clears the destination. Which retest isolates this regression?",
+    "现在一改日期就会清空目的地。哪种复测最能定位这次故障？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Enter a valid destination, fix only the date by keyboard, then inspect both.",
+        "先填有效目的地，只用键盘改日期，再检查两栏。"
+      ],
+      "why": [
+        "Keeping the destination valid isolates whether editing another field destroys accepted input.",
+        "让目的地先有效，才能检验编辑另一栏是否破坏已接受的输入。"
+      ]
+    },
+    {
+      "text": [
+        "Submit two blank fields and count visible error messages.",
+        "留空两栏提交，数一数可见的报错。"
+      ],
+      "why": [
+        "Blank fields cannot reveal whether an existing destination gets erased.",
+        "空字段无法显示已填目的地是否被清除。"
+      ]
+    },
+    {
+      "text": [
+        "Ask the model to rate how clear the error sounds.",
+        "请模型评价报错是否好懂。"
+      ],
+      "why": [
+        "Clarity scores do not test the behavior of the form during correction.",
+        "文案清晰度评分无法测试表单在改错过程中的行为。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What could a screen reader user tell you that this keyboard test leaves open?",
+    "哪些问题单靠这次键盘测试仍无法回答，需要请屏幕阅读器使用者实测？"
+  ],
+  "zh": {
+    "seed": "一张虚构的差旅表单按顺序包含项目、日期、目的地、金额和目的。日期限6月。目的地须填城市和国家。测试输入依次为 Atlas、1 July、Lima、90 和 Workshop。提交后日期显示“Invalid”，目的地显示“Error 42”，焦点仍在 Submit 按钮。",
+    "sessions": [
+      "先画出预期焦点顺序，再请 AI 预测日期与目的地未通过校验时的表现。",
+      "对照实际规则核查 AI 改写的报错，搭建可用键盘操作的原型。",
+      "让只用键盘的同伴同时触发两处错误，复测 AI 提议的焦点顺序。",
+      "回应 AI 批评，为已测试的修复辩护，说明尚未覆盖的用户群和标准检查。"
+    ],
+    "prompts": [
+      "预测这次试填中键盘导航可能卡在哪里，区分情境给出的事实和对软件表现的猜测。",
+      "为两个字段各写一条具体报错，提出焦点移动顺序。仅使用已知规则，保留有效字段。",
+      "现在两处同时报错，修复第一处会清空目的地。设计仅用键盘的复测以发现这个回归问题，不要声称已经执行。",
+      "审查修复报告中证据不足的无障碍主张。询问屏幕阅读器输出和残障用户体验还有哪些未知之处。"
+    ],
+    "outcome": "通过独立测试键盘可达性、字段提示和输入保留情况，修正 AI 生成的表单报错。",
+    "artifact": "五字段表单、AI 错误文案原稿与修订稿、键盘测试日志",
+    "evidence": "提交原提示和 AI 改写提示，逐键记录两个无效字段如何修复且有效值仍被保留。",
+    "rubric": [
+      "为两处错误分别列出可复现的按键顺序。",
+      "逐条核对 AI 提示与校验规则，并演示无输入丢失的修复。",
+      "说明哪些辅助技术和用户仍需参与评估。"
+    ],
+    "cases": []
+  }
+}

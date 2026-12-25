@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    7.5
+  ],
+  "problem": "排班图揭示容量，仍无法判断接线员可否替来电者授权。",
+  "source": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/designing-assisted-digital",
+  "finding": "英国政府把电话指导作为数字服务辅助途径。模拟中的补录授权另由 W1 决定。",
+  "change": "加入通道与权限冲突的反事实选择。",
+  "check": "在电话有余量时学生仍须核验邀请。",
+  "next": "跨部门误转能否自行修复？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "After all 14 callers get help, two call slots remain. AI offers these as two workshop seats.",
+        "14 人都接到帮助后还有两个电话时段。AI 把它们当成两个工作坊名额。"
+      ],
+      "choices": [
+        [
+          "Keep them for calls. Refer admission to the coordinator.",
+          "保留来电时段，入场问题转协调员。"
+        ],
+        [
+          "Offer entry in queue order.",
+          "按候补顺序发入场通知。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "Call capacity measures assistance. W1 still requires a written invitation for entry.",
+        "电话容量衡量能提供的帮助。W1 仍要求入场者出示书面邀请。"
+      ]
+    }
+  }
+}

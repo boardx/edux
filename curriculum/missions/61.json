@@ -1,0 +1,626 @@
+{
+  "id": 61,
+  "comparator": {
+    "name": "Exploring data: Graphs and numerical summaries · OpenLearn",
+    "url": "https://www.open.edu/openlearn/science-maths-technology/mathematics-statistics/exploring-data-graphs-and-numerical-summaries/content-section-0?active-tab=content-tab",
+    "duration": [
+      "20 hours",
+      "20 小时"
+    ],
+    "scope": [
+      "OpenLearn covers graphical summaries and distribution measures. Here we work one bus decision through rates, chart design and a brief.",
+      "对照课含图形与分布统计。这里专练一次公交决策中的比例、制图与简报。"
+    ]
+  },
+  "project": [
+    "Deliver a one-page 08:00 bus recommendation with counts, checked denominators, two charts or views, a text equivalent and a caveat on AI wording.",
+    "提交一页早八校车建议，含原数、核准的分母、两种图示、文字等价说明和对 AI 表述的保留意见。"
+  ],
+  "projectMinutes": 28,
+  "rounds": [
+    {
+      "title": [
+        "The invisible queue",
+        "看不见的队伍"
+      ],
+      "minutes": 5,
+      "goal": [
+        "Five fictional mornings at 08:00. Hill saw 450 boardings and 50 failed attempts, Dock 270 and 90. No rider IDs.",
+        "虚构校园五天早八记录。Hill 上车 450 人次，失败 50 人次。Dock 上车 270 人次，失败 90 人次。无身份标识。"
+      ],
+      "task": [
+        "Rescue every supported AI statement.",
+        "保留所有有依据的 AI 判断。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Can the same person appear tomorrow?",
+        "明天能否出现同一个人？"
+      ],
+      "why": [
+        "450 + 50 and 270 + 90 count attempts. Calling them people or minutes invents evidence.",
+        "450 加 50、270 加 90 统计的都是尝试人次。改称人数或等候分钟数会虚构信息。"
+      ],
+      "transfer": [
+        "What would let an analyst estimate repeat visits without names?",
+        "如何不记姓名也能估计重复乘车？"
+      ],
+      "source": {
+        "name": "CDC · Describing data",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+        "finding": [
+          "Comparing populations of unequal size calls for rates with appropriate denominators.",
+          "比较不同规模的群体时，需用合适的分母计算比率。"
+        ]
+      },
+      "items": [
+        [
+          "Hill had 500 attempts",
+          "Hill 有 500 次尝试"
+        ],
+        [
+          "Dock lost 90 distinct riders",
+          "Dock 流失 90 名不同乘客"
+        ],
+        [
+          "Dock had 360 attempts",
+          "Dock 有 360 次尝试"
+        ],
+        [
+          "Hill had longer waits",
+          "Hill 等待更久"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Rebuild the headline",
+        "重建标题"
+      ],
+      "minutes": 5,
+      "goal": [
+        "Dock has 270 boardings and 90 failed attempts. Hill’s failure rate is 10%. Our chart needs the gap in percentage points.",
+        "Dock 上车 270 人次，失败 90 人次。Hill 失败率为 10%。制图需要两线相差的百分点。"
+      ],
+      "task": [
+        "Sequence the computations. The headline must use the rounded gap.",
+        "把计算排好序，标题使用最后舍入的差值。"
+      ],
+      "kind": "order",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "What input does the division require?",
+        "做除法需要哪个输入？"
+      ],
+      "why": [
+        "90 ÷ 360 = 25%. The gap is 15 percentage points. Dividing by successful boardings inflates it.",
+        "90 除以 360 得 25%，相差 15 个百分点。只除以上车人次会高估。"
+      ],
+      "transfer": [
+        "How would a relative increase headline differ?",
+        "改写成相对增幅的标题会怎样？"
+      ],
+      "source": {
+        "name": "OpenLearn · Exploring data",
+        "url": "https://www.open.edu/openlearn/science-maths-technology/mathematics-statistics/exploring-data-graphs-and-numerical-summaries/content-section-0?active-tab=content-tab",
+        "finding": [
+          "Graphical summaries and numerical summaries give complementary views of a pattern.",
+          "图形与数值摘要可相互补充，帮助解释数据模式。"
+        ]
+      },
+      "items": [
+        [
+          "Subtract Hill’s rate",
+          "减去 Hill 的失败率"
+        ],
+        [
+          "Total Dock attempts",
+          "算出 Dock 尝试总数"
+        ],
+        [
+          "Round gap and title chart",
+          "差值取整后拟标题"
+        ],
+        [
+          "Divide 90 by the total and convert to %",
+          "用 90 除以总数并化为百分比"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Fix the axis",
+        "修复坐标轴"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A bar chart shows 10% and 25% with a 30% ceiling. The AI starts it at 8%.",
+        "条形图显示 10% 和 25%，上限 30%。AI 让轴从 8% 起。"
+      ],
+      "task": [
+        "Move the baseline until the taller bar is exactly 2.5 times as long.",
+        "调整起点，让长条长度恰好为短条的 2.5 倍。"
+      ],
+      "kind": "tune",
+      "answer": [
+        0
+      ],
+      "hint": [
+        "Compare visible lengths after subtracting the start.",
+        "比较两者减去起点后的长度。"
+      ],
+      "why": [
+        "At zero, 25 ÷ 10 = 2.5. Starting at 8 makes the ratio 17 ÷ 2 = 8.5.",
+        "从零开始时 25 除以 10 得 2.5。从 8 起会变成 17 除以 2，即 8.5。"
+      ],
+      "transfer": [
+        "Would a dot plot also encode length from an origin?",
+        "点图也是用从原点起的长度编码吗？"
+      ],
+      "source": {
+        "name": "ONS · Axes and gridlines",
+        "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+        "finding": [
+          "Bars encode magnitude with length, which requires a zero origin.",
+          "用条形长度表示数量时，数轴需要从零起。"
+        ]
+      },
+      "range": [
+        0,
+        9,
+        8
+      ],
+      "unit": [
+        "% baseline",
+        "% 起点"
+      ]
+    },
+    {
+      "title": [
+        "Two routes, three jobs",
+        "一图一任务"
+      ],
+      "minutes": 6,
+      "goal": [
+        "The board requests an aligned length comparison, a time trajectory and an exact lookup. The trajectory uses separate daily records.",
+        "委员会要比较对齐的长度、看时间轨迹并精确查数。轨迹另有每日记录。"
+      ],
+      "task": [
+        "Assign a display to each job.",
+        "为三种用途匹配展示方式。"
+      ],
+      "kind": "pair",
+      "answer": [
+        2,
+        0,
+        1
+      ],
+      "hint": [
+        "Which task needs a time axis?",
+        "哪项需要时间轴？"
+      ],
+      "why": [
+        "A line connects dates, a table preserves cells and bars compare lengths. Joining route names suggests a false progression.",
+        "折线连接日期，表格保留数值，条形对比长度。连起两个线路名会暗示虚假的变化过程。"
+      ],
+      "transfer": [
+        "When would you split routes into two panels?",
+        "什么时候适合把两条线分面显示？"
+      ],
+      "source": {
+        "name": "ONS · Choosing a chart type",
+        "url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/choosing-a-chart-type",
+        "finding": [
+          "The intended comparison determines chart choice. Aligned baselines ease comparisons.",
+          "按想表达的关系选图，对齐基线能方便比较。"
+        ]
+      },
+      "items": [
+        [
+          "Daily trajectory",
+          "每日轨迹"
+        ],
+        [
+          "Exact lookup",
+          "精确查数"
+        ],
+        [
+          "Failures by route",
+          "各线失败次数对比"
+        ]
+      ],
+      "targets": [
+        [
+          "Data table",
+          "数据表"
+        ],
+        [
+          "Common-baseline bars",
+          "共基线条形图"
+        ],
+        [
+          "Line across dates",
+          "日期折线"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Edit the AI caption",
+        "编辑 AI 图注"
+      ],
+      "minutes": 5,
+      "goal": [
+        "Dock had 90 failed attempts, Hill 50, across five 08:00 checks. Neither waits nor causes were recorded.",
+        "五次早八调查，Dock 失败 90 人次、Hill 50 人次。没有等候时长和原因。"
+      ],
+      "task": [
+        "Publish the caption that preserves unit, window and comparison.",
+        "选出保留单位、时间范围和对比的图注。"
+      ],
+      "kind": "branch",
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Read the nouns after each number.",
+        "检查数字后的名词。"
+      ],
+      "why": [
+        "The observed difference is 40 attempts. Converting that difference to time or people changes the metric.",
+        "实测差值是 40 人次。换成时间或人数就改变了指标。"
+      ],
+      "transfer": [
+        "Write the equivalent caption using both denominators.",
+        "如何改成同时列出分母的图注？"
+      ],
+      "source": {
+        "name": "ONS · Chart text",
+        "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/chart-text",
+        "finding": [
+          "A chart subtitle should identify the measure and the scope of its data.",
+          "图表副标题应交代指标和数据范围。"
+        ]
+      },
+      "items": [
+        [
+          "Dock riders wait 80% longer",
+          "Dock 乘客多等 80%"
+        ],
+        [
+          "Five 08:00 checks, Dock 90 failed attempts vs Hill 50",
+          "五次早八调查，Dock 未上车 90 人次，Hill 50 人次"
+        ],
+        [
+          "Crowding drove away 40 extra students",
+          "拥挤额外赶走 40 名学生"
+        ]
+      ],
+      "effects": [
+        [
+          "The percent now describes time.",
+          "百分比被套给了时间。"
+        ],
+        [
+          "The committee can verify both counts.",
+          "委员会能核对两项人次。"
+        ],
+        [
+          "The headline asserts a cause and distinct people.",
+          "标题断言原因且把人次当人数。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Grayscale challenge",
+        "灰度挑战"
+      ],
+      "minutes": 4,
+      "goal": [
+        "The projector strips all colour. Two routes must remain identifiable.",
+        "投影仪丢失颜色，仍须区分两线。"
+      ],
+      "task": [
+        "Select every method that identifies each route without hue.",
+        "选出所有不依赖色相也能认出线路的方法。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Imagine a photocopy.",
+        "想想黑白复印件。"
+      ],
+      "why": [
+        "Names and keyed patterns survive. Colour alone can collapse to a single shade.",
+        "文字与带图例的纹理可保留，单靠色相可能变成相同灰度。"
+      ],
+      "transfer": [
+        "How would you label five lines?",
+        "五条线该如何标记？"
+      ],
+      "source": {
+        "name": "W3C · Use of color",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+        "finding": [
+          "A second visible cue can carry distinctions lost with colour.",
+          "额外的可见提示能补足颜色丢失的信息。"
+        ]
+      },
+      "items": [
+        [
+          "Direct route names",
+          "直接写线路名"
+        ],
+        [
+          "Blue and orange alone",
+          "仅蓝橙色"
+        ],
+        [
+          "Named pattern key and matching fills",
+          "有名称的纹理图例和对应填充"
+        ],
+        [
+          "A red highlight alone",
+          "只标红"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Decision boundary",
+        "决策边界"
+      ],
+      "minutes": 5,
+      "goal": [
+        "A fictional forecast puts Hill at 9–15 failures and Dock at 13–20. Treat these as inclusive scenario bounds.",
+        "虚构预测中，Hill 失败 9 至 15 次，Dock 13 至 20 次。按含端点的情境范围计算。"
+      ],
+      "task": [
+        "Find the largest count both scenarios allow.",
+        "找两种情境都允许的最大次数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        15
+      ],
+      "hint": [
+        "Mark both ends of the overlap.",
+        "标出重叠区两端。"
+      ],
+      "why": [
+        "The overlap is 13 to 15. Ranking every future day by midpoint hides possible reversals.",
+        "重叠区为 13 到 15。只按中点排列未来每一天会掩盖反转可能。"
+      ],
+      "transfer": [
+        "What data could narrow the ranges?",
+        "什么数据可以缩小范围？"
+      ],
+      "source": {
+        "name": "ONS · Showing uncertainty",
+        "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/showing-uncertainty-in-charts",
+        "finding": [
+          "Displaying ranges can reveal ambiguity concealed by point estimates.",
+          "展示区间可揭示单个估计值掩盖的模糊性。"
+        ]
+      },
+      "range": [
+        8,
+        21,
+        18
+      ],
+      "unit": [
+        "attempts",
+        "次"
+      ]
+    },
+    {
+      "title": [
+        "Speak the chart",
+        "把图说出来"
+      ],
+      "minutes": 5,
+      "goal": [
+        "A reader cannot see a chart with two failure rates. Provide a short identifier, the comparison and a source.",
+        "读者看不到两线失败率图，需要简短标识、对比和来源。"
+      ],
+      "task": [
+        "Connect each field to its content.",
+        "将字段和内容连接。"
+      ],
+      "kind": "pair",
+      "answer": [
+        2,
+        0,
+        1
+      ],
+      "hint": [
+        "Where would a reader find the actual values?",
+        "具体数值放在哪？"
+      ],
+      "why": [
+        "The short label points to detail. A chart name alone omits the decision evidence.",
+        "短说明指向详情，只有图名会漏掉决策证据。"
+      ],
+      "transfer": [
+        "What belongs in an audio briefing?",
+        "音频简报须保留什么？"
+      ],
+      "source": {
+        "name": "W3C · Complex images",
+        "url": "https://www.w3.org/WAI/tutorials/images/complex/",
+        "finding": [
+          "Combine a short identifier with an extended text equivalent of important information.",
+          "简短标识需搭配传达关键信息的详细文本。"
+        ]
+      },
+      "items": [
+        [
+          "Short alternative",
+          "简短替代文本"
+        ],
+        [
+          "Detailed comparison",
+          "详细比较"
+        ],
+        [
+          "Source",
+          "来源"
+        ]
+      ],
+      "targets": [
+        [
+          "Dock 25%, Hill 10%",
+          "Dock 25%，Hill 10%"
+        ],
+        [
+          "Bay observer log",
+          "Bay 观察表"
+        ],
+        [
+          "Route failures, details below",
+          "各线未上车情况，详见下文"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Rain on day four",
+        "第四天的雨"
+      ],
+      "minutes": 5,
+      "goal": [
+        "The simulated daily Dock log counts 13, 15, 17, 26 and 19 failed attempts. It reports rain on day four. No cause is recorded.",
+        "模拟日志中，Dock 五天未上车人次为 13、15、17、26、19，第四天记录到降雨，未说明因果关系。"
+      ],
+      "task": [
+        "Choose a concise annotation tied to that point.",
+        "选择贴近峰值的简洁注释。"
+      ],
+      "kind": "branch",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Which text says only what was seen?",
+        "哪段只说观察所得？"
+      ],
+      "why": [
+        "An adjacent note links two observations. A causal claim would need a counterfactual.",
+        "邻近注释把两个观察联系起来，因果主张还需反事实依据。"
+      ],
+      "transfer": [
+        "Which comparison could test the rain theory?",
+        "什么对比可检验降雨假说？"
+      ],
+      "source": {
+        "name": "ONS · Annotations",
+        "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/annotations",
+        "finding": [
+          "Place short explanatory notes close to their data point.",
+          "把简短注释放在对应数据点附近。"
+        ]
+      },
+      "items": [
+        [
+          "Rain caused every miss",
+          "雨导致全部失败"
+        ],
+        [
+          "Label the entire series as storm days",
+          "全系列标暴雨"
+        ],
+        [
+          "Day 4 peak · Rain recorded",
+          "第四天峰值 · 有降雨记录"
+        ]
+      ],
+      "effects": [
+        [
+          "Cause goes beyond the log.",
+          "原因超出记录。"
+        ],
+        [
+          "Other days get an unsupported label.",
+          "其余天被错误标记。"
+        ],
+        [
+          "The event stays local to the observed point.",
+          "事件只附在实测点上。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Publish the evidence",
+        "发布证据"
+      ],
+      "minutes": 6,
+      "goal": [
+        "Before publication the editor requires defined headers, then values entered under them, then a context check on the populated table.",
+        "发布前编辑要求先定义表头，依其填数，最后核对填好后各单元格的上下文。"
+      ],
+      "task": [
+        "Arrange the release gates through publication.",
+        "排列直到发布的各道关口。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "hint": [
+        "Could a screen reader test an empty cell’s value?",
+        "空白单元格能读出数值吗？"
+      ],
+      "why": [
+        "Header context lets a reader interpret 90 as Dock attempts lost. Releasing before the check risks a unit swap.",
+        "表头让读者知道 90 代表 Dock 未上车人次。跳过检查可能混淆单位。"
+      ],
+      "transfer": [
+        "How will you keep headers intact in an export?",
+        "导出时怎样保留表头关系？"
+      ],
+      "source": {
+        "name": "W3C · Tables tutorial",
+        "url": "https://www.w3.org/WAI/tutorials/tables/",
+        "finding": [
+          "Assistive software relies on programmatic links between headers and data cells.",
+          "辅助软件需要表头和数据格之间的程序关联。"
+        ]
+      },
+      "items": [
+        [
+          "Read back Dock and its unit",
+          "读回 Dock 数值及单位"
+        ],
+        [
+          "Publish verified brief",
+          "发布核实的简报"
+        ],
+        [
+          "Mark route and metric headers",
+          "标明路线和指标表头"
+        ],
+        [
+          "Fill counts under headers",
+          "在表头下填次数"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    7.5,
+    8
+  ],
+  "problem": "第 5 项重试只问哪份先打开，无法判断错在材料还是提示。第 6 项又把闭卷、延迟和重读放在一起。",
+  "source": "https://dictionary.apa.org/testing-effect",
+  "finding": "APA 把提取练习与等时长重读区分开，提取本身会影响后续记忆。重试时应把提示、原文和回忆环节逐个标明。",
+  "change": "提供分段纠错方法，并具体化第 5、6 项提示。",
+  "check": "失误后有可执行的按材料分组、遮住答案、核查延迟的步骤。",
+  "next": "怎样从个人笔记汇总出可检验的策略？",
+  "patch": {
+    "rescue": [
+      [
+        "Mark what a reader can see at each moment. Separate the cue, the full notice and the unaided response.",
+        "逐时刻标出读者能看见什么。把提示、原文和独立回忆分开。"
+      ],
+      [
+        "For each action, write its trigger, its time and whether the original is visible. Check the deadline separately.",
+        "给每项行动标出触发线索、时间、原文是否可见。再单独核对期限。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 5,
+        "hint": [
+          "Keep each letter’s two screens together. Underline which screen opens each pair before moving them.",
+          "把同一字母的两个画面放在一起，再圈出每组先打开哪个画面。"
+        ]
+      },
+      {
+        "step": 6,
+        "hint": [
+          "Cross out early tests first. Of the remaining ones, which allow the learner to look up an answer?",
+          "先排除过早测试。剩下的哪些允许回头查答案？"
+        ]
+      }
+    ]
+  }
+}

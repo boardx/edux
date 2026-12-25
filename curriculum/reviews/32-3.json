@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7,
+    8,
+    7,
+    7.5,
+    7.5
+  ],
+  "problem": "字幕修复与报价分离，第一项做完后不知道哪些工时后续必须计价。",
+  "source": "https://www.w3.org/WAI/media/av/captions/",
+  "finding": "W3C 要求字幕同步且保留理解内容所需的非语音声音，自动转写常需修订。",
+  "change": "从必须交付的质量启动保本与压力测试。",
+  "check": "任务描述列出同步、重要音效、7分钟三重约束。",
+  "next": "给新手哪种例题能防止把总额和单价混算？",
+  "patch": {
+    "brief": [
+      "A buyer needs 120 captioned clips. Keep sync and essential sounds in scope. Compare two break-even volumes and tell the buyer what happens if review takes seven minutes.",
+      "买方要120段字幕，须同步并保留重要音效。比较两个保本量，向买方说明每段复核延长到7分钟时会发生什么。"
+    ]
+  }
+}

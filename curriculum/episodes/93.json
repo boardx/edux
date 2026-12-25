@@ -1,0 +1,127 @@
+{
+  "id": 93,
+  "hook": [
+    "What counts as minor help?",
+    "怎样才算少量辅助？"
+  ],
+  "scene": [
+    "A language course assesses original expression, history assesses evidence. Both say ‘Use AI for minor help and disclose substantial changes.’ Does that settle translation?",
+    "语言课考查原创表达，历史课考查证据。两门课都写着“用 AI 做少量辅助，重大改动须披露”。这能判断翻译是否允许吗？"
+  ],
+  "claim": [
+    "Translating a full outline is minor help in both courses.",
+    "翻译整份提纲在两门课中都算少量辅助。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Disclosure",
+        "披露"
+      ],
+      "text": [
+        "Both policies require disclosure of substantial changes.",
+        "两门课都要求披露重大改动。"
+      ],
+      "valid": true,
+      "why": [
+        "The instruction explicitly requires disclosure when a change is substantial.",
+        "原文明确写着重大改动须披露。"
+      ]
+    },
+    {
+      "name": [
+        "Translation",
+        "翻译"
+      ],
+      "text": [
+        "The policy explicitly permits outline translation.",
+        "规则明确允许翻译提纲。"
+      ],
+      "valid": false,
+      "why": [
+        "The policy gives no example or definition that classifies translation.",
+        "规则没有给出归类翻译的例子或定义。"
+      ]
+    },
+    {
+      "name": [
+        "Learning goals",
+        "学习目标"
+      ],
+      "text": [
+        "Both courses assess the same writing skill.",
+        "两门课考查同一种写作能力。"
+      ],
+      "valid": false,
+      "why": [
+        "Expression and evidence are different stated targets, even when the work is an essay.",
+        "即使都是写论文，表达和证据也是不同的考查目标。"
+      ]
+    }
+  ],
+  "twist": [
+    "History now allows disclosed outline translation and bans AI claim rewriting. A tool did both. What should the student do?",
+    "历史课现允许披露后的提纲翻译，禁止 AI 改写论点。工具两项都做了。学生怎么办？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Disclose both actions and submit the generated claim.",
+        "披露两项操作并提交生成的论点。"
+      ],
+      "why": [
+        "Disclosure alone cannot authorize a prohibited rewrite.",
+        "披露本身不能让被禁止的改写获得许可。"
+      ]
+    },
+    {
+      "text": [
+        "Remove the rewrite, restore an original claim and disclose the translation.",
+        "删除改写，恢复自己的论点并披露翻译。"
+      ],
+      "why": [
+        "This handles the two actions separately according to the revised rules.",
+        "这样按新规则分别处理了两种操作。"
+      ]
+    },
+    {
+      "text": [
+        "Keep the translation without disclosure because the rewrite was removed.",
+        "改写已删，翻译无需披露。"
+      ],
+      "why": [
+        "The translation still has its own disclosure condition.",
+        "翻译本身仍有披露条件。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "Which mixed-use example would you give two readers to test your revised wording?",
+    "你会用哪种混合使用案例，让两位读者检验修订后的措辞？"
+  ],
+  "zh": {
+    "seed": "一门模拟语言课论文考查原创表达，历史课论文考查基于来源的论断。两份大纲都写着“用 AI 做少量辅助，重大改动须披露”。五个案例为生成提纲、改写论点、翻译提纲、纠正拼写和核查引文格式。两份大纲都没有定义“少量”或“重大”。",
+    "sessions": [
+      "预测两份大纲会在哪里让学生困惑，再对照学习目标检查 AI 对“少量辅助”的解读。",
+      "请两位读者独立为五种用途分类，将判断与 AI 矩阵及规则原文比较。",
+      "加入明确的翻译例外，测试 AI 的混合使用案例，再撰写两个披露示例。",
+      "根据 AI 质疑完善规则，重做五个案例的读者测试并论证最终措辞。"
+    ],
+    "prompts": [
+      "分别从语言课和历史课学生的角度解读“少量辅助”。解释哪些判断无法由措辞确定。",
+      "将两门课的五个案例分别归为允许、受限或不明确，注明是否规定披露。只引用实际政策原文。",
+      "现在历史课允许披露后的提纲翻译，但禁止 AI 改写论点。检验分类有何变化，提出一个兼具两项操作的边界案例。",
+      "用混合案例质疑新规则，询问学生如何请求澄清。不要拟定最终规则或预测读者一致性。"
+    ],
+    "outcome": "解决 AI 对两份大纲的解读冲突，衡量读者对五种用途的判断一致性。",
+    "artifact": "AI 解读矩阵、修订学生指南、披露示例和读者一致性计数。",
+    "evidence": "提交读者初判、AI 案例矩阵与修订指南，手工统计两位读者在修订前后的判断一致次数。",
+    "rubric": [
+      "把每项限制或许可与学习目标联系起来。",
+      "给出合格的披露示例和提问渠道。",
+      "将 AI 矩阵与两份独立解读比较，统计修订前后对五个案例的一致性。"
+    ],
+    "cases": []
+  }
+}

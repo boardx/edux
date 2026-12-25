@@ -1,0 +1,127 @@
+{
+  "id": 87,
+  "hook": [
+    "Fewer summaries, fewer emissions?",
+    "生成少了，排放也少了吗？"
+  ],
+  "scene": [
+    "A generates on all 1,000 visits. B generates once per article for 100 articles and refreshes 15 once each. What can traffic alone prove?",
+    "A 在 1,000 次访问中每次都生成摘要。B 为 100 篇文章各生成一次，另有 15 篇各刷新一次。仅凭流量能证明什么？"
+  ],
+  "claim": [
+    "B cuts carbon emissions by 88.5%.",
+    "B 的碳排放减少了 88.5%。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Refreshes",
+        "刷新次数"
+      ],
+      "text": [
+        "B generates 115 summaries in total.",
+        "B 共生成 115 次摘要。"
+      ],
+      "valid": true,
+      "why": [
+        "The total combines 100 initial summaries with 15 replacements.",
+        "100 次初始生成加上 15 次替换。"
+      ]
+    },
+    {
+      "name": [
+        "Request reduction",
+        "请求降幅"
+      ],
+      "text": [
+        "B uses 885 fewer generations than A.",
+        "B 比 A 少生成 885 次。"
+      ],
+      "valid": true,
+      "why": [
+        "Subtract 115 from the 1,000 generations required by A.",
+        "从 A 所需的 1,000 次生成中减去 115 次。"
+      ]
+    },
+    {
+      "name": [
+        "Carbon",
+        "碳排放"
+      ],
+      "text": [
+        "The same percentage applies to emissions.",
+        "排放量也按相同比例减少。"
+      ],
+      "valid": false,
+      "why": [
+        "Traffic records provide neither electricity per operation nor the emissions associated with that electricity.",
+        "流量记录既没给出每次操作的耗电量，也没说明用电对应的排放。"
+      ]
+    }
+  ],
+  "twist": [
+    "Traffic drops to 120 visits across all 100 articles and B refreshes 20 once each. How do generation counts compare?",
+    "访问降到 120 次，仍覆盖 100 篇文章，B 另有 20 篇各刷新一次。生成次数如何比较？"
+  ],
+  "options": [
+    {
+      "text": [
+        "B generates 20 fewer.",
+        "B 少生成 20 次。"
+      ],
+      "why": [
+        "Counting only initial summaries leaves out all 20 refreshes.",
+        "只计算首次摘要忽略了 20 次刷新。"
+      ]
+    },
+    {
+      "text": [
+        "B generates five fewer.",
+        "B 少生成 5 次。"
+      ],
+      "why": [
+        "This reuses the old 15-refresh figure after revisions increased.",
+        "这一算法沿用了原来的 15 次刷新，没有更新修订数。"
+      ]
+    },
+    {
+      "text": [
+        "Both generate 120 times.",
+        "两者都生成 120 次。"
+      ],
+      "why": [
+        "B generates 100 + 20 times, exactly matching A’s 120 visits.",
+        "B 生成 100 + 20 次，恰好等于 A 的 120 次访问。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What would you measure before comparing the energy used by cached summaries and existing editorial abstracts?",
+    "比较缓存摘要与现有编辑摘要的能耗前，你会测量什么？"
+  ],
+  "zh": {
+    "seed": "模拟图书馆记录了对 100 篇不同文章的 1,000 次访问，每篇都有人访问。A 每次访问均生成摘要。B 起初没有缓存，每篇生成一次，其中 15 篇修订后各重新生成一次。C 提供已有编辑摘要，无需生成。没有电力、存储、电网或网络测量数据。",
+    "sessions": [
+      "先按预计资源需求排序，再标注 AI 为 1,000 次访问绘制的流程图。",
+      "重算模型对 100 篇文章和 15 次修订的生成次数，标注仍未知的能耗数据。",
+      "在 120 次访问和 20 次修订下检验 AI 的比较，绘图呈现共享摘要的优势如何变化。",
+      "回应 AI 图书馆员的质疑，独立论证兼顾时效和能耗不确定性的服务选择。"
+    ],
+    "prompts": [
+      "列出 A、B、C 从首次访问到交付的操作。说明流量日志能与不能量化的内容。",
+      "按方案列表计算摘要生成次数，分别列出初始与刷新部分。标记估算能耗缺少的输入。",
+      "相同 100 篇文章共获 120 次访问，另有 20 篇不同文章修订并各触发 B 刷新一次。压力测试各方案并说明比较结果如何变化。",
+      "扮演持怀疑态度的图书馆员，质疑一项时效主张和一项环保主张。索取证据，不推荐具体服务。"
+    ],
+    "outcome": "审核 AI 对摘要请求量的估算，界定数据能支持的环境影响结论。",
+    "artifact": "修正后的 AI 服务对比、敏感性图表与图书馆建议。",
+    "evidence": "提交初始排名、AI 对比与修订后的敏感性图表，重算两种流量情形并标注缺乏依据的排放主张。",
+    "rubric": [
+      "三种服务使用相同的流量假设。",
+      "手工重算两种流量情形下的 AI 生成次数，解释刷新的影响。",
+      "区分请求次数和能耗，指出估算排放所需的两项测量。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": 31,
+  "hook": [
+    "The 90-minute promise",
+    "九十分钟的承诺"
+  ],
+  "scene": [
+    "An events report takes 45 minutes to reconcile data, 20 to format, 10 to draft and 15 to approve. Can faster drafting meet a 60-minute target?",
+    "活动周报对账45分钟、排版20分钟、起草10分钟、审批15分钟。加快起草能达到60分钟目标吗？"
+  ],
+  "claim": [
+    "Automating the writing step can cut the full report time by one third.",
+    "把写作自动化就能让周报总耗时减少三分之一。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Baseline",
+        "基线"
+      ],
+      "text": [
+        "The current process consumes 90 minutes in total.",
+        "当前流程总共需要90分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The four steps sum to 45 plus 20 plus 10 plus 15 minutes.",
+        "四步耗时相加，45加20加10加15共90分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Time floor",
+        "耗时下限"
+      ],
+      "text": [
+        "Eliminating drafting alone would leave 80 minutes of work.",
+        "只消除起草环节仍有80分钟工作。"
+      ],
+      "valid": true,
+      "why": [
+        "Reconciliation, formatting and approval still require 45, 20 and 15 minutes respectively.",
+        "对账、排版和审批仍分别需要45、20和15分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Savings",
+        "节省工时"
+      ],
+      "text": [
+        "A faster draft alone could save the required 30 minutes.",
+        "单靠更快起草就可能省下所需的30分钟。"
+      ],
+      "valid": false,
+      "why": [
+        "The whole writing step is only ten minutes, leaving a twenty-minute gap even in the best case.",
+        "写作总共只有10分钟，即使完全省掉还差20分钟。"
+      ]
+    }
+  ],
+  "twist": [
+    "A template pilot must take at most 75 minutes each week with no factual errors. Weeks took 67 and 69 minutes, with one wrong total in week two. What now?",
+    "模板试点要求每周最多75分钟且事实零错误。两周耗时67和69分钟，第二周有一处总数错误。下一步怎么做？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Continue because the average time is 68 minutes.",
+        "平均只需68分钟，继续推进。"
+      ],
+      "why": [
+        "Both weeks meet the time target, but the separate accuracy requirement was missed.",
+        "两周都达到时间要求，但没有满足独立的准确性条件。"
+      ]
+    },
+    {
+      "text": [
+        "Pause and restore manual checks before repeating the test.",
+        "暂停试点，恢复人工核查后重新测试。"
+      ],
+      "why": [
+        "The incorrect total fails the accuracy rule, even with a large time saving.",
+        "即使省时明显，错误总数仍触发了准确性规则。"
+      ]
+    },
+    {
+      "text": [
+        "Count the first week as proof of paid demand.",
+        "把第一周当成客户愿意付费的证据。"
+      ],
+      "why": [
+        "A successful report measures workflow performance and supplies no purchasing commitment.",
+        "一份成功的报告衡量了流程表现，没有提供购买承诺。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How could you separate the template’s contribution from the AI writer’s time savings?",
+    "怎样区分模板和 AI 起草各自节省的工时？"
+  ],
+  "zh": {
+    "seed": "在虚构的 Harbor 学院，活动办公室每周用90分钟把公开汇总数据整理成报告，主任可批准小型试点。导师团队每周用150分钟处理私人记录，无权分享。国际象棋社用20分钟整理公开汇总，且没有预算。上周讲座40人次、工作坊60人次，本周分别为55和65人次。这里统计的是到访人次，可能有人重复参加。",
+    "sessions": [
+      "先给3类校园客户排序，再请 AI 起草活动报告，用公开汇总数核对陈述。",
+      "用第二组周数据分别人工和借助 AI 写报告，除起草外也计时核查和纠错。",
+      "访谈协调员，了解报告的4个步骤，质疑 AI 对省时的估计。",
+      "用 AI 的异议检验两周提案，独立判断两张结果卡是否值得提出付费方案。"
+    ],
+    "prompts": [
+      "根据公开数据起草两句话的活动简报并列出未知之处。准确注明出席计量单位，不使用私人记录。",
+      "用第二组两周的数据另写两句简报，再指出练习草稿中证据不足的陈述。不要混淆两个报告周期。",
+      "用协调员的4个步骤质疑60分钟报告目标。估算仅省掉起草时的最好情况，指出还需针对哪个步骤做新实验。",
+      "按主任75分钟与准确性要求，质疑对 A、B 两张卡的拟议决策。询问怎样区分索要报价和付费续约，不替买方决策。"
+    ],
+    "outcome": "用经过核验的耗时对比测试 AI 报告创业项目，为可能终止项目的付费试点决定辩护。",
+    "artifact": "一页创业简报、AI 报告原稿及更正稿、计时对比和试点决策单",
+    "evidence": "附初始客群排名、AI 简报原稿和更正稿，以及经员工耗时与主任审批条件核验的修订试点门槛。",
+    "rubric": [
+      "用两个事实选定客群并解释另一客群为何暂缓。",
+      "用相同数据比较人工和 AI 报告，包含纠错时间与事实核查。",
+      "指定决策者、可观察的购买信号和数值化停止规则。"
+    ],
+    "cases": [
+      "Harbor 发来第二组连续两周数据。前一周讲座50人次、工作坊70人次，后一周分别48和84人次。练习草稿写道：“新宣传吸引了132位不同的人，增长12%。两种形式都增长了。”纸上计时练习中，人工起草7分钟、检查3分钟，辅助起草1分钟、检查4分钟、修正3分钟。",
+      "同伴可用此卡扮演 Harbor 协调员。上周五核对重复导出记录花了45分钟，排版20分钟，起草10分钟，审批15分钟。只有获批的每周汇总数据能输入模型。主任能资助小型试点并要求查看工时记录。此前一次演示得到好评，却没有成交。",
+      "Harbor 同意用获批汇总数据评估报告模板加辅助起草。主任规定每周员工总用时最多75分钟，两份签批报告均不得有事实错误。两周都通过后，主任收到书面报价才会考虑付费延续。A 卡为74和72分钟，零错误。B 卡为67和69分钟，第二周有一个总数错误。"
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 34,
+  "hook": [
+    "The hidden correction bill",
+    "藏在纠错里的工时"
+  ],
+  "scene": [
+    "A museum catalogs 50 objects at four minutes each manually. AI takes two minutes each plus ten eight-minute corrections. What saving can you defend?",
+    "博物馆手工编目50件藏品，每件4分钟。AI 辅助每件2分钟，另有10次纠错，每次8分钟。实际节省多少？"
+  ],
+  "claim": [
+    "The museum can advertise a 50% reduction in cataloging labor.",
+    "博物馆可以宣称编目人工时间减少了50%。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Manual work",
+        "手工基准"
+      ],
+      "text": [
+        "The manual batch takes 200 minutes.",
+        "手工完成这批工作需要200分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "Fifty objects multiplied by four minutes gives 200 minutes.",
+        "50件乘以每件4分钟等于200分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Rework",
+        "返工"
+      ],
+      "text": [
+        "The ten corrections add 80 minutes to assisted tagging.",
+        "10次纠错让辅助标注多花80分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "Each eight-minute correction is additional to the initial 100 minutes of assisted work.",
+        "每次8分钟的纠错都要加在最初100分钟的辅助工作之上。"
+      ]
+    },
+    {
+      "name": [
+        "Quality",
+        "质量"
+      ],
+      "text": [
+        "The timing data establish more accurate object identification.",
+        "耗时数据证明藏品识别更准确了。"
+      ],
+      "valid": false,
+      "why": [
+        "There is no independent audit comparing the accuracy of the two sets of records.",
+        "没有独立审查比较两套记录的准确性。"
+      ]
+    }
+  ],
+  "twist": [
+    "Fifteen records now need eight-minute corrections. Which comparison should reach the director?",
+    "现在有15条记录各需纠错8分钟。该向馆长提交哪项对比？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Assisted cataloging still saves 20 minutes.",
+        "辅助编目仍节省20分钟。"
+      ],
+      "why": [
+        "That saving came from ten corrections and misses the extra 40 minutes of rework.",
+        "节省20分钟对应10次纠错，漏掉新增40分钟返工。"
+      ]
+    },
+    {
+      "text": [
+        "Assisted cataloging takes 20 minutes longer.",
+        "辅助编目反而多用20分钟。"
+      ],
+      "why": [
+        "The assisted total rises to 220 minutes against 200 manually.",
+        "辅助合计100加120为220分钟，手工是200分钟。"
+      ]
+    },
+    {
+      "text": [
+        "Assisted cataloging saves 80 minutes.",
+        "辅助编目节省80分钟。"
+      ],
+      "why": [
+        "Subtracting only correction time omits the first 100 minutes spent producing the records.",
+        "只扣除纠错时间会漏掉最初制作记录的100分钟。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What quality test could a curator require before considering a faster version?",
+    "馆员在考虑采用更快的版本前，可以要求怎样的质量测试？"
+  ],
+  "zh": {
+    "seed": "虚构的 North Quay 博物馆比较50条手工编目记录（每条4分钟）与50条辅助记录（每条2分钟，另有10次纠错，每次8分钟）。馆员核实藏品身份，馆藏经理定质量规则，馆长批准支出。尚无准确性审计或采购承诺。",
+    "sessions": [
+      "先画馆员的核实流程，再与 AI 为50件藏品提出的编目流程对比。",
+      "独立合计标注与纠错人工时间，再标出 AI 推介词中无依据的省时说法。",
+      "纠错数量变化后，用 AI 生成的馆员异议演练访谈。",
+      "当 AI 评审质疑付费意愿证据时，分别论证技术和购买里程碑。"
+    ],
+    "prompts": [
+      "勾勒从标注草稿到核实记录的流程。指出哪一步需人工确认身份，标明未计时的工作。",
+      "根据基准测试写简短推介词，在下方展示人工时间计算。标明对质量和需求的假设。",
+      "现在有15条记录各需纠错8分钟。扮演馆员质疑之前的工时主张，并就错误严重程度提出两个问题。",
+      "审核拟议的技术和商业里程碑。询问通过一项是否会掩盖另一项失败，不建议是否购买。"
+    ],
+    "outcome": "将 AI 图像标注基准转为博物馆试点，独立核算净人工投入，另设购买里程碑。",
+    "artifact": "附工时更正的 AI 推介词、馆员工作流程和双重试点里程碑",
+    "evidence": "提交首版 AI 主张、两次独立计时或计算的人工对比，以及按纠错数量变化修订的试点里程碑。",
+    "rubric": [
+      "核对最初10次纠错和修订后的错误数量。",
+      "用手算核查 AI 推介词，区分工时证据与质量证据。",
+      "指明技术批准和采购批准分别需要的角色与证据。"
+    ],
+    "cases": []
+  }
+}

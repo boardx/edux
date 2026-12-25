@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7.5,
+    7,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "已有回执，但学生一进课就要判断缺项，容易把 C 计为未测或给 E 补 0。",
+  "source": "https://datacarpentry.github.io/spreadsheet-ecology-lesson/02-common-mistakes.html",
+  "finding": "Data Carpentry 指出空白会被当成未知项，实测零应明确记录。",
+  "change": "交代接班人要复核的量与票数，第一题解释空白。",
+  "check": "可说出 C 与 E 对实测票数的不同贡献。",
+  "next": "怎样复核单位倍率？",
+  "patch": {
+    "brief": [
+      "The kitchen needs the measured subtotal and how many pickups it covers. Preserve all seven import rows so the next shift can repeat your calculation. A measured zero counts as a pickup. An empty reading remains unknown.",
+      "厨房需要知道已测小计及它覆盖几次收集。保留七行导入，方便下班次复算。实测为零仍算一次收集，读数空白则保持未知。"
+    ],
+    "edits": [
+      {
+        "step": 1,
+        "transfer": [
+          "If you entered zero for E, which reported count would change even if the subtotal stayed the same?",
+          "给 E 填零，小计即使没变，哪项计数会改变？"
+        ]
+      }
+    ]
+  }
+}

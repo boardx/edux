@@ -1,0 +1,41 @@
+{
+  "scores": [
+    9,
+    8.5,
+    9,
+    8.5,
+    8.5
+  ],
+  "problem": "微课排满15分钟后，我仍可能用原题重投证明迁移。",
+  "source": "https://www.cmu.edu/teaching/assessment/basics/alignment.html",
+  "finding": "卡内基梅隆要求学习目标、教学活动和评价任务相互对齐。迁移目标要有新题证据。",
+  "change": "加入两次测量的对照和分项自查。",
+  "check": "能区分同题重答与独立离堂题得分。",
+  "next": "换学科后可否独立识别混杂变量？",
+  "patch": {
+    "criteria": [
+      [
+        "The 15 minutes include a private vote before the AI statement.",
+        "15分钟内安排了看AI断言前的独立投票。"
+      ],
+      [
+        "I keep two revisions and mark rehearsed responses as simulated.",
+        "留存两份修订，演练答复注明模拟。"
+      ],
+      [
+        "A fresh unaided item scores the gain gap and a rival explanation separately.",
+        "新无提示题分别评分涨幅差和竞争解释。"
+      ]
+    ],
+    "exemplar": [
+      [
+        "They voted correctly after discussion, so they can transfer.",
+        "讨论后重投正确，因此会迁移。"
+      ],
+      [
+        "The revote checks revision. On a fresh case, score the numerical comparison and an alternative explanation separately to test transfer.",
+        "重投只查修订。用新案例分别评数值比较和另一种解释，才能检查迁移。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "scores": [
+    8,
+    7.5,
+    8,
+    7,
+    7
+  ],
+  "problem": "I 后来证实日期，回头重做第 6 题时我可能把 F 最初的猜测当成有据。",
+  "source": "https://www.w3.org/TR/prov-overview/",
+  "finding": "W3C PROV 通过来源、活动和参与者描述数据产生过程。模拟中要区分决策时点。",
+  "change": "限定第 6 题证据时间，并增加追溯练习。",
+  "check": "原 F 日期不采信，订正有 I 与 Ari 记录。",
+  "next": "怎样重建审批链？",
+  "patch": {
+    "edits": [
+      {
+        "step": 6,
+        "task": [
+          "At intake, before any correction, select every unsupported value using only the original F and H notes.",
+          "只看最初收到的 F、H，在任何更正到达前选出所有缺乏依据的值。"
+        ]
+      }
+    ],
+    "challenge": {
+      "claim": [
+        "AI guessed 8 July for F. A later message confirms 8 July. Can the original guess now count as verified at intake?",
+        "AI 为 F 猜了 7 月 8 日，后续消息确认该日。最初的猜测能算收件时已核实吗？"
+      ],
+      "choices": [
+        [
+          "Preserve the guess and log a later verification.",
+          "保留猜测，另记后续核实。"
+        ],
+        [
+          "Mark the original as verified from the start.",
+          "从一开始就标为已核实。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "The date matches by chance. Attach the later source and reviewer to the revision so the evidence timeline survives.",
+        "猜中了日期也要在修订版关联后来的来源和核实人，保留证据产生的先后顺序。"
+      ]
+    }
+  }
+}

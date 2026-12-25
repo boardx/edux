@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8,
+    8,
+    8.5,
+    7.5,
+    7.5
+  ],
+  "problem": "第7题能区分答案分与论证分，但转成录音形式容易又按表达流畅度放宽算式要求。",
+  "source": "https://teaching.berkeley.edu/teaching-strategies/assessing-learning/assessment-rubrics",
+  "finding": "伯克利的量规把标准与表现描述对应起来。新录音案例依旧只按计算、论证两维判断。",
+  "change": "加入只答对单价比较的录音争议。",
+  "check": "能按原标准只给论证分。",
+  "next": "如何处理单位遗漏和不完整计算？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "An audio response says “B is $7 per run, less than A at $10.” No division is given. AI awards both marks for fluency. The calculation mark needs both divisions.",
+        "录音说“B每趟7美元，比A的10美元低”，没说除法。AI 因表达流畅给满分。计算分要求两道除法。"
+      ],
+      "choices": [
+        [
+          "Give the comparison mark only.",
+          "只给比较分。"
+        ],
+        [
+          "Give both marks for correct prices.",
+          "单价对就给两分。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "The comparison is explicit. A listener still cannot reconstruct either calculation. Apply this rule to written work too.",
+        "比较清楚，但听者不能还原两道除法。书面回答也按同一标准。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,644 @@
+{
+  "id": 92,
+  "comparator": {
+    "name": "Redesign Assessments for AI Era · Coursera",
+    "url": "https://www.coursera.org/learn/redesign-assessments-for-ai-era",
+    "duration": [
+      "3 hours to complete",
+      "完成需 3 小时"
+    ],
+    "scope": [
+      "The comparator covers assignment risks, AI policy and communication. This shorter sprint works through one transport memo, a transfer check and a timed scoring exercise.",
+      "对标课程涵盖作业风险、AI 政策和沟通。本课仅针对一份交通建议书、迁移测验和计时评分演练，时间较短。"
+    ]
+  },
+  "project": [
+    "Design a one-page shuttle assessment with an annotated AI excerpt, a fresh independent cost question, worked key, grading plan for 60 students and a calibration exercise for two markers. Include response options and a time budget.",
+    "交一页班车考核方案，含标注的 AI 摘录、新的独立成本题、评分答案、60 人评分安排及两名评分者的校准练习。写明回答方式和时间预算。"
+  ],
+  "projectMinutes": 35,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "Evidence before eloquence",
+        "先看证据"
+      ],
+      "goal": [
+        "A polished AI memo recommends shuttle A. The two outcomes are calculating unit cost and defending a switch when trip counts change.",
+        "流畅的 AI 建议书推荐班车 A。两项目标是算单趟成本，以及趟数变动时论证是否改选。"
+      ],
+      "task": [
+        "Select the two pieces of student work that directly show these skills.",
+        "选择直接展示这两项能力的学生作品。"
+      ],
+      "items": [
+        [
+          "Signed individual calculation",
+          "个人署名算式"
+        ],
+        [
+          "Edited introduction",
+          "润色后的开头"
+        ],
+        [
+          "Team title slide",
+          "小组标题页"
+        ],
+        [
+          "Reasoned response to changed trips",
+          "趟数变化后的论证"
+        ]
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "hint": [
+        "Which actions would reveal a student’s own mathematical reasoning?",
+        "哪些操作能呈现自己的数学推理？"
+      ],
+      "why": [
+        "A calculation reveals the division and a changed case reveals adaptation. Polished prose alone hides both.",
+        "算式展示除法，变化题展示应变，单靠流畅文笔看不到两者。"
+      ],
+      "transfer": [
+        "What evidence would change for an oral communication course?",
+        "若改为口语课，需要的证据会怎样变化？"
+      ],
+      "source": {
+        "name": "Cornell · AI in Assignment Design",
+        "url": "https://teaching.cornell.edu/generative-artificial-intelligence/ai-assignment-design",
+        "finding": [
+          "Cornell suggests comparing the thinking an assignment actually demands with the stated learning outcomes.",
+          "康奈尔建议比较作业实际要求的思维活动与声明的学习目标。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 6,
+      "title": [
+        "Separate two kinds of work",
+        "区分两种作业"
+      ],
+      "goal": [
+        "At home everyone critiques the same AI memo. In class each student gets unseen trip counts and must defend a choice unaided.",
+        "课后人人点评同一份 AI 建议书，课上拿到未见过的趟数后须独立论证选择。"
+      ],
+      "task": [
+        "Match each artifact to its specific function.",
+        "把作品与其具体作用配对。"
+      ],
+      "items": [
+        [
+          "Marked AI assumption",
+          "标注 AI 假设"
+        ],
+        [
+          "New divisions",
+          "新的除法算式"
+        ],
+        [
+          "Reason for switching",
+          "改选理由"
+        ],
+        [
+          "Use statement",
+          "使用说明"
+        ]
+      ],
+      "targets": [
+        [
+          "Check fresh arithmetic",
+          "核查新计算"
+        ],
+        [
+          "Disclose assistance",
+          "披露辅助"
+        ],
+        [
+          "Critique supplied prose",
+          "点评给定文字"
+        ],
+        [
+          "Explain new decision",
+          "解释新决定"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which artifacts can only arise once the inputs change?",
+        "哪些作品必须等输入改变后才会出现？"
+      ],
+      "why": [
+        "Annotations and disclosure document assisted work. New calculations and a defense show individual reasoning. One artifact cannot replace all four.",
+        "标注和披露记录辅助过程，新算式和辩护展示个人推理，单份作品无法替代全部证据。"
+      ],
+      "transfer": [
+        "Where would you place a peer discussion without compromising the check?",
+        "怎样安排同伴讨论又保留独立测验？"
+      ],
+      "source": {
+        "name": "University of Sydney · Two-lane assessment",
+        "url": "https://educational-innovation.sydney.edu.au/teaching@sydney/frequently-asked-questions-about-the-two-lane-approach-to-assessment-in-the-age-of-ai/",
+        "finding": [
+          "Sydney describes opportunities to learn with AI alongside occasions to verify individual learning.",
+          "悉尼大学将借助 AI 学习的机会与验证个人学习成果的环节结合。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Find the missing division",
+        "补回除法"
+      ],
+      "goal": [
+        "A costs $240 for 40 trips, B $210 for 30. The AI selects A without showing arithmetic.",
+        "A 跑 40 趟花 240 美元，B 跑 30 趟花 210 美元。AI 选 A 却没有展示计算。"
+      ],
+      "task": [
+        "Set A’s dollars per trip so a marker can reproduce the choice.",
+        "调出 A 的单趟美元成本，让评分者能复核选择。"
+      ],
+      "range": [
+        1,
+        15,
+        9
+      ],
+      "unit": [
+        "USD per trip",
+        "美元每趟"
+      ],
+      "answer": [
+        6
+      ],
+      "hint": [
+        "Which quantity measures how often A ran?",
+        "哪个数字代表 A 的运行趟数？"
+      ],
+      "why": [
+        "240 ÷ 40 = 6 versus 210 ÷ 30 = 7. Comparing total bills alone would incorrectly favor B.",
+        "240 ÷ 40 = 6，210 ÷ 30 = 7。只看账单总额会误选 B。"
+      ],
+      "transfer": [
+        "How would you require students to explain the denominator?",
+        "会要求学生怎样说明分母？"
+      ],
+      "source": {
+        "name": "TEQSA · Assessment practice Q&A",
+        "url": "https://www.teqsa.gov.au/guides-resources/higher-education-good-practice-hub/artificial-intelligence/gen-ai-strategies-australian-higher-education-emerging-practice-q-and-a",
+        "finding": [
+          "TEQSA notes that generative AI can produce many traditional products used as indicators of learning, motivating direct checks.",
+          "澳大利亚高教质量机构指出生成式 AI 可以产出许多传统评价作品，因此需要直接核验学习。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "No private account required",
+        "无需个人账号"
+      ],
+      "goal": [
+        "A student has no AI account. The required task is to critique the same generated argument and independently verify its costs.",
+        "一名学生没有 AI 账号。任务要求点评相同的生成论证并独立核实成本。"
+      ],
+      "task": [
+        "Choose a route preserving both evidence requirements.",
+        "选择保留两项证据要求的途径。"
+      ],
+      "items": [
+        [
+          "Print the shared AI excerpt and request annotations plus calculations",
+          "打印统一 AI 摘录，要求标注和算式"
+        ],
+        [
+          "Excuse the critique and score only arithmetic",
+          "免去点评，只评算术"
+        ],
+        [
+          "Replace the shared argument with a free-choice essay",
+          "改用自选论文"
+        ]
+      ],
+      "effects": [
+        [
+          "The student works from identical evidence.",
+          "学生使用完全相同的证据。"
+        ],
+        [
+          "One learning task disappears.",
+          "一项任务被取消。"
+        ],
+        [
+          "Responses now concern different source material.",
+          "不同学生依据的材料不同。"
+        ]
+      ],
+      "answer": [
+        0
+      ],
+      "hint": [
+        "Is generating the text itself an assessed skill here?",
+        "这里是否考查生成文本的操作？"
+      ],
+      "why": [
+        "The printed model text preserves the critique and arithmetic. Waiving critique removes a required observation.",
+        "纸质模型文本保留了点评和计算。免去点评就丢失一项必要观察。"
+      ],
+      "transfer": [
+        "How should a printed excerpt be acknowledged?",
+        "学生应如何披露纸质摘录的使用？"
+      ],
+      "source": {
+        "name": "University of Toronto · Teaching and Generative AI",
+        "url": "https://teaching.utoronto.ca/teaching-uoft-genai/teaching-tips/",
+        "finding": [
+          "Toronto recommends defining the parts of a task that require independent student work and making reasoning observable.",
+          "多伦多大学建议界定必须由学生独立完成的部分，并使推理可观察。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Plan a usable rehearsal",
+        "设计可执行的演练"
+      ],
+      "goal": [
+        "A rehearsal uses a memo, an annotation, a targeted hint based on that annotation, and a revised response scored after the hint.",
+        "演练需要建议书、标注、依据标注给出的针对性提示，以及提示后修订并评分的回答。"
+      ],
+      "task": [
+        "Arrange the four dependent steps.",
+        "按依赖关系排列四步。"
+      ],
+      "items": [
+        [
+          "Mark an assumption",
+          "标注假设"
+        ],
+        [
+          "Score revision",
+          "评价修订稿"
+        ],
+        [
+          "Distribute memo",
+          "发放建议书"
+        ],
+        [
+          "Give targeted hint",
+          "给针对性提示"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "What information does the hint depend on?",
+        "提示需要依赖什么信息？"
+      ],
+      "why": [
+        "The memo enables an annotation, which informs a hint before scoring. An earlier hint would miss the actual reasoning gap.",
+        "先有建议书和标注，才能据此提示并评价修订稿。过早提示无法针对实际缺口。"
+      ],
+      "transfer": [
+        "How would you withdraw the hint in the independent check?",
+        "独立测验时如何撤去提示？"
+      ],
+      "source": {
+        "name": "UNSW · RASE course design",
+        "url": "https://www.teaching.unsw.edu.au/course-design-model-rase",
+        "finding": [
+          "RASE links resources, activities, support and evaluation within course design.",
+          "RASE 课程设计模型把资源、活动、支持与评价联系起来。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 6,
+      "title": [
+        "Can two formats be equivalent?",
+        "两种形式能等效吗？"
+      ],
+      "goal": [
+        "Every independent answer must show both divisions and justify the choice. Handwriting and speaking style are outside the rubric.",
+        "每份独立回答都须展示两道除法并论证选择。字迹和口语风格不计入量规。"
+      ],
+      "task": [
+        "Choose both acceptable evidence formats.",
+        "选出两种合格的证据形式。"
+      ],
+      "items": [
+        [
+          "Audio naming only the winner",
+          "录音只报赢家"
+        ],
+        [
+          "Written calculations and reason",
+          "书面算式与理由"
+        ],
+        [
+          "Audio explaining both divisions and choice",
+          "录音解释两道除法和选择"
+        ],
+        [
+          "Photo of the original memo",
+          "原建议书照片"
+        ]
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "hint": [
+        "Which parts of the reasoning must a marker be able to recover?",
+        "评分者必须能还原哪几步推理？"
+      ],
+      "why": [
+        "Both written and spoken reasoning can include the divisions and comparison. A winner’s name alone leaves guessing indistinguishable from calculation.",
+        "书面或口头都能展示除法和比较。只报赢家无法区分猜测与计算。"
+      ],
+      "transfer": [
+        "How could a speech-to-text user preserve the same evidence?",
+        "语音转文字的学生如何保留相同证据？"
+      ],
+      "source": {
+        "name": "CAST · Multiple media for communication",
+        "url": "https://udlguidelines.cast.org/action-expression/expression-communication/multiple-media/",
+        "finding": [
+          "CAST recommends allowing different communication media when a particular medium is not itself the goal.",
+          "CAST 建议在媒介本身并非学习目标时允许多种表达方式。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 6,
+      "title": [
+        "Calibrate four short answers",
+        "校准四份简答"
+      ],
+      "goal": [
+        "A now costs $240 for 24 trips and B $210 for 30. Award a math point for both correct divisions and a reasoning point for an explicit correct comparison favoring B.",
+        "A 改为 24 趟花 240 美元，B 为 30 趟花 210 美元。两道除法都对得计算分，明确正确比较并选 B 得论证分。"
+      ],
+      "task": [
+        "Match each answer to its scoring profile.",
+        "匹配每份回答的得分情况。"
+      ],
+      "items": [
+        [
+          "Both correct divisions only",
+          "仅列正确的两道除法"
+        ],
+        [
+          "B at $7 beats A at $10, no work",
+          "只说 B 7 美元低于 A 10 美元"
+        ],
+        [
+          "Correct divisions plus cheaper B",
+          "正确算式并说明 B 更便宜"
+        ],
+        [
+          "Choose A at old $6",
+          "按旧单价 6 美元选 A"
+        ]
+      ],
+      "targets": [
+        [
+          "Both points",
+          "两项得分"
+        ],
+        [
+          "Math only",
+          "仅计算分"
+        ],
+        [
+          "Neither point",
+          "两项均无分"
+        ],
+        [
+          "Reasoning only",
+          "仅论证分"
+        ]
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Can a comparison be correct with no visible working?",
+        "看不到算式时，比较本身能否正确？"
+      ],
+      "why": [
+        "A is $10 and B $7. The second answer compares correctly but omits the divisions. Giving it both points ignores the math descriptor.",
+        "A 为 10 美元，B 为 7 美元。第二份比较正确但缺算式。给满分会忽略计算描述。"
+      ],
+      "transfer": [
+        "Would you require a third point for units?",
+        "是否要为单位另设一分？"
+      ],
+      "source": {
+        "name": "UC Berkeley · Assessment rubrics",
+        "url": "https://teaching.berkeley.edu/teaching-strategies/assessing-learning/assessment-rubrics",
+        "finding": [
+          "Berkeley describes criteria and distinct descriptions of quality levels for each criterion.",
+          "伯克利的量规指南分别定义各项标准及其质量等级。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Protect moderation time",
+        "预留评分复核"
+      ],
+      "goal": [
+        "The 300-minute marking budget includes 60 minutes for review. Each of 60 students submits one memo that takes two minutes to mark and one individual test.",
+        "全班 60 人共有 300 分钟批改时间，其中 60 分钟用于复核。每人提交一份批改需 2 分钟的建议书和一份个人测验。"
+      ],
+      "task": [
+        "Set the maximum whole minutes available for each individual check.",
+        "调出每份个人测验最多可用的整分钟数。"
+      ],
+      "range": [
+        1,
+        6,
+        4
+      ],
+      "unit": [
+        "min per check",
+        "分钟每份"
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "How much time remains after moderation and memos?",
+        "扣除复核与建议书批改后还剩多少？"
+      ],
+      "why": [
+        "(300 − 60 − 60 × 2) ÷ 60 = 2. Three minutes consumes the entire moderation reserve.",
+        "(300 − 60 − 60 × 2) ÷ 60 = 2。每份 3 分钟会耗尽复核预留时间。"
+      ],
+      "transfer": [
+        "How would you verify this budget with a timed marking sample?",
+        "如何用计时抽评验证预算？"
+      ],
+      "source": {
+        "name": "Monash · Plan for marking and grading",
+        "url": "https://www.monash.edu/learning-teaching/teachhq/Assessment/marking-and-grading/how-to/plan-for-marking-and-grading",
+        "finding": [
+          "Monash assigns responsibility for reliable marking processes before assessment and calls for checks before marks are released.",
+          "莫纳什大学要求在考核前落实评分可靠性的责任，并在公布分数前进行核查。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 6,
+      "title": [
+        "A last-minute fee",
+        "临时加收费用"
+      ],
+      "goal": [
+        "For the independent oral check, A costs $240 for 30 trips. B now costs $210 plus a $30 fee for 32 trips. Minimize cost per trip.",
+        "独立口试时，A 跑 30 趟花 240 美元。B 跑 32 趟花 210 美元，另收 30 美元。目标是最低单趟成本。"
+      ],
+      "task": [
+        "Choose the defense that withstands a question about the fee.",
+        "选出经得起附加费追问的论证。"
+      ],
+      "items": [
+        [
+          "Tie, each bill is $240",
+          "平局，账单都是 240 美元"
+        ],
+        [
+          "B saves $0.50 per trip after the fee",
+          "计入附加费后 B 每趟省 0.50 美元"
+        ],
+        [
+          "B costs $6.56 per trip",
+          "B 每趟约 6.56 美元"
+        ]
+      ],
+      "effects": [
+        [
+          "Equal bills cover different trip counts.",
+          "同样费用对应不同趟数。"
+        ],
+        [
+          "Both current denominators and the fee are included.",
+          "两个新分母和附加费都已计入。"
+        ],
+        [
+          "The quoted rate omits the $30 fee.",
+          "该单价漏掉了 30 美元附加费。"
+        ]
+      ],
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Which denominator changes even when total bills match?",
+        "当总费用相等时，哪个分母仍不同？"
+      ],
+      "why": [
+        "240 ÷ 30 = 8 and (210 + 30) ÷ 32 = 7.50. Ignoring the fee exaggerates B’s advantage.",
+        "240 ÷ 30 = 8，(210 + 30) ÷ 32 = 7.50。忽略附加费会夸大 B 的优势。"
+      ],
+      "transfer": [
+        "What follow-up would reveal a lucky guess?",
+        "怎样追问能发现碰巧猜对的回答？"
+      ],
+      "source": {
+        "name": "Queen’s University · Oral assessment",
+        "url": "https://www.queensu.ca/ctl/resources/instructors/assessment-learning/oral-assessment-considerations-and-design",
+        "finding": [
+          "An oral defense can probe understanding of earlier work through targeted questions.",
+          "口头答辩可以用针对性追问探查学生对先前作品的理解。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 6,
+      "title": [
+        "Resolve a scoring dispute",
+        "解决评分争议"
+      ],
+      "goal": [
+        "Two markers must first score privately. Their disagreement is used to rewrite one descriptor, which is then tried on a fresh response.",
+        "两位评分者须先独立评分，再用分歧重写一项描述，随后用新回答检验。"
+      ],
+      "task": [
+        "Arrange the moderation workflow.",
+        "排列评分复核流程。"
+      ],
+      "items": [
+        [
+          "Revise disputed descriptor",
+          "修订有争议的描述"
+        ],
+        [
+          "Compare two scores",
+          "比较两份评分"
+        ],
+        [
+          "Score a fresh sample",
+          "评定新样本"
+        ],
+        [
+          "Mark independently",
+          "独立评分"
+        ]
+      ],
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "hint": [
+        "What evidence should drive the revision?",
+        "修改应由什么证据推动？"
+      ],
+      "why": [
+        "Independent marks expose disagreement. Comparing before rewriting preserves that evidence. Fresh work tests whether the new wording transfers.",
+        "独立评分暴露分歧，先比较再改写才能保留证据。用新作品检验新措辞能否迁移。"
+      ],
+      "transfer": [
+        "What would you record when markers still disagree?",
+        "评分者仍不同意时该记录什么？"
+      ],
+      "source": {
+        "name": "Carnegie Mellon · Creating and Using Rubrics",
+        "url": "https://www.cmu.edu/teaching/assessment/assesslearning/rubrics.html",
+        "finding": [
+          "Carnegie Mellon distinguishes performance criteria, descriptors and mastery levels, and identifies consistency across graders as a benefit.",
+          "卡内基梅隆区分标准、描述和掌握等级，并指出量规有助于不同评分者保持一致。"
+        ]
+      }
+    }
+  ]
+}

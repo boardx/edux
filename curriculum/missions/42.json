@@ -1,0 +1,649 @@
+{
+  "id": 42,
+  "comparator": {
+    "name": "Effective Problem-Solving and Decision-Making · Coursera",
+    "url": "https://www.coursera.org/learn/problem-solving",
+    "duration": [
+      "8 hours to complete",
+      "共 8 小时"
+    ],
+    "scope": [
+      "The comparator covers multiple decision methods and implementation. This shorter lab follows one booking from an AI sales pitch to a signed quote.",
+      "对照课程讲解多种决策和执行方法，本课用更短时间追踪一次预订从 AI 推介到书面报价的过程。"
+    ]
+  },
+  "project": [
+    "Obtain an AI venue pitch, mark every price and access claim, then defend a dated booking decision for 56 and 69 attendees with reversal thresholds.",
+    "生成 AI 场地推介，标注价格和通行条件，分别就 56 和 69 人情形提交注明日期的决定及推翻决定的门槛。"
+  ],
+  "projectMinutes": 25,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "title": [
+        "Eligibility first",
+        "先筛硬条件"
+      ],
+      "goal": [
+        "All guests must fit one step-free room costing at most $180. The chair would like ten spare seats and a garden view.",
+        "全员必须同处一间入口无台阶、费用最多 180 美元的房间。主席希望多留十座且能看到花园。"
+      ],
+      "task": [
+        "Pick all conditions whose failure disqualifies a room.",
+        "选出不满足就必须淘汰的条件。"
+      ],
+      "items": [
+        [
+          "One room for all",
+          "全员同室"
+        ],
+        [
+          "Ten spare seats",
+          "十个余座"
+        ],
+        [
+          "No steps on entry",
+          "入口无台阶"
+        ],
+        [
+          "Total ≤ $180",
+          "总价不超过 180 美元"
+        ],
+        [
+          "Garden view",
+          "花园景观"
+        ]
+      ],
+      "hint": [
+        "Which requests express preferences?",
+        "哪些只是偏好？"
+      ],
+      "why": [
+        "Only fit, entry and cost are binding. Treating preferences as vetoes could exclude every feasible room.",
+        "容量、入口和费用是硬条件，把偏好当否决条件可能排除所有可用房间。"
+      ],
+      "transfer": [
+        "What wording would turn a preference into a requirement?",
+        "什么措辞能把偏好变成硬要求？"
+      ],
+      "source": {
+        "name": "HM Treasury · Green Book, longlist appraisal",
+        "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+        "finding": [
+          "The appraisal guidance excludes options that miss objectives or critical success factors before shortlisting.",
+          "评估指南要求在入围前排除不满足目标或关键成功条件的选项。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        2
+      ],
+      "title": [
+        "First offer",
+        "初始报价"
+      ],
+      "goal": [
+        "AI calls a $220 quote a bargain. The team’s cap remains $180, and the room otherwise qualifies.",
+        "AI 称 220 美元报价很划算。团队上限仍是 180 美元，房间其余条件合格。"
+      ],
+      "task": [
+        "Choose the response that keeps negotiations within authority.",
+        "选出能在授权范围内继续谈判的回应。"
+      ],
+      "items": [
+        [
+          "Offer the midpoint of $200",
+          "按中点报价 200 美元"
+        ],
+        [
+          "Accept before demand rises",
+          "趁需求上升前接受"
+        ],
+        [
+          "Seek a written all-in offer at or below $180",
+          "索取不超过 180 美元的全包书面报价"
+        ]
+      ],
+      "effects": [
+        [
+          "The midpoint still exceeds the cap by $20.",
+          "中点仍超出上限 20 美元。"
+        ],
+        [
+          "The commitment breaches the limit by $40.",
+          "将超出上限 40 美元。"
+        ],
+        [
+          "The original limit governs the counteroffer.",
+          "仍依据原上限还价。"
+        ]
+      ],
+      "hint": [
+        "Which number came from the team before the pitch?",
+        "哪个数字是推介前团队自己定的？"
+      ],
+      "why": [
+        "The anchor can pull the counteroffer upward. $180 is the authorization boundary, regardless of the seller’s starting point.",
+        "锚定效应可能拉高还价，卖方起价不改变 180 美元授权上限。"
+      ],
+      "transfer": [
+        "How would you name a walk-away option?",
+        "你会如何提出谈不拢时的替代方案？"
+      ],
+      "source": {
+        "name": "Harvard Program on Negotiation · Counteroffers",
+        "url": "https://www.pon.harvard.edu/daily/dealmaking-daily/how-to-counteroffer-in-business-negotiation/",
+        "finding": [
+          "A first number can anchor counteroffers. Preparing a target and an alternative helps responders evaluate it.",
+          "首个数字可能锚定还价，预先设定目标和替代方案有助于评估。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "title": [
+        "Protect the first vote",
+        "保留初选"
+      ],
+      "goal": [
+        "Your journal must capture an independent choice before AI advice and an audited revision afterward.",
+        "日志必须保留看到 AI 建议前的独立选择，以及核查建议后的修改。"
+      ],
+      "task": [
+        "Order the four actions to preserve that evidence.",
+        "排列四项行动，保留证据。"
+      ],
+      "items": [
+        [
+          "Check the pitch against venue records",
+          "对照场地记录核实推介"
+        ],
+        [
+          "Seal a dated first choice",
+          "封存注明日期的初选"
+        ],
+        [
+          "Log the revised decision",
+          "记录修订决定"
+        ],
+        [
+          "Open the AI pitch",
+          "打开 AI 推介"
+        ]
+      ],
+      "hint": [
+        "What evidence would disappear if advice appeared first?",
+        "先看到建议会失去什么证据？"
+      ],
+      "why": [
+        "Seal before opening, then check before revising. A reconstructed first choice cannot show independence.",
+        "先封存再打开，先核实再修订。事后重建初选无法证明独立性。"
+      ],
+      "transfer": [
+        "When would the extra step be worth the time?",
+        "哪些决策值得花时间增加这一步？"
+      ],
+      "source": {
+        "name": "Buçinca et al. · To Trust or to Think",
+        "url": "https://arxiv.org/abs/2102.09692",
+        "finding": [
+          "An experiment with 199 participants found a tradeoff between reducing overreliance on AI and favorable user ratings.",
+          "一项 199 人实验发现，降低对 AI 的过度依赖与用户好评之间存在取舍。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "answer": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "title": [
+        "What went wrong?",
+        "哪里出了错？"
+      ],
+      "goal": [
+        "One step-free room is mandatory. River costs $140 with stairs only, Cedar costs $170 with step-free access, and AI recommends River for its saving.",
+        "入口无台阶是同室活动的硬性要求。River 收费 140 美元且只有楼梯，Cedar 收费 170 美元，入口无台阶。AI 因价差推荐 River。"
+      ],
+      "task": [
+        "Match each action to the most precise audit label.",
+        "为每个动作匹配最准确的核查标签。"
+      ],
+      "items": [
+        [
+          "Skip the entry check",
+          "跳过入口检查"
+        ],
+        [
+          "Accept the stairs-only room",
+          "接受只有楼梯的房间"
+        ],
+        [
+          "Recompute $170 − $140",
+          "重算 170 减 140"
+        ],
+        [
+          "Request a dated access plan",
+          "索取注明日期的通行图"
+        ]
+      ],
+      "targets": [
+        [
+          "Seek new evidence",
+          "索取新证据"
+        ],
+        [
+          "Verify the $30 claim",
+          "核实省下的 30 美元"
+        ],
+        [
+          "Omit a required check",
+          "漏查硬条件"
+        ],
+        [
+          "Act on bad advice",
+          "采纳错误建议"
+        ]
+      ],
+      "hint": [
+        "Which action verifies the arithmetic alone?",
+        "哪项只核实了算术？"
+      ],
+      "why": [
+        "Recomputing confirms $30. Skipping a check and actually selecting a noncompliant room are different failures.",
+        "重算可以确认 30 美元，漏查条件和选定不合格房间是两种不同错误。"
+      ],
+      "transfer": [
+        "Which error would your team’s checklist catch earlier?",
+        "团队清单能更早发现哪种错误？"
+      ],
+      "source": {
+        "name": "Goddard et al. · Automation bias review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21685142/",
+        "finding": [
+          "The review examines how decision support can introduce errors through excessive reliance even where overall performance improves.",
+          "综述考察了即便整体表现改善，过度依赖决策支持仍可能产生的新错误。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "answer": [
+        1,
+        3
+      ],
+      "title": [
+        "Trace the route",
+        "追踪通行路线"
+      ],
+      "goal": [
+        "An entrance opens to a lobby. A lift reaches the meeting floor. The room requires a step-free route for the entire event, including the evening exit.",
+        "入口通向大厅，电梯通往会议楼层。活动全程包括晚间离场都须有无台阶路线。"
+      ],
+      "task": [
+        "Select evidence needed to confirm both parts of that route.",
+        "选择能共同确认整条路线的证据。"
+      ],
+      "items": [
+        [
+          "A photo of the room interior",
+          "房间内部照片"
+        ],
+        [
+          "Verified step-free path from entrance via lift to room",
+          "核实从入口经电梯至房间全程无台阶"
+        ],
+        [
+          "Rumor of upgrades next term",
+          "下学期升级的传闻"
+        ],
+        [
+          "Written lift and exit availability through closing",
+          "书面确认电梯与出口开放至散场"
+        ]
+      ],
+      "hint": [
+        "What happens to the return path after hours?",
+        "晚间返回路线怎样保障？"
+      ],
+      "why": [
+        "The path and operating hours cover both directions. An interior photo cannot show a usable evening exit.",
+        "路线和开放时间共同覆盖往返。室内照片证明不了晚间出口可用。"
+      ],
+      "transfer": [
+        "What would you ask if the lift goes offline?",
+        "电梯停运时应追问什么？"
+      ],
+      "source": {
+        "name": "USC · Accessible Event Checklist",
+        "url": "https://accessibility.usc.edu/accessibility-at-usc/event-accessibility/accessible-event-checklist/",
+        "finding": [
+          "The checklist considers entrances and elevators as well as the event room when planning accessible venues.",
+          "核对清单除活动房间外，还要求规划时考虑入口和电梯。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        2
+      ],
+      "title": [
+        "Waitlist release",
+        "候补转正"
+      ],
+      "goal": [
+        "Sky has an approved limit of 70 people. There are 68 confirmed and six waiting. Everyone needs a seat.",
+        "Sky 核定 70 人，已确认 68 人，6 人候补，每个人都需要座位。"
+      ],
+      "task": [
+        "Admit the largest number possible from the waiting list.",
+        "从候补名单接纳尽可能多的人。"
+      ],
+      "range": [
+        0,
+        6,
+        4
+      ],
+      "unit": [
+        "guests",
+        "人"
+      ],
+      "hint": [
+        "How many places are still empty?",
+        "还剩几个空位？"
+      ],
+      "why": [
+        "70 − 68 = 2. Admitting a third would exceed the stated limit by one.",
+        "70 减 68 等于 2，再接纳第三人会超限一人。"
+      ],
+      "transfer": [
+        "How would two staff counted in the limit change this?",
+        "若还要计入两名员工，结果如何变化？"
+      ],
+      "source": {
+        "name": "HSE · Venue and site design",
+        "url": "https://www.hse.gov.uk/event-safety/venue-site-design.htm",
+        "finding": [
+          "Venue planning considers capacity alongside exits, seating and gangways. This exercise uses an already approved limit.",
+          "场地规划会同时考虑容量、出口、座位与过道。本题采用已核定人数。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        0
+      ],
+      "title": [
+        "A deposit already gone",
+        "已付的订金"
+      ],
+      "goal": [
+        "A separate fund paid a nonrefundable Cedar deposit. Now 68 guests need one room. Cedar seats 60. Step-free Sky seats 70 for $178 under a fresh $180 limit.",
+        "另一笔经费已支付不可退的 Cedar 订金。现在 68 人须同室，Cedar 仅 60 座。Sky 入口无台阶，70 座，178 美元，新上限 180 美元。"
+      ],
+      "task": [
+        "Select a feasible current booking.",
+        "选出当前可行的预订。"
+      ],
+      "items": [
+        [
+          "Book Sky and document the loss",
+          "订 Sky 并记录损失"
+        ],
+        [
+          "Keep Cedar to justify the deposit",
+          "为不浪费订金保留 Cedar"
+        ],
+        [
+          "Split the guests between sites",
+          "分在两个地点"
+        ]
+      ],
+      "effects": [
+        [
+          "Sky fits the guests and current cap.",
+          "Sky 满足人数与当前限额。"
+        ],
+        [
+          "Eight guests lack seats.",
+          "八人无座。"
+        ],
+        [
+          "This breaks the single-room condition.",
+          "违反同室要求。"
+        ]
+      ],
+      "hint": [
+        "Which past payment can any decision recover?",
+        "哪笔过去的支出能通过当前决定收回？"
+      ],
+      "why": [
+        "The deposit cannot be recovered. Sky leaves two seats and $2 under the new cap.",
+        "订金无法收回。Sky 还余两座和 2 美元。"
+      ],
+      "transfer": [
+        "What would change if Cedar offered a refund?",
+        "如果 Cedar 愿意退款，有什么变化？"
+      ],
+      "source": {
+        "name": "Arkes & Blumer · Psychology of sunk cost",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0749597885900494",
+        "finding": [
+          "The study describes increased willingness to continue after spending money, effort or time on a course of action.",
+          "研究描述了投入金钱、精力或时间后更倾向继续原方案的现象。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        175
+      ],
+      "title": [
+        "The last fee",
+        "最后一项费用"
+      ],
+      "goal": [
+        "A venue adds a fixed $5 charge to every base quote. The final cap is $180 with no other charges.",
+        "场地在基础报价上固定加收 5 美元，无其他费用，总上限为 180 美元。"
+      ],
+      "task": [
+        "Set the highest acceptable base price.",
+        "设定能接受的最高基础价。"
+      ],
+      "range": [
+        160,
+        185,
+        178
+      ],
+      "unit": [
+        "USD",
+        "美元"
+      ],
+      "hint": [
+        "Which fee survives every negotiation?",
+        "哪项费用在每个报价里都保留？"
+      ],
+      "why": [
+        "180 − 5 = 175. A $178 base would total $183 and fail.",
+        "180 减 5 等于 175。基础价 178 美元将使总价达到 183 美元，超出上限。"
+      ],
+      "transfer": [
+        "What total would you put on the purchase request?",
+        "采购申请中应填写哪个总价？"
+      ],
+      "source": {
+        "name": "FTC · Fee disclosure FAQ",
+        "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
+        "finding": [
+          "The FTC explains upfront total pricing for live-event tickets and short-term lodging. The classroom booking borrows this comparison method.",
+          "美国联邦贸易委员会说明现场活动门票和短期住宿的总价披露方式，课堂预订借用这种比较方法。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "title": [
+        "Break points",
+        "临界点"
+      ],
+      "goal": [
+        "A room seats 70 at $178. The cap is $180 and 69 people are confirmed. Each change below starts from that baseline.",
+        "房间 70 座，总价 178 美元，限额 180 美元，已确认 69 人。每次变化都从此基准出发。"
+      ],
+      "task": [
+        "Match each change with its resulting margin.",
+        "把每项变化与结果配对。"
+      ],
+      "items": [
+        [
+          "Add one guest",
+          "增加一人"
+        ],
+        [
+          "Add three guests",
+          "增加三人"
+        ],
+        [
+          "Add a $2 charge",
+          "加收 2 美元"
+        ],
+        [
+          "Add a $5 charge",
+          "加收 5 美元"
+        ]
+      ],
+      "targets": [
+        [
+          "Two seats short",
+          "少两座"
+        ],
+        [
+          "Exactly at budget",
+          "预算刚好用完"
+        ],
+        [
+          "Three dollars over",
+          "超三美元"
+        ],
+        [
+          "Exactly full",
+          "座位刚好坐满"
+        ]
+      ],
+      "hint": [
+        "Reset the baseline between changes.",
+        "每次变化前恢复基准。"
+      ],
+      "why": [
+        "69 + 3 exceeds 70 by two, while 178 + 5 exceeds 180 by three. Combining changes would test another scenario.",
+        "69 加 3 超出容量两人，178 加 5 超支三美元。叠加变化等于测试另一种场景。"
+      ],
+      "transfer": [
+        "Which threshold would you monitor first?",
+        "你会优先监控哪条门槛？"
+      ],
+      "source": {
+        "name": "HM Treasury · Sensitivity analysis, §§6.101–103",
+        "url": "https://assets.publishing.service.gov.uk/media/6ae0ba897b7111c482d80a3b/The_Green_Book_2026.pdf#page=54",
+        "finding": [
+          "Sensitivity analysis varies key assumptions. A switching value identifies where a preferred option loses its advantage.",
+          "敏感性分析改变关键假设，转换值用于识别优先方案何时失去优势。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 4,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "No hindsight",
+        "拒绝事后倒推"
+      ],
+      "goal": [
+        "The log must show what was known at each decision. A prediction cannot count as a written price.",
+        "日志须反映每次决策当时掌握的信息，预测不能当成书面价格。"
+      ],
+      "task": [
+        "Reconstruct the evidence timeline starting with the earliest update.",
+        "按最早更新在前的顺序还原证据时间线。"
+      ],
+      "items": [
+        [
+          "10:05 AI predicts a discount",
+          "10:05 AI 预测折扣"
+        ],
+        [
+          "11:15 written $178 quote arrives",
+          "11:15 收到 178 美元书面报价"
+        ],
+        [
+          "10:00 count reaches 61",
+          "10:00 人数达到 61"
+        ],
+        [
+          "11:00 count reaches 68",
+          "11:00 人数达到 68"
+        ]
+      ],
+      "hint": [
+        "When did a prediction become a documented offer?",
+        "预测何时才变为有记录的报价？"
+      ],
+      "why": [
+        "The 11:15 offer is the first written discount. Citing it at 10:05 would rewrite the evidence trail.",
+        "11:15 才有首份书面折扣，若在 10:05 引用会篡改证据时间线。"
+      ],
+      "transfer": [
+        "Which entry would justify reopening the booking?",
+        "哪项记录足以让你重新启动预订？"
+      ],
+      "source": {
+        "name": "AWS · Architectural decision records",
+        "url": "https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/architectural-decision-records/architectural-decision-records.pdf#page=7",
+        "finding": [
+          "AWS records a decision with its context and consequences. A dated venue journal applies the same structure.",
+          "AWS 将决策与背景和后果一并记录，注明日期的场地日志采用相同结构。"
+        ]
+      }
+    }
+  ]
+}

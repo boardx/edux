@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6.5,
+    6.5,
+    7,
+    6.5,
+    5.5
+  ],
+  "problem": "题目反复要求批注同一段 AI 文字却没有原文，写结课方案时只能自己编一道有利于评分的材料。",
+  "source": "https://www.teqsa.gov.au/sites/default/files/2025-09/enacting-assessment-reform-in-a-time-of-artificial-intelligence.pdf#page=3",
+  "finding": "TEQSA 把单元层面的学习验证列为可用路径。统一一段模拟文本，再换输入取得独立证据。",
+  "change": "增加可打印、可核算的共用 AI 文本及作业边界。",
+  "check": "可圈出原建议中把原单价当恒定值的假设。",
+  "next": "如何设计不同于原题的独立检验？",
+  "patch": {
+    "resources": [
+      "Common handout · fictional. Dispatch log A $240 for 40 trips, B $210 for 30 trips. Generated memo “Choose A. If departures are cut, our preferred carrier will still cost less per run.” Mark one hidden assumption and recompute both rates. Allow discussion here. Put the memo away before giving the independent task.",
+      "统一讲义（模拟）。调度单A为240美元40趟，B为210美元30趟。AI 建议“选A。即使削减班次，首选车队的单趟成本仍更低。”标出一项隐含假设，复算两个单价。此处可讨论。独立题发放前收起讲义。"
+    ]
+  }
+}

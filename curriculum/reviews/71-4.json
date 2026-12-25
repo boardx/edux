@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    7,
+    7,
+    7,
+    6.5
+  ],
+  "problem": "第 4 题画面有三支麦克风，底栏却有十格，第 8 题字母点亮也像是特定试验通过。",
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max",
+  "finding": "MDN 对最大值的定义是从输入中取最大数。模拟单套上限由一项决定。",
+  "change": "解释人数、通过数和底栏的不同含义。",
+  "check": "能逐套比人数，明白通过数不能定位失败编号。",
+  "next": "首步失败能补救吗？",
+  "patch": {
+    "lens": [
+      [
+        "Count microphones inside each case separately. Move the speaker count until one case can cover everyone. The lower strip shows slider position.",
+        "分箱数麦克风。调节发言人数，检查能否只用一箱满足所有人。底栏只显示滑块位置。"
+      ],
+      [
+        "Read the total out of six. Lit letters count passes in aggregate. They do not identify which trials failed.",
+        "看六次中的通过总数。点亮字母仅表示数量，无法据此确定哪两次失败。"
+      ]
+    ]
+  }
+}

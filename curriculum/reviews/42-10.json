@@ -1,0 +1,48 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    9,
+    9
+  ],
+  "problem": "采购日志可核价和路线，但 69 人示例总留余量。若全满又失去唯一电梯，学生能否在两个数字都合格时拒绝批准尚未测到。",
+  "source": "https://www.ada.gov/business/accessiblemtg.htm",
+  "finding": "会议通行指南把建筑入口和到会议室的路径分开考虑。这里考查教学情境的完整往返约束，不作法律合规判定。",
+  "change": "增加多条件临界变更决策，以及将独立初选修订为有条件暂停的实例。",
+  "check": "新房间同时到达人数和费用上限，学生仍会追查电梯停运影响。",
+  "next": "试教时给一份新路线图，在没有颜色提示的条件下复查。",
+  "patch": {
+    "recall": {
+      "claim": [
+        "A new offer fits exactly 70 people for $180. The only lift stops at 18:00 and the event ends at 19:00. What should procurement do?",
+        "新场地 70 人恰好满座，180 美元恰好用完。唯一电梯 18:00 停运，活动 19:00 结束。采购应怎样处理？"
+      ],
+      "choices": [
+        [
+          "Hold until a step-free return route is confirmed.",
+          "暂停，直至确认无台阶返程路线。"
+        ],
+        [
+          "Approve because both numerical limits are met.",
+          "两个数值均合格，放行。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "Both thresholds allow equality. Neither secures a route out at 19:00. Ask for an alternative or a written operating extension.",
+        "两条数值上限都允许取等号，却不能保证 19:00 能离场。需核查替代路线或书面延时安排。"
+      ]
+    },
+    "exemplar": [
+      [
+        "The AI likes River. It is cheaper.",
+        "AI 推荐 River，价格低。"
+      ],
+      [
+        "09:30 · River saves $30, but the only route has stairs. Reject it even at the lower price. Reopen if a complete step-free route is documented.",
+        "09:30 · River 省 30 美元，但唯一通道有楼梯。低价下仍淘汰。收到全程无台阶路线证明后再评估。"
+      ]
+    ]
+  }
+}

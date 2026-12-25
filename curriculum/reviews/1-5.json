@@ -1,0 +1,40 @@
+{
+  "scores": [
+    8,
+    8.5,
+    8,
+    7,
+    7.5
+  ],
+  "problem": "答错无台阶路线后我知道不能保证，却不会写一条可执行的回访答复。",
+  "source": "https://www.w3.org/WAI/teach-advocate/accessible-presentations/",
+  "finding": "W3C 建议分别核查入口、会议室和通行路线，并把路线信息提供给参加者。",
+  "change": "把从确认到回访的动作加入错误恢复，改第七题。",
+  "check": "错误提示能区分活动地点与可通行路线，并明确转交对象。",
+  "next": "交班指南是否留有可追查的人和时点？",
+  "patch": {
+    "rescue": [
+      [
+        "Identify the verb. Finding a notice needs a source. Changing a person’s eligibility needs an authorized reviewer.",
+        "圈出动词。查通知需要来源，改变参与资格需要获授权的审核人。"
+      ],
+      [
+        "Separate confirmed location, verified access and pending questions. Name the contact responsible for each open check.",
+        "分列已确认地点、已核实通行信息、待查问题，为每个待查项注明责任方。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 7,
+        "hint": [
+          "Which department can verify a route all the way from the entrance to C?",
+          "从入口到 C 全程是否无台阶，应由哪个部门核实？"
+        ],
+        "transfer": [
+          "Write a two-sentence reply. Confirm the room, then name who will check the route and how you will follow up.",
+          "写两句回信。先确认房间，再说明谁核验路线、你如何回访。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "报价者知道690会亏36，缺少保留复核同时缩量的情境。",
+  "source": "https://openstax.org/books/principles-managerial-accounting/pages/3-3-perform-break-even-sensitivity-analysis-for-a-single-product-under-changing-business-situations",
+  "finding": "OpenStax 用敏感性分析研究假设变动后的盈亏。练习固定质量条件，改变数量。",
+  "change": "增加客户同意缩量时的复算。",
+  "check": "能算出110段成本693并与上限比较。",
+  "next": "怎样写出须买方重新批准的条款？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "A buyer permits fewer clips at a $700 cap. Seven-minute reviews stay. Overhead $330, variable cost $3.30 per clip. Which batch fits?",
+        "买方同意缩量，预算700美元。保留七分钟复核，固定费330，每段变动成本3.30。哪批能覆盖成本？"
+      ],
+      "choices": [
+        [
+          "115 clips.",
+          "115段。"
+        ],
+        [
+          "110 clips.",
+          "110段。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "110 costs $693. 115 costs $709.50. Confirm the new terms first.",
+        "110段成本693美元，115段成本709.50美元。签约前仍须确认新数量和总价。"
+      ]
+    }
+  }
+}

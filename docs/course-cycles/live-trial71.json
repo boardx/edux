@@ -1,0 +1,30 @@
+[
+  {
+    "lang": "zh",
+    "width": 320,
+    "mode": "Synthetic UI regression only",
+    "count": [
+      "A · 首步 6/6 · 终步 5/6 · 未跑 0 · 复测 · 纸单 / 库存 0/1 → 1/1",
+      "B · 首步 6/6 · 终步 6/6 · 未跑 0 · 复测 · 纸单 / 库存 0/1 → 1/1"
+    ],
+    "entries": 16,
+    "restored": true,
+    "totalsRestored": true,
+    "newTrialPreservesPrior": true,
+    "posts": []
+  },
+  {
+    "lang": "en",
+    "width": 1280,
+    "mode": "Synthetic UI regression only",
+    "count": [
+      "A · First 6/6 · Last 5/6 · Unrun 0 · Replays · paper / stock 0/1 → 1/1",
+      "B · First 6/6 · Last 6/6 · Unrun 0 · Replays · paper / stock 0/1 → 1/1"
+    ],
+    "entries": 16,
+    "restored": true,
+    "totalsRestored": true,
+    "newTrialPreservesPrior": true,
+    "posts": []
+  }
+]

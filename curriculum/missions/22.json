@@ -1,0 +1,644 @@
+{
+  "id": 22,
+  "comparator": {
+    "name": "Qualitative Research Interviews • Coursera",
+    "url": "https://www.coursera.org/learn/qualitative-research-interviews",
+    "duration": [
+      "1 hour to complete",
+      "共1小时"
+    ],
+    "scope": [
+      "Coursera introduces interviewing in two modules. Our additional time covers a second coding pass, a participant correction and a written audit of AI findings.",
+      "对标课用2个模块介绍访谈。本课另留时间复核编码、核对当事人更正和书面审查 AI 结论。"
+    ]
+  },
+  "project": [
+    "Produce three neutral probes, a coded evidence grid and a corrected 150-word report separating AI interpretation from the three accounts.",
+    "交付3个中性追问、一张编码证据表和约150词的修订报告，区分 AI 解读与3人的原话。"
+  ],
+  "projectMinutes": 30,
+  "rounds": [
+    {
+      "title": [
+        "Mind the missing voices",
+        "缺席者中谁没发声？"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Marlin recorded eight missed tutorials out of 20 bookings. Only three people described their absence, one slot each.",
+        "Marlin 的20次预约中有8次缺席，仅3人解释了各自一次缺席。"
+      ],
+      "task": [
+        "Set the number of unexplained missed slots.",
+        "设定未获解释的缺席次数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        5
+      ],
+      "hint": [
+        "Start with the missed slots only. How many of those already have explanations?",
+        "只看缺席时段。其中多少次已经有了解释？"
+      ],
+      "why": [
+        "8 minus 3 leaves 5. Subtracting from 20 would mix attended and unexplained appointments.",
+        "8减3剩5。从20中扣除会把已出席者也算进来。"
+      ],
+      "transfer": [
+        "How could the missing accounts change a recommendation?",
+        "未回应者的情况可能如何改变建议？"
+      ],
+      "source": {
+        "name": "AAPOR • Standard Definitions",
+        "url": "https://aapor.org/standards-and-ethics/standard-definitions/",
+        "finding": [
+          "Response rates alone cannot establish how much nonresponse error a survey contains or even whether it exists.",
+          "只凭回应率无法判断调查的未回应误差有多大，甚至无法确定它是否存在。"
+        ]
+      },
+      "range": [
+        0,
+        8,
+        8
+      ],
+      "unit": [
+        "slots",
+        "次"
+      ]
+    },
+    {
+      "title": [
+        "Separate three accounts",
+        "拆开三种说法"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A expected a finished draft. B worked past the last bus. C solved the problem and could not find cancellation. Nobody described anxiety.",
+        "A 以为要写完初稿。B 下班已过末班车。C 已解决问题却找不到取消入口。无人提到焦虑。"
+      ],
+      "task": [
+        "Match each label to its evidence.",
+        "把标签与依据配对。"
+      ],
+      "kind": "pair",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Look for a quoted feeling before labeling an obstacle as emotional.",
+        "要把障碍归为情绪问题，先看看原话是否描述了感受。"
+      ],
+      "why": [
+        "A, B and C each support different labels. Adding anxiety would invent a motive.",
+        "三段话分别支持不同标签，加入焦虑会虚构动机。"
+      ],
+      "transfer": [
+        "What other code could preserve C’s reason for no longer needing help?",
+        "还可用什么编码保留 C 不再需要帮助的原因？"
+      ],
+      "source": {
+        "name": "Malterud • Systematic text condensation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23221918/",
+        "finding": [
+          "Systematic text condensation moves from an overall impression through meaning units and codes toward a synthesis.",
+          "系统文本精简法从整体印象出发，识别意义单元并编码，再综合归纳。"
+        ]
+      },
+      "items": [
+        [
+          "Perceived requirement",
+          "自认为有要求"
+        ],
+        [
+          "Transport timing",
+          "交通时间"
+        ],
+        [
+          "Cancellation barrier",
+          "取消困难"
+        ],
+        [
+          "Anxiety",
+          "焦虑"
+        ]
+      ],
+      "targets": [
+        [
+          "B",
+          "B 的陈述"
+        ],
+        [
+          "Unreported",
+          "没有提及"
+        ],
+        [
+          "A",
+          "A 的陈述"
+        ],
+        [
+          "C",
+          "C 的陈述"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Remove the answer",
+        "去掉暗示"
+      ],
+      "minutes": 4,
+      "goal": [
+        "The interviewer knows A booked on Tuesday and read a message on Wednesday. AI added a strict rule and fear.",
+        "访谈者只知道 A 周二预约、周三读消息。AI 加入了严格规定和恐惧。"
+      ],
+      "task": [
+        "Keep all open prompts grounded in these events.",
+        "保留全部以事件为依据的开放问题。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        3
+      ],
+      "hint": [
+        "Does the interviewer ask for a memory, or introduce a cause or remedy first?",
+        "访谈者在邀请对方回忆，还是先提出了原因或补救办法？"
+      ],
+      "why": [
+        "The open prompts invite recollection. The others introduce an emotion or proposed solution before the account.",
+        "开放问题邀请回忆，另外两句抢先引入了情绪或解决办法。"
+      ],
+      "transfer": [
+        "What neutral question would take you to Thursday?",
+        "怎样中性地追问周四的经过？"
+      ],
+      "source": {
+        "name": "GOV.UK • In-depth interviews",
+        "url": "https://www.gov.uk/service-manual/user-research/using-in-depth-interviews",
+        "finding": [
+          "The guide recommends open, neutral questions and focusing on concrete stories and examples.",
+          "指南建议采用开放中性的提问，聚焦具体经历和例子。"
+        ]
+      },
+      "items": [
+        [
+          "How did you book on Tuesday?",
+          "周二你是怎样预约的？"
+        ],
+        [
+          "Did the strict rule worry you?",
+          "严格规定让你担心吗？"
+        ],
+        [
+          "Would a reminder fix it?",
+          "提醒会解决问题吗？"
+        ],
+        [
+          "What do you recall reading?",
+          "你记得读到了什么？"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "One issue at a time",
+        "一次问一件事"
+      ],
+      "minutes": 4,
+      "goal": [
+        "AI asks B whether bus timing and the booking page were confusing. B answers yes. You need to isolate the travel issue.",
+        "AI 问 B 班车时间和预约页面是否令人困惑。B 答是。你要单独弄清交通问题。"
+      ],
+      "task": [
+        "Choose a follow-up that invites a travel account without assuming confusion.",
+        "选一条不预设困惑、能引出出行经历的追问。"
+      ],
+      "kind": "branch",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Could “yes” refer to the page alone? Try asking for a journey in the speaker’s own words.",
+        "“是”能否只指页面？试着请当事人用自己的话讲出出行经过。"
+      ],
+      "why": [
+        "A travel narrative isolates the journey. Asking about two topics at once leaves yes ambiguous.",
+        "请对方描述行程可以单独了解出行，同时问两件事会让肯定答案含义不明。"
+      ],
+      "transfer": [
+        "How would you investigate the page in a separate prompt?",
+        "怎样另问一句了解预约页面？"
+      ],
+      "source": {
+        "name": "Pew Research Center • Writing Survey Questions",
+        "url": "https://www.pewresearch.org/writing-survey-questions/",
+        "finding": [
+          "Pew explains how questions covering several concepts at once make an answer difficult to interpret.",
+          "皮尤研究中心说明，同时询问多个概念会让答案难以解释。"
+        ]
+      },
+      "items": [
+        [
+          "Which confusing schedule mattered more?",
+          "哪个令人困惑的时间表影响更大？"
+        ],
+        [
+          "Did the page and the bus both fail?",
+          "网页和班车都出了问题吗？"
+        ],
+        [
+          "How did you plan to get there after work?",
+          "你原本打算下班后怎样过去？"
+        ]
+      ],
+      "effects": [
+        [
+          "The question presumes confusion.",
+          "预设了对方感到困惑。"
+        ],
+        [
+          "Two issues remain bundled.",
+          "两个问题仍混在一起。"
+        ],
+        [
+          "B can describe the journey first.",
+          "B 可以先描述行程。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Permission before notes",
+        "先获许可再记录"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Our exercise requires explaining use before consent and speaker review of every recorded note before sharing. Personal details stay out of AI.",
+        "练习要求先解释用途再征得许可，分享前由发言者逐条核准记录。个人细节不得交给 AI。"
+      ],
+      "task": [
+        "Order the four steps from invitation to review.",
+        "按邀请到审阅的顺序排列。"
+      ],
+      "kind": "order",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "A speaker needs context before agreeing and actual notes before reviewing them.",
+        "发言者同意前需要了解情况，复核前需要看到实际记录。"
+      ],
+      "why": [
+        "Explain use, get permission, record and review. Recording first would capture material before consent.",
+        "先说明、获准、记录、复核。抢先记录会在取得同意前收集资料。"
+      ],
+      "transfer": [
+        "What would you do if a speaker withdrew a line?",
+        "若发言者撤回一句话，你会怎么办？"
+      ],
+      "source": {
+        "name": "GOV.UK • Informed consent",
+        "url": "https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research",
+        "finding": [
+          "Participants must understand the proposed research and agree to take part, with a record of consent.",
+          "参与者应理解研究内容并同意参与，研究者还要保存同意记录。"
+        ]
+      },
+      "items": [
+        [
+          "Record agreed excerpts",
+          "记录获准摘录"
+        ],
+        [
+          "Explain use and withdrawal",
+          "说明用途与退出方式"
+        ],
+        [
+          "Have speaker review notes",
+          "请发言者复核笔记"
+        ],
+        [
+          "Obtain permission",
+          "取得许可"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "What counts as a quote?",
+        "哪句是原话？"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A says “I assumed a finished draft was needed.” An observer times a three-second pause. The interviewer wonders about embarrassment.",
+        "A 说“我以为必须写完初稿”。观察者计时发现停顿三秒，访谈者猜测是否有尴尬情绪。"
+      ],
+      "task": [
+        "Classify each note by how it was produced.",
+        "按形成方式给每条笔记分类。"
+      ],
+      "kind": "pair",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Compare the exact words with the summary. Can you time an emotion as precisely as a pause?",
+        "对照原话和概述。情绪能像停顿一样精确计时吗？"
+      ],
+      "why": [
+        "Only the exact words are a quote. A pause is observable, but its meaning remains uncertain.",
+        "只有原话可加引号。停顿可观察，原因仍未知。"
+      ],
+      "transfer": [
+        "What detail would you remove from a public note?",
+        "公开笔记中你会删去什么细节？"
+      ],
+      "source": {
+        "name": "GOV.UK • Research session records",
+        "url": "https://www.gov.uk/service-manual/user-research/taking-notes-and-recording-user-research-sessions",
+        "finding": [
+          "Research notes should record observations and participant language so a later team can reconstruct the session.",
+          "研究笔记应保留观察和参与者用语，便于团队事后还原现场。"
+        ]
+      },
+      "items": [
+        [
+          "“I assumed a finished draft was needed.”",
+          "“我以为必须写完初稿。”"
+        ],
+        [
+          "A thought drafts had to be complete.",
+          "A 觉得初稿要写完。"
+        ],
+        [
+          "Three seconds of silence",
+          "沉默三秒"
+        ],
+        [
+          "Possible embarrassment",
+          "可能尴尬"
+        ]
+      ],
+      "targets": [
+        [
+          "Observation",
+          "观察"
+        ],
+        [
+          "Exact quotation",
+          "原话"
+        ],
+        [
+          "Interpretation",
+          "解读"
+        ],
+        [
+          "Paraphrase",
+          "转述"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Probe the word “any”",
+        "追问“任何”的含义"
+      ],
+      "minutes": 5,
+      "goal": [
+        "The tutor wrote “Bring any work so far.” A classmate always finished first. You want A’s understanding of the message itself.",
+        "老师写“带上目前做好的任何部分”。一名同学总是先写完。你想知道 A 如何理解消息本身。"
+      ],
+      "task": [
+        "Choose the comprehension probe.",
+        "选择针对理解的追问。"
+      ],
+      "kind": "branch",
+      "answer": [
+        0
+      ],
+      "hint": [
+        "Which probe helps a person explain how they interpreted the words rather than when they heard them?",
+        "哪个追问能让人解释对词语的理解，区别于何时听到它们？"
+      ],
+      "why": [
+        "Asking about meaning probes comprehension. A date or another person’s routine cannot recover A’s interpretation.",
+        "问词义可了解理解过程，日期或同学的习惯无法还原 A 的解读。"
+      ],
+      "transfer": [
+        "What recall question would complement this probe?",
+        "哪种回忆问题可以补充这条追问？"
+      ],
+      "source": {
+        "name": "CDC CCQDER • Cognitive Interviewing",
+        "url": "https://www.cdc.gov/nchs/ccqder/question-evaluation/cognitive-interviewing.html",
+        "finding": [
+          "Cognitive interviews use follow-up probes to explore how people interpret questions and retrieve information.",
+          "认知访谈借助追问，了解人们如何理解问题并提取信息。"
+        ]
+      },
+      "items": [
+        [
+          "What did “any work” mean to you then?",
+          "当时你怎样理解“任何部分”？"
+        ],
+        [
+          "When did your classmate finish?",
+          "同学什么时候写完的？"
+        ],
+        [
+          "How sure are you about Wednesday?",
+          "你有多确定是周三？"
+        ]
+      ],
+      "effects": [
+        [
+          "A can explain the wording.",
+          "A 可以解释对措辞的理解。"
+        ],
+        [
+          "Attention shifts to the peer.",
+          "注意力转到同学身上。"
+        ],
+        [
+          "You measure confidence in timing.",
+          "测到的是对时间的把握。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Theme agreement is partial",
+        "主题并未完全吻合"
+      ],
+      "minutes": 5,
+      "goal": [
+        "In one published comparison, model themes matched five of seven human inductive themes. AI proposes skipping a review.",
+        "一项公开比较中，模型主题与人工归纳的7个主题中的5个吻合。AI 建议跳过复核。"
+      ],
+      "task": [
+        "Set the count of human themes outside that overlap.",
+        "设定没有重合的人工主题数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Separate the seven human themes into those also found by the model and those left over.",
+        "将7个人工主题分为模型也找到的主题和剩余主题。"
+      ],
+      "why": [
+        "Seven minus five leaves two. Even agreement on theme names cannot ensure identical coding of each excerpt.",
+        "7减5剩2。即使主题名称吻合，也不保证每条摘录编码相同。"
+      ],
+      "transfer": [
+        "Which local excerpt should a second reader check first?",
+        "本地材料中哪条摘录应优先请第二人核查？"
+      ],
+      "source": {
+        "name": "JMIR AI • Human and generative AI thematic analyses",
+        "url": "https://ai.jmir.org/2024/1/e54482",
+        "finding": [
+          "The study reported overlap with five of seven inductive human themes and lower agreement on individual coding decisions.",
+          "该研究报告模型与人工归纳的7个主题中的5个吻合，具体编码的一致性更低。"
+        ]
+      },
+      "range": [
+        0,
+        7,
+        5
+      ],
+      "unit": [
+        "themes",
+        "个主题"
+      ]
+    },
+    {
+      "title": [
+        "A corrects the record",
+        "A 更正了记录"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A says the requirement was a personal assumption. C still could not release a booking. The other five missing accounts remain unavailable.",
+        "A 说要求来自个人猜测。C 仍无法释放预约。另5次缺席仍无回音。"
+      ],
+      "task": [
+        "Keep supported findings after the correction.",
+        "保留更正后证据支持的结论。"
+      ],
+      "kind": "select",
+      "answer": [
+        1,
+        2
+      ],
+      "hint": [
+        "Which account did A correct? Check whether C mentioned the same obstacle.",
+        "A 更正了哪一份陈述？核对 C 提到的障碍是否相同。"
+      ],
+      "why": [
+        "A clarified one belief. Extending that correction to C or five silent cases erases separate evidence gaps.",
+        "A 澄清了一项看法。把更正延伸到 C 或5个无回应案例会抹掉不同的证据缺口。"
+      ],
+      "transfer": [
+        "How would you edit the note explaining what to bring to a tutorial?",
+        "你会怎样改写说明答疑时应带什么材料的提示？"
+      ],
+      "source": {
+        "name": "Birt et al. • Member Checking",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27340178/",
+        "finding": [
+          "Member checking returns accounts or interpretations to participants to explore credibility and invite additions.",
+          "参与者核查把陈述或解释交还当事人以考察可信度并邀请补充。"
+        ]
+      },
+      "items": [
+        [
+          "The tutor imposed a rule",
+          "老师设有硬性规定"
+        ],
+        [
+          "A perceived a prerequisite",
+          "A 以为有前提条件"
+        ],
+        [
+          "C reports a cancellation barrier",
+          "C 反映取消困难"
+        ],
+        [
+          "A explains all eight absences",
+          "A 解释了全部8次缺席"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Rebuild the memo",
+        "重建备忘录"
+      ],
+      "minutes": 4,
+      "goal": [
+        "The review protocol requires numbering before citation, checking cited claims against exceptions, then releasing a revised report.",
+        "评审要求先编号再引用，用例外查验已引用的主张，最后发出修订报告。"
+      ],
+      "task": [
+        "Order the publication workflow.",
+        "排列发布流程。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which step needs a traceable claim?",
+        "哪一步需要能追溯的主张？"
+      ],
+      "why": [
+        "Trace claims to lines before testing exceptions. Releasing early could leave a false universal claim intact.",
+        "先把主张对应到原文再检验例外。过早发布可能留下以偏概全的说法。"
+      ],
+      "transfer": [
+        "Write a two-sentence update preserving the five unknowns.",
+        "写两句话更新报告，明确保留5个未知案例。"
+      ],
+      "source": {
+        "name": "Tong et al. • COREQ",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17872937/",
+        "finding": [
+          "COREQ offers a 32-item checklist for reporting interview and focus-group research, including analysis and findings.",
+          "COREQ 为访谈与焦点小组研究报告提供32项检查清单，包括分析与发现。"
+        ]
+      },
+      "items": [
+        [
+          "Link each claim to numbered evidence",
+          "给各项主张附上证据编号"
+        ],
+        [
+          "Release revised memo",
+          "发出修订稿"
+        ],
+        [
+          "Number approved excerpts",
+          "给获准摘录编号"
+        ],
+        [
+          "Challenge cited claims using C",
+          "用 C 检验带引文的主张"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "scores": [
+    7.5,
+    7,
+    7,
+    6.5,
+    6.5
+  ],
+  "problem": "第 1 题工具已分清，第 3 题突然合成一行回复，容易误以为顾问自己知道容量。",
+  "source": "https://developers.google.com/assistant/conversation-design/questions",
+  "finding": "Google 对话指南建议不明确时用针对性的问题。模拟中先核实发言人数，再由操作员合并两项查询。",
+  "change": "补齐追问示例，解释两次读取与一次返回。",
+  "check": "能说明谁给出容量及何时才可查询。",
+  "next": "会否把两套加在一起？",
+  "patch": {
+    "worked": [
+      [
+        "“Friday for a class of 12.” Which lookup comes first?",
+        "“周五，我们班 12 人。”先查什么？"
+      ],
+      [
+        "Ask “How many people will speak?” A class size includes listeners. Wait for the answer, then request Friday stock.",
+        "先问“其中几人要发言？”全班人数包括听众。等回答后再查周五库存。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 3,
+        "goal": [
+          "Two speakers need Tuesday. The operator combines kit names and microphone counts in one reply. Request the day, wait for that row and check capacity before advising.",
+          "两位发言者申请周二。操作员将套装名和麦克风数合并回复。请求当天库存，等到该行返回并核对容量后才可建议。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 5,
+  "hook": [
+    "Is 90% good enough?",
+    "90% 的准确率够好吗？"
+  ],
+  "scene": [
+    "Ten of 100 bookings are no-shows. A flags none. B flags 20, catching eight. Misses cost two units and false alarms one. Which costs less?",
+    "100 次预约中有 10 次爽约。A 不预警，B 预警 20 次抓对 8 次。漏报成本为 2，误报为 1，哪套更省？"
+  ],
+  "claim": [
+    "AI recommends A because 90% accuracy beats B’s 86%.",
+    "AI 推荐准确率 90% 的 A，理由是它高于 B 的 86%。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "False alarms",
+        "误报"
+      ],
+      "text": [
+        "B sends twelve alerts for people who attend.",
+        "B 给实际到场者发了 12 次预警。"
+      ],
+      "valid": true,
+      "why": [
+        "Of 20 alerts, eight catch no-shows and the remaining twelve are false alarms.",
+        "20 次预警中 8 次命中，其余 12 次为误报。"
+      ]
+    },
+    {
+      "name": [
+        "Missed bookings",
+        "漏报"
+      ],
+      "text": [
+        "A avoids costs because it sends no alerts.",
+        "A 不发预警，因此没有成本。"
+      ],
+      "valid": false,
+      "why": [
+        "All ten no-shows are missed and cost 20 units in total.",
+        "全部 10 次爽约都漏报，共花费 20。"
+      ]
+    },
+    {
+      "name": [
+        "Total cost",
+        "总成本"
+      ],
+      "text": [
+        "B’s error bill is sixteen units.",
+        "B 的错误成本合计 16。"
+      ],
+      "valid": true,
+      "why": [
+        "Twelve false alarms cost twelve and two missed no-shows cost another four.",
+        "12 次误报成本 12，两次漏报再加 4。"
+      ]
+    }
+  ],
+  "twist": [
+    "A missed booking now costs one unit, like a false alarm. Which rule minimizes error cost?",
+    "漏报成本现在降为 1，与误报相同。哪套规则错误成本最低？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Choose B for its eight detected no-shows.",
+        "选 B，因为抓对了 8 次爽约。"
+      ],
+      "why": [
+        "Catching eight saves eight units but adds twelve false alarms.",
+        "抓对 8 次省下 8，却增加 12 次误报。"
+      ]
+    },
+    {
+      "text": [
+        "Choose A at ten units.",
+        "选 A，成本为 10。"
+      ],
+      "why": [
+        "A costs ten misses while B costs twelve false alarms plus two misses.",
+        "A 有 10 次漏报，B 则有 12 次误报加 2 次漏报。"
+      ]
+    },
+    {
+      "text": [
+        "Treat both as equal because the unit prices match.",
+        "错误单价相同，两者打平。"
+      ],
+      "why": [
+        "Equal prices leave different total counts of errors, ten versus fourteen.",
+        "单价相同，错误次数却分别为 10 和 14。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "Which observed costs would help facilities choose a realistic penalty for a missed booking?",
+    "设施部门可以观察哪些成本，为一次漏报估出合理代价？"
+  ],
+  "zh": {
+    "seed": "100 次房间预约中有 10 次爽约。规则 A 预测所有人都到场。规则 B 标记 20 次，其中 8 次确实爽约。一次误报成本为 1 个单位，一次漏报初始成本为 2 个单位。",
+    "sessions": [
+      "先预测哪套规则准确率更高，再读 AI 对 100 次预约的建议。",
+      "重建两张混淆矩阵，核验 AI 的精确率和召回率估计，包括零预警情形。",
+      "把漏报成本从 2 提到 5，逐项手算核对模型估计。",
+      "独立推导成本平衡点，向设施部门解释为何 AI 预警无法保证到场。"
+    ],
+    "prompts": [
+      "只依据准确率推荐预警规则，说明这一标准忽略了错误之间的哪些区别。",
+      "重建两张混淆矩阵，估算各规则的精确率和召回率，标明未定义的比率。",
+      "仅将漏报成本从 2 改为 5，列出调整前后两套规则的成本明细。",
+      "用零预警情形和一例提醒无法改变出勤的场景，质疑笔记中的切换点。"
+    ],
+    "outcome": "用精确率、召回率和错误成本审查 AI 建议，推导应切换提醒规则的临界值。",
+    "artifact": "带批注的 AI 决策表，含两套规则、调整后的错误成本和平衡点计算。",
+    "evidence": "比较 AI 最初的偏好与成本提高后的建议，用自己统计的漏报和误报核验两笔账。",
+    "rubric": [
+      "两张表均合计 100，十次爽约归类正确。",
+      "计算预警规则的精确率和召回率，指出零预警时精确率未定义。",
+      "通过令独立计算的成本相等求出临界值，解释与 AI 建议的任何分歧。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "scores": [
+    8.5,
+    9,
+    8,
+    8.5,
+    8
+  ],
+  "problem": "研究助理能区分原话与猜测，却难判断150词的报告是否完整交代五个未知案例和更正记录。",
+  "source": "https://www.equator-network.org/reporting-guidelines/coreq/",
+  "finding": "COREQ 为访谈与焦点组提供32项报告清单。这里自拟三条课堂核查，不表示完整符合 COREQ。",
+  "change": "在报告前加入追问、可追溯性和结论范围自检。",
+  "check": "项目页可独立勾选三类证据并随作品导出。",
+  "next": "新受访者补充口供后是否会更新未知数？",
+  "patch": {
+    "criteria": [
+      [
+        "I wrote one neutral question each for A, B and C, with one issue per question.",
+        "为 A、B、C 各写一条不暗示答案且只问一件事的追问。"
+      ],
+      [
+        "Each code cites an excerpt ID. I distinguish A2’s correction from the AI inference.",
+        "每项编码附摘录编号，A2 的更正与 AI 推断分开。"
+      ],
+      [
+        "My memo keeps five absences unexplained and names a testable service change.",
+        "报告保留五次原因未知的缺席，并提出一项可验证的服务改动。"
+      ]
+    ]
+  }
+}

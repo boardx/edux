@@ -1,0 +1,30 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    7,
+    7
+  ],
+  "problem": "第5题把“正确转交”写成待定义动作，未明确独立样本如何避免被术语成绩污染。",
+  "source": "https://www.eeoc.gov/laws/guidance/employment-tests-and-selection-procedures",
+  "finding": "EEOC 介绍用工作样本测具体任务表现，并强调针对岗位目的验证。教学情境只讨论测量。",
+  "change": "补足盲测规则和反例反馈。",
+  "check": "能指出独立参照、阅卷者看不到的信息及换题条件。",
+  "next": "跨方向的合并结果为什么会逆转？",
+  "patch": {
+    "edits": [
+      {
+        "step": 5,
+        "goal": [
+          "The job requires returning incomplete requests. A test asks for local jargon. Define the correct action before sampling. Reviewers cannot see test marks while scoring routing. Compare both results before deciding.",
+          "岗位要求退回不完整请求，考试却问地方俗称。先界定正确操作再收样，阅卷人评转交表现时看不到术语分。对照两项结果后才可决定。"
+        ],
+        "why": [
+          "Define → collect → compare → decide. If high vocabulary scorers still misroute forms, the test may miss the job skill. Seeing vocabulary marks beforehand could contaminate the independent check.",
+          "先界定、收样，再对照、决策。若术语高分者仍转错表单，考试可能没测到岗位能力。事先看术语分会污染独立核验。"
+        ]
+      }
+    ]
+  }
+}

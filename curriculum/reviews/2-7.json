@@ -1,0 +1,21 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8,
+    8
+  ],
+  "problem": "两个提示和六个匿名稿散在不同笔记里。评分前如果先揭示对应关系，读者偏好可能影响判定。",
+  "source": "https://platform.openai.com/docs/guides/evaluation-best-practices",
+  "finding": "OpenAI 的评测指南讨论成对比较及用人类反馈校准自动评分。课堂用逐对记录隔离初评与揭晓。",
+  "change": "新增先录稿、再记分、末尾揭盲的表格。",
+  "check": "模板同时保留两个版本、三对稿件、四维分、争议与两项修改理由。",
+  "next": "评分争议怎样处理，更换模型后能否复现？",
+  "patch": {
+    "template": [
+      "Live model or simulation ___ / settings ___ / readers ___\nFrozen v1 ___ / v2 ___\nAnonymous drafts. Rate facts, action, unknowns, length 0 or 1 each.\nF · A ___ [____] / B ___ [____]\nG · A ___ [____] / B ___ [____]\nH · A ___ [____] / B ___ [____]\nDisputed field and evidence ___ / block release ___\nReveal versions ___\nTwo prompt changes, failure and retest for each ___",
+      "实际模型或模拟 ___ / 设置 ___ / 读者 ___\n锁定版一 ___ / 版二 ___\n匿名原稿，按事实、行动、未知、长度各给 0 或 1。\nF 甲 ___ [____] / 乙 ___ [____]\nG 甲 ___ [____] / 乙 ___ [____]\nH 甲 ___ [____] / 乙 ___ [____]\n争议字段与依据 ___ / 需停发项 ___\n揭示对应版本 ___\n两处提示改动，各自的失误和复测依据 ___"
+    ]
+  }
+}

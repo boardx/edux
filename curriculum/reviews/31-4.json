@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7.5,
+    7.5,
+    7.5
+  ],
+  "problem": "第九项能配对状态，提交时仍会误把一轮无错写成永久可靠。",
+  "source": "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm",
+  "finding": "NIST 区分验收决策与估计总体质量。课程采用自定门槛，不主张通过一次就证明可靠。",
+  "change": "增加两批字幕审核的平行示例，区分门槛与外推。",
+  "check": "例题覆盖平均合格但单日不合格，以及复测后仍不能外推。",
+  "next": "图表如何提示固定耗时和相对增量？",
+  "patch": {
+    "worked": [
+      [
+        "Caption trial rule: each day at most 30 minutes and no omissions. A takes 31 and 27 with none. B takes 28 and 29 with none.",
+        "模拟字幕试点，每天最多30分钟且零漏字。甲用31、27分钟，乙用28、29分钟，两者均无漏字。"
+      ],
+      [
+        "A averages 29 but fails on day one. B clears this trial. Seek terms for B, without promising zero omissions on unseen clips.",
+        "甲平均29分钟，首日仍超时。乙通过本次测试，可问合作条款，不能承诺新片段永远零漏字。"
+      ]
+    ]
+  }
+}

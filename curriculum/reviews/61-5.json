@@ -1,0 +1,47 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    7
+  ],
+  "problem": "竖线可找出交点，第 7 题仍容易把历史高比例写成明天必有更多失败。",
+  "source": "https://service-manual.ons.gov.uk/data-visualisation/guidance/showing-uncertainty-in-charts",
+  "finding": "ONS 建议在足以改变解读时呈现不确定性。模拟范围可构造反例。",
+  "change": "要求用具体反例审查预测口气。",
+  "check": "能举出两个范围内使排名交换的次数。",
+  "next": "如何在作品里保留两种视图？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "AI predicts “Dock must have more failures tomorrow.” Hill could have 9–15 and Dock 13–20, in any combination.",
+        "AI 称“明天 Dock 失败次数必定更多”。Hill 可能 9 至 15 次，Dock 13 至 20 次，允许任意组合。"
+      ],
+      "choices": [
+        [
+          "Agree because Dock has a higher maximum.",
+          "同意，Dock 的上限较高。"
+        ],
+        [
+          "Test Hill 14 and Dock 13.",
+          "试试 Hill 14、Dock 13。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "Both counts fit. Hill can exceed Dock, and the ranges give no odds for that outcome.",
+        "两数均在范围内。Hill 也可能更高，范围无法告诉我们发生概率。"
+      ]
+    },
+    "edits": [
+      {
+        "step": 7,
+        "transfer": [
+          "What extra data would you need to compare tomorrow’s failure rates if you only had these count ranges?",
+          "若只有这些次数范围，要比较明天的失败率还缺什么？"
+        ]
+      }
+    ]
+  }
+}

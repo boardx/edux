@@ -1,0 +1,37 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8,
+    8,
+    7.5
+  ],
+  "problem": "模拟馆员能质疑标牌结论，却不知第十项两天延试数据与四人走查是不是同一批。第八项错题提示未明确人数和记录行的区别。",
+  "source": "https://www.gov.uk/service-manual/user-research/contextual-research-and-observation",
+  "finding": "GOV.UK 建议观察前约定关注问题、用户群和活动。本例将两组模拟观察显式分开。",
+  "change": "重写走查提示与最后一项的样本说明，防止混合分母。",
+  "check": "第八项可按四行判断顺序，终局出现独立20人及允许争议数。",
+  "next": "如何在交稿前核对走查记录和延试建议？",
+  "patch": {
+    "edits": [
+      {
+        "step": 8,
+        "hint": [
+          "Draw four rows for the four visitors. Label each row AB or BA. How many BA rows make the groups equal?",
+          "画四行，每行一名访客。写甲乙或乙甲，乙甲应占几行才能平分？"
+        ]
+      },
+      {
+        "step": 10,
+        "goal": [
+          "Separate trial after the walkthrough: 20 new visitors across two lunches. Extend only if there are zero disputes and at most nine exits. Day totals are four and five exits, no disputes.",
+          "走查后另做一次试点，两天午间共20名新访客。事先约定零争议且最多9人离场才延长。每天分别4和5人离场，无争议。"
+        ],
+        "hint": [
+          "Write the extension test as two boxes to tick. Which action requires both days of data, and which precedes observation?",
+          "把延期条件写成两个勾选框。哪一步须用两天记录，哪一步须在观察前做？"
+        ]
+      }
+    ]
+  }
+}

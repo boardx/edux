@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    7.5,
+    8
+  ],
+  "problem": "第 9 项错配后显示 0/4，恢复基准的提示没有示范该先检查座位还是价格，前面通行错误也缺少核查法。",
+  "source": "https://www.gov.uk/government/publications/green-book-supplementary-guidance-use-of-multi-criteria-decision-analysis/use-of-multi-criteria-decision-analysis-in-options-appraisal-of-economic-cases",
+  "finding": "多准则比较要对各项指标分别评估。这里保留三个不能互相抵销的硬条件。",
+  "change": "在错误反馈内给出分列检查与还原基准的方法。",
+  "check": "第 9 项重试能按人和美元分列，路线题提示要核返程。",
+  "next": "怎样将两次判断跨越时间线串起来？",
+  "patch": {
+    "rescue": [
+      [
+        "Cover the price. Check room and route first, including the exit after the event. Then uncover the all-in quote.",
+        "先遮住价格，核对同室与全程路线，包括散场返程。再看含费总价。"
+      ],
+      [
+        "Draw two columns, people and dollars. For a single change, reset both baselines and recalculate the affected column.",
+        "画出人数、美元两栏。每次独立变化先恢复两栏基准，只重算受影响的一栏。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 9,
+        "hint": [
+          "Start every line at 69 people and $178. A seat change leaves dollars untouched. Which limit does each change reach or cross?",
+          "每行从 69 人和 178 美元开始。人数变动不改价格。哪条上限恰好达到，哪条被突破？"
+        ]
+      }
+    ]
+  }
+}

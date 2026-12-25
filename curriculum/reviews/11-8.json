@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    9,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "我能撤回因果用语，却可能把回复率低直接写成有偏差。",
+  "source": "https://aapor.org/standards-and-ethics/standard-definitions/",
+  "finding": "AAPOR 指出仅凭回复率不能确定未回复误差是否存在或有多大。本课用新问卷检验解释边界。",
+  "change": "增加一次重复消极票的反向推演和谨慎解释。",
+  "check": "学生能辨别删除非积极重复票时分子保持不变。",
+  "next": "作品如何一眼看出回复率和积极率的不同分母？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "A different demo has 15 replies, 9 positive. One nonpositive reply is a duplicate. Which claim survives?",
+        "另一场演示有 15 份回复，9 份积极。重复的是一份非积极回复。哪句成立？"
+      ],
+      "choices": [
+        [
+          "Eight of 14 were positive, so bias is proven.",
+          "14 份中 8 份积极，已证明存在偏差。"
+        ],
+        [
+          "Nine of 14 were positive. Nonresponse bias remains unknown.",
+          "14 份中 9 份积极，未回复偏差仍未知。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "Only the denominator drops. Nine divided by 14 is 64.3%. The replies do not reveal nonrespondents’ answers.",
+        "只有分母减少。9 除以 14 约为 64.3%。现有回复无法揭示未回复者的答案。"
+      ]
+    }
+  }
+}

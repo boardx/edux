@@ -1,0 +1,127 @@
+{
+  "id": 59,
+  "hook": [
+    "The deadline that moved twice",
+    "两次变化的截止时间"
+  ],
+  "scene": [
+    "The signed grant call says 10 May at 12:00 UTC. An AI summary says 12 May, the newsletter repeats it and the poster lists only 10 May.",
+    "签署的资助通知写明 5 月 10 日 12:00 UTC，AI 摘要写成 5 月 12 日，通讯照抄，海报只写 5 月 10 日。"
+  ],
+  "claim": [
+    "AI recommends correcting the newsletter alone because the poster shows the right day.",
+    "AI 建议只改通讯，因为海报上的日期是对的。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "First mismatch",
+        "最早偏差"
+      ],
+      "text": [
+        "The AI summary introduces the first wrong date.",
+        "最早写错日期的是 AI 摘要。"
+      ],
+      "valid": true,
+      "why": [
+        "The signed call lists 10 May and the summary changes it before the newsletter repeats the error.",
+        "签署通知写 5 月 10 日，摘要先改错，通讯才沿用该错误。"
+      ]
+    },
+    {
+      "name": [
+        "Poster completeness",
+        "海报完整性"
+      ],
+      "text": [
+        "The poster supplies the complete deadline.",
+        "海报给出了完整的截止时间。"
+      ],
+      "valid": false,
+      "why": [
+        "The poster omits both the cutoff hour and the time zone.",
+        "海报漏掉了截止的具体时刻和时区。"
+      ]
+    },
+    {
+      "name": [
+        "Approved extension",
+        "批准延期"
+      ],
+      "text": [
+        "The later newsletter date proves an extension.",
+        "通讯中的较晚日期证实已经延期。"
+      ],
+      "valid": false,
+      "why": [
+        "Repeated text supplies no approval to change the signed cutoff.",
+        "重复刊出的文字不足以证明有人批准更改签署过的截止时间。"
+      ]
+    }
+  ],
+  "twist": [
+    "A new signed cutoff is 9 May at 15:00 UTC. The website matches it. The queue says 10 May noon and the poster still says 10 May. Which copies need changes?",
+    "新签署的期限是 5 月 9 日 15:00 UTC，网站已同步，待发通讯写 5 月 10 日中午，海报仍写 5 月 10 日。要改哪几处？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Change the website and leave the queue untouched.",
+        "改网站，保留待发通讯。"
+      ],
+      "why": [
+        "The website already matches the current source and the queue still has the old date.",
+        "网站已符合当前来源，队列中仍留有旧日期。"
+      ]
+    },
+    {
+      "text": [
+        "Update only the poster before the next mailing.",
+        "下次发信前只更新海报。"
+      ],
+      "why": [
+        "The queued newsletter would still distribute a superseded cutoff.",
+        "队列中的通讯仍会发出已失效的期限。"
+      ]
+    },
+    {
+      "text": [
+        "Replace the poster and correct the queued newsletter.",
+        "更换海报并更正待发通讯。"
+      ],
+      "why": [
+        "Both copies disagree with the new record, and the website already shows the right deadline.",
+        "这两处都与新记录不符，网站已显示正确期限。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How could you check whether readers who saved the first poster saw the correction?",
+    "怎样确认保存过第一张海报的读者看到了更正？"
+  ],
+  "zh": {
+    "seed": "09:00，签署的校园资助通知写明截止时间为 5 月 10 日 12:00 UTC。09:20，虚构的 AI 摘要写成 5 月 12 日。10:00 的通讯重复了 5 月 12 日。10:15 的海报写着 5 月 10 日，未列时刻。问题由资助服务台处理。没有获批的延期或补救措施。",
+    "sessions": [
+      "先标记最早不可靠的日期，再请 AI 追踪资助期限如何传到通讯和海报。",
+      "对照签署通知核实 AI 更正稿，请读者找出完整期限和联系点。",
+      "将新签署的日期引入 AI 核查，检验修订流程是否漏掉队列中的过期消息。",
+      "回应模型关于旧海报读者的追问，为最终更正流程辩护。"
+    ],
+    "prompts": [
+      "逐一追踪四条带时间戳记录中的截止时间表述。标出各记录实际写了什么，不要归因或假定读者看到了每个渠道。",
+      "使用签署通知和联系点，为两类读者拟一份简短的暂定更正，避免超出记录作承诺。",
+      "新签署通知将期限改为 5 月 9 日 15:00 UTC，网站已显示新期限，待发通讯仍写 5 月 10 日中午 UTC，海报仍只写 5 月 10 日。标出需要核查的版本，不要授权发布。",
+      "追问团队如何触达保留旧海报的人，以及如何验证读者真实理解。不要敲定更正或承诺补救措施。"
+    ],
+    "outcome": "追踪 AI 造成的期限错误如何进入两个发布渠道，并用第二次变更测试更正流程。",
+    "artifact": "从来源到渠道的事件时间线、批注过的 AI 更正稿和两轮演练日志。",
+    "evidence": "提交原始时间线、标注过的 AI 更正稿和第二轮演练日志，按各自当前签署的日期核对读者回答与全部渠道。",
+    "rubric": [
+      "时间线指出首次偏差和两个受影响的渠道。",
+      "通知写明完整期限，不作未获批准的补救承诺。",
+      "第二轮演练对照全部待发及公开版本检查 AI 渠道标记，记录每份旧稿是否被发现。"
+    ],
+    "cases": []
+  }
+}

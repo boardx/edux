@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    7.5,
+    8,
+    7,
+    7.5
+  ],
+  "problem": "第 9 项会算余量，仍可能将刚好合格当作重选门槛。项目要求能推翻决定的具体数值。",
+  "source": "https://istqb.org/wp-content/uploads/2025/10/Boundary-Value-Analysis-white-paper.pdf",
+  "finding": "ISTQB 边界值分析适用于有序区间。场地人数是离散变量，可并排检查上限和第一个越界值。",
+  "change": "演示相邻边界，并要求在第 9 项写出两组反例。",
+  "check": "能区分 70 人与 71 人，180 美元与下一整美元。",
+  "next": "独立变化同时发生时会否仍沿用旧判断？",
+  "patch": {
+    "worked": [
+      [
+        "A van holds eight. Seven riders are confirmed. Does one more rider force cancellation?",
+        "车有八座，七人已确认。再来一人就得取消吗？"
+      ],
+      [
+        "Seven plus one fills the van. A ninth rider is the first breach. Write a pair of tests, last valid and first invalid.",
+        "七加一恰好满座。第九人才首次越界。把最后可行和首次不可行写成一对测试。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 9,
+        "transfer": [
+          "For seats and whole dollars separately, give the last permitted value and the first one that forces a new decision.",
+          "把人数和整美元报价分开，各写出最后可行值和首次需要重选的数值。"
+        ]
+      }
+    ]
+  }
+}

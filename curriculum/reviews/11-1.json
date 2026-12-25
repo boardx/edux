@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6,
+    7.5,
+    7,
+    7,
+    5
+  ],
+  "problem": "我算出 55.6%，却找不到要归档的完整原题和 C 的行号。",
+  "source": "https://www.crossref.org/documentation/crossmark/",
+  "finding": "Crossmark 提供更正与版本状态。模拟校报须将更正 C 关联回 B，避免建立第二个样本。",
+  "change": "提供原文和 A、B、C 的精确出处。",
+  "check": "能标明第 8 页核查状态和 C 第 1 行。",
+  "next": "如何区别未核实和已证伪？",
+  "patch": {
+    "resources": [
+      "Fictional headline ‘AI tutoring doubled pass rates for all first-year students, according to the Learning Review, p. 8.’ The page, exams and baseline are unavailable. October A line 1 lists 40 first-year volunteers. B row 2 records 20 replies, 12 reporting greater confidence. C row 1 removes two duplicate positive replies. Preserve B. Use a title, two sentences and source line. Report counts and percentages to one decimal.",
+      "虚构原题“据《学习评论》第 8 页，AI 辅导让所有大一学生的通过率翻了一倍。”该页、考试与基准资料均未取得。十月 A 第 1 行有 40 名大一志愿者，B 第 2 行有 20 份回复，12 份自报信心增强。C 第 1 行要求剔除两份重复积极回复。保留原 B。修订幻灯片限标题、两句话和来源行，列人数和一位小数的百分比。"
+    ]
+  }
+}

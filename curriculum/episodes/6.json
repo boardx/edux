@@ -1,0 +1,127 @@
+{
+  "id": 6,
+  "hook": [
+    "Nine minutes to class",
+    "九分钟赶到教室"
+  ],
+  "scene": [
+    "Leave A at 10:00 and reach C no later than 10:10. Paths A–B, B–C and A–C take four, five and twelve minutes respectively. Which route works?",
+    "10:00 从 A 出发，最迟 10:10 到达 C。A–B、B–C 和 A–C 分别走 4、5、12 分钟。哪条走得通？"
+  ],
+  "claim": [
+    "AI recommends the direct path to avoid losing time at B.",
+    "AI 建议走直达路线，以免在 B 耽误时间。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Fewest legs",
+        "最少路段"
+      ],
+      "text": [
+        "The direct route also minimizes walking time.",
+        "直达路线的步行时间也最短。"
+      ],
+      "valid": false,
+      "why": [
+        "The two-leg route takes nine minutes, three fewer than the direct walk.",
+        "两段路合计 9 分钟，比直达少 3 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Arrival",
+        "抵达时间"
+      ],
+      "text": [
+        "Walking through B puts you at C at 10:09.",
+        "经 B 步行会在 10:09 到达 C。"
+      ],
+      "valid": true,
+      "why": [
+        "Adding four minutes and five minutes to 10:00 gives 10:09.",
+        "从 10:00 算起，加 4 分钟再加 5 分钟，到达时间为 10:09。"
+      ]
+    },
+    {
+      "name": [
+        "Direct path",
+        "直达路"
+      ],
+      "text": [
+        "A direct walk leaves two minutes to spare.",
+        "走直达路还富余两分钟。"
+      ],
+      "valid": false,
+      "why": [
+        "Twelve minutes from 10:00 reaches C at 10:12, two minutes late.",
+        "10:00 出发走 12 分钟，10:12 抵达，晚了两分钟。"
+      ]
+    }
+  ],
+  "twist": [
+    "A detour replaces B–C with a path of unknown duration. What can the scheduling assistant promise?",
+    "B–C 改走耗时未知的绕行路，排课助手能承诺什么？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Keep promising 10:09 via B.",
+        "继续保证经 B 于 10:09 抵达。"
+      ],
+      "why": [
+        "The five-minute value described the original segment, which the detour replaced.",
+        "五分钟是原路的耗时，绕行后不能照用。"
+      ]
+    },
+    {
+      "text": [
+        "Declare every route too slow.",
+        "断言所有路线都太慢。"
+      ],
+      "why": [
+        "The unmeasured detour could still take six minutes or less.",
+        "尚未测量的绕行路仍可能只需六分钟或更短。"
+      ]
+    },
+    {
+      "text": [
+        "State the six-minute limit and seek a detour estimate.",
+        "说明绕行最多可用六分钟，并核实耗时。"
+      ],
+      "why": [
+        "Walking to B uses four of ten minutes, leaving six for the unknown segment.",
+        "到 B 用掉十分钟中的四分钟，未知路段还剩六分钟。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "Which additional travel times would you measure before recommending a route between crowded classes?",
+    "如果课间人多，你会额外测量哪些耗时后再推荐路线？"
+  ],
+  "zh": {
+    "seed": "某虚构校园有三条双向步道。A–B 需 4 分钟，B–C 需 5 分钟，A–C 需 12 分钟。一堂研讨课 10:00 在 A 结束，下一堂 10:10 在 C 开始。",
+    "sessions": [
+      "先画图，再查看模型列出的边，标出地图上不存在的路径。",
+      "枚举简单路径，累计步行时间，用十分钟课间检验 AI 指路方案。",
+      "分别测试道路关闭、课间缩为八分钟和新增七分钟直达路时的 AI 选择，每次恢复原图再变更。",
+      "回应 AI 对权重缺失的质疑，说明排课人员可以发布哪些路线指引。"
+    ],
+    "prompts": [
+      "用附权重的点对表示三条路径，勾勒一条从 A 到 C 的可行路线，不能增加路径。",
+      "列出从 A 到 C 的简单路径及出发、抵达时间，再为一条可行路线写简短指引。",
+      "分别从原图出发测试三项独立变化：关闭 B–C、课间缩为八分钟、直达路线改为七分钟。分别报告结果。",
+      "当 B–C 步行耗时未知时，质疑学员的备用方案，询问哪些路线结论仍能得到证明。"
+    ],
+    "outcome": "在三种独立的排课变更中逐段核算权重，排除不可行的 AI 指引。",
+    "artifact": "带权路线图、原始与修订的 AI 指引、三种情形的复算和备用说明。",
+    "evidence": "将初次 AI 指引与封路后的修订并列，标出独立复算的每段耗时。",
+    "rubric": [
+      "初始图恰好包含指定的三条边及其正确权重。",
+      "每项变更后都重新计算路线，或明确说明不可行。",
+      "逐段对照当前地图核实 AI 指引，并在最终消息中标出未确定的耗时。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6.5,
+    7,
+    6,
+    5.5,
+    5
+  ],
+  "problem": "作品要求保留 A 到 J 原文及 AI 草稿，第 4 题只知 C 缺场地，第 9 题只知 J 重复 G。",
+  "source": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+  "finding": "英国政府数据质量框架区分完整性和准确性。模拟材料补全出处，让学生自行查错。",
+  "change": "补全十行原始摘录、已有决定与待查草稿。",
+  "check": "C 可定位标题和日期，J 可与 G 自行比对，I 能追溯 F。",
+  "next": "怎样分清拟稿和审批？",
+  "patch": {
+    "resources": [
+      "Mock intake in order. A Open Loom, 4 May 2027, Hall C. B Clay Night, 05/06/27, Studio B. C Print Club, 11 May 2027. D Open Loom, 2027-05-04, Hall C. E open loom, 4 May 2027, hall c. F Paper Birds, 07/08/27, Room 2. G Open Loom, 4 May 2027, Hall D. H Map Lab, 31 May 2027. I correction to F, Paper Birds, 8 July 2027, Room 2. J Open Loom, 2027-05-04, Hall D. AI copies each line but adds 10:00 and Noor approval to A, picks May 6 for B and July 8 for F, adds Room 2 to H. Decision log — A unsigned, Ari verified I, Noor approved revised F, G pending.",
+      "模拟来稿按收件顺序。A Open Loom，2027年5月4日，Hall C。B Clay Night，05/06/27，Studio B。C Print Club，2027年5月11日。D Open Loom，2027-05-04，Hall C。E open loom，2027年5月4日，hall c。F Paper Birds，07/08/27，Room 2。G Open Loom，2027年5月4日，Hall D。H Map Lab，2027年5月31日。I 更正 F，Paper Birds，2027年7月8日，Room 2。J Open Loom，2027-05-04，Hall D。AI 逐行照抄，但给 A 添了 10 点和 Noor 已批，B 选 5 月 6 日，F 选 7 月 8 日，H 添 Room 2。决定日志记载 A 未署名，Ari 已核实 I，Noor 批准修订版 F，G 待审。"
+    ]
+  }
+}

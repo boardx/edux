@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    7.5,
+    8
+  ],
+  "problem": "第 7 项可以分类单个错误，实际摘要却可能一句里同时错归发言人与推断承诺。",
+  "source": "https://aclanthology.org/2022.emnlp-main.325.pdf#page=3",
+  "finding": "对话摘要研究区分主体或客体错误与对未确认事项作错误判断。两种风险可能出现在同一模拟摘要中。",
+  "change": "加入含两种偏差的摘要复核交互。",
+  "check": "修订须保留 Ben 的异议并撤回对 Noor 的推定。",
+  "next": "错题后的提示能否指导跨渠道逐字核查？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "AI writes “Mei declined recording, so Noor agreed to it.” The only recording comment is Ben’s chat objection. What belongs in the minutes?",
+        "AI 写“Mei 拒绝录制，因此 Noor 已同意”。关于录制只有 Ben 的聊天异议。纪要应写什么？"
+      ],
+      "choices": [
+        [
+          "Ben objects in chat. Noor’s position is unknown.",
+          "Ben 在聊天中反对。Noor 的立场未知。"
+        ],
+        [
+          "Replace Mei with Ben and keep the rest.",
+          "把 Mei 改成 Ben，其他内容保留。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "Correcting the name still leaves an invented agreement. Locate the speaker and separately test whether every claimed decision has support.",
+        "只改名字仍留下虚构的同意。先定位发言人，再单独核对每个决定是否有依据。"
+      ]
+    }
+  }
+}

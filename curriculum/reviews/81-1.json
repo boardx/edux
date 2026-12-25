@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6,
+    7,
+    7,
+    6.5,
+    5.5
+  ],
+  "problem": "我写决策书时找不到原始 AI 承诺的全文，无法说明要撤回哪一句。独学时也没有同伴盲测。",
+  "source": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+  "finding": "NIST 建议将非 AI 替代服务纳入处置选择，并按使用情境约束输出。学院与公告数据为模拟。",
+  "change": "提供原答复、冲突依据与独学回读法。",
+  "check": "依材料可逐句纠错并写出替代服务。",
+  "next": "何时才算来得及人工介入？",
+  "patch": {
+    "resources": [
+      "Incident file · simulation. Thursday 22:00. AI says “You can wait until Saturday. We will extend if needed.” The department says Saturday. The portal closes Friday 08:00 campus time. No extension was approved. A staffed desk can take reports while date generation is off. Solo test: cover the file and read only your notice. Can you retrieve the closing time and help route? Mark this as a self-check.",
+      "模拟事件档案。周四22:00，AI 答“可以等到周六，必要时我们会延期”。院系网页写周六，系统按校区时间周五08:00关闭，未批准延期。停用日期生成期间，值班台可接报。独学时遮住档案，只读自己的公告，看能否找到关闭时间与求助渠道。注明这是自查。"
+    ]
+  }
+}

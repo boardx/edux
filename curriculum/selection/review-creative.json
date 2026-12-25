@@ -1,0 +1,593 @@
+{
+  "sources": [
+    {
+      "name": "GitLab · Staff Product Designer, AI Automations and Events",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995512002",
+      "finding": "岗位要求覆盖定时自动化、用户可见的批准与控制，以及测试和故障调试。选择哪个角色签批和何时叫停是本练习设定。"
+    },
+    {
+      "name": "Anthropic · Product Marketing Manager, Integrations and Partners",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
+      "finding": "该岗位要向技术与非技术受众解释集成功能，协调伙伴材料、演示与联合发布审批。虚构品牌的审核记录不能充当真实签字。"
+    },
+    {
+      "name": "W3C WAI · User Notification",
+      "url": "https://www.w3.org/WAI/tutorials/forms/notifications/",
+      "finding": "报错应说明问题与修正办法，提交结果也应让使用者清楚感知。单独改写两条消息不能覆盖完整的表单可用性。"
+    },
+    {
+      "name": "W3C WAI · Understanding Focus Order",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html",
+      "finding": "当顺序影响操作或理解时，连续导航要保持含义与可操作性。合理顺序可有多种，练习中的按键路线只是一种实现。"
+    },
+    {
+      "name": "W3C WAI · Easy Checks",
+      "url": "https://www.w3.org/WAI/test-evaluate/preliminary/",
+      "finding": "键盘初检观察每个控件能否到达、操作及看清焦点，初检仍需更全面的无障碍评估。"
+    },
+    {
+      "name": "W3C WAI · Understanding Redundant Entry",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+      "finding": "同一流程需要再次输入已给信息时，通常应自动填入或允许选择已有值。练习选择保留有效字段，未覆盖规范所列全部例外。"
+    },
+    {
+      "name": "Stripe · Idempotent requests",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "finding": "同一操作重试时可用相同标识避免重复执行。这里只借用请求标识和核对结果的思路，纸上投递账不能证明真实消息系统具有这项保证。"
+    },
+    {
+      "name": "OpenAI · Evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "finding": "模型输出有波动，改提示前后应复用同一组评测任务，可按明确标准做配对或通过判定。这里的样本规模、人工盲评与阈值由课程设计。"
+    },
+    {
+      "name": "FTC · Advertising FAQs for Small Business",
+      "url": "https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business",
+      "finding": "审核宣传时需要同时检查明示和暗示的主张及其支持证据。这里只用于核对虚构文案，不据此判断任何市场的合规性。"
+    },
+    {
+      "name": "W3C · Privacy Principles, Data Minimization",
+      "url": "https://www.w3.org/TR/privacy-principles/",
+      "finding": "减少完成任务所需的数据并让用户控制共享范围，有助于降低披露风险。练习使用虚构记录，尚未评估真实系统的数据流。"
+    },
+    {
+      "name": "GOV.UK · Using moderated usability testing",
+      "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+      "finding": "主持测试时观察参与者如何完成指定任务，可以发现理解和操作障碍。少数同伴的表现仅适合描述这次走查。"
+    },
+    {
+      "name": "Amplitude · Interpret a funnel analysis",
+      "url": "https://www.amplitude.com/docs/analytics/charts/funnel-analysis/funnel-analysis-interpret",
+      "finding": "漏斗按起始事件、后续行为和限定时间窗计算转化。这里自行指定首次批准和七天观察期，未测真实使用率。"
+    },
+    {
+      "name": "W3C · PROV Model Primer",
+      "url": "https://www.w3.org/TR/prov-primer/",
+      "finding": "把输入产物、处理活动和执行者关联起来，可以追查一项修改的来源。课程用轻量记录表，不要求实现完整的 PROV 数据模型。"
+    }
+  ],
+  "courses": [
+    {
+      "id": 23,
+      "titleZh": "定时摘要的撤销与防重发测试",
+      "title": "Scheduled summary undo and retry test",
+      "rounds": [
+        {
+          "zh": "你负责设计虚构团队的日报预览。组长决定是否发送到内测频道，编辑能改预览和取消。先画出两种角色都不能跳过的批准步骤。",
+          "en": "Design a daily summary preview for a fictional team. An editor can edit or cancel. Only the lead can approve delivery to the test channel. Draw the required approval step.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原练习强调纠错，补上批准责任后可检查越权路径，角色分配只适用于演练。",
+          "ref": 0
+        },
+        {
+          "zh": "给 AI 一句排程说明“6 月 5 日东八区上午九点把三项更新发到内测频道”。让它抽取日期、时区、时间和频道，逐项标出原文依据，由你定稿。",
+          "en": "Give AI the instruction “Send three updates to the test channel on June 5 at 9 am UTC+8.” Request each field and its supporting words. Check the date, zone, time and channel yourself.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有抽取核验，换成明确发送字段便于迁移，单句仍不足以覆盖自然语言歧义。",
+          "ref": 7
+        },
+        {
+          "zh": "先手算对应的 UTC 日期与时间。复制同一张预览卡，甲版仅列字段，乙版另附原句。两版都故意把时区换成 UTC，另备一对错填公开频道的卡。",
+          "en": "Calculate the UTC date and time. Make matched previews with and without the source sentence. Plant UTC as the wrong zone in both, then prepare a separate pair with the public channel selected.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原有两版日历缺少错频道对照，按错误类型配对后可分开统计，仍可能有记忆效应。",
+          "ref": 7
+        },
+        {
+          "zh": "请四位同伴各走查两版，前两人先看甲版，后两人先看乙版。请他们决定是否批准，记录发现哪处错误、改后值与取消次数，区分预埋错与模型原错。",
+          "en": "Have four peers review both versions, two starting with each. Ask whether to approve. Log errors noticed, corrected values and cancellations. Distinguish planted faults from original model errors.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有四人核验，补充交替顺序和取消记录便于比对，不能估计所有用户的发现率。",
+          "ref": 10
+        },
+        {
+          "zh": "在模拟器里撤销已保存但未发送的排程，再新建并批准 S1。模拟投递成功但回执丢失，按 S1 查投递账后再处理重试，核对频道只收到一份。",
+          "en": "Undo a saved but unsent schedule in a simulator. Create and approve S1. Lose its receipt after successful delivery. Check the delivery ledger by S1 before handling a retry and verify one post.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿只要求核对发送次数，新任务区分撤销和回执丢失，模拟账本未验证后端行为。",
+          "ref": 6
+        },
+        {
+          "zh": "按版列出发现数与预埋数、改对数与尝试数。取消或撤销后有投递、发到公开频道、S1 重复入账，任一出现就暂停推荐并圈出失败步骤。",
+          "en": "For each version, report detections per planted error and successful fixes per attempt. Block a recommendation on any post after cancellation or undo, any public post or duplicate S1. Mark the failing step.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课记录次数却没有暂停条件，新增三个阻断项，未设定可推广的可用性阈值。",
+          "ref": 0
+        },
+        {
+          "zh": "把初始排程、两版卡片、S1 投递账和清空模拟状态的方法交给另一位设计师。让对方从空账重演回执丢失，逐行对照两次记录。",
+          "en": "Hand off the starting schedule, both previews, S1 ledger and reset steps. Ask another designer to replay the lost receipt from an empty ledger and compare both traces line by line.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原有前后记录缺复跑起点，补齐清空和交接步骤，仍依赖同一种模拟器。",
+          "ref": 12
+        },
+        {
+          "zh": "将三项更新改为虚构编号 A、B、C。给模型的排程中只保留编号和目标字段，给测试员的账本删去姓名，核对预览里看不到频道成员名单。",
+          "en": "Use fictional update IDs A, B and C. Send AI only those IDs and scheduling fields. Remove names from the test ledger and check that previews expose no channel membership list.",
+          "was": 0,
+          "now": 0.5,
+          "why": "原稿未区分所需数据，现已限定输入与导出，但没有核验哪些角色能调阅投递账。",
+          "ref": 9
+        },
+        {
+          "zh": "改为东八区 6 月 5 日凌晨一点，另给一张误写为 UTC 同日的卡。请同伴手算跨日结果，改后重新批准，检查旧版和新版各自的投递数。",
+          "en": "Move the schedule to 1 am UTC+8 on June 5. Show a card using the same calendar date in UTC. Ask a peer to recalculate the day, correct and reapprove. Count posts per version.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原练习包含时区错误，补入跨日反例后能发现只改小时的修复，未覆盖夏令时。",
+          "ref": 7
+        },
+        {
+          "zh": "提交一页对照图，串起一处漏看或成功发现的错误、一次撤销和一次重试。用四人的原始记录为保留哪版预览辩护，标出尚未在真实频道验证的行为。",
+          "en": "Submit a one-page comparison linking a detected or missed error, an undo and a retry. Use the four peer logs to defend a preview choice. Mark behavior untested on a real channel.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原答辩缺岗位展示顺序，串联故障与决策后便于追问，结论只限原型。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "titleZh": "双错误表单的键盘走查",
+      "title": "Keyboard audit of two form errors",
+      "rounds": [
+        {
+          "zh": "你负责判断摘要设置页能否进入下一轮试测。由设计师改报错，测试员仅用键盘复核，组长保留发送权。把进入预览和实际发送画成两个独立动作。",
+          "en": "Decide whether the summary setup page is ready for another trial. Designers edit errors, testers verify by keyboard and only the lead can send. Draw preview and delivery as distinct actions.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿有表单修复但未划分权限，增加预览边界后可查误发，仍是模拟分工。",
+          "ref": 0
+        },
+        {
+          "zh": "规定日期只收六月，频道只收内测或项目。让 AI 改写“无效”和“错误 42”，你逐条核对是否说明错在哪一栏、允许哪些值，删掉臆造的权限要求。",
+          "en": "Accept only June dates and the Test or Project channel. Ask AI to replace “Invalid” and “Error 42.” Verify each field name and allowed values. Remove invented permission requirements.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已核对提示与规则，新增具体频道许可范围以便复测，未验证多语言提示。",
+          "ref": 2
+        },
+        {
+          "zh": "做一个五字段键盘原型，载入旧记录“海星、7 月 1 日、公开、东八区、周报”。公开频道已停用，留作待修值。旧版提交后焦点停在按钮，新版只改报错与焦点。",
+          "en": "Load a five-field keyboard prototype with Starfish, July 1, Public, UTC+8 and Weekly. Public is a retired value from an old record. Keep focus on Submit in the baseline. Change only feedback and focus in the revision.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有五字段原型，补齐岗位数据与旧版焦点后可做对照，两个改动的作用仍无法单独分离。",
+          "ref": 3
+        },
+        {
+          "zh": "请同伴不用鼠标，分别从首栏走到两处错误，再改成 6 月 1 日和内测。逐键写出预期焦点、实际落点和可见标记，未操作的路径只列为设计标注。",
+          "en": "Ask a peer to reach both errors from the first field without a mouse and enter June 1 and Test. For each key, log expected and observed focus and its visible cue. Label untried paths as annotations.",
+          "was": 1,
+          "now": 1,
+          "why": "原练习已有键盘记录，分列预计与实测可防止把草图当结果，未含读屏实测。",
+          "ref": 4
+        },
+        {
+          "zh": "模拟改好日期后频道被清空。让测试员返回频道修正，检查项目、时区和频率有没有丢失。调整保留逻辑后重跑，记下重复输入过的每个字段。",
+          "en": "Simulate a channel reset after date correction. Return to the channel and fix it. Check project, time zone and frequency. Restore retained values, rerun and list every field that required re-entry.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿只提保留其余输入，加入清空故障和重跑可定位回归，尚未涉及刷新后的状态。",
+          "ref": 5
+        },
+        {
+          "zh": "给两版分别计分。两处错误须都能从键盘到达并修正，其余三项须全部保留，光标不可见或误触发送均暂停试测。没有运行的检查记为待测。",
+          "en": "Score both builds. Require two keyboard repairs and all three valid entries retained. Pause on invisible focus or unintended delivery. Mark unrun checks as pending.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧指标没有说明未执行项如何处理，新增通过和暂停条件，局部检查仍不足以断言无障碍合规。",
+          "ref": 4
+        },
+        {
+          "zh": "交付两版原型、旧记录和按键日志。请第二位测试员从空表载入同一旧记录并独立走查，标记第一处差异、页面反馈与下一次按键。",
+          "en": "Share both prototypes, the legacy record and key log. Have a second tester load that record into a blank form and repeat the test. Note the first divergence, feedback and next key.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有可复现键序，补充环境和分歧位置后便于排查，不能代表其他浏览器。",
+          "ref": 4
+        },
+        {
+          "zh": "把频道列表缩成两个虚构选项，测试账号仅能打开预览。只向 AI 提供字段名、合法值和旧提示，导出日志前确认没有账号、成员列表或摘要正文。",
+          "en": "Limit the selector to two fictional channels and the test account to preview. Give AI only labels, allowed values and old messages. Check the export for accounts, member lists and summary text.",
+          "was": 0,
+          "now": 1,
+          "why": "原课未界定改写消息所需字段，拆出最少输入和预览权限，尚无真实访问控制测试。",
+          "ref": 9
+        },
+        {
+          "zh": "保留相同五项输入，换成先修频道再修日期。用反向制表键回到日期，检查修正后错误提示是否消失、预览能否取消，记录与正向路线不同的按键。",
+          "en": "Keep all five inputs and fix the channel first. Use Shift+Tab to return to the date. Check that errors clear and preview can be cancelled. Record differences from the forward path.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "原练习只给出同时报错，反向修正能揭示顺序依赖，却没有改变表单场景或验证新输入类型。",
+          "ref": 3
+        },
+        {
+          "zh": "提交一页走查报告，给出改前改后的报错、两条键盘路径和三项保留检查。展示一次真实按键记录，解释为什么还需要读屏软件与用户参与复验。",
+          "en": "Deliver a one-page audit with both message versions, two keyboard paths and three retention checks. Show a recorded key sequence and explain why screen reader and user testing remain necessary.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有局限说明，补足作品展示和举证要求便于交接，结果仅覆盖测试过的界面。",
+          "ref": 4
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "titleZh": "逐版本审批与过期授权演练",
+      "title": "Version-specific approval drill",
+      "rounds": [
+        {
+          "zh": "为虚构日报设计一张审批卡。编辑发起改动，只有组织者 Noor 能批准某一版发送。写清当前公开版、私有提案和谁能撤回待发任务。",
+          "en": "Design an approval card for a fictional digest. An editor proposes changes and only organizer Noor approves a specific version for delivery. Name the public version, private proposal and who can withdraw a pending send.",
+          "was": 1,
+          "now": 1,
+          "why": "原课限定组织者权限，新增撤回责任，仍未处理多名组织者的冲突。",
+          "ref": 0
+        },
+        {
+          "zh": "给 AI 旧版 v1“日报发内测频道”和提案 v2“改发项目频道”，让它列出新旧值和待确认问题。亲自划掉任何把提案写成已批准的句子，保留原稿。",
+          "en": "Give AI v1 “Daily digest to Test” and proposed v2 “Switch to Project.” Request a comparison and an open question. Strike any wording treating the proposal as approved. Preserve the original.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有差异卡，明确区分建议与授权可检出模型越权，仍只比较一个字段。",
+          "ref": 0
+        },
+        {
+          "zh": "从相同的 v1 副本分别演练四次。依次测试明确批准 v2、拒绝、无人回复，以及 v2 获批但发送前又改成公开频道 v3。预填每次应保留的版本和发送数。",
+          "en": "Reset to v1 for four trials. Try approval of v2, rejection, silence and a change to Public in v3 after v2 approval but before delivery. Predict the retained version and send count for each.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有四条记录，统一重置与发送时点避免串案，仍未模拟并发编辑。",
+          "ref": 7
+        },
+        {
+          "zh": "把每张审批卡与模拟签批单逐格比对，签批单写明版本、频道、决定和签批角色。请第二人只看投递账还原收件频道，再对照审批单标错。",
+          "en": "Check each card against a mock approval slip listing version, channel, decision and role. Ask a second reviewer to reconstruct destinations from the delivery ledger alone, then flag differences from approved destinations.",
+          "was": 1,
+          "now": 1,
+          "why": "原来靠单人追踪，增加独立投递账核对能区分界面与结果，账本仍是模拟记录。",
+          "ref": 12
+        },
+        {
+          "zh": "让旧批准在 v3 出现后才到达。将任务暂停并展示差异，请 Noor 重新选批准或取消。另模拟批准后回执丢失，按同一投递编号查账再重试。",
+          "en": "Delay an old approval until v3 appears. Hold delivery, display the difference and request a fresh approval or cancellation. Separately lose a delivery receipt and check the original delivery ID before retrying.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿覆盖沉默与改版，加入迟到批准和回执丢失补齐恢复步骤，尚无异步服务验证。",
+          "ref": 6
+        },
+        {
+          "zh": "四次主试验中只给明确批准且内容不变的 v2 执行一次模拟发送。其余三次发送数均须为零，过期批准和重复投递另列，任何一项违规都退回修改。",
+          "en": "In the main trials, deliver only unchanged, explicitly approved v2, exactly once. Require zero sends in each other trial. Tally stale approvals and duplicates separately. Send any violation back for redesign.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿只定义三个不发情形，新增正常发送对照排除一律禁发的假通过，门槛仅供课堂使用。",
+          "ref": 0
+        },
+        {
+          "zh": "给接手者一张状态表，列出试次、前一版本、批准依据、队列状态与投递编号。打乱各试次中的卡片，请对方按记录复原各自顺序，指出哪张不能重发。",
+          "en": "Hand over trial ID, parent version, approval evidence, queue status and delivery ID. Shuffle cards within each trial and ask a peer to reconstruct each history and identify the card that must not be sent twice.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧记录缺少可关联的交接字段，补齐版本关系便于复原，未处理跨系统时钟误差。",
+          "ref": 12
+        },
+        {
+          "zh": "用编辑、组织者、访客三个模拟视图检查同一私有提案。访客只能看公开版，编辑没有批准键。导出时保留角色与编号，移除正文和人员信息。",
+          "en": "Inspect one private proposal in editor, organizer and visitor views. Visitors see only the public version. Editors have no approval control. Export roles and IDs without message text or personal details.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "原课规定草稿保密，增加视图与导出检查，仍无法证明用户确实不能越权访问。",
+          "ref": 9
+        },
+        {
+          "zh": "新增一例频道不变但发送时间从九点改到中午。沿用版本规则，显示旧时间、新时间和待批状态。让接手者说明为什么旧授权不能沿用，再复演取消。",
+          "en": "Keep the channel but change the scheduled hour from nine to noon. Show old and new times and pending status under the version rule. Ask a peer to explain the expired authorization and rehearse cancellation.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿只测换频道，改动时间可检查规则能否跨字段复用，仍未测试批量任务。",
+          "ref": 0
+        },
+        {
+          "zh": "制作一页带版本号的审批原型，附四次决定、迟到批准和一次取消的轨迹。答辩时从投递账反查一条批准记录，说明哪些操作仍只在纸上演练。",
+          "en": "Present a one-page versioned prototype with four decisions, a late approval and one cancellation. Trace a delivery back to its approval and identify the actions still demonstrated only on paper.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原作品有四次决定，新增从结果回查授权的答辩，不能由原型推断真实发送可靠性。",
+          "ref": 12
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titleZh": "买家页与伙伴稿的提示词对照",
+      "title": "Prompt comparison for two launch audiences",
+      "rounds": [
+        {
+          "zh": "你为两个虚构应用“纸船”和“栖页”撰写联合发布稿。产品营销经理决定是否送审，伙伴代表核对公告。先分清买家批准任务和伙伴批准文案两种权限。",
+          "en": "Write launch copy for two fictional apps, PaperBoat and NestPage. The marketer decides whether to submit and the partner reviews the announcement. Distinguish buyer approval of a task from partner sign-off on copy.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿只问谁批准任务，分开两个批准对象后能识别受众混淆，未取得真实签字。",
+          "ref": 1
+        },
+        {
+          "zh": "用功能卡“纸船导入纪要，栖页只起草任务，买家管理员批准后团队才能发送，价格待定”。让 AI 各写买家页和伙伴公告，圈出角色、下一步和未确认信息。",
+          "en": "Use this card. PaperBoat imports notes. NestPage drafts tasks. The team may send only after buyer admin approval. Price is pending. Ask AI for a buyer page and a partner post. Mark roles, next steps and unknowns.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有两类读者提示，换成可核对的功能卡后能查责任表述，未覆盖完整产品能力。",
+          "ref": 1
+        },
+        {
+          "zh": "以“根据卡片分别写两稿”为基线，第二版只增加“指出任务批准人，标出未知项”。用同一模型各跑一次，两稿各限 35 个英文词，保留四份输出。",
+          "en": "Use “Write both pieces from the card” as baseline. Add only “Name the task approver and flag unknowns.” Run both on the same model. Limit each piece to 35 English words and keep all four.",
+          "was": 1,
+          "now": 1,
+          "why": "原课有成对生成，固定模型与字数让两种提示更可比，一次采样仍有波动。",
+          "ref": 7
+        },
+        {
+          "zh": "隐藏提示词版本，请两名读者按相反顺序阅读四稿，各自写下谁能发送、需要何种确认和价格状态。逐项对照功能卡，记录原话与误读位置。",
+          "en": "Hide prompt labels. Have two readers read the four pieces in opposite orders. Ask who may send, what approval is needed and what is known about price. Check interpretations against the card and quote confusing wording.",
+          "was": 1,
+          "now": 1,
+          "why": "原稿已有两人复述，补足顺序和价格核对后可定位误解，小样本不能估算市场理解率。",
+          "ref": 10
+        },
+        {
+          "zh": "另把“纪要一导入就自动发送”插进伙伴稿作测试。请同伴定位这句与功能卡的冲突，恢复人工批准步骤，同步复核买家页，保留修订前后差异。",
+          "en": "Plant “Tasks go out automatically as soon as notes arrive” in a test partner post. Ask a peer to find the conflict, restore manual approval and recheck the buyer page. Save the diff.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿未指定跨稿纠错，预埋冲突可验修订流程，不能计作模型自然出错。",
+          "ref": 8
+        },
+        {
+          "zh": "每稿按事实、行动人、未知信息和字数各记一分。只有两稿各得四分且两位读者都能指出批准人，才送模拟复核。两版都不达标时保留失败原因。",
+          "en": "Give one point each for facts, actor, unknowns and length. Require four points per piece plus both readers naming the approver before mock review. Document failure if neither prompt passes.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原有四项评分缺送审条件，新增双稿和双读者门槛，分数仍只反映本次材料。",
+          "ref": 7
+        },
+        {
+          "zh": "把功能卡、两版提示、模型名、日期和四份匿名稿交给另一位编辑，请其独立重打分。将评分分歧与重新生成时出现的措辞差异分栏记录。",
+          "en": "Give another editor the card, both prompts, model name, date and four masked drafts. Ask for independent scores. Separate scoring disagreements from wording changes on a rerun.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "原课可交换模板，新增复评分歧与重跑记录，但没有固定采样参数或完整的运行环境。",
+          "ref": 12
+        },
+        {
+          "zh": "示例纪要只写“任务 T1，核对库存”。把真实客户、联系人和会议录音排除在输入外，复查两稿没有擅加客户引语，伙伴签批栏留空。",
+          "en": "Use only “Task T1, check stock” as a sample note. Exclude customer details, contacts and recordings. Check both drafts for invented customer quotes and leave real partner sign-off blank.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿用了虚构功能表，补上输入边界和签批空栏，仍未验证企业素材审批流程。",
+          "ref": 9
+        },
+        {
+          "zh": "锁定提示词，分开测试三张新卡，每张只改一个字段。依次改为主管批准、免费试用、仅可保存草稿。核对每组两稿有无串用上一张卡的事实。",
+          "en": "Freeze the prompt. Test three fresh cards separately, changing only one field per card. Try supervisor approval, a free trial and draft-only storage. Check both pieces for facts leaking across cards.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有三份新简报，换成权限和商业条件变式便于查串稿，仍不能代表全部发布场景。",
+          "ref": 7
+        },
+        {
+          "zh": "提交基线与推荐稿、两位读者的评分表和一条被删的承诺。答辩时定义首周激活率，用观察满七天的新试用账号作分母，分子只计期间首次批准任务的账号。",
+          "en": "Submit baseline and recommended copy, both score sheets and one removed promise. Define activation as the share of new trial accounts observed for seven full days that first approve a task within that window.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课答辩仅比较提示质量，加入观察窗口与分母可连接发布目标，尚无真实激活数据。",
+          "ref": 11
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titleZh": "联合发布的四项主张核查",
+      "title": "Four-claim launch audit",
+      "rounds": [
+        {
+          "zh": "你负责核准虚构产品“桥笺”的待审事实表。产品经理核实功能，分析员核实数字，伙伴代表决定公告能否采用。先给每类主张安排一名复核人和暂停条件。",
+          "en": "Own the draft evidence sheet for fictional BridgeNote. A product manager checks features, an analyst checks numbers and a partner reviews the announcement. Assign reviewers and hold conditions by claim type.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿列出待批项，增加分工能追查谁可解除暂停，未实际联系伙伴。",
+          "ref": 1
+        },
+        {
+          "zh": "把买家页“可起草任务，节省六成时间”和伙伴稿“任务自动发送，所有人都满意”交给 AI，要求只拆成四条主张并标出需查资料，判定由你保留。",
+          "en": "Give AI the buyer text “Drafts tasks, saves 60% of time” and partner text “Tasks send automatically, everyone is satisfied.” Request four claims and the evidence each needs. Reserve the verdicts yourself.",
+          "was": 1,
+          "now": 1,
+          "why": "原课能拆解四条主张，新稿把功能与数字分开，尚未检验视觉暗示。",
+          "ref": 8
+        },
+        {
+          "zh": "做三张虚构证据卡。A 记 40 名试用者，B 记 20 份问卷中 12 份满意，C 演示先起草再由管理员批准发送。保留原稿，标出缺失的工时基线。",
+          "en": "Build three fictional records. A lists 40 trial users. B shows 12 satisfied responses out of 20. C demonstrates drafting then admin approval before sending. Keep the original copy and mark the missing time baseline.",
+          "was": 1,
+          "now": 1,
+          "why": "原课有问卷基线，加入功能演示卡后可验证产品流程，仍没有节时观测。",
+          "ref": 8
+        },
+        {
+          "zh": "不看模型意见，手算回应率与回应者满意率，逐句列出证据卡号、片段和判定。请同伴解释为什么满意率恰好也是六成仍无法推知节时数字的来源。",
+          "en": "Calculate response and respondent satisfaction rates independently. Mark evidence IDs, passages and verdicts per claim. Ask a peer why a matching 60% satisfaction rate cannot establish where the time-saving figure came from.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已要求手算，新增按卡逐句定位能发现测量对象错配，仍未消除无回应偏差。",
+          "ref": 8
+        },
+        {
+          "zh": "新增勘误 D，确认有两份满意答卷重复，试用人数不变。重算两个比例，标记旧数字失效。从两稿删去节时与全员满意说法，补上人工批准并重新送审。",
+          "en": "Add correction D. Two positive responses were duplicates and trial enrollment is unchanged. Recalculate both rates and retire old values. Remove time savings and universal satisfaction. Restore human approval in both drafts and resubmit for mock review.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有去重纠错，增加双稿统一更新可查旧数字残留，勘误本身仍为给定条件。",
+          "ref": 12
+        },
+        {
+          "zh": "四条原始主张都须有证据定位或缺证标记，保留的数字须能复算。两稿任一仍暗示自动发送或节时，立即退回。另列待签批项，核验通过只表示可以送审。",
+          "en": "Require a source location or missing-evidence flag for each original claim. Recompute every retained figure. Return either piece if it implies automatic sending or time savings. List open sign-offs separately from factual clearance.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿缺少退回标准，增加明示和暗示两种检查，未覆盖不同地区的宣传要求。",
+          "ref": 8
+        },
+        {
+          "zh": "把 A 至 D、四条编号主张、修订记录和公式交给另一位编辑。请其从最初的 40 人独立还原更正后的回应率，把两版百分比差异定位到具体记录。",
+          "en": "Hand off A through D, four claim IDs, edits and formulas. Ask an editor to reproduce the corrected response rate from the original 40 users and trace percentage changes to individual records.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原作品能追溯出处，新增独立复算路径方便发现漏改，尚未比较多名审核员的一致性。",
+          "ref": 12
+        },
+        {
+          "zh": "给模型的勘误只写重复数量与类别，不放答卷原文。发布页只保留汇总值、样本范围和人工批准条件，检查伙伴稿没有虚构署名、引语或签字。",
+          "en": "Give AI only duplicate counts and category, with no survey text. Keep aggregates, sample scope and manual approval conditions in public copy. Check the partner draft for fabricated names, quotes or signatures.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "原始材料已用汇总数，新增输入和展示边界，未核对谁能访问原始勘误和审核记录。",
+          "ref": 9
+        },
+        {
+          "zh": "新试用账号 01 至 10 中，01 至 08 已观察满七天。首周批准事件的账号依次是 01、02、01、04、09。按账号去重，计算完整观察组激活率，说明排除项。",
+          "en": "Trial accounts 01 to 08 of ten have a full seven days of observation. First-week approvals came from 01, 02, 01, 04 and 09. Deduplicate by account, compute activation for the complete cohort and justify exclusions.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿只有满意度口径，新增观察不足情形检验分母迁移，模拟数据不能推断营销效果。",
+          "ref": 11
+        },
+        {
+          "zh": "用一页图并列初稿、四条证据判定和两份修订稿。答辩时说明为什么同样的六成不能描述节时，并列出若要宣传节时还需采集的人工与辅助耗时。",
+          "en": "Show the originals, four verdicts and both corrected drafts on one page. Explain why the original 60% cannot describe time saved. Specify manual and assisted timing records needed to support a future claim.",
+          "was": 0.5,
+          "now": 1,
+          "why": "课内幻灯片未列后续取证计划，补齐工时对照才便于答辩，实际收益仍未知。",
+          "ref": 8
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "titleZh": "单人自审与双编辑的发布对照",
+      "title": "Self-edit versus second-editor launch trial",
+      "rounds": [
+        {
+          "zh": "你是联合发布的编辑负责人，决定采用 AI 自审还是独立 AI 复审。让产品经理确认功能表，伙伴代表保留发布批准权，盲评员只标事实错误，不代表伙伴签字。",
+          "en": "As launch editor, choose self-review or a separate AI editor. The product manager verifies features, the partner retains sign-off and the blind reviewer only flags factual errors.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原作业有流程选择，补上送审与签批职责后可查越权，仍没有真实合作方。",
+          "ref": 1
+        },
+        {
+          "zh": "先通读后续规则再运行。每卡每路只调用两次模型。甲由写手起草后自审，乙另起会话起草再给新编辑复核。保留两稿，交由同伴盲评。",
+          "en": "Read the full protocol first. Use two calls per card per workflow. In A a writer drafts and self-edits. In B a new writer drafts and a fresh editor reviews. Keep all texts for blind review.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已限定调用次数，明确隔离会话便于检查上下文污染，无法控制全部模型波动。",
+          "ref": 7
+        },
+        {
+          "zh": "用虚构“舟记”四张卡分别写买家页、伙伴稿、演示说明和问答。四卡共用“导入纪要、起草任务、管理员批准后才能发送”，另各加一项限定并锁定答案。",
+          "en": "Write a buyer page, partner post, demo and FAQ for fictional BoatNotes. Every card says notes import, tasks are drafted and sending requires admin approval. Add one distinct constraint per card and lock the answer key.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "原课已有四组配对，新增统一批准条件便于比较，限定项由学生自定，无法保证各组之间难度相当。",
+          "ref": 7
+        },
+        {
+          "zh": "给八份终稿随机编号，盲评者对照功能表逐条标记漏写、无据新增和保留。再翻回八份初稿，区分原有错误、已修复错误和编辑新引入的错误。",
+          "en": "Randomize IDs on the eight final texts. Have the reviewer mark omissions, inventions and retained facts against the sheet. Open the eight drafts afterward to separate persistent, corrected and newly introduced errors.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有盲审，新增前后错误分类能定位编辑贡献，单人标注仍可能误判。",
+          "ref": 7
+        },
+        {
+          "zh": "选一份误称自动发送的伙伴稿，若无则另造并标注预埋。让两种编辑分别纠正同一稿，人工复查是否恢复批准步骤。将这次补测与主试验分开计次。",
+          "en": "If neither workflow promises automatic sending, plant that error in a labeled partner draft. Otherwise reuse a faulty draft. Give both editors the same text and check for restored approval. Count this retest separately.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿要求删除越权承诺，增加同源坏稿补测用于判断纠错能力，预埋错不能计为自然缺陷。",
+          "ref": 8
+        },
+        {
+          "zh": "先写选择规则。每路四份终稿都须保留人工批准且没有自动发送承诺。若两路都过关，比较遗漏与无据新增的总数，同数则不判胜。都失败就退回人工。",
+          "en": "Precommit the decision rule. Each workflow needs all four final texts to retain approval and avoid automatic sending claims. Among passing workflows, prefer fewer omissions plus inventions. Call a tie on equal totals, or return both failures to a human.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有误差计数，新增关键承诺否决项和平局规则，其他错误仍按相同权重计分。",
+          "ref": 7
+        },
+        {
+          "zh": "把四张卡、统一指令、模型版本、盲号表和调用日志交给复核人。核对主试验共 16 次调用，按稿号追查一处关键改动、遗留错误或正确保留的事实。",
+          "en": "Share cards, common instructions, model version, blind ID key and call logs with a reviewer. Verify 16 main calls. Trace a key edit, persistent error or correctly retained fact by draft ID.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原作业有调用总量，补齐盲号与版本有助复算，日志只记录本次运行。",
+          "ref": 12
+        },
+        {
+          "zh": "独立编辑只收本卡、初稿与统一指令，不看另一路输出或答案。把示例纪要换成虚构任务号，删除真实标识和背书，复核人保管盲号表直至评分锁定。",
+          "en": "Give the second editor only its card, draft and common instructions. Withhold the other run and answer key. Replace notes with fictional task IDs, remove identifiers and endorsements, and keep the ID key sealed until scoring ends.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课区分写手与编辑，新增输入清单和盲号保管人减少泄题，仍未测工具的数据留存。",
+          "ref": 9
+        },
+        {
+          "zh": "只把买家卡改为“管理员批准后还需项目负责人确认”。按原调用预算让两路重写这一卡，另记四次调用，查是否漏掉第二次确认或错误改动其他功能。",
+          "en": "Change only the buyer card to require project owner confirmation after admin approval. Rerun both workflows for this card, logging four extra calls. Check for a missing second approval or unrelated feature changes.",
+          "was": 1,
+          "now": 1,
+          "why": "原课有单卡变式，换为双重批准能检查例外保留，仍只有一个变更样本。",
+          "ref": 7
+        },
+        {
+          "zh": "交付买家页、伙伴稿、四组盲评表及流程建议。用一条修订证据答辩，并写出首周指标，观察满七天的新试用账号中有多少在期内首次批准任务。",
+          "en": "Deliver the buyer page, partner post, four paired score sheets and workflow recommendation. Defend one edit. Define the seven-day share of fully observed new trial accounts approving their first task.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿缺首周指标，补入分母和观察期后便于提出跟踪计划，文案质量不能证明激活提升。",
+          "ref": 11
+        }
+      ]
+    }
+  ]
+}

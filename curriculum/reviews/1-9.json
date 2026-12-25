@@ -1,0 +1,31 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "完成指南后，单凭写满模板仍无法判定 Q8 转交是否安全。",
+  "source": "https://www.cmu.edu/teaching/assessment/assesslearning/rubrics.html",
+  "finding": "卡内基梅隆大学将评量标准和可观察表现分开。这里把交班判据绑定到实际草稿与岗位责任。",
+  "change": "给交班指南加三条可逐行验证的验收问题。",
+  "check": "能分别确认来源时点、邀请权限和通行复核。",
+  "next": "回头看第 5 项时，电话排班是否落到了服务台实践？",
+  "patch": {
+    "criteria": [
+      [
+        "Each of four drafts has a correction, dated or identified source and named reviewing role.",
+        "四份原稿各有修正、可定位的来源或时间、具体复核岗位。"
+      ],
+      [
+        "The Q8 log records the hold, Q7 discrepancy, coordinator check and a way to challenge the decision.",
+        "Q8 日志记下暂停、Q7 差异、协调员核查及提出异议的办法。"
+      ],
+      [
+        "My reply separates the move to C from route verification and offers follow-up without exposing a roster.",
+        "答复把迁至 C 与路线核实分开，提供回访且未披露名单。"
+      ]
+    ]
+  }
+}

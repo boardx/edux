@@ -1,0 +1,82 @@
+import {chromium} from 'playwright-core'
+import assert from 'node:assert/strict'
+import {mkdirSync} from 'node:fs'
+const base=process.argv[2]||'http://127.0.0.1:24183'
+const local=base==='http://127.0.0.1:24183'
+if(!local&&!['https://edux.us'].includes(base)&&!/^https:\/\/education-x\.[a-z0-9-]+\.workers\.dev$/.test(base))throw new Error('Unexpected origin')
+mkdirSync('.local',{recursive:true})
+const browser=await chromium.launch({channel:'chrome',headless:true})
+const errors=[]
+try{
+ const page=await browser.newPage({viewport:{width:1440,height:1040}})
+ page.setDefaultTimeout(6500)
+ page.on('pageerror',err=>{console.error(err.message);errors.push(err.message)})
+ page.on('console',msg=>{if(msg.type()==='error')console.error(msg.text())})
+ const click=s=>page.locator(s).first().click()
+ const shot=async name=>{await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:'.local/'+name+'.png'})}
+ await page.goto(base,{waitUntil:'networkidle'})
+ await shot('desktop')
+ assert.equal(await page.locator('.card').count(),12)
+ await click('[data-topic="-2"]')
+ assert.equal(await page.textContent('#match'),'20 courses')
+ await click('[data-topic="-1"]')
+ await click('[data-save="1"]');await click('.savednav');await click('#body .row')
+ await page.waitForSelector('details')
+ assert.equal(await page.locator('details').count(),8)
+ await click('details:nth-of-type(2)>summary')
+ const download=page.waitForEvent('download')
+ await click('a[download]')
+ assert.match((await download).suggestedFilename(),/EX001-teacher/)
+ await click('#close')
+ await click('#filters')
+ await page.check('#kit')
+ assert.equal(await page.textContent('#match'),'20 courses')
+ await page.selectOption('#topic','9')
+ assert.equal(await page.locator('.card').count(),2)
+ await click('[data-reset]')
+ await page.fill('#search','AI 文献检索')
+ assert.equal(await page.locator('.card').count(),1)
+ await page.fill('#search','')
+ await click('.hero a[href="#planner"]')
+ await click('[data-example]')
+ await page.selectOption('#weeks','8')
+ await click('[type=submit]')
+ await page.waitForSelector('#download',{timeout:29000})
+ assert.equal(await page.locator('.section').count(),2)
+ assert.match(await page.textContent('.section h3'),/EX011/)
+ console.log('Plan:',(await page.textContent('#body .inset')).slice(0,250))
+ assert.match(await page.textContent('#body'),/Bay College/)
+ await shot('plan')
+ await click('#close')
+ await click('nav a[href="#universities"]')
+ if(local){
+  await page.fill('#institution','Fictional pilot campus')
+  await page.fill('#email','pilot@example.org')
+  await page.check('input[name=consent]')
+  await click('button[type=submit]')
+  await page.getByText('Request received').waitFor()
+ }
+ await click('#close')
+ await page.setViewportSize({width:390,height:844})
+ await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}))
+ await shot('mobile')
+ await click('#menu');await click('nav a[href="#paths"]');await click('.row')
+ await page.waitForSelector('#body .vote')
+ await shot('mobile-course')
+ if(local){
+  await click('[data-feedback=positive]')
+  await page.getByText('Thank you for the feedback.').waitFor()
+ }
+ await click('#close');await click('#language')
+ await page.locator('html[lang=zh] .card').first().waitFor()
+ for(const width of [320,390,710,820,1024,1280]){
+  await page.setViewportSize({width,height:900})
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+width)
+ }
+ await shot('zh')
+ await page.goto(base+'/#pilot',{waitUntil:'networkidle'})
+ await page.waitForFunction(()=>document.querySelectorAll('.card').length===20)
+ assert.equal(await page.locator('.card').count(),20)
+ assert.deepEqual(errors,[])
+ console.log('Browser checks passed',base)
+}finally{await browser.close()}

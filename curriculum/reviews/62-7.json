@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    8
+  ],
+  "problem": "已能重算小计，但第 9 题回到初审两票，容易以为员工回执也丢了。",
+  "source": "https://openrefine.org/docs/manual/facets",
+  "finding": "OpenRefine 提醒筛选导出可能只含命中行。模拟把回执前、后和全表分清。",
+  "change": "增加时间基准与漏行排查。",
+  "check": "能还原初审两张、回执后一张、原件七行三种口径。",
+  "next": "能给交班人留下重算线索吗？",
+  "patch": {
+    "edits": [
+      {
+        "step": 9,
+        "goal": [
+          "Rewind to before staff confirmed D. The review queue then had D and E. The raw import has seven rows. Filtered tables contain visible rows. Archives retain history. Extracted operations can be reused.",
+          "回到员工确认 D 之前。当时待核的是 D、E。原件有七行，筛选表仅含可见行，归档保留历史，提取的操作可复用。"
+        ]
+      }
+    ],
+    "rescue": [
+      [
+        "Check the row number before the weight. A retransmission preserves both raw rows. Only one contributes to the subtotal.",
+        "先核对行号再核对重量。重传时两行原件都保留，只让一行贡献小计。"
+      ],
+      [
+        "Only two rows in a full export? Check active filters, clear them on the source view and verify all seven rows. A queue after S5 should contain only E.",
+        "完整导出却只有两行？检查原始视图筛选，清除后核对七行。S5 回执到达后，待核队列应只剩 E。"
+      ]
+    ]
+  }
+}

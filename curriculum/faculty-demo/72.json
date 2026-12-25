@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Enter a row in a spreadsheet and compare titles, calendar dates and room names.",
+    "能在电子表格中录入一行，并比较标题、日期和房间名称。"
+  ],
+  "outcomes": [
+    [
+      "Trace AI fields for A–J to their original phrases and flag unresolved dates or missing rooms without guessing.",
+      "逐项追溯 A 至 J 的 AI 提取值，标记有歧义的日期和缺失的房间，保留待核状态。"
+    ],
+    [
+      "Compare normalized title, date and room to link each duplicate to the first matching listing.",
+      "用统一格式的标题、日期和房间查重，把每条重复稿关联至最早的匹配稿。"
+    ],
+    [
+      "Link I to the revision of F, distinguish Ari’s verification from Noor’s approval and test the sheet without a signature.",
+      "把 I 关联到 F 修订版，区分 Ari 的核实与 Noor 的批准，并测试删去署名后的流程。"
+    ]
+  ],
+  "standard": [
+    "Keep all ten notes and AI drafts. D, E and J must point to earlier submissions. Count one approval on corrected F. Record a peer’s attempt to pass an unsigned copy, its outcome and the next owner.",
+    "保留十条原件和 AI 草稿，D、E、J 须指向较早的稿件。修订版 F 只计一次批准。记录同伴以无署名副本尝试放行的结果及后续负责人。"
+  ],
+  "boundary": [
+    "AI may extract draft fields. You compare source wording, route each item and demonstrate the approval check on a copy. Only the designated editor can approve in this simulation.",
+    "AI 可草拟字段。你负责核对原文、分派稿件，并用副本演示审批检查。演练中只有指定编辑有批准权。"
+  ],
+  "transfer": [
+    "Next week two clubs submit the same event on the same date in different rooms. A later correction changes one room to match. How will you preserve both originals and prevent a second release?",
+    "一周后，两社团提交同名、同日但不同室的活动，后续更正使房间也相同。如何保留两份原稿并防止重复发布？"
+  ],
+  "evidence": {
+    "url": "https://www.w3.org/TR/prov-overview/",
+    "title": "W3C · PROV-Overview",
+    "finding": [
+      "W3C’s provenance model connects data, the activities that produced them and the people involved. A correction can therefore retain its source, revision and reviewer.",
+      "W3C 的溯源模型把数据、生成数据的活动与相关人员联系起来。更正记录据此可保留来源、修订过程和核验人。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "B says “Clay Night, 05/06/27, Studio B.” Contributors use different date conventions. The desk accepts written months or year-month-day dates only. Choose the route preserving uncertainty.",
+        "B 稿写“Clay Night，05/06/27，Studio B”。投稿者日期习惯不同，只接受写明月份或年在前的标准日期。 选择能保留不确定性的处理方式。"
+      ],
+      "options": [
+        [
+          "Set 6 May 2027",
+          "填2027年5月6日"
+        ],
+        [
+          "Set 5 June 2027",
+          "填2027年6月5日"
+        ],
+        [
+          "Keep date blank and request a written month",
+          "日期留空，请对方写明月份"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "Both readings are possible. Recording either as certain could send visitors on the wrong day.",
+        "两种解读都可能成立。擅自确定日期可能让访客跑错日子。"
+      ]
+    },
+    {
+      "stem": [
+        "A second operator removes Noor’s name from a test copy of approved F. Named approval is mandatory. Nothing is published during the rehearsal. Choose the correct outcome and diagnostic action.",
+        "第二位操作员在测试副本中删掉已批准 F 上的 Noor 姓名。具名审批为必需，演练中不实际发布。 选择正确结果和排查动作。"
+      ],
+      "options": [
+        [
+          "Keep F cleared because the date is confirmed",
+          "日期已确认，维持 F 通过"
+        ],
+        [
+          "Block clearance and inspect the edit history",
+          "阻止放行并查阅编辑历史"
+        ],
+        [
+          "Restore the name from AI memory",
+          "让 AI 凭记忆恢复姓名"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "The missing name must stop clearance. Checking the edit trail identifies the change without fabricating authority.",
+        "署名缺失就应阻止放行。查编辑轨迹能找出改动且不虚构授权。"
+      ]
+    },
+    {
+      "stem": [
+        "AI guessed 8 July for F. A later message confirms 8 July. Can the original guess now count as verified at intake?",
+        "AI 为 F 猜了 7 月 8 日，后续消息确认该日。最初的猜测能算收件时已核实吗？"
+      ],
+      "options": [
+        [
+          "Preserve the guess and log a later verification.",
+          "保留猜测，另记后续核实。"
+        ],
+        [
+          "Mark the original as verified from the start.",
+          "从一开始就标为已核实。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "The date matches by chance. Attach the later source and reviewer to the revision so the evidence timeline survives.",
+        "猜中了日期也要在修订版关联后来的来源和核实人，保留证据产生的先后顺序。"
+      ]
+    },
+    {
+      "stem": [
+        "K arrived first — Glass, 3 April 2027, Bay A. L says Glass, 03/04/27, bay a. The sender now confirms 2027-04-03 for L. What follows?",
+        "K 先到，Glass，2027年4月3日，Bay A。L 为 Glass，03/04/27，bay a。投稿者刚确认 L 的日期为 2027-04-03。下一步呢？"
+      ],
+      "options": [
+        [
+          "Link the confirmation, then hold L against K.",
+          "关联确认信息，并将 L 关联 K 暂缓。"
+        ],
+        [
+          "Send L for independent approval now that its date is clear.",
+          "日期明确后把 L 独立送审。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Both normalize to Glass, 2027-04-03, Bay A. The clarification resolves the date and reveals a later duplicate.",
+        "两条都可统一为 Glass、2027-04-03、Bay A。日期补明确后才发现后到稿重复。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    7,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "目标明确后，第 2 题仍直接问相对增幅。25% 与 10% 之差可能被写成高 15%。",
+  "source": "https://service-manual.ons.gov.uk/content/numbers/percentages",
+  "finding": "ONS 将两个百分比相减的结果称为百分点。用另一组模拟比例示范三种说法。",
+  "change": "示范百分点、相对增幅和倍数，并给迁移问题指定基准。",
+  "check": "能区分高 150% 和高 15 个百分点。",
+  "next": "能解释为何截断轴会出错吗？",
+  "patch": {
+    "worked": [
+      [
+        "At two other stops, 2 of 20 and 4 of 20 attempts failed. Is the second rate 10% higher?",
+        "另两站分别有 2/20 和 4/20 次失败。第二站的失败率高 10% 吗？"
+      ],
+      [
+        "The rates are 10% and 20%. Subtract for a gap of 10 percentage points. Divide by the first rate for a ratio of 2. The relative increase is (2 − 1) × 100% = 100%.",
+        "两站分别为 10% 和 20%。相减差 10 个百分点。后者除以前者等于 2 倍，相对增幅为（2 − 1）× 100% = 100%。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 2,
+        "transfer": [
+          "Using Hill as the baseline, how many times as high is the Dock rate? What percent higher is it?",
+          "以 Hill 为基准，Dock 失败率是它的几倍？相对高百分之几？"
+        ]
+      }
+    ]
+  }
+}

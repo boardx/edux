@@ -1,0 +1,626 @@
+{
+  "id": 46,
+  "comparator": {
+    "name": "Ask Questions to Make Data-Driven Decisions · Google, Coursera",
+    "url": "https://www.coursera.org/learn/ask-questions-make-decisions",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Google also teaches spreadsheets and stakeholder communication. Here you design one investigation. The two-hour field visit is planned, not performed.",
+      "Google 还训练表格操作和与相关方沟通。本课只设计一次调查，两小时观察是计划中的预算，不要求实际到场。"
+    ]
+  },
+  "project": [
+    "Draw three branches from the gate data. For each write a prediction, an observable and what would change your mind. Attach a two-hour schedule and one AI claim you rejected.",
+    "根据门禁数据画出三条解释路径。各写下预测、可观测量、改变看法的条件。附两小时观察安排和一条被你否决的 AI 说法。"
+  ],
+  "projectMinutes": 32,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 4,
+      "title": [
+        "Check the turnstile",
+        "门禁究竟数了什么"
+      ],
+      "goal": [
+        "Our fictional library logged 60 entries and 40 loans last week, then 90 entries and 30 loans. AI blames students losing interest.",
+        "模拟图书馆上周进馆 60 次，借阅 40 次。本周进馆 90 次，借阅 30 次。AI 认为大家失去了兴趣。"
+      ],
+      "task": [
+        "Keep only statements the counters establish.",
+        "只留下计数器能证明的事。"
+      ],
+      "items": [
+        [
+          "Entries rose by 30",
+          "进馆记录增加 30 次"
+        ],
+        [
+          "30 new readers joined",
+          "新增 30 名读者"
+        ],
+        [
+          "Loans fell by 10",
+          "借阅量减少 10 次"
+        ],
+        [
+          "Reading time fell",
+          "阅读时间缩短"
+        ]
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Which quantities were actually observed?",
+        "记录了哪些量？"
+      ],
+      "why": [
+        "90 − 60 = 30 and 40 − 30 = 10. A repeat visit can generate another record without a new reader.",
+        "90 − 60 = 30，40 − 30 = 10。一个人多次进馆也会新增记录。"
+      ],
+      "transfer": [
+        "What would measure interest directly?",
+        "怎样才能直接了解兴趣？"
+      ],
+      "source": {
+        "name": "IMLS · Public Libraries Survey 2024, Appendix E",
+        "url": "https://www.imls.gov/sites/default/files/2026-06/PublicLibrariesSurvey_FiscalYear2024_DataDocumentationandUsersGuide.pdf#page=83",
+        "finding": [
+          "Survey item 501 distinguishes reported visits and how they were counted or estimated.",
+          "调查的 501 项记录到访次数，还区分实际计数和估计。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "title": [
+        "Restore the first rate",
+        "还原第一周比率"
+      ],
+      "goal": [
+        "Last week there were 40 loans for 60 entries. The dashboard shows loans per 30 entries.",
+        "上周 60 次进馆、40 次借阅。面板用每 30 次进馆对应的借阅量。"
+      ],
+      "task": [
+        "Set the meter to last week’s equivalent.",
+        "把仪表调到上周的等效值。"
+      ],
+      "answer": [
+        20
+      ],
+      "hint": [
+        "How many groups of 30 fit into 60?",
+        "60 里面有几组 30？"
+      ],
+      "why": [
+        "40 ÷ 60 × 30 = 20. Entering 40 doubles the true rate.",
+        "40 ÷ 60 × 30 = 20。直接填 40 会高估一倍。"
+      ],
+      "transfer": [
+        "Why can loans per entry exceed one?",
+        "为什么平均每次进馆可以借阅超过一本？"
+      ],
+      "source": {
+        "name": "OpenStax · Ratios and Rate",
+        "url": "https://openstax.org/books/prealgebra/pages/5-6-ratios-and-rate",
+        "finding": [
+          "A rate compares two different units. Keep both units visible when scaling.",
+          "率比较不同单位的量。换算时要保留两边单位。"
+        ]
+      },
+      "range": [
+        0,
+        40,
+        8
+      ],
+      "unit": [
+        "loans",
+        "次借阅"
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Open three lines of inquiry",
+        "拆开三种假设"
+      ],
+      "goal": [
+        "The director wants independent checks of three AI explanations. Each observation station can be used once.",
+        "馆长想核查 AI 的三种解释。每个观察站只能分配一次。"
+      ],
+      "task": [
+        "Match the mechanism to its most direct check.",
+        "将假设与最直接的检查相连。"
+      ],
+      "items": [
+        [
+          "Double counting",
+          "门禁重复计数"
+        ],
+        [
+          "Study-only visits",
+          "只自习不借书"
+        ],
+        [
+          "Books unavailable",
+          "书籍不可借"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        1
+      ],
+      "hint": [
+        "Where would each mechanism leave a trace?",
+        "每种机制会在哪里留下痕迹？"
+      ],
+      "why": [
+        "Compare crossings with logs, count occupied desks, and check requested titles. A full desk alone cannot prove intent.",
+        "对照过闸与日志、数桌位、抽查指定书目。有人坐不能证明其意图。"
+      ],
+      "transfer": [
+        "Which two explanations could occur together?",
+        "哪两种解释可能同时成立？"
+      ],
+      "source": {
+        "name": "Library Assessment Conference · Space use",
+        "url": "https://www.libraryassessment.org/wp-content/uploads/bm~doc/proceedings-2016.pdf#page=69",
+        "finding": [
+          "Door and loan counts give limited information about how patrons use specific spaces.",
+          "仅凭门禁和借阅量难以看出人们如何利用馆内不同空间。"
+        ]
+      },
+      "targets": [
+        [
+          "Desk survey",
+          "桌位观察"
+        ],
+        [
+          "Shelf audit",
+          "书架核查"
+        ],
+        [
+          "Gate tally",
+          "门禁对数"
+        ]
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Preserve the audit trail",
+        "保留核查依据"
+      ],
+      "goal": [
+        "Before comparing the two weeks, remove duplicate sensor events. The audit requires a frozen original and approval of a duplicate list.",
+        "比较前需排除重复信号。审计要求保留冻结原件，并先批准重复清单。"
+      ],
+      "task": [
+        "Order the steps so each input exists before use.",
+        "按每步所需的前置条件排序。"
+      ],
+      "items": [
+        [
+          "Approve the list",
+          "批准清单"
+        ],
+        [
+          "Calculate on the filtered copy",
+          "在过滤后的副本计算"
+        ],
+        [
+          "Freeze raw logs",
+          "冻结原始日志"
+        ],
+        [
+          "Flag possible duplicates on a copy",
+          "在副本标出疑似重复项"
+        ]
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "hint": [
+        "What could you recover if a flag was wrong?",
+        "标错时靠什么复原？"
+      ],
+      "why": [
+        "Keep the original, flag candidates, approve and then calculate. Premature deletion loses the evidence behind the change.",
+        "先留原件，再标记、批准、重算。过早删除会失去修订依据。"
+      ],
+      "transfer": [
+        "What makes two entries distinct?",
+        "什么能证明两条记录确实不同？"
+      ],
+      "source": {
+        "name": "UK Government · Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+        "finding": [
+          "Uniqueness concerns unintended duplication. Define what a record represents before deduplicating.",
+          "唯一性关注重复记录，去重前要先界定一条记录代表什么。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Challenge the conclusion",
+        "反驳仓促的结论"
+      ],
+      "goal": [
+        "AI says every reader borrowed less because loans per entry fell. There is no individual-level history.",
+        "AI 说人均每次借阅量下降说明每个读者都少借了。没有个人历史记录。"
+      ],
+      "task": [
+        "What can the library publish?",
+        "图书馆能发布哪句？"
+      ],
+      "items": [
+        [
+          "Every reader borrowed less",
+          "每人都借得更少"
+        ],
+        [
+          "The recorded aggregate rate fell",
+          "按记录计算的总体比率下降"
+        ],
+        [
+          "Newcomers avoided borrowing",
+          "新人不喜欢借书"
+        ]
+      ],
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Can two different populations produce the same totals?",
+        "不同人群能产生相同总数吗？"
+      ],
+      "why": [
+        "Aggregate rates cannot tell you whether any given reader changed behaviour.",
+        "总体比率无法说明某个读者是否改变了行为。"
+      ],
+      "transfer": [
+        "Give an example with just two readers.",
+        "用两名读者举一个反例。"
+      ],
+      "source": {
+        "name": "Penn State · Ecologic designs",
+        "url": "https://online.stat.psu.edu/stat507/Lesson07",
+        "finding": [
+          "Group-level observations cannot in general establish an association for individuals.",
+          "群体层面的观察通常无法确认个体层面的关联。"
+        ]
+      },
+      "effects": [
+        [
+          "You assign a change to every individual.",
+          "你把变化分配给了每个人。"
+        ],
+        [
+          "The claim stays at the level measured.",
+          "结论留在计量的层面。"
+        ],
+        [
+          "There is no newcomer flag in the data.",
+          "数据没有新读者标记。"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "title": [
+        "Repair the denominator",
+        "修正分母"
+      ],
+      "goal": [
+        "Week two had 30 loans and 90 gate records. An audit confirms 30 duplicate signals. Keep the original 30 loans.",
+        "第二周借阅 30 次、门禁 90 条。核查发现 30 条重复信号。借阅仍为 30 次。"
+      ],
+      "task": [
+        "Set loans per 30 genuine entries after correction.",
+        "设定修正后每 30 次真实进馆的借阅量。"
+      ],
+      "answer": [
+        15
+      ],
+      "hint": [
+        "Only one count changes.",
+        "只需改动一个量。"
+      ],
+      "why": [
+        "30 ÷ (90 − 30) × 30 = 15. This narrows the gap from 20 but does not eliminate it.",
+        "30 ÷ (90 − 30) × 30 = 15。与上周 20 的差距缩小，仍未消失。"
+      ],
+      "transfer": [
+        "What else might account for five missing loans?",
+        "什么还可能解释少掉的五次借阅？"
+      ],
+      "source": {
+        "name": "Open University · Data analysis",
+        "url": "https://www.open.edu/openlearn/science-maths-technology/data-analysis-visualisations-excel/content-section-overview",
+        "finding": [
+          "The course emphasizes structuring and aggregating data before interpretation.",
+          "课程强调先组织、汇总数据，再解释信息。"
+        ]
+      },
+      "range": [
+        0,
+        30,
+        10
+      ],
+      "unit": [
+        "loans",
+        "次借阅"
+      ]
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "Match the time slots",
+        "控制时段"
+      ],
+      "goal": [
+        "Desk occupancy differs by shift and by exam week. Compare two library branches to investigate a possible seating effect.",
+        "桌位占用随时段和考试周变化。比较两座分馆，调查座位影响。"
+      ],
+      "task": [
+        "Select the two controls for these known differences.",
+        "选出控制上述两种已知差异的做法。"
+      ],
+      "items": [
+        [
+          "Match clocks",
+          "匹配时段"
+        ],
+        [
+          "Choose the busiest slot per branch",
+          "各馆单独选最忙时段"
+        ],
+        [
+          "Visit only the quieter branch",
+          "只访问较安静的分馆"
+        ],
+        [
+          "Match exam status",
+          "匹配是否考试周"
+        ]
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "hint": [
+        "Which factors should stay alike across branches?",
+        "哪些条件应保持相同？"
+      ],
+      "why": [
+        "Compare the same shift and academic period. Different peak hours can introduce a new difference.",
+        "同一时段和同类教学周期才好比较。各自高峰可能引入新的差异。"
+      ],
+      "transfer": [
+        "What remains uncontrolled?",
+        "还有什么未控制？"
+      ],
+      "source": {
+        "name": "NIST · Randomized blocks",
+        "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+        "finding": [
+          "A block holds a nuisance factor such as time of day as constant as possible.",
+          "区组尽量把时段等干扰因素保持一致。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 6,
+      "title": [
+        "Name the evidence",
+        "分清证据类型"
+      ],
+      "goal": [
+        "Label each part of a proposed test before sending it to AI.",
+        "把测试的组成部分标好，再交给 AI 审阅。"
+      ],
+      "task": [
+        "Match each part with its role.",
+        "把每个部分与其作用配对。"
+      ],
+      "items": [
+        [
+          "Show or hide seat signs",
+          "展示或撤下座位标牌"
+        ],
+        [
+          "Count seats taken",
+          "数被使用的座位"
+        ],
+        [
+          "Use the same room",
+          "固定房间"
+        ]
+      ],
+      "answer": [
+        1,
+        2,
+        0
+      ],
+      "hint": [
+        "What changes by design? What gets measured?",
+        "什么被主动改变，什么被测量？"
+      ],
+      "why": [
+        "Signs are manipulated, use is measured and the room stays fixed. Measuring the signs alone cannot show behavioural change.",
+        "标牌是操纵项，使用情况是测量项，房间固定。只看标牌无法判断行为变化。"
+      ],
+      "transfer": [
+        "What if lighting changes too?",
+        "照明也变化会怎样？"
+      ],
+      "source": {
+        "name": "NIST · Experimental design",
+        "url": "https://www.itl.nist.gov/div898/handbook/pri/section1/pri11.htm",
+        "finding": [
+          "An experiment changes process inputs to observe a response variable.",
+          "实验改变输入，观察响应变量的变化。"
+        ]
+      },
+      "targets": [
+        [
+          "Control",
+          "保持不变"
+        ],
+        [
+          "Intervention",
+          "干预"
+        ],
+        [
+          "Outcome",
+          "结果"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Spend the two hours",
+        "用好两小时"
+      ],
+      "goal": [
+        "The gate is validated. You have 120 minutes to distinguish full study desks from a shelf shortage. Each station needs 60 minutes.",
+        "门禁已核验。你有 120 分钟区分自习桌满与书籍短缺。每站需 60 分钟。"
+      ],
+      "task": [
+        "Choose the plan covering both explanations.",
+        "选择覆盖两个解释的方案。"
+      ],
+      "items": [
+        [
+          "Two desk surveys",
+          "两次桌位观察"
+        ],
+        [
+          "Gate and shelf",
+          "门禁和书架"
+        ],
+        [
+          "Desk and shelf",
+          "桌位和书架"
+        ]
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Which explanation has no test yet?",
+        "哪种解释还没有对应的测量？"
+      ],
+      "why": [
+        "One hour per station fits the budget. A snapshot can test predictions, not establish the reason for the weekly trend.",
+        "每站一小时符合预算。快照能检验预测，无法确认周趋势的成因。"
+      ],
+      "transfer": [
+        "How could the observation order bias this comparison?",
+        "观察顺序如何影响对比？"
+      ],
+      "source": {
+        "name": "Penn State · Collecting data",
+        "url": "https://online.stat.psu.edu/stat200/Lesson01",
+        "finding": [
+          "Observational work records what happens without assigning treatment. Causal conclusions require additional support.",
+          "观察性研究不分配处理条件。因果结论需要更多依据。"
+        ]
+      },
+      "effects": [
+        [
+          "Shelf shortages remain invisible.",
+          "看不到书架短缺。"
+        ],
+        [
+          "You spend half the window reverifying the gate.",
+          "一半时间用于重复核验门禁。"
+        ],
+        [
+          "Each explanation now faces a distinct observation.",
+          "两个解释都有各自的观测量。"
+        ]
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Commit before observing",
+        "先承诺再观察"
+      ],
+      "goal": [
+        "Your team wants a test that can overturn its favorite AI explanation. The public plan must list predictions and its rejection rule before data collection.",
+        "团队想推翻最偏爱的 AI 解释。公开计划需在采集前列出预测和否决规则。"
+      ],
+      "task": [
+        "Build a traceable sequence.",
+        "排列可追溯的执行顺序。"
+      ],
+      "items": [
+        [
+          "Gather fresh observations",
+          "采集新观察"
+        ],
+        [
+          "Report decision and exceptions",
+          "报告决策与例外"
+        ],
+        [
+          "Write competing predictions",
+          "写下竞争预测"
+        ],
+        [
+          "Freeze predictions and rejection rule",
+          "锁定预测与否决规则"
+        ]
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "hint": [
+        "When is your preferred answer still unknown?",
+        "什么时候还不知道实际答案？"
+      ],
+      "why": [
+        "Precommit before looking at outcomes. Discoveries made later should be reported as new hypotheses.",
+        "先锁定再看结果。事后发现应标成新的假设。"
+      ],
+      "transfer": [
+        "What observation would change your mind?",
+        "哪条观察会改变你的立场？"
+      ],
+      "source": {
+        "name": "Center for Open Science · Preregistration",
+        "url": "https://www.cos.io/initiatives/prereg",
+        "finding": [
+          "Using one dataset to generate and test the same hypothesis undermines independent confirmation.",
+          "用同一批数据提出并检验同一假设会削弱独立验证。"
+        ]
+      }
+    }
+  ]
+}

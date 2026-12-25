@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7,
+    8,
+    7.5,
+    7.5,
+    7.5
+  ],
+  "problem": "第一项得到5后不知道未知案例如何影响报告，可能把第八项的主题数也当成本校访谈数。",
+  "source": "https://aapor.org/standards-and-ethics/standard-definitions/",
+  "finding": "AAPOR 指出仅凭回应率不能推断未回应误差。练习需明确访谈覆盖范围。",
+  "change": "开场说明本地数据、修稿角色与结论边界。",
+  "check": "任务明确只对本地三份说明做出处追踪。",
+  "next": "如何让同学掌握中性追问而非只会识别选项？",
+  "patch": {
+    "brief": [
+      "Marlin may rewrite its booking instructions. Audit the AI memo against three accounts, draft three follow-ups and flag what remains unknown. Keep outside studies out of the local count.",
+      "Marlin 要修订预约说明。用三份陈述审查 AI 简报，写三条追问并标出未知情况。外部研究不能计入本校记录。"
+    ]
+  }
+}

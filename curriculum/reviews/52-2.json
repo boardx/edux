@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7,
+    7,
+    7,
+    7
+  ],
+  "problem": "两份摘要可对照，但第一关只配姓名。直到第六关才看出错记字幕条件会直接排除成员。",
+  "source": "https://www.w3.org/WAI/WCAG21/Understanding/captions-live",
+  "finding": "W3C 对实时字幕说明强调同步获取正在发生的信息，课后文字稿无法支持当场参与。这里用作情境设计依据。",
+  "change": "把参与后果前置，为第 1 项增加具体的去标识证据追问。",
+  "check": "学生知道交付对象，并能在隐去姓名时保留发言渠道与条件。",
+  "next": "怎样练习转述而不制造同意？",
+  "patch": {
+    "brief": [
+      "A rehearsal can exclude someone if the minutes lose a single “if”. Track who said what, through which channel, and which decisions still need a reply. Produce a decision table everyone can correct.",
+      "纪要漏掉一个“如果”，就可能让人无法参加排练。追踪发言人、渠道和待确认事项，交付一张所有人都能纠正的决策表。"
+    ],
+    "edits": [
+      {
+        "step": 1,
+        "transfer": [
+          "Replace Noor’s name with a role code. What channel and exact condition should stay so the speaker can verify your summary?",
+          "用角色代号替代 Noor 的名字。需要保留哪条渠道和什么原始条件，才能请当事人核对摘要？"
+        ]
+      }
+    ]
+  }
+}

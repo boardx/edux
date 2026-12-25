@@ -1,0 +1,654 @@
+{
+  "id": 72,
+  "comparator": {
+    "name": "Power Automate: Automate a business process • Microsoft, edX",
+    "url": "https://www.edx.org/learn/computer-science/microsoft-power-automate-automate-a-business-process",
+    "duration": [
+      "1 week, 2–3 hours per week",
+      "1周，每周2–3小时"
+    ],
+    "scope": [
+      "Microsoft introduces triggers, connectors and data handling. Our shorter exercise builds one review sheet with AI extraction, duplicate checks and a simulated approval, without installing connectors.",
+      "微软课程讲触发器、连接器和数据处理。本课只搭建一张审核表，演练 AI 提取、查重和模拟审批，省去连接器安装时间。"
+    ]
+  },
+  "project": [
+    "Create a no-code gallery queue for notes A–J with AI drafts, source phrases, a linked correction for F, duplicate holds and one named approval. Hand it to a peer for a dry run.",
+    "为 A 至 J 投稿制作无代码审核表，保留 AI 草稿、原文依据、F 的关联更正、重复项暂缓和一项实名审批，交同伴试运行。"
+  ],
+  "projectMinutes": 40,
+  "rounds": [
+    {
+      "title": [
+        "Build an intake lane",
+        "搭建收件流程"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Pier Gallery starts when a note arrives. Each extracted field needs a source ID and only checked drafts may reach an editor.",
+        "Pier Gallery 在投稿到达时启动流程。提取字段要带来源编号，编辑只能接收已核查的草稿。"
+      ],
+      "task": [
+        "Order the actions so each step has its required input.",
+        "排列动作，确保每一步都有所需输入。"
+      ],
+      "kind": "order",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Can a draft be checked before it exists, or linked before its note is numbered?",
+        "草稿尚未生成能否核查？原件未编号能否关联？"
+      ],
+      "why": [
+        "A numbered note feeds extraction, which feeds verification, then review. Sending first would bypass the evidence check.",
+        "收件编号后提取，核对后才送审。提早发送会跳过证据核查。"
+      ],
+      "transfer": [
+        "What should happen if the same submission arrives twice?",
+        "同一投稿出现两次该怎么办？"
+      ],
+      "source": {
+        "name": "Microsoft Learn • Power Automate triggers",
+        "url": "https://learn.microsoft.com/en-us/power-automate/triggers-introduction",
+        "finding": [
+          "A trigger starts a flow, for example when a new email arrives. Subsequent actions handle the event.",
+          "触发器在新邮件到达等事件发生时启动流程，后续动作再处理事件。"
+        ]
+      },
+      "items": [
+        [
+          "Check the extracted draft",
+          "核查提取出的草稿"
+        ],
+        [
+          "Receive and number the note",
+          "收件并编号"
+        ],
+        [
+          "Send checked draft to editor",
+          "将核查稿送编辑"
+        ],
+        [
+          "Extract fields with source ID",
+          "带来源编号提取字段"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Extract only what exists",
+        "只提取原文已有内容"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Note A reads “Open Loom, 4 May 2027, Hall C.” An AI draft also supplies a start time and reviewer.",
+        "A 稿写着“Open Loom，2027年5月4日，Hall C”。AI 草稿另填了开始时间和审核人。"
+      ],
+      "task": [
+        "Keep every field supported directly by A.",
+        "保留 A 稿直接支持的全部字段。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "hint": [
+        "Can you underline an exact phrase for each proposed value?",
+        "每个候选值能在原文中画出直接依据吗？"
+      ],
+      "why": [
+        "Only title, date and room are present. Filling in a plausible time or sign-off would create false records.",
+        "原文只有标题、日期和场地。补上看似合理的时间或签批会制造假记录。"
+      ],
+      "transfer": [
+        "How should the sheet display a value with no supporting phrase?",
+        "没有原文支持的值应怎样显示？"
+      ],
+      "source": {
+        "name": "n8n • Information Extractor",
+        "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.information-extractor",
+        "finding": [
+          "The extractor uses input text and an output schema to organize information into structured fields.",
+          "提取器依据输入文本和输出结构，将信息整理到指定字段中。"
+        ]
+      },
+      "items": [
+        [
+          "Open Loom",
+          "标题 Open Loom"
+        ],
+        [
+          "10:00 start",
+          "10点开始"
+        ],
+        [
+          "Hall C",
+          "地点 Hall C"
+        ],
+        [
+          "4 May 2027",
+          "2027年5月4日"
+        ],
+        [
+          "Noor approved",
+          "Noor 已批准"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Two possible dates",
+        "两个可能的日期"
+      ],
+      "minutes": 4,
+      "goal": [
+        "B says “Clay Night, 05/06/27, Studio B.” Contributors use different date conventions. The desk accepts written months or year-month-day dates only.",
+        "B 稿写“Clay Night，05/06/27，Studio B”。投稿者日期习惯不同，只接受写明月份或年在前的标准日期。"
+      ],
+      "task": [
+        "Choose the route preserving uncertainty.",
+        "选择能保留不确定性的处理方式。"
+      ],
+      "kind": "branch",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "What would happen if a reader reversed the first two numbers?",
+        "若读者交换前两个数字的含义会怎样？"
+      ],
+      "why": [
+        "Both readings are possible. Recording either as certain could send visitors on the wrong day.",
+        "两种解读都可能成立。擅自确定日期可能让访客跑错日子。"
+      ],
+      "transfer": [
+        "What text would you preserve beside the blank date?",
+        "空日期旁应保留哪段原文？"
+      ],
+      "source": {
+        "name": "Microsoft Learn • Power Query data types",
+        "url": "https://learn.microsoft.com/en-us/power-query/data-types",
+        "finding": [
+          "Power Query uses locale when interpreting dates, so a day-first source can be misread under month-first settings.",
+          "Power Query 依地区解释日期，日优先的来源在月优先设置下可能被误读。"
+        ]
+      },
+      "items": [
+        [
+          "Set 6 May 2027",
+          "填2027年5月6日"
+        ],
+        [
+          "Set 5 June 2027",
+          "填2027年6月5日"
+        ],
+        [
+          "Keep date blank and request a written month",
+          "日期留空，请对方写明月份"
+        ]
+      ],
+      "effects": [
+        [
+          "You assume the month comes first.",
+          "默认月份在前。"
+        ],
+        [
+          "You assume the day comes first.",
+          "默认日期在前。"
+        ],
+        [
+          "The two interpretations stay visible pending clarification.",
+          "待澄清期间两种可能都保留下来。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Route four submissions",
+        "分派四条投稿"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A is Open Loom, 4 May 2027, Hall C. B has 05/06/27 with no known convention. C lacks a room. D repeats A using 2027-05-04.",
+        "A 为 Open Loom、2027年5月4日、Hall C。B 日期05/06/27格式不明。C 缺场地。D 与 A 内容相同，日期写作2027-05-04。"
+      ],
+      "task": [
+        "Match complete originals to review, later repeats to hold and incomplete notes to their clarification.",
+        "完整首稿送审，后来的重复稿暂缓，信息不全的按缺项追问。"
+      ],
+      "kind": "pair",
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "hint": [
+        "Write A’s month and day as two digits each. Which later row now has the same key?",
+        "把 A 的月、日各写成两位数字，哪条后续记录与它的键相同？"
+      ],
+      "why": [
+        "A and D have the same normalized date. D waits on hold, while B and C need different missing facts.",
+        "A 和 D 的标准日期相同，D 暂缓。B 和 C 要求补的信息不同。"
+      ],
+      "transfer": [
+        "Which note would go to review if D had arrived first?",
+        "若 D 先到，哪条稿件应送审？"
+      ],
+      "source": {
+        "name": "W3C • Date and Time Formats",
+        "url": "https://www.w3.org/TR/NOTE-datetime",
+        "finding": [
+          "This W3C note specifies a complete calendar date with a four-digit year followed by two-digit month and day.",
+          "这份 W3C 说明用四位年份、两位月份和两位日期表示完整年月日。"
+        ]
+      },
+      "items": [
+        [
+          "Note A",
+          "A 稿"
+        ],
+        [
+          "Note B",
+          "B 稿"
+        ],
+        [
+          "Note C",
+          "C 稿"
+        ],
+        [
+          "Note D",
+          "D 稿"
+        ]
+      ],
+      "targets": [
+        [
+          "Request room",
+          "追问场地"
+        ],
+        [
+          "Request date",
+          "追问日期"
+        ],
+        [
+          "Hold duplicate",
+          "重复暂缓"
+        ],
+        [
+          "Editor review",
+          "编辑审核"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Count the repeats",
+        "计算重复稿"
+      ],
+      "minutes": 5,
+      "goal": [
+        "A, D, E and G all describe Open Loom on 4 May 2027. Rooms in arrival order are Hall C, Hall C, hall c and Hall D. Ignore case and keep the first of each title-date-room key.",
+        "A、D、E、G 都是2027年5月4日的 Open Loom，场地依次为 Hall C、Hall C、hall c、Hall D。忽略大小写，每个标题加日期加场地的键只保留首条。"
+      ],
+      "task": [
+        "Set how many later rows need a duplicate hold.",
+        "设置应暂缓的后到重复记录数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Does a different room create a second original?",
+        "不同场地是否形成第二个独立首稿？"
+      ],
+      "why": [
+        "Four rows form two distinct keys. 4 − 2 = 2 repeats. Ignoring the room would wrongly hold G.",
+        "4条记录形成2个不同键，4减2等于2条重复。忽略场地会误扣 G。"
+      ],
+      "transfer": [
+        "How should a corrected room change the duplicate check?",
+        "更正场地后，应怎样重新查重？"
+      ],
+      "source": {
+        "name": "Google Sheets • COUNTIFS",
+        "url": "https://support.google.com/docs/answer/3256550?hl=en",
+        "finding": [
+          "COUNTIFS counts entries satisfying several criteria across corresponding ranges, supporting a multi-field check.",
+          "COUNTIFS 可以跨对应区域统计同时满足多个条件的条目，支持多字段检查。"
+        ]
+      },
+      "range": [
+        0,
+        4,
+        3
+      ],
+      "unit": [
+        "rows",
+        "行"
+      ]
+    },
+    {
+      "title": [
+        "Catch confident guesses",
+        "揪出自信的猜测"
+      ],
+      "minutes": 5,
+      "goal": [
+        "F says “Paper Birds, 07/08/27, Room 2” with no date convention. H says “Map Lab, 31 May 2027” with no room. AI copies Room 2 into H.",
+        "F 为“Paper Birds，07/08/27，Room 2”，日期顺序未知。H 为“Map Lab，2027年5月31日”，未给房间。AI 把 Room 2 复制给 H。"
+      ],
+      "task": [
+        "Select all proposed values that must be withheld for lack of evidence.",
+        "选出缺乏依据、必须暂不采信的所有值。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "hint": [
+        "Check each value against its own row. Can a complete-looking cell still be wrong?",
+        "逐格回查本行原文。填满的单元格是否仍可能出错？"
+      ],
+      "why": [
+        "F has two possible dates and H supplies no room. A nonblank check alone would admit both kinds of error.",
+        "F 有两个可能日期，H 未给场地。只查非空会漏过这两类错误。"
+      ],
+      "transfer": [
+        "What warning should a filled but unsupported cell show?",
+        "已填但没有原文支持的单元格应显示什么警告？"
+      ],
+      "source": {
+        "name": "UK Government Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+        "finding": [
+          "The framework distinguishes completeness from accuracy, so populated records can still contain incorrect values.",
+          "框架将完整性与准确性区分开来，填满的记录仍可能含错误。"
+        ]
+      },
+      "items": [
+        [
+          "F on 8 July",
+          "F 为7月8日"
+        ],
+        [
+          "H in Room 2",
+          "H 在2号房"
+        ],
+        [
+          "F in Room 2",
+          "F 在2号房"
+        ],
+        [
+          "F on 7 August",
+          "F 为8月7日"
+        ],
+        [
+          "H on 31 May",
+          "H 为5月31日"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Who owns the next action?",
+        "谁负责下一步？"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Ari resolves gaps and repeats. Noor decides complete originals. The sheet keeps drafts while automation waits for a named decision.",
+        "Ari 处理缺项和重复。Noor 审核完整首稿。系统保留草稿，等待具名决定。"
+      ],
+      "task": [
+        "Assign each row to the one matching action.",
+        "给每行匹配相应动作。"
+      ],
+      "kind": "pair",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Separate an unresolved field from an unsigned decision.",
+        "区分未解决的字段和未署名的决定。"
+      ],
+      "why": [
+        "Ari handles H and D, while G needs editorial judgment. An unsigned approval cannot clear A.",
+        "Ari 处理 H 和 D，G 需编辑判断。未署名的批准不能放行 A。"
+      ],
+      "transfer": [
+        "What status would you show while waiting for a signature?",
+        "等待署名期间应显示什么状态？"
+      ],
+      "source": {
+        "name": "Microsoft Learn • Power Automate approvals",
+        "url": "https://learn.microsoft.com/en-us/power-automate/get-started-approvals",
+        "finding": [
+          "Approval workflows can wait for human responses before allowing subsequent actions to proceed.",
+          "审批工作流可以等待人工回复后再执行后续动作。"
+        ]
+      },
+      "items": [
+        [
+          "H missing room",
+          "H 缺房间"
+        ],
+        [
+          "D repeats A",
+          "D 重复 A"
+        ],
+        [
+          "G complete original",
+          "G 为完整首稿"
+        ],
+        [
+          "A marked approved without a name",
+          "A 显示批准但未署名"
+        ]
+      ],
+      "targets": [
+        [
+          "Noor reviews original",
+          "Noor 审核首稿"
+        ],
+        [
+          "Ari asks for room",
+          "Ari 追问房间"
+        ],
+        [
+          "Block unsigned decision",
+          "拦截无署名决定"
+        ],
+        [
+          "Ari links repeat",
+          "Ari 关联重复稿"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Repair a date without erasing it",
+        "更正日期并保留原件"
+      ],
+      "minutes": 5,
+      "goal": [
+        "F originally said 07/08/27. New I says Paper Birds, 8 July 2027, Room 2. Preserve F before linking I, obtain Ari’s confirmation before correction and require Noor’s review afterward.",
+        "F 原日期07/08/27。新稿 I 写 Paper Birds、2027年7月8日、Room 2。关联前保留 F，修改前需 Ari 确认，之后交 Noor 审核。"
+      ],
+      "task": [
+        "Order the correction history.",
+        "排列更正历史。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which action requires the previous version to remain available?",
+        "哪项动作需要旧版本仍可查到？"
+      ],
+      "why": [
+        "Save, link, correct and review. Replacing F without a link would hide the reason for choosing July.",
+        "先保存、关联、修正、审核。未关联就覆盖 F 会掩盖选7月的依据。"
+      ],
+      "transfer": [
+        "What evidence should remain if I is later withdrawn?",
+        "若 I 后来撤回，应留下什么证据？"
+      ],
+      "source": {
+        "name": "W3C • PROV Overview",
+        "url": "https://www.w3.org/TR/prov-overview/",
+        "finding": [
+          "Provenance connects an item to the activities and people involved in producing it, helping others assess reliability.",
+          "溯源把记录与形成它的活动和人员联系起来，便于判断可靠性。"
+        ]
+      },
+      "items": [
+        [
+          "Link I for Ari to confirm",
+          "关联 I 并请 Ari 确认"
+        ],
+        [
+          "Noor reviews corrected F",
+          "Noor 审核修订后的 F"
+        ],
+        [
+          "Save original F and its source",
+          "保存原始 F 及来源"
+        ],
+        [
+          "Record confirmed 2027-07-08 on F",
+          "给 F 记录确认后的2027-07-08"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Count decisions, not notes",
+        "按决定计数"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A lacks a reviewer name. F has Noor’s approval. I is evidence for F only. J repeats G and remains on hold. G is still under review.",
+        "A 无审核人姓名。F 有 Noor 的批准。I 只是 F 的更正证据。J 重复 G，仍暂缓。G 仍在审核中。"
+      ],
+      "task": [
+        "Set the number of distinct listings with a named approval in these five rows.",
+        "设置这5行中获得实名批准的独立活动数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Would evidence attached to an approved row earn a second approval?",
+        "已批准记录的附件会自动再获得一次批准吗？"
+      ],
+      "why": [
+        "Only F qualifies. Counting I separately would double the same decision, and a blank name cannot authorize A.",
+        "仅 F 符合。单算 I 会重复计算同一决定，空白姓名也无法授权 A。"
+      ],
+      "transfer": [
+        "Which fields would you require beside an approval dropdown?",
+        "在批准下拉框旁还需要哪些字段？"
+      ],
+      "source": {
+        "name": "Google Sheets • In-cell dropdowns",
+        "url": "https://support.google.com/docs/answer/186103?hl=en",
+        "finding": [
+          "A dropdown rule can reject entries outside its list. A permitted status still needs a separate reviewer check in this exercise.",
+          "下拉规则可以拒绝列表外的值。在本练习中，即使状态合法也须另查审核人。"
+        ]
+      },
+      "range": [
+        0,
+        5,
+        2
+      ],
+      "unit": [
+        "approved listings",
+        "个获批活动"
+      ]
+    },
+    {
+      "title": [
+        "Test the handover",
+        "交接测试"
+      ],
+      "minutes": 5,
+      "goal": [
+        "A second operator removes Noor’s name from a test copy of approved F. Named approval is mandatory. Nothing is published during the rehearsal.",
+        "第二位操作员在测试副本中删掉已批准 F 上的 Noor 姓名。具名审批为必需，演练中不实际发布。"
+      ],
+      "task": [
+        "Choose the correct outcome and diagnostic action.",
+        "选择正确结果和排查动作。"
+      ],
+      "kind": "branch",
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Does the history of a date correction prove the current approval is intact?",
+        "日期曾经更正，能证明当前审批仍然有效吗？"
+      ],
+      "why": [
+        "The missing name must stop clearance. Checking the edit trail identifies the change without fabricating authority.",
+        "署名缺失就应阻止放行。查编辑轨迹能找出改动且不虚构授权。"
+      ],
+      "transfer": [
+        "What second failure would you inject before handing off the queue?",
+        "交接审核队列前，你还会植入什么故障来测试？"
+      ],
+      "source": {
+        "name": "Google Docs Editors • Version history",
+        "url": "https://support.google.com/docs/answer/190843?hl=en",
+        "finding": [
+          "Version history can show changes and who updated a file, supporting investigation of a missing field.",
+          "版本历史能显示文件变化和修改者，帮助调查字段缺失。"
+        ]
+      },
+      "items": [
+        [
+          "Keep F cleared because the date is confirmed",
+          "日期已确认，维持 F 通过"
+        ],
+        [
+          "Block clearance and inspect the edit history",
+          "阻止放行并查阅编辑历史"
+        ],
+        [
+          "Restore the name from AI memory",
+          "让 AI 凭记忆恢复姓名"
+        ]
+      ],
+      "effects": [
+        [
+          "Date certainty substitutes for approval.",
+          "日期确定被误当成批准。"
+        ],
+        [
+          "The issue is visible before any release.",
+          "任何发布前都能看见问题。"
+        ],
+        [
+          "The record now contains an unverified signature.",
+          "记录出现未经核验的署名。"
+        ]
+      ]
+    }
+  ]
+}

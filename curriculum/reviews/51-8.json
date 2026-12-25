@@ -1,0 +1,21 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "从第 10 项直接进编辑器时可能只交公告，不附签核版及渠道状态。难检验‘更正了’究竟指哪份副本。",
+  "source": "https://www.atlassian.com/incident-management/postmortem/templates/",
+  "finding": "Atlassian 复盘模板包含时间线、原因与后续行动。案例以两条队列分别记录结果，并安排他组复测。",
+  "change": "提供版本台账、演练和复测三部分可编辑提纲。",
+  "check": "邮件、网页均有单独核验结果，签核标出模拟，复测指定人和故障。",
+  "next": "怎样让学员自查一次假签核或漏发？",
+  "patch": {
+    "template": [
+      "Simulated release · no messages sent\nP1 → notice A ___\nP2 arrival ___ → notice B ___\nField / old / new / source ___\nAuthor ___ · absent checker ___ · replacement ___ · read-back ___\nSimulated sign-off for version ___ at ___\nEmail queue before and after ___\nWeb queue before and after ___\nHold or release because ___\nFault injected ___ · owner ___ · expected vs observed ___",
+      "模拟发布 · 不实际发送\nP1 → 通知 A ___\nP2 到达时间 ___ → 通知 B ___\n字段 / 旧值 / 新值 / 来源 ___\n作者 ___ · 缺席审核人 ___ · 替补 ___ · 复述确认 ___\n模拟签核版本 ___ 时间 ___\n邮件队列前后 ___\n网页队列前后 ___\n暂停或放行的依据 ___\n注入故障 ___ · 负责人 ___ · 预期与实际结果 ___"
+    ]
+  }
+}

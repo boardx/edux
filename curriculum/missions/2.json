@@ -1,0 +1,649 @@
+{
+  "id": 2,
+  "comparator": {
+    "name": "Prompt Engineering for ChatGPT · Vanderbilt University, Coursera",
+    "url": "https://www.coursera.org/learn/prompt-engineering",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Vanderbilt surveys many patterns. Our shorter trial tests one genre through controlled edits and blind scoring.",
+      "对标课涵盖多类提示。本实训只做通知写作的受控改写和盲测。"
+    ]
+  },
+  "project": [
+    "Save two AI revisions of a notice prompt and blind-score three new briefs for facts, action, unknowns and length. Defend two edits.",
+    "保存通知提示的两版 AI 输出，盲评三场新活动的事实、行动、未知项和长度，解释两处修改。"
+  ],
+  "projectMinutes": 32,
+  "rounds": [
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "title": [
+        "Anatomy of a brief",
+        "拆解简报"
+      ],
+      "goal": [
+        "The union needs first-year notices capped at 35 words with actions and uncertainty clearly indicated.",
+        "学生会要给新生写最多 35 个词的通知，注明行动和不确定性。"
+      ],
+      "task": [
+        "Match prompt fragments to functions.",
+        "匹配提示片段的用途。"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "hint": [
+        "Which element defines readers?",
+        "什么定义了读者？"
+      ],
+      "why": [
+        "Audience, length, action and uncertainty need separate checks. A short notice can omit a next step.",
+        "受众、长度、行动和不确定性需分别检查。短通知也可能漏掉下一步。"
+      ],
+      "transfer": [
+        "Which field changes for visiting scholars?",
+        "访问学者需要改哪个字段？"
+      ],
+      "source": {
+        "name": "NC State · Prompting Basics",
+        "url": "https://teaching-resources.delta.ncsu.edu/ai-prompting-basics/",
+        "finding": [
+          "The PARTS framework separates recipient, requested act and response structure.",
+          "PARTS 框架区分接收者、动作和输出结构。"
+        ]
+      },
+      "items": [
+        [
+          "First-year students",
+          "大一学生"
+        ],
+        [
+          "35 words maximum",
+          "最多 35 个词"
+        ],
+        [
+          "Say what to bring",
+          "告知所带物品"
+        ],
+        [
+          "Label unknowns",
+          "标记未知"
+        ]
+      ],
+      "targets": [
+        [
+          "Action",
+          "行动"
+        ],
+        [
+          "Missing data",
+          "缺失数据"
+        ],
+        [
+          "Audience",
+          "受众"
+        ],
+        [
+          "Length",
+          "长度"
+        ]
+      ]
+    },
+    {
+      "kind": "select",
+      "minutes": 4,
+      "title": [
+        "First generation",
+        "首次生成"
+      ],
+      "goal": [
+        "A says map walk, Tuesday 09:00, East gate, bring a pencil. AI adds a welcome message.",
+        "A 写明地图漫步、周二 09:00、东门、带铅笔。AI 增写欢迎语。"
+      ],
+      "task": [
+        "Keep supported details.",
+        "保留有依据的细节。"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Does location imply registration?",
+        "地点能证明报名流程吗？"
+      ],
+      "why": [
+        "Time and pencil come from A. Adding fees or registration could mislead readers.",
+        "时间和铅笔来自 A。补充费用或报名会误导读者。"
+      ],
+      "transfer": [
+        "How could you prevent invented fees?",
+        "怎样避免编造费用？"
+      ],
+      "source": {
+        "name": "Maynez et al. · ACL 2020",
+        "url": "https://aclanthology.org/2020.acl-main.173/",
+        "finding": [
+          "Human evaluators found unsupported content in summaries from all systems studied.",
+          "人工评审在所有受测系统的摘要中都发现了无依据内容。"
+        ]
+      },
+      "items": [
+        [
+          "Take a pencil",
+          "带铅笔"
+        ],
+        [
+          "Entry is free",
+          "免费入场"
+        ],
+        [
+          "Meet Tuesday morning",
+          "周二上午集合"
+        ],
+        [
+          "Register at East gate",
+          "在东门报名"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "title": [
+        "The missing venue",
+        "地点缺失"
+      ],
+      "goal": [
+        "B says portfolio clinic, Thursday 16:00, bring a draft, venue pending. Every field is required and guessing is prohibited.",
+        "B 是作品集辅导，周四 16:00，带一份草稿，地点待定。字段必填且不可猜测。"
+      ],
+      "task": [
+        "Choose the location line.",
+        "选择地点表述。"
+      ],
+      "answer": [
+        1
+      ],
+      "hint": [
+        "How can uncertainty remain visible?",
+        "如何让不确定性可见？"
+      ],
+      "why": [
+        "Mark the unknown. Omitting hides uncertainty and copying East gate borrows a different event’s location.",
+        "标明待定。省略会隐藏未知，照抄东门会串用另一活动地点。"
+      ],
+      "transfer": [
+        "What if the fee is missing?",
+        "费用缺失时怎么写？"
+      ],
+      "source": {
+        "name": "OpenAI · Prompt engineering best practices",
+        "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+        "finding": [
+          "The guide recommends sufficient context and precise instructions about the desired response.",
+          "该指南建议提供充分背景并明确说明预期答复。"
+        ]
+      },
+      "items": [
+        [
+          "East gate again",
+          "还是东门"
+        ],
+        [
+          "Venue unconfirmed",
+          "场地待确认"
+        ],
+        [
+          "Skip the field",
+          "省略该项"
+        ]
+      ],
+      "effects": [
+        [
+          "The room comes from A.",
+          "场地来自 A。"
+        ],
+        [
+          "Readers see a pending decision.",
+          "读者知道场地未定。"
+        ],
+        [
+          "A required field disappears.",
+          "漏掉了必填项。"
+        ]
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Change the reader",
+        "更换读者"
+      ],
+      "goal": [
+        "A shared template needs separate guide and visitor tasks before role slots are filled. Generate from filled templates, then test recall.",
+        "共用模板须先区分向导与访客任务再填角色，根据填好的模板生成并让读者复述。"
+      ],
+      "task": [
+        "Order the role trial.",
+        "安排角色试验次序。"
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "hint": [
+        "What does generation depend on?",
+        "生成需要哪些准备？"
+      ],
+      "why": [
+        "Separate tasks, fill roles, generate and test recall. Early scoring measures assumptions rather than comprehension.",
+        "先区分任务、填入角色、生成、再测试复述。过早评分无法测到理解。"
+      ],
+      "transfer": [
+        "Could headings clarify arrival times?",
+        "标题能帮人分辨到场时间吗？"
+      ],
+      "source": {
+        "name": "University of Maryland, Baltimore · AI literacy",
+        "url": "https://www.umaryland.edu/ai/ai-literacy-at-umb/",
+        "finding": [
+          "The CRAFT approach explicitly includes audience and format in the request.",
+          "CRAFT 方法把受众和格式作为请求的明确组成部分。"
+        ]
+      },
+      "items": [
+        [
+          "Collect reader recall",
+          "收集读者复述"
+        ],
+        [
+          "Separate role tasks",
+          "区分角色任务"
+        ],
+        [
+          "Generate notices",
+          "生成通知"
+        ],
+        [
+          "Fill reader slots",
+          "填入读者角色"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "title": [
+        "Space for action",
+        "给行动留空间"
+      ],
+      "goal": [
+        "An English notice has a 35-word limit. Its title and time take 11 words, the next action eight and the venue four. Count words separated by spaces.",
+        "英文通知上限 35 词，按空格分词。标题和时间用 11 词，行动要求占 8 词，地点占 4 词。"
+      ],
+      "task": [
+        "Maximize the remaining explanation length.",
+        "设定剩余说明最大词数。"
+      ],
+      "answer": [
+        12
+      ],
+      "hint": [
+        "What space is already committed?",
+        "已占多少词？"
+      ],
+      "why": [
+        "35 − 11 − 8 − 4 = 12. More text would crowd out a field or exceed the limit.",
+        "35 − 11 − 8 − 4 = 12。更长会挤掉字段或超限。"
+      ],
+      "transfer": [
+        "Which wording would you cut first?",
+        "先删哪段措辞？"
+      ],
+      "source": {
+        "name": "W3C WAI · Writing for web accessibility",
+        "url": "https://www.w3.org/WAI/tips/writing/",
+        "finding": [
+          "W3C recommends short descriptive headings with distinctive information early in titles.",
+          "W3C 建议标题简明，区分性信息前置。"
+        ]
+      },
+      "range": [
+        0,
+        24,
+        18
+      ],
+      "unit": [
+        "words",
+        "词"
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "title": [
+        "Separate two clocks",
+        "区分两种时间"
+      ],
+      "goal": [
+        "D starts Saturday at 11:00, application deadline unknown. E starts Friday 18:00 and applications close Wednesday noon.",
+        "D 周六 11:00 开始，申请期限未知。E 周五 18:00 开始，周三中午截止申请。"
+      ],
+      "task": [
+        "Bind each field to its evidence.",
+        "给字段匹配依据。"
+      ],
+      "answer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "hint": [
+        "Which time controls applications?",
+        "哪个时间约束申请？"
+      ],
+      "why": [
+        "Saturday describes D’s start. Copying it as the deadline invents a new obligation.",
+        "周六是 D 的开始时间，用它作截止时间会编造新要求。"
+      ],
+      "transfer": [
+        "How would you clarify midnight Friday?",
+        "如何消除周五午夜的歧义？"
+      ],
+      "source": {
+        "name": "West Northamptonshire Council · Dates and times",
+        "url": "https://www.westnorthants.gov.uk/content-design-guide/style-guide/dates-and-times",
+        "finding": [
+          "The guide flags ambiguity around midnight and recommends precise application deadlines.",
+          "该指南指出午夜有歧义，建议精确说明截止时刻。"
+        ]
+      },
+      "items": [
+        [
+          "D deadline",
+          "D 截止"
+        ],
+        [
+          "E start",
+          "E 开始"
+        ],
+        [
+          "D start",
+          "D 开始"
+        ],
+        [
+          "E deadline",
+          "E 截止"
+        ]
+      ],
+      "targets": [
+        [
+          "Saturday 11:00",
+          "周六 11:00"
+        ],
+        [
+          "Wednesday noon",
+          "周三中午"
+        ],
+        [
+          "Friday 18:00",
+          "周五 18:00"
+        ],
+        [
+          "Pending",
+          "待定"
+        ]
+      ]
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "One edit at a time",
+        "一次只改一处"
+      ],
+      "goal": [
+        "An AI prompt marks missing dates as unconfirmed. Test the effect of deleting that rule on briefs D and E, each against its own unchanged baseline.",
+        "AI 提示词要求日期缺失时标为待确认。测试删掉这条规则对简报 D、E 的影响，分别与原始基线对照。"
+      ],
+      "task": [
+        "Identify valid paired tests.",
+        "选择有效配对。"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "What else could explain a different answer?",
+        "还有什么会影响回答？"
+      ],
+      "why": [
+        "D and E each offer a controlled pair. Changing examples or model adds competing explanations.",
+        "D、E 均能配对。更换样例或模型会引入其他解释。"
+      ],
+      "transfer": [
+        "Which formatting detail would you freeze?",
+        "你还会固定哪个格式细节？"
+      ],
+      "source": {
+        "name": "Sclar et al. · Prompt formatting sensitivity",
+        "url": "https://arxiv.org/abs/2310.11324",
+        "finding": [
+          "In a few-shot evaluation of LLaMA-2-13B, formatting changes produced differences up to 76 accuracy points.",
+          "一项 LLaMA-2-13B 少样例测评中，格式改变引起的准确率差异最高达 76 个百分点。"
+        ]
+      },
+      "items": [
+        [
+          "D only rule removed",
+          "D 只删规则"
+        ],
+        [
+          "D remove rule and swap examples",
+          "D 删规则并换样例"
+        ],
+        [
+          "E only rule removed",
+          "E 只删规则"
+        ],
+        [
+          "E remove rule and switch model",
+          "E 删规则并换模型"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "A borrowed room",
+        "串用房间"
+      ],
+      "goal": [
+        "G leaves the room unknown. Neighboring H assigns Room 4. AI places G there too.",
+        "G 地点未知。相邻 H 指定 4 号室，AI 把 G 也放在那里。"
+      ],
+      "task": [
+        "Isolate the effect of brief position.",
+        "只检验位置的影响。"
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Can you move G without changing content?",
+        "能否移动 G 又不改内容？"
+      ],
+      "why": [
+        "Rotating holds the material constant. Removing H also changes what evidence is present.",
+        "轮换保持材料集合不变。删 H 也改变了现有证据。"
+      ],
+      "transfer": [
+        "How many positions would you try?",
+        "会测试几个位置？"
+      ],
+      "source": {
+        "name": "Liu et al. · Lost in the Middle",
+        "url": "https://aclanthology.org/2024.tacl-1.9/",
+        "finding": [
+          "Long-context retrieval experiments found that the position of relevant information affected model accuracy.",
+          "长上下文检索实验发现相关信息位置影响模型准确率。"
+        ]
+      },
+      "items": [
+        [
+          "Change G and the model",
+          "改 G 并换模型"
+        ],
+        [
+          "Delete H",
+          "删掉 H"
+        ],
+        [
+          "Rotate identical briefs through fixed slots",
+          "相同简报轮换固定位置"
+        ]
+      ],
+      "effects": [
+        [
+          "Multiple variables change together.",
+          "多个变量一起改变。"
+        ],
+        [
+          "The contaminating fact disappears.",
+          "可能串入的事实消失了。"
+        ],
+        [
+          "Errors can be compared by position.",
+          "可按位置比较错误。"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Repeat the trial",
+        "重复测试"
+      ],
+      "goal": [
+        "Three briefs run under two example orders. An editor can inspect 30 notices. Use equal repeats per combination.",
+        "三份简报各测试两种样例顺序。编辑能检查 30 份，各组合重复次数相同。"
+      ],
+      "task": [
+        "Maximize total runs per combination, counting the first run.",
+        "每种组合最多可运行几次？计入首次运行。"
+      ],
+      "answer": [
+        5
+      ],
+      "hint": [
+        "How many notices in one full pass?",
+        "一轮要几份通知？"
+      ],
+      "why": [
+        "30 ÷ (3 × 2) = 5. Six runs would need 36 reviews.",
+        "30 ÷ (3 × 2) = 5。六次要审核 36 份。"
+      ],
+      "transfer": [
+        "What pattern suggests order sensitivity?",
+        "怎样的结果提示顺序敏感？"
+      ],
+      "source": {
+        "name": "Lu et al. · Few-shot prompt order",
+        "url": "https://aclanthology.org/2022.acl-long.556/",
+        "finding": [
+          "Reordering identical few-shot demonstrations can substantially change performance.",
+          "只改变同一批少量样例的顺序就可能显著改变表现。"
+        ]
+      },
+      "range": [
+        1,
+        10,
+        3
+      ],
+      "unit": [
+        "runs",
+        "次"
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 6,
+      "title": [
+        "Blind release test",
+        "发布前盲测"
+      ],
+      "goal": [
+        "Freeze the template before exposing F, G and H. Anonymize outputs before two readers score them. Reveal authors last.",
+        "展示 F、G、H 前锁定模板。输出匿名后交给两人评分，最后揭示作者。"
+      ],
+      "task": [
+        "Sequence release checks.",
+        "排列发布检查。"
+      ],
+      "answer": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "When can reviewers first see names?",
+        "评审最早何时能看姓名？"
+      ],
+      "why": [
+        "Freeze, generate, mask, score, reveal. Editing after seeing test cases spoils the holdout.",
+        "锁定、生成、匿名、评分、揭盲。看到测试案例再修改会破坏留出测试。"
+      ],
+      "transfer": [
+        "Which error should block release despite a high average?",
+        "均分很高时，什么错误仍应阻止发布？"
+      ],
+      "source": {
+        "name": "Anthropic · Demystifying evals for AI agents",
+        "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+        "finding": [
+          "The article distinguishes a task, repeated attempts and logic used to grade outcomes.",
+          "文章区分任务、重复尝试和衡量结果的评分逻辑。"
+        ]
+      },
+      "items": [
+        [
+          "Mask generated notices",
+          "匿名处理生成稿"
+        ],
+        [
+          "Reveal authors",
+          "揭示作者"
+        ],
+        [
+          "Freeze template",
+          "锁定模板"
+        ],
+        [
+          "Score four checks independently",
+          "独立评四项"
+        ],
+        [
+          "Generate F, G and H",
+          "生成 F、G、H"
+        ]
+      ]
+    }
+  ]
+}

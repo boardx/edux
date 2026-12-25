@@ -1,0 +1,127 @@
+{
+  "id": 29,
+  "hook": [
+    "Where did the spare slot go?",
+    "多出的名额去哪了？"
+  ],
+  "scene": [
+    "A repair desk receives 6, 2, 8, 1 and 4 headsets over five days. It starts empty and assesses four daily. Unused slots expire. What remains?",
+    "维修台连续5天收到6、2、8、1、4副耳机，起初无积压，每天可评估4副，空余名额不顺延。最后还剩多少？"
+  ],
+  "claim": [
+    "The two spare slots on day two should carry forward and clear Friday’s queue.",
+    "第二天空出的两个名额可结转，足以清空周五队列。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Opening queue",
+        "初始积压"
+      ],
+      "text": [
+        "Two headsets remain after the first day.",
+        "第一天结束后剩下2副耳机。"
+      ],
+      "valid": true,
+      "why": [
+        "Six arrivals use four assessments, leaving two items for the next morning.",
+        "6副到件用掉4个评估名额，还剩2副带到第二天。"
+      ]
+    },
+    {
+      "name": [
+        "Second shift",
+        "第二班"
+      ],
+      "text": [
+        "Day two has two unused assessment slots.",
+        "第二天剩下两个评估名额。"
+      ],
+      "valid": false,
+      "why": [
+        "Two pending items plus two arrivals take all four slots on day two.",
+        "前日积压2副加当天2副，用完4个名额。"
+      ]
+    },
+    {
+      "name": [
+        "Peak queue",
+        "峰值积压"
+      ],
+      "text": [
+        "Day three ends with four headsets awaiting assessment.",
+        "第三天结束时有4副耳机等待评估。"
+      ],
+      "valid": true,
+      "why": [
+        "The second day clears the queue before eight arrivals meet four slots on day three.",
+        "第二天已清空积压，第三天8副到件只评估4副，还剩4副。"
+      ]
+    }
+  ],
+  "twist": [
+    "Move one slot from day four to day three. Which peak and final backlogs follow?",
+    "把第四天的一个名额移到第三天。每天结束时的最高积压和最终积压各是多少？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Peak three, final one.",
+        "最高3副，最终1副。"
+      ],
+      "why": [
+        "The revised daily closing counts are 2, 0, 3, 1 and 1, totaling 20 assessments.",
+        "修改后每天结束积压依次为2、0、3、1、1副，累计评估20副。"
+      ]
+    },
+    {
+      "text": [
+        "Peak three, final zero.",
+        "最高3副，最终0副。"
+      ],
+      "why": [
+        "There are 21 arrivals and just 20 available slots even after the transfer.",
+        "调整后仍有21副到件和20个名额，不可能清零。"
+      ]
+    },
+    {
+      "text": [
+        "Peak four, final one.",
+        "最高4副，最终1副。"
+      ],
+      "why": [
+        "Four was the original peak, reduced by the extra assessment on day three.",
+        "4副是原来的最高积压，第三天新增的名额会降低峰值。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How would you track an assessed headset awaiting specialist clearance without counting it twice?",
+    "已评估却仍待专家确认的耳机，该怎样记录才不会重复计数？"
+  ],
+  "zh": {
+    "seed": "虚构校园连续5天收到6、2、8、1、4副损坏耳机，初始无积压。每天有4个评估名额，未用作废。故障卡包括耳垫磨损、声音时断时续，以及需专家评估的不明损坏。完成评估本身不代表获准重新使用。",
+    "sessions": [
+      "先预测最忙的一天，再请 AI 画出耳机归还流程并计算排队数量。",
+      "制作 AI 分流标签原型，手动分派故障样例，区分评估与放行。",
+      "跨天调动一个评估名额，用5轮实物筹码核对 AI 预测。",
+      "在 AI 对最高积压和专家待检数提出质疑后，为一周试点辩护。"
+    ],
+    "prompts": [
+      "梳理归还流程，按天列出期初积压、到件、已用名额和期末积压。",
+      "为每张故障卡起草简短的收件标签。注明待专家评估的物品应放在哪里，标出放行假设。",
+      "把第四天的一个名额移到第三天，保持总容量不变。重算5天，标出可能作废的名额。",
+      "质疑排班，询问待专家检查的物品是否既计入待评估又计入已完成。要求提供最高积压的证据。"
+    ],
+    "outcome": "借助5天队列的实物模拟，找出并修正 AI 辅助归还服务中的容量错误。",
+    "artifact": "归还标签、加注的 AI 台账、筹码计数及修订的评估排班",
+    "evidence": "将两份 AI 台账与每日筹码数量并列，指出哪次调班改变了积压峰值，同时确保待检物品没有被放行。",
+    "rubric": [
+      "用已评估和待处理数对齐全部21副到件。",
+      "用实物演练核查 AI 路由，确保待专家检查的物品不重新流通。",
+      "比较总评估能力不变时每日结束的最高积压。"
+    ],
+    "cases": []
+  }
+}

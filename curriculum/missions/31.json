@@ -1,0 +1,644 @@
+{
+  "id": 31,
+  "comparator": {
+    "name": "Developing Innovative Ideas for New Companies • University of Maryland, Coursera",
+    "url": "https://www.coursera.org/learn/innovative-ideas",
+    "duration": [
+      "5 hours to complete",
+      "共5小时"
+    ],
+    "scope": [
+      "Maryland surveys opportunity, uncertainty and industries. This shorter venture exercise tests one reporting workflow and one buyer decision.",
+      "马里兰大学覆盖机会、风险和行业分析。本课只验证一条报告工作流和一次买方决策，用时较短。"
+    ]
+  },
+  "project": [
+    "Submit a venture brief with corrected AI copy, a timed manual comparison, approval criteria and a decision on two fictional pilot results.",
+    "提交创业简报，包含更正后的 AI 文案、人工计时对比、审批条件和两组虚构试点结果的决策。"
+  ],
+  "projectMinutes": 30,
+  "rounds": [
+    {
+      "title": [
+        "Choose the buyer",
+        "先找谁试点"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Harbor wants a weekly reporting pilot with usable inputs and an authorized sponsor. AI ranks teams by time alone.",
+        "Harbor 想试点周报工具，需要可用输入和有批准权的负责人。AI 只按耗时排序。"
+      ],
+      "task": [
+        "Choose the team meeting both conditions now.",
+        "选出已同时满足两个条件的团队。"
+      ],
+      "kind": "branch",
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Look for both permission to use the data and authority to approve a trial. Can hours saved replace either?",
+        "检查数据许可和试点审批权。省时能替代其中任何一项吗？"
+      ],
+      "why": [
+        "Events has both permission and sponsorship. Ranking solely by time would start with unavailable inputs.",
+        "活动组既有使用许可又有负责人支持。只看时间会选到无权使用的材料。"
+      ],
+      "transfer": [
+        "What would make mentoring eligible later?",
+        "怎样做才能让导师组日后也符合条件？"
+      ],
+      "source": {
+        "name": "MIT Sloan • New Enterprises, Assignment 3",
+        "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/pages/assignments/assignment-3/",
+        "finding": [
+          "MIT asks teams to choose a manageable first market and justify deferring other customer segments.",
+          "MIT 要求团队选定可管理的首个市场，并说明暂缓其他客群的理由。"
+        ]
+      },
+      "items": [
+        [
+          "Mentoring, 150 minutes, restricted notes",
+          "导师组，150分钟，笔记受限"
+        ],
+        [
+          "Events, 90 minutes, public counts and director approval",
+          "活动组，90分钟，公开统计且主任同意"
+        ],
+        [
+          "Chess, 20 minutes, public totals without budget authority",
+          "棋社，20分钟，有公开数据但无预算权限"
+        ]
+      ],
+      "effects": [
+        [
+          "Private notes block the proposed task.",
+          "私人记录阻碍了任务。"
+        ],
+        [
+          "Public data enables a bounded trial.",
+          "公开数据可用于小范围试验。"
+        ],
+        [
+          "No one can authorize payment.",
+          "无人可批准付款。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Set the input boundary",
+        "划定输入范围"
+      ],
+      "minutes": 3,
+      "goal": [
+        "The director permits only published weekly attendance totals in AI prompts. Raw exports contain identifiers.",
+        "主任只允许在 AI 提示中使用已发布的每周出席总数。原始导出含身份信息。"
+      ],
+      "task": [
+        "Choose all permitted inputs.",
+        "选出全部获准输入。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Would deleting part of a name satisfy a totals-only agreement?",
+        "删掉部分姓名能否满足只用总数的约定？"
+      ],
+      "why": [
+        "Both published totals qualify. Initials still describe individual records outside the approved scope.",
+        "两项公开总数合规。姓名缩写仍属于未获批准的个人记录。"
+      ],
+      "transfer": [
+        "Which check should happen before a prompt leaves your desk?",
+        "提示发出前应做哪项核查？"
+      ],
+      "source": {
+        "name": "University of Rochester • Generative AI Use in Education",
+        "url": "https://www.rochester.edu/provost/gen-ai-education/",
+        "finding": [
+          "Rochester advises against uploading confidential or proprietary material to public generative AI tools.",
+          "罗切斯特大学提醒用户避免把保密或专有材料上传到公共生成式 AI 工具。"
+        ]
+      },
+      "items": [
+        [
+          "Published talk total",
+          "公开讲座人次"
+        ],
+        [
+          "Names with initials",
+          "姓名首字母"
+        ],
+        [
+          "Published workshop total",
+          "公开工作坊人次"
+        ],
+        [
+          "Unpublished counts by person",
+          "未公布的个人次数"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Visits or visitors?",
+        "人次还是人数"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Events recorded 55 talk visits and 65 workshop visits this week, versus 40 and 60 last week. Individuals may return.",
+        "本周讲座55人次、工作坊65人次，上周分别40和60人次。个人可重复参加。"
+      ],
+      "task": [
+        "Match each metric to its defensible value.",
+        "配对指标和可证实的值。"
+      ],
+      "kind": "pair",
+      "answer": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "hint": [
+        "Find each category’s change separately. Is there a way to link two visits to a single person?",
+        "分别计算两类活动的变化。现有记录能把两次到访关联到同一个人吗？"
+      ],
+      "why": [
+        "55 plus 65 gives 120 visits. Gains are 5 and 15. Calling all visits separate people inflates reach if people repeat.",
+        "55加65得120人次，增量分别5和15。有人重复参加时将人次当人数会高估覆盖面。"
+      ],
+      "transfer": [
+        "What aggregate could the office supply to establish reach?",
+        "办公室可以提供哪种汇总数来确认覆盖人数？"
+      ],
+      "source": {
+        "name": "Google Analytics • Dimensions and metrics",
+        "url": "https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema",
+        "finding": [
+          "Analytics defines separate session and distinct-user metrics, a useful distinction when the same person returns.",
+          "分析工具分别定义会话与不重复用户指标，适合区分重复到访。"
+        ]
+      },
+      "items": [
+        [
+          "Current total",
+          "本周总数"
+        ],
+        [
+          "Unique visitors",
+          "独立访客"
+        ],
+        [
+          "Workshop gain",
+          "工作坊增量"
+        ],
+        [
+          "Talk gain",
+          "讲座增量"
+        ]
+      ],
+      "targets": [
+        [
+          "15 visits",
+          "15人次"
+        ],
+        [
+          "5 visits",
+          "5人次"
+        ],
+        [
+          "120 visits",
+          "120人次"
+        ],
+        [
+          "Unknown",
+          "未知"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Check the headline",
+        "核查标题"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Another pair of weeks records 50 talk visits and 70 workshop visits, then 48 and 84 respectively. AI reports 12% growth.",
+        "另两周中，讲座和工作坊人次先为50和70，下一周分别为48和84。AI 报告增长12%。"
+      ],
+      "task": [
+        "Set the actual percentage growth in total visits.",
+        "调整为总人次实际增长百分比。"
+      ],
+      "kind": "tune",
+      "answer": [
+        10
+      ],
+      "hint": [
+        "Add each week’s categories first. What fraction of the earlier total is the increase?",
+        "先加总每周的两类人次。增量占较早一周总数的几分之几？"
+      ],
+      "why": [
+        "(132 − 120) ÷ 120 × 100 = 10%. The increase of 12 is a count, so printing 12% would overstate growth.",
+        "（132减120）除以120乘100得10%。增加12是人次，写12%会夸大增长。"
+      ],
+      "transfer": [
+        "How would you describe the decline hidden inside this gain?",
+        "如何描述总增长掩盖的局部下降？"
+      ],
+      "source": {
+        "name": "New Mexico State University • Percentage change",
+        "url": "https://arrowheadcenter.nmsu.edu/arrowhead-reports/arrowhead-economic-analysis/frequently_asked_questions/HowtoCalculateaPercentageChange.pdf#page=1",
+        "finding": [
+          "The guide computes relative change by dividing the difference by the original value, then multiplying by 100.",
+          "指南用新旧差额除以原值，再乘100计算相对变化。"
+        ]
+      },
+      "range": [
+        0,
+        30,
+        12
+      ],
+      "unit": [
+        "percent",
+        "百分比"
+      ]
+    },
+    {
+      "title": [
+        "Time the whole draft",
+        "从动笔计到签核"
+      ],
+      "minutes": 4,
+      "goal": [
+        "For the assisted run, the clock starts before generation and stops only after review. Repairs follow detected errors.",
+        "辅助组在生成前开始计时，复核完成后才停表，发现错误后须修正。"
+      ],
+      "task": [
+        "Order the timed run until release.",
+        "把计时流程排到交付为止。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Can you correct an error before finding it, or approve an update before repairing it?",
+        "能在发现错误前改错，或在修正前就通过终审吗？"
+      ],
+      "why": [
+        "Generate, verify, repair and obtain approval. An early stop makes assisted time artificially short.",
+        "生成、核实、纠错、审批。提前停表会低估辅助工时。"
+      ],
+      "transfer": [
+        "Why might a writing experiment’s average differ from your result?",
+        "为什么写作实验的平均结果可能与你不同？"
+      ],
+      "source": {
+        "name": "Noy & Zhang • Science",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37440646/",
+        "finding": [
+          "A randomized study of 453 professionals found 40% lower average time on the writing tasks studied.",
+          "453名专业人士参与的随机实验中，所测写作任务平均用时下降40%。"
+        ]
+      },
+      "items": [
+        [
+          "Check generated totals",
+          "核对生成的总数"
+        ],
+        [
+          "Stop after final approval",
+          "终审通过后停表"
+        ],
+        [
+          "Start clock and generate",
+          "开始计时并生成"
+        ],
+        [
+          "Repair detected errors",
+          "修正已发现的错误"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Ask about last Friday",
+        "追问上周五"
+      ],
+      "minutes": 4,
+      "goal": [
+        "The director praised a demo but signed nothing. You need observed evidence of the slowest reporting step.",
+        "主任夸了演示却没签约。你需要关于报告最慢环节的实际证据。"
+      ],
+      "task": [
+        "Choose the discovery question that produces a measurable baseline.",
+        "选能得到可测量基线的调研问题。"
+      ],
+      "kind": "branch",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Which answer could reconstruct a real process?",
+        "哪种回答能还原真实流程？"
+      ],
+      "why": [
+        "A dated walkthrough can reveal the bottleneck. A compliment alone provides no timing evidence.",
+        "回顾具体日期的操作可揭示瓶颈，赞美不能证明耗时。"
+      ],
+      "transfer": [
+        "Who could verify the coordinator’s estimate?",
+        "谁能核实协调员的估算？"
+      ],
+      "source": {
+        "name": "NSF I-Corps • Accepted national teams",
+        "url": "https://www.nsf.gov/funding/initiatives/i-corps/information-accepted-national-teams",
+        "finding": [
+          "National teams are expected to conduct at least 100 discovery interviews to investigate customer fit.",
+          "全国项目要求团队至少完成100次探索性访谈，检验客户匹配度。"
+        ]
+      },
+      "items": [
+        [
+          "Would you pay for instant writing?",
+          "你会为即时写作付费吗？"
+        ],
+        [
+          "Was our demonstration convincing?",
+          "演示有说服力吗？"
+        ],
+        [
+          "Walk through Friday’s report with minutes per step.",
+          "请按步骤回顾周五报告及各步耗时。"
+        ]
+      ],
+      "effects": [
+        [
+          "Hypothetical interest gives no elapsed time.",
+          "假设的兴趣没有时长。"
+        ],
+        [
+          "You collect another opinion.",
+          "只多收集了一条意见。"
+        ],
+        [
+          "You obtain a process to verify.",
+          "得到了可供查验的流程。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "The impossible promise",
+        "无法兑现的承诺"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Reconciliation takes 45 minutes, formatting 20, writing 10 and approval 15. The model promises a 60-minute total by automating writing alone.",
+        "核对45分钟、排版20分钟、写作10分钟、审批15分钟。模型承诺只自动化写作即可把总时长压到60分钟。"
+      ],
+      "task": [
+        "Set the minimum total if writing becomes instantaneous.",
+        "设定写作用时归零后可能的最短总时长。"
+      ],
+      "kind": "tune",
+      "answer": [
+        80
+      ],
+      "hint": [
+        "Let drafting fall to zero. What time do all other activities still consume?",
+        "把起草用时降到零，其余活动一共还要花多久？"
+      ],
+      "why": [
+        "45 + 20 + 15 = 80 minutes. A 60-minute promise would require removing 20 additional minutes elsewhere.",
+        "45加20加15共80分钟。要承诺60分钟，还须从别处再省20分钟。"
+      ],
+      "transfer": [
+        "What formatting test would you run next?",
+        "接下来会进行怎样的排版试验？"
+      ],
+      "source": {
+        "name": "Harvard Business School • Jagged Technological Frontier",
+        "url": "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+        "finding": [
+          "A field experiment involving 758 consultants documented variation in AI capability across different tasks.",
+          "一项涉及758名顾问的现场实验发现 AI 在不同任务中的表现存在差异。"
+        ]
+      },
+      "range": [
+        0,
+        90,
+        60
+      ],
+      "unit": [
+        "minutes",
+        "分钟"
+      ]
+    },
+    {
+      "title": [
+        "Separate two changes",
+        "拆开两项改动"
+      ],
+      "minutes": 5,
+      "goal": [
+        "The team introduces a template and AI drafting together. To isolate AI, both comparison groups need the same new template and input counts.",
+        "团队同时引入模板和 AI 起草。为分离 AI 作用，对照双方须用同一新模板和同一组统计。"
+      ],
+      "task": [
+        "Select the two comparable runs for the same week.",
+        "选出同一周的两次可比运行。"
+      ],
+      "kind": "select",
+      "answer": [
+        1,
+        2
+      ],
+      "hint": [
+        "If you hide the drafting method on both records, do the remaining input and template details match?",
+        "遮住两条记录的起草方式后，输入和模板是否相同？"
+      ],
+      "why": [
+        "Holding the template fixed lets drafting vary alone. Comparing both changes to the old process confounds their effects.",
+        "模板不变时只改变起草方式。拿两项改动一起与旧流程比较会混淆各自效果。"
+      ],
+      "transfer": [
+        "How could you vary order to reduce practice effects?",
+        "如何改变试验顺序来减小熟练效应？"
+      ],
+      "source": {
+        "name": "UK Magenta Book • Evaluating AI interventions",
+        "url": "https://www.gov.uk/government/publications/the-magenta-book/guidance-on-the-impact-evaluation-of-ai-interventions-html",
+        "finding": [
+          "The guidance calls for explicit comparison groups and precise descriptions of the baseline workflow.",
+          "指南要求明确对照组，准确描述原有工作流程。"
+        ]
+      },
+      "items": [
+        [
+          "Old form, manual",
+          "旧版人工"
+        ],
+        [
+          "New template, manual",
+          "新模板人工"
+        ],
+        [
+          "New template, AI",
+          "新模板加 AI"
+        ],
+        [
+          "AI without template",
+          "仅 AI 不用模板"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Enforce both gates",
+        "同时守住两道门槛"
+      ],
+      "minutes": 5,
+      "goal": [
+        "Each report must take at most 75 minutes and contain zero errors. Match the two-week logs to the failed conditions.",
+        "每份报告最多75分钟且不得出错。按两周记录判断未通过哪些条件。"
+      ],
+      "task": [
+        "Match each log to its decision status.",
+        "为每份日志匹配状态。"
+      ],
+      "kind": "pair",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Check the slower week in each row, then inspect the error count independently.",
+        "先检查每行较慢的那周，再单独核对错误数量。"
+      ],
+      "why": [
+        "Check every week independently. Averaging 80 and 60 hides a time breach while the error still fails quality.",
+        "按周独立检查。80和60取平均会掩盖一次超时，错误也仍然存在。"
+      ],
+      "transfer": [
+        "What evidence would permit a paused pilot to restart?",
+        "哪些证据可以支持重启已暂停的试点？"
+      ],
+      "source": {
+        "name": "Local Government Association • Measuring success",
+        "url": "https://www.local.gov.uk/our-support/cyber-digital-and-technology/ai-evaluation-toolkit/stage-5-measuring-success",
+        "finding": [
+          "The toolkit recommends comparing live results with predefined baselines on effort, processing time and service quality.",
+          "工具包建议依据预设基线，比较实际投入、处理耗时和服务质量。"
+        ]
+      },
+      "items": [
+        [
+          "74 and 72, clean",
+          "74和72，零错误"
+        ],
+        [
+          "67 and 69, one error",
+          "67和69，一错"
+        ],
+        [
+          "75 and 76, clean",
+          "75和76，零错误"
+        ],
+        [
+          "80 and 60, one error",
+          "80和60，一错"
+        ]
+      ],
+      "targets": [
+        [
+          "Time only",
+          "仅超时"
+        ],
+        [
+          "Both pass",
+          "两项均通过"
+        ],
+        [
+          "Both fail",
+          "两项均失败"
+        ],
+        [
+          "Accuracy only",
+          "仅准确性失败"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Is it a sale?",
+        "这算成交吗？"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Harbor requires a passed test before requesting a quote. The director then reviews the submitted quote before authorizing a paid order.",
+        "Harbor 要求测试通过才能索要报价。主任收到报价后先审阅，再批准付费订单。"
+      ],
+      "task": [
+        "Arrange the buying milestones in Harbor’s required order.",
+        "按 Harbor 规定排列采购节点。"
+      ],
+      "kind": "order",
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "hint": [
+        "Can a director review a quote that has not yet been requested? Which event follows that review?",
+        "还没索取报价，主任能审阅它吗？审阅之后才发生什么？"
+      ],
+      "why": [
+        "Verification precedes quotation and approval. Counting the quote request as a paid order would inflate demand.",
+        "先核查，再报价与审批。把索要报价当成付费订单会高估需求。"
+      ],
+      "transfer": [
+        "How would you track payment separately from approval?",
+        "怎样把实际收款与审批分开跟踪？"
+      ],
+      "source": {
+        "name": "University of Michigan • Quote to Order",
+        "url": "https://procurement.umich.edu/u-m-employees/purchasing/ordering/quote-to-order/",
+        "finding": [
+          "Michigan distinguishes quote handling from department approval and purchase-order processing.",
+          "密歇根大学把报价处理、院系审批和采购订单处理分为不同环节。"
+        ]
+      },
+      "items": [
+        [
+          "Authorize paid order",
+          "批准付费订单"
+        ],
+        [
+          "Confirm trial passed",
+          "确认试点通过"
+        ],
+        [
+          "Review received quote",
+          "审阅收到的报价"
+        ],
+        [
+          "Request written quote",
+          "索取书面报价"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "scores": [
+    9,
+    9,
+    9,
+    8.5,
+    8.5
+  ],
+  "problem": "第9题能选正确附加费单价，仍可能给结论猜对、算式漏费的作品满分。",
+  "source": "https://teaching.berkeley.edu/teaching-strategies/assessing-learning/assessment-rubrics",
+  "finding": "伯克利强调明确展示何种表现才能满足评分标准。模拟评分把算式与可靠比较独立检验。",
+  "change": "新增附加费造成改选的复核与独立计分。",
+  "check": "能复算两式并说明为何评分不能只看原始账单。",
+  "next": "请两名真实评分者盲评并记录争议时间。",
+  "patch": {
+    "recall": {
+      "claim": [
+        "New bids. A $90 for 10 trips. B $80 for 10 plus a $20 fee. A learner says “B is cheaper at $8” and gives no divisions. AI awards full marks. Reassess.",
+        "新报价A为90美元10趟，B为80美元10趟另加20美元。学生只说“B每趟8美元更便宜”，未列算式。AI 给满分。复核得分。"
+      ],
+      "choices": [
+        [
+          "Zero. Both the calculation evidence and the decision fail.",
+          "零分，计算证据与决策均未达标。"
+        ],
+        [
+          "One mark for the lower invoice before fees.",
+          "按未含费账单更低给一分。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "A costs 90/10 = $9. B costs (80+20)/10 = $10. The learner omits the working and selects the wrong carrier.",
+        "A为90/10=9美元，B为(80+20)/10=10美元。既未展示算式，又选错承运方。"
+      ]
+    },
+    "edits": [
+      {
+        "step": 9,
+        "transfer": [
+          "Which follow-up reveals a lucky guess? Ask the learner to name the fee that would make both rates equal and justify it.",
+          "如何识别猜对？请学生找出使两者单价相同的附加费，并说明依据。"
+        ]
+      }
+    ]
+  }
+}

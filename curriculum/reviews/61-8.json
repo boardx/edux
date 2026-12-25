@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "problem": "第 10 题导出问题抽象。若只读“90”，简报失去线路、单位和时间范围。",
+  "source": "https://www.w3.org/WAI/tutorials/tables/",
+  "finding": "W3C 要求表头与数据有可识别的关系。模拟纯文本采用逐项复述。",
+  "change": "把五日比率、导出读回分设为复盘任务。",
+  "check": "读回 90 所在项时包含线路、时段和单位。",
+  "next": "可以用新情境区分比例和量吗？",
+  "patch": {
+    "bridge": [
+      [
+        "Turn the two sums into a five-morning caption. Which route had more attempts, and which had the higher failure rate?",
+        "把两条加法算式写成五个早晨的图注。哪条线尝试更多？哪条线失败率更高？"
+      ],
+      [
+        "Read the exported 90 with its route, time and unit. Check that the day-four rain note describes only that point. Put tomorrow’s range on a separate line.",
+        "在导出稿读回 90 的线路、时段和单位。第四天的雨只标在该点，明日情境另起一行。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 10,
+        "transfer": [
+          "If the column headings disappear in a text message, how would you rewrite the Dock row as a sentence?",
+          "若短信丢了列标题，你会怎样用一句话复述 Dock 这一行？"
+        ]
+      }
+    ]
+  }
+}

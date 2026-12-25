@@ -1,0 +1,127 @@
+{
+  "id": 70,
+  "hook": [
+    "When the meter rolls back",
+    "电表读数突然下降"
+  ],
+  "scene": [
+    "Five consecutive morning readings in kWh are 110, 128, 151, 4 and 22. A drop leaves that interval unknown. How much usage is confirmed?",
+    "连续五个早晨读数为 110、128、151、4、22 千瓦时。读数下降的时段用电量未知。能确认多少用电量？"
+  ],
+  "claim": [
+    "AI stitches the days together and reports 59 kWh of confirmed use.",
+    "AI 把各日拼接起来，报告确认用电 59 千瓦时。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "First interval",
+        "首段"
+      ],
+      "text": [
+        "The first morning-to-morning interval used 18 kWh.",
+        "第一段用电量为 18 千瓦时。"
+      ],
+      "valid": true,
+      "why": [
+        "The counter rose from 110 to 128 between the first two mornings.",
+        "前两个早晨的读数由 110 上升到 128。"
+      ]
+    },
+    {
+      "name": [
+        "Reset interval",
+        "重置段"
+      ],
+      "text": [
+        "The drop proves consumption was zero for that day.",
+        "读数下降证明当天没有用电。"
+      ],
+      "valid": false,
+      "why": [
+        "A reset breaks the sequence and leaves that day’s usage unresolved.",
+        "读数重置中断了连续性，该日实际用电量无法确定。"
+      ]
+    },
+    {
+      "name": [
+        "Known subtotal",
+        "确认小计"
+      ],
+      "text": [
+        "Three valid intervals add up to 59 kWh.",
+        "三段有效数据合计 59 千瓦时。"
+      ],
+      "valid": true,
+      "why": [
+        "The usable differences are 18, 23 and 18, with the reset interval left out.",
+        "可用差值为 18、23 和 18，重置时段未计入。"
+      ]
+    }
+  ],
+  "twist": [
+    "The day-three 08:00 reading of 151 arrives again after day five. How should the notebook handle the new row?",
+    "第五天后又收到第三天 08:00 的相同读数 151。分析程序应怎样处理？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Append a final rise of 129 kWh.",
+        "追加一段 129 千瓦时的增长。"
+      ],
+      "why": [
+        "Arrival order places an old observation after a newer one and creates a false rise.",
+        "按接收顺序排列会把旧观测放在新观测之后，制造虚假增长。"
+      ]
+    },
+    {
+      "text": [
+        "Count the repeated reading as a zero-use day.",
+        "把重复读数当作零用电的一天。"
+      ],
+      "why": [
+        "Both entries share a timestamp, so no new day elapsed between them.",
+        "两条记录的时间戳相同，中间并未经过新的一天。"
+      ]
+    },
+    {
+      "text": [
+        "Keep both raw rows and count the timestamp once.",
+        "保留两条原始记录，计算时该时刻只计一次。"
+      ],
+      "why": [
+        "Matching times and values identify a repeated observation, leaving three measurable intervals.",
+        "时间和值都相同，说明同一观测被重复导入，仍只有三个可测时段。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What would you need to investigate if the repeated timestamp carried a different value?",
+    "如果同一时间戳对应不同读数，你需要核查哪些信息？"
+  ],
+  "zh": {
+    "seed": "校园累计电表连续五天早上 08:00 的读数分别为第 1 天 110、第 2 天 128、第 3 天 151、第 4 天 4、第 5 天 22 千瓦时。计数器下降时该时段的用电量未知。时间戳和值完全相同的重复记录只算一次。保留原始记录。",
+    "sessions": [
+      "先找出合理的日间隔，再请 AI 为计数器异常下降提出验收测试。",
+      "跟踪模型的计算步骤，编写分析笔记本，为每个有效差值保留前后两个源读数。",
+      "插入重复时间戳，检查 AI 的修订是否制造虚假零值或跨越重置时段计算。",
+      "用 AI 审阅员的质疑完善运行说明，请同学根据未经修改的读数重算小计。"
+    ],
+    "prompts": [
+      "请为计算每日用电量提出验收测试，包含计数器重置的情况。说明图中如何标出未知时段，不要报告小计。",
+      "请概述分析笔记本如何排序、计算相邻差值并保留来源编号。逐段跟踪并标出缺口，不要编造缺失值。",
+      "请在第五天记录后再次插入第三天 08:00 的 151 千瓦时。检验步骤是否会产生虚假零值时段，并展示去重怎样影响序列。",
+      "请审查学习者为从原始读数开始复算的同事准备的方案。追问排序、重复记录来源和缺失时段，不要给代码或最终数值。"
+    ],
+    "outcome": "通过检测重置并证明重复导入不影响结果，把 AI 生成的电表分析转化为可复现的笔记本。",
+    "artifact": "可运行的分析笔记本、AI 草稿与更正日志、标出缺口的图和同学的独立复算记录。",
+    "evidence": "提交模型原始步骤、修订后的笔记本、同学复算的计数，以及重复导入前后手写的差值。",
+    "rubric": [
+      "原始读数可查，图中标明缺失时段。",
+      "用手工时段台账检验 AI 对重复时间戳和重置的处理，保留两段有效的 18 千瓦时。",
+      "同学能从头复现相同的有效时段数和小计。"
+    ],
+    "cases": []
+  }
+}

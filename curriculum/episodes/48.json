@@ -1,0 +1,127 @@
+{
+  "id": 48,
+  "hook": [
+    "Which train wins the tie?",
+    "谁先到站？"
+  ],
+  "scene": [
+    "Train A leaves at 08:10 for a 35-minute trip. B leaves at 08:35 for 20 minutes. Rate your confidence before checking the sums.",
+    "A 车 08:10 出发，行驶 35 分钟。B 车 08:35 出发，行驶 20 分钟。核算前先给自己的判断打个信心分。"
+  ],
+  "claim": [
+    "AI predicts that the shorter trip gets B there first.",
+    "AI 认为 B 车车程短，所以会先到。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Travel time",
+        "车程"
+      ],
+      "text": [
+        "B travels for 15 fewer minutes than A.",
+        "B 车比 A 车少行驶 15 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The two durations differ by 35 minus 20 minutes.",
+        "两段车程相差 35 减 20，即 15 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Starting gap",
+        "发车间隔"
+      ],
+      "text": [
+        "B departs 15 minutes after A.",
+        "B 车比 A 车晚发 15 分钟。"
+      ],
+      "valid": false,
+      "why": [
+        "From 08:10 to 08:35 is 25 minutes, which exceeds B’s travel-time advantage.",
+        "08:10 到 08:35 相差 25 分钟，超过 B 车在车程上的优势。"
+      ]
+    },
+    {
+      "name": [
+        "Arrival order",
+        "到达顺序"
+      ],
+      "text": [
+        "B arrives before A at the destination.",
+        "B 车比 A 车先到终点。"
+      ],
+      "valid": false,
+      "why": [
+        "A arrives at 08:45 and B at 08:55 when the durations are added to departures.",
+        "将车程加到发车时间，A 车 08:45 到，B 车 08:55 到。"
+      ]
+    }
+  ],
+  "twist": [
+    "A now departs ten minutes later than originally scheduled. Durations stay fixed. Which judgment should your confidence rating address?",
+    "A 车比原定时间晚发 10 分钟，车程不变。你的信心评分应针对哪个判断？"
+  ],
+  "options": [
+    {
+      "text": [
+        "A arrives five minutes earlier.",
+        "A 车早到 5 分钟。"
+      ],
+      "why": [
+        "A five-minute lead would follow from a five-minute delay rather than the stated ten.",
+        "晚发 5 分钟才会领先 5 分钟，这次晚发的是 10 分钟。"
+      ]
+    },
+    {
+      "text": [
+        "B arrives ten minutes earlier.",
+        "B 车早到 10 分钟。"
+      ],
+      "why": [
+        "The delay erases A’s ten-minute lead without giving B a new lead.",
+        "这次延误刚好抵消 A 车原有的 10 分钟优势，B 车并未领先。"
+      ]
+    },
+    {
+      "text": [
+        "Both arrive at 08:55.",
+        "两车均在 08:55 到达。"
+      ],
+      "why": [
+        "A now starts at 08:20 and travels 35 minutes, matching B’s arrival.",
+        "A 车改为 08:20 出发，行驶 35 分钟，与 B 车同时到达。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What would convince you that the AI explanation improved your calibration across ten claims?",
+    "看完十条判断后，哪些证据能让你相信 AI 解释让你的信心与实际正确率更相符？"
+  ],
+  "zh": {
+    "seed": "A 车 08:10 发车，车程 35 分钟；B 车 08:35 发车，车程 20 分钟；C 车 09:20 发车，车程 15 分钟。判断下列说法。1 A 车 08:45 到达。2 B 车比 A 车先到。3 C 车 09:30 到达。4 A、B 两车相隔 10 分钟到达。5 B 车 09:00 后到达。6 C 车最后到达。7 B 车发车前 A 车已到达。8 C 车车程最短。9 B 车到达 25 分钟后 C 车发车。10 C 车比 A 车晚到 45 分钟。按 50% 到 100% 记录对所选答案的信心，分 50%–74% 和 75%–100% 两档。",
+    "sessions": [
+      "在查看 AI 辩护者的首轮理由前，先记录十条列车说法的判断及信心。",
+      "阅读余下 AI 理由后重新评分，再用纸笔核对每趟车的到达时间。",
+      "用 AI 提出的时刻变化检验晚发 5 分钟和 10 分钟时的判断信心，手算核对是否同时到达。",
+      "回应 AI 对信心分档的核查，为小样本下的一条独立核验规则辩护。"
+    ],
+    "prompts": [
+      "无论正误，都为第 1 至 5 条说法作辩护。每条给一项暂定理由，注明未经核实，不要给答案表。",
+      "继续为第 6 至 10 条说法辩护。只使用时刻信息，将理由标为未核实，不要下判断。",
+      "让 A 车相对原定发车时间分别晚发 5 分钟和 10 分钟，车程不变。质疑两条依赖间隔或同时到达的说法，不要代为求解。",
+      "追问每个信心区间包含多少条判断，以及移动一条答案会有何影响。正确率、信心差距和核验规则留给学习者处理。"
+    ],
+    "outcome": "量化 AI 解释如何影响十条时刻表判断的信心与正确率。",
+    "artifact": "两档信心校准图，附接触 AI 前的评分、修订后的概率和一条核验规则。",
+    "evidence": "提交全部十条判断前后的概率、导致其中一项变化的模型理由，以及手算时刻表、各档数量、均值和正确率。",
+    "rubric": [
+      "阅读 AI 辩护理由前后各记录十项信心评分，每个判断都经手算到达时间核验。",
+      "图中列出每个有数据区间的数量、平均信心和正确率。",
+      "核验规则针对明确指出的一次错误，并说明样本量限制。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "scores": [
+    7.5,
+    7,
+    7,
+    6,
+    7
+  ],
+  "problem": "草稿已留存，但第 3 题把日期留空后，我无法从工作表辨别未填与顺序未明。",
+  "source": "https://learn.microsoft.com/en-us/power-query/data-types",
+  "finding": "Power Query 依区域设置解释文本。模拟日期即使解析成功也可能与来稿意图相反。",
+  "change": "给出原文、待核原因和澄清范例。",
+  "check": "B 留原文且标明日期顺序待核。",
+  "next": "查重时如何处理待核行？",
+  "patch": {
+    "worked": [
+      [
+        "A practice note says 03/04/2027. A spreadsheet displays March 4. Can it enter the calendar?",
+        "练习稿写 03/04/2027，表格显示 3 月 4 日。能录入日历吗？"
+      ],
+      [
+        "Keep 03/04/2027 as text. Leave the verified date blank and mark “date order unclear”. Ask the sender to spell out the month. The sheet may have used its own region to choose the order.",
+        "把 03/04/2027 存为原文，核实日期留空，注明“日期顺序待核”。请对方写明月份，表格可能按自己的地区设置解释了顺序。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 3,
+        "transfer": [
+          "What exact text and reason should Ari see next to the blank verified date for B?",
+          "B 的核实日期留空时，旁边应给 Ari 留下哪段原文和什么原因？"
+        ]
+      }
+    ]
+  }
+}

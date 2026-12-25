@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6,
+    6,
+    7,
+    6,
+    4.5
+  ],
+  "problem": "结课要比较两种顺序。第 5 项忽然出现 A、B 两套材料，前面却只给了一份通知。独学者还缺伙伴，容易把顺序和材料差异混在一起。",
+  "source": "https://uk.sagepub.com/sites/default/files/upm-assets/95412_book_item_95412.pdf#page=22",
+  "finding": "重复测量可能受练习、疲劳和前一条件残留影响。用不同且相近的材料时，要轮换材料与提示位置，不能把记忆差直接解释为时机效果。",
+  "change": "补全两张虚拟通知卡、可直接套用的顺序轮换与离线演算记录。",
+  "check": "学生可在本机读到两份期限不同的通知，能指出两个得分相同但截止项不同的虚拟答卷。",
+  "next": "先读提示和先读原文各有什么风险？",
+  "patch": {
+    "resources": [
+      "Simulated notices. A · Lab 4, Thu 14:00, paper sketch, register by Tue noon. B · Lab 6, Fri 14:00, paper photo, register by Wed noon. Score room, start, item with format and deadline in that order. For A and B swap which appears first and whether each cue comes before or after its notice. Studying solo? Practise scoring these fictional recalls, A 1110 and B 1101. Label this a rehearsal. There are no real participants here.",
+      "模拟通知 A · 4 号实验室，周四 14:00，纸质草图，周二中午前报名。B · 6 号实验室，周五 14:00，纸质照片，周三中午前报名。按地点、开始时刻、物品及形式、期限记分。轮换 A、B 先后和各自提示位置。独学时用虚拟回忆 A 1110 与 B 1101 试算，1 表示答对。请标明演练，不能冒充同伴实测。"
+    ]
+  }
+}

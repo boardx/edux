@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "problem": "审核与更正会触发不同操作，交接时仍可能把 I 当新活动重新启动全流程。",
+  "source": "https://learn.microsoft.com/en-us/power-automate/triggers-introduction",
+  "finding": "微软把触发器定义为启动流程的事件。模拟区分新来稿和关联更正的后续动作。",
+  "change": "在中点演练重复路径，结尾追溯更正与测试。",
+  "check": "可解释 I 的角色和撤签测试恢复步骤。",
+  "next": "新的投稿更正如何处理？",
+  "patch": {
+    "bridge": [
+      [
+        "Trace G from arrival to the queue. Which field lets it continue independently of A? Which route would a later exact copy take?",
+        "从收件到队列追踪 G。哪个字段使它独立于 A？后来完全相同的稿件走哪条路？"
+      ],
+      [
+        "Draw the path from I back to F. Mark where Ari verifies, where Noor signs and where a missing name would stop the test copy.",
+        "画出 I 回到 F 的路径，标出 Ari 核实、Noor 署名及测试副本缺署名时应停下的位置。"
+      ]
+    ]
+  }
+}

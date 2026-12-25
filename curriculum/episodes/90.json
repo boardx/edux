@@ -1,0 +1,127 @@
+{
+  "id": 90,
+  "hook": [
+    "When did the error start?",
+    "错误从何时开始？"
+  ],
+  "scene": [
+    "Registration changed from Friday to Thursday at 09:00. One inspected AI reply said Friday at 09:20 and was reported at 09:45. What is confirmed?",
+    "09:00 注册日从周五改至周四。唯一查过的 AI 答复在 09:20 仍说周五，09:45 有人报告。能确认什么？"
+  ],
+  "claim": [
+    "A failed update misled every student from 09:00 onward.",
+    "更新失败导致 09:00 起所有学生都收到了错误消息。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "First observation",
+        "首次观察"
+      ],
+      "text": [
+        "The earliest verified wrong reply was at 09:20.",
+        "最早核实的错误答复出现在 09:20。"
+      ],
+      "valid": true,
+      "why": [
+        "Only one reply was inspected, and its timestamp is 09:20.",
+        "目前只查过一条答复，其时间戳是 09:20。"
+      ]
+    },
+    {
+      "name": [
+        "Root cause",
+        "根本原因"
+      ],
+      "text": [
+        "A failed update caused the wrong reply.",
+        "更新失败导致了错误答复。"
+      ],
+      "valid": false,
+      "why": [
+        "The timeline establishes sequence but contains no technical diagnosis.",
+        "时间线记录了先后顺序，未提供技术诊断。"
+      ]
+    },
+    {
+      "name": [
+        "Exposure",
+        "影响范围"
+      ],
+      "text": [
+        "Every student received the same wrong date.",
+        "所有学生都收到了相同的错误日期。"
+      ],
+      "valid": false,
+      "why": [
+        "One inspected message cannot establish the contents of other replies.",
+        "查看一条消息无法确定其他答复的内容。"
+      ]
+    }
+  ],
+  "twist": [
+    "The assistant is paused, yet a translated FAQ says Friday at 10:05. What action covers both channels?",
+    "助手已暂停，10:05 翻译版常见问题仍写着周五。怎样覆盖两个渠道？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Restart the assistant once the calendar says Thursday.",
+        "日历显示周四就重启助手。"
+      ],
+      "why": [
+        "The calendar already changed and the FAQ still carries the old date.",
+        "日历早已更新，常见问题仍是旧日期。"
+      ]
+    },
+    {
+      "text": [
+        "Correct the FAQ and assume the assistant will follow.",
+        "修正常见问题，假定助手会同步。"
+      ],
+      "why": [
+        "Nothing shows that changing the FAQ controls assistant responses.",
+        "没有证据表明修改常见问题就能控制助手答复。"
+      ]
+    },
+    {
+      "text": [
+        "Post Thursday manually, correct the FAQ and retest both before reopening.",
+        "人工公告周四，纠正常见问题并在重启前复测两处。"
+      ],
+      "why": [
+        "A manual notice provides immediate guidance while separate tests establish what each channel now shows.",
+        "人工公告能立即指路，分别复测才能确认两个渠道当前的内容。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "Which additional time-stamped replies would help narrow the possible exposure window?",
+    "再查哪些带时间戳的答复，能缩小疑似受影响的时间范围？"
+  ],
+  "zh": {
+    "seed": "模拟情景中，周一 09:00 注册主任把注册日从周五改为周四。09:20 助手仍说周五。09:45 一名学生报告错误。其他答复尚未检查。注册主任管理日历，技术负责人能暂停答复，宣传人员能发布人工公告。原因未知。",
+    "sessions": [
+      "记录最早核实的错误，再对照三个时间戳检查 AI 事件日志。",
+      "在 09:45 之后的首小时内演练 AI 处置方案，为每项行动匹配有权限的岗位。",
+      "加入 10:05 仍显示周五的翻译版常见问题，独立测试模型针对两个渠道提出的核查方法。",
+      "回应 AI 审核员的问题，区分未验证原因与已观察故障，论证重启决定。"
+    ],
+    "prompts": [
+      "用简短事件日志区分已记录事件、可能原因和未知影响范围。不要从日历变更时间推断错误答复的起始时间。",
+      "提出报告后首小时内注册主任、技术负责人和宣传人员的即时行动。标出维持人工信息渠道的行动。",
+      "自动答复已暂停，10:05 翻译版常见问题仍写着周五。检验处置方案哪些环节失效，并为每个渠道各列一项检查。",
+      "扮演事件审核员质疑重启条件。要求提供区分已观察事实与根因的证据，并测试两个渠道，不替团队决定是否重启。"
+    ],
+    "outcome": "纠正模型还原的事件经过，论证助手和翻译版常见问题的重启条件。",
+    "artifact": "修订前后的 AI 事件日志、公开更正与双渠道重启清单。",
+    "evidence": "附最初时间线、AI 日志及修正版，核对记录时间、渠道责任人和重启证据。",
+    "rubric": [
+      "对照来源时间核查 AI 时间线，区分最早观察到的错误和未知影响范围。",
+      "为受影响学生提供即时指引，每项行动都有具体负责人。",
+      "为助手和翻译版常见问题各设置一项重启测试。"
+    ],
+    "cases": []
+  }
+}

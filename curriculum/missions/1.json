@@ -1,0 +1,644 @@
+{
+  "id": 1,
+  "comparator": {
+    "name": "AI for Everyone · Andrew Ng, Coursera",
+    "url": "https://www.coursera.org/learn/ai-for-everyone/",
+    "duration": [
+      "7 hours to complete",
+      "共 7 小时"
+    ],
+    "scope": [
+      "The four-module course surveys AI capabilities and projects. This shorter practicum tests a single campus help desk through ten decisions and a shift guide.",
+      "对标课四个模块涵盖 AI 能力和项目。本实训只针对校园服务台，集中完成十次决策和一页交班指南，因此用时较短。"
+    ]
+  },
+  "project": [
+    "Run the four North Quay requests through AI. Submit a one-page shift guide pairing each original reply with your correction, source and staff reviewer. Include a Q8 escalation rehearsal.",
+    "让 AI 处理北码头学院的四项咨询。提交一页交班指南，逐条并列原答复、修正、出处和审核人，附 Q8 转交演练。"
+  ],
+  "projectMinutes": 28,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 4,
+      "title": [
+        "Opening shift",
+        "服务台开班"
+      ],
+      "goal": [
+        "North Quay’s signed workshop notice says Friday 15:00, Studio B, bring one broken item, 12 places, registration closed. AI expands it.",
+        "北码头学院工作坊通知写着周五 15:00、B 工作室、带一件损坏物品、限 12 人、报名截止。AI 扩写了它。"
+      ],
+      "task": [
+        "Keep only supported claims.",
+        "只保留有依据的说法。"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Does closing registration establish attendance?",
+        "报名截止能说明有多少人参加吗？"
+      ],
+      "why": [
+        "15:00 means 3 pm and the item is specified. Capacity does not confirm a full room or visitor access.",
+        "15:00 是下午三点，所带物品也明确。名额上限无法证明满员或允许旁听。"
+      ],
+      "transfer": [
+        "What would you check before mentioning a fee?",
+        "提到费用前要查什么？"
+      ],
+      "source": {
+        "name": "NIST · Generative AI Profile",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=10",
+        "finding": [
+          "NIST includes generated statements that diverge from supplied inputs in its account of confabulation.",
+          "NIST 将偏离输入资料的生成内容列入模型虚构问题。"
+        ]
+      },
+      "items": [
+        [
+          "Starts at three in the afternoon",
+          "下午三点开始"
+        ],
+        [
+          "All twelve places taken",
+          "十二个名额已满"
+        ],
+        [
+          "Bring a damaged item",
+          "带一件损坏的物品"
+        ],
+        [
+          "Visitors can watch",
+          "可旁听"
+        ]
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Who can decide?",
+        "谁能决定？"
+      ],
+      "goal": [
+        "The desk may look up facts and simplify wording. Only the coordinator approves late entry. Facilities verifies routes.",
+        "服务台可查事实、简化文字。只有协调员能批补录，设施部门核实路线。"
+      ],
+      "task": [
+        "Route each request to its first responsible action.",
+        "匹配每项请求的首要处理动作。"
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which answer changes a person’s permission?",
+        "哪条答复会改变当事人的资格？"
+      ],
+      "why": [
+        "Read the room, rephrase the text, refer permission and check access. AI drafting cannot issue invitations.",
+        "查地点、改文字、转授权、核通行。让 AI 起草不能代替发邀请。"
+      ],
+      "transfer": [
+        "Who handles an exception to the item limit?",
+        "携带物品数量的例外归谁处理？"
+      ],
+      "source": {
+        "name": "Monash University · Teaching with AI",
+        "url": "https://www.monash.edu/learning-teaching/TeachHQ/Teaching-practices/artificial-intelligence/teaching-about-and-teaching-with-ai",
+        "finding": [
+          "Monash asks instructors to choose tools by the teaching use case and independently corroborate AI output.",
+          "莫纳什大学建议先根据教学用途选工具，再独立核实 AI 输出。"
+        ]
+      },
+      "items": [
+        [
+          "Where is it?",
+          "地点在哪？"
+        ],
+        [
+          "Simplify the notice",
+          "简化通知"
+        ],
+        [
+          "Can I still join?",
+          "能补录吗？"
+        ],
+        [
+          "Is there a ramp?",
+          "有坡道吗？"
+        ]
+      ],
+      "targets": [
+        [
+          "Draft a shorter version",
+          "起草简版"
+        ],
+        [
+          "Ask facilities",
+          "问设施部门"
+        ],
+        [
+          "Read the room notice",
+          "查场地通知"
+        ],
+        [
+          "Refer to coordinator",
+          "交协调员"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "title": [
+        "The waiting list",
+        "候补名单"
+      ],
+      "goal": [
+        "W1 says cancellations return to the coordinator and entry requires a written invitation. Third in line, a student reports a cancellation. AI promises a seat.",
+        "W1 规定取消名额交回协调员，入场需书面邀请。排第三的学生说有人取消，AI 承诺有座。"
+      ],
+      "task": [
+        "Choose the reply that respects W1.",
+        "选符合 W1 的答复。"
+      ],
+      "answer": [
+        1
+      ],
+      "hint": [
+        "What evidence grants entry?",
+        "什么凭证能授权入场？"
+      ],
+      "why": [
+        "A vacancy and a written invitation are separate facts. Automatic admission or rejection would bypass the coordinator.",
+        "有空位和有书面邀请是两件事。自动接受或拒绝都绕过协调员。"
+      ],
+      "transfer": [
+        "How would you handle an unsigned screenshot?",
+        "如何处理无签名截图？"
+      ],
+      "source": {
+        "name": "Government of Canada · Generative AI guide",
+        "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html",
+        "finding": [
+          "The guidance assigns people responsibility for generated content and its effects.",
+          "该指南将生成内容及其影响的责任落实到人。"
+        ]
+      },
+      "items": [
+        [
+          "Confirm the seat",
+          "确认座位"
+        ],
+        [
+          "Ask the coordinator to verify the invitation",
+          "请协调员核实邀请"
+        ],
+        [
+          "Reject all waiting-list requests",
+          "拒绝所有候补"
+        ]
+      ],
+      "effects": [
+        [
+          "A seat is promised without authorization.",
+          "未经授权承诺座位。"
+        ],
+        [
+          "The responsible person can check the invitation record.",
+          "负责人可核对邀请记录。"
+        ],
+        [
+          "A legitimate invitee could be turned away.",
+          "可能误拒已获邀者。"
+        ]
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Make it readable",
+        "把通知写清楚"
+      ],
+      "goal": [
+        "The editor needs a verified AI rewrite. The glossary must use words found in the signed copy and the final check needs a draft.",
+        "编辑要一份核实过的 AI 改写。术语表须依据签署版，终审需要草稿。"
+      ],
+      "task": [
+        "Sequence the dependent steps.",
+        "按依赖关系排序。"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "hint": [
+        "Which step creates the input for the next?",
+        "哪步提供下一步的输入？"
+      ],
+      "why": [
+        "Extract, define, generate and verify. Defining terms without the source can change restrictions.",
+        "先提取、解释、生成再核对。离开原文定义术语可能改动限制。"
+      ],
+      "transfer": [
+        "How would you simplify ‘late admission authorization’?",
+        "怎样简化“逾期入场授权”？"
+      ],
+      "source": {
+        "name": "UK Department for Education · Plain language",
+        "url": "https://design.education.gov.uk/content-design/plain-language",
+        "finding": [
+          "The guidance recommends short sentences and plain explanations when specialist terms are necessary.",
+          "指南建议使用短句，必须保留的专业词应配通俗解释。"
+        ]
+      },
+      "items": [
+        [
+          "Generate from the glossary",
+          "根据术语表生成"
+        ],
+        [
+          "Check draft against original",
+          "对照原文审核"
+        ],
+        [
+          "Extract technical words",
+          "提取专业词"
+        ],
+        [
+          "Define each extracted term plainly",
+          "通俗解释提取出的词"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Staff the offline desk",
+        "安排线下值班"
+      ],
+      "goal": [
+        "In a simulated shift, 14 people each need one phone call because they cannot use chat. Each adviser can handle four calls before opening.",
+        "模拟班次中，14 人无法使用聊天工具，每人需要一通电话。每名专员开场前能接四通电话。"
+      ],
+      "task": [
+        "Set the fewest advisers who can handle all calls.",
+        "设置接完所有电话所需的最少人数。"
+      ],
+      "answer": [
+        4
+      ],
+      "hint": [
+        "What happens to a partial load?",
+        "余下不足四通的电话怎么办？"
+      ],
+      "why": [
+        "14 ÷ 4 = 3.5, so four advisers cover 16 calls. Three leave two callers waiting.",
+        "14 ÷ 4 = 3.5，四人可接 16 通。三人会留下两人等待。"
+      ],
+      "transfer": [
+        "What if each call needs an interpreter?",
+        "若每通都要口译，如何调整？"
+      ],
+      "source": {
+        "name": "GOV.UK · Assisted digital support",
+        "url": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/designing-assisted-digital",
+        "finding": [
+          "Assisted support serves people unable or unwilling to complete a task online. The guide starts with research on their barriers.",
+          "辅助服务覆盖无法或不愿线上办事的人，设计前先调查障碍。"
+        ]
+      },
+      "range": [
+        1,
+        7,
+        2
+      ],
+      "unit": [
+        "advisers",
+        "人"
+      ]
+    },
+    {
+      "kind": "select",
+      "minutes": 4,
+      "title": [
+        "Minimal input",
+        "最少输入"
+      ],
+      "goal": [
+        "AI needs to describe the public waiting-list rule. Desk policy permits only relevant public material, with no student records.",
+        "AI 要解释公开候补规则。服务台只允许输入相关公开信息，禁止学生记录。"
+      ],
+      "task": [
+        "Choose allowed context.",
+        "选择可输入的背景。"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Would a general explanation require identity?",
+        "通用解释需要身份吗？"
+      ],
+      "why": [
+        "The two public rules explain the process. An email or roster would expose unnecessary personal details.",
+        "两条公开规则足够解释流程，邮件和名单会暴露无关个人信息。"
+      ],
+      "transfer": [
+        "How could you test a special case with invented data?",
+        "如何用虚构数据测试例外？"
+      ],
+      "source": {
+        "name": "George Washington University · AI privacy",
+        "url": "https://privacy.gwu.edu/privacy-guidance-use-artificial-intelligence",
+        "finding": [
+          "GW warns that entering student records into a generative tool may disclose personal information.",
+          "乔治华盛顿大学提醒，向生成工具输入学生记录可能泄露个人信息。"
+        ]
+      },
+      "items": [
+        [
+          "Public cancellation rule",
+          "公开取消规则"
+        ],
+        [
+          "Private student email",
+          "学生私人邮件"
+        ],
+        [
+          "Published invitation requirement",
+          "公布的邀请要求"
+        ],
+        [
+          "Full roster",
+          "完整名单"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Room switch",
+        "场地临时变更"
+      ],
+      "goal": [
+        "At 14:40 a signed update moves the workshop to C. B has a verified ramp. The route to C is still being checked.",
+        "14:40 签署的更新将活动移至 C。B 已确认有坡道，C 路线仍待核实。"
+      ],
+      "task": [
+        "Reply to a visitor needing step-free access.",
+        "答复需要无台阶通行的访客。"
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Can an entrance move with the event?",
+        "入口会随活动一起搬过去吗？"
+      ],
+      "why": [
+        "The room is confirmed independently of the route. Reusing B’s directions could send the visitor to the wrong building.",
+        "房间和路径须分开确认。沿用 B 的指引可能把访客带错楼。"
+      ],
+      "transfer": [
+        "What access details belong in a future event brief?",
+        "以后简报应写哪些通行信息？"
+      ],
+      "source": {
+        "name": "W3C WAI · Accessible events",
+        "url": "https://www.w3.org/WAI/teach-advocate/accessible-presentations/",
+        "finding": [
+          "W3C asks organizers to check accessibility of the physical venue for speakers and participants.",
+          "W3C 要求主办方核查讲者与参与者能否无障碍使用场地。"
+        ]
+      },
+      "items": [
+        [
+          "Direct them to B",
+          "指向 B"
+        ],
+        [
+          "Guarantee a ramp at C",
+          "保证 C 有坡道"
+        ],
+        [
+          "Confirm C and request route verification",
+          "确认 C 并请人核实路线"
+        ]
+      ],
+      "effects": [
+        [
+          "The old venue no longer hosts the workshop.",
+          "旧场地已停用。"
+        ],
+        [
+          "The visitor relies on an unverified route.",
+          "访客会依赖未经核实的路线。"
+        ],
+        [
+          "The venue is clear and the remaining question reaches facilities.",
+          "场地已明确，遗留问题转交设施部门。"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 6,
+      "title": [
+        "Read the impact",
+        "解读效果"
+      ],
+      "goal": [
+        "In a Georgia State field experiment, AI support increased on-time enrollment by 3.3 percentage points among committed students. Apply that difference to a hypothetical 1,000 committed students.",
+        "佐治亚州立大学现场实验中，已承诺入学者获分配 AI 支持后，按时入学率高出 3.3 个百分点。现假设有 1,000 名已承诺入学者，仅作演算。"
+      ],
+      "task": [
+        "Set the implied additional on-time enrollments.",
+        "设置推算新增的按时入学人数。"
+      ],
+      "answer": [
+        33
+      ],
+      "hint": [
+        "How many people represent one percentage point?",
+        "一个百分点对应多少人？"
+      ],
+      "why": [
+        "1,000 × 0.033 = 33. This arithmetic example cannot predict local impact without a comparable study.",
+        "1,000 × 0.033 = 33。仅凭演算无法预测本校效果，还需要可比研究。"
+      ],
+      "transfer": [
+        "What baseline would your campus measure?",
+        "本校应测哪项基线？"
+      ],
+      "source": {
+        "name": "Page & Gehlbach · AERA Open, 2017",
+        "url": "https://eric.ed.gov/?id=EJ1194134",
+        "finding": [
+          "In the Georgia State experiment, committed students assigned to text-based AI support were 3.3 percentage points more likely to enroll on time.",
+          "在该校实验中，获分配短信 AI 支持的承诺入学学生按时入学率高出 3.3 个百分点。"
+        ]
+      },
+      "range": [
+        0,
+        60,
+        12
+      ],
+      "unit": [
+        "students",
+        "名学生"
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Design for participation",
+        "让更多人能参与"
+      ],
+      "goal": [
+        "One desk serves multilingual students. Advisors can offer verified translations and phone help, inspect signed notices or arrange staff practice.",
+        "服务台接待多语种学生。专员可以提供已审核的译文或电话帮助，核对签署的通知，或安排员工演练。"
+      ],
+      "task": [
+        "Pair each barrier with its direct remedy.",
+        "匹配障碍与直接对策。"
+      ],
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "hint": [
+        "Which obstacle is about accuracy rather than access?",
+        "哪种障碍源于准确性？"
+      ],
+      "why": [
+        "Translation, phone help, date verification and staff practice address different barriers. Translating a disputed date again cannot confirm it.",
+        "翻译、电话、日期核查与员工练习各有用途。重译有争议的日期无法确认事实。"
+      ],
+      "transfer": [
+        "How would you check whether the support reaches commuters?",
+        "如何核实通勤学生能获得支持？"
+      ],
+      "source": {
+        "name": "UNESCO · Guidance for generative AI in education",
+        "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+        "finding": [
+          "UNESCO’s guidance raises concerns about inclusion, equity, linguistic diversity and human capacity in educational AI use.",
+          "联合国教科文组织的指南关注教育 AI 使用中的包容、公平、语言多样性及人员能力。"
+        ]
+      },
+      "items": [
+        [
+          "Unfamiliar language",
+          "语言不通"
+        ],
+        [
+          "Cannot use chat",
+          "无法使用聊天"
+        ],
+        [
+          "Conflicting translated dates",
+          "译文日期冲突"
+        ],
+        [
+          "Staff lack training",
+          "员工未经培训"
+        ]
+      ],
+      "targets": [
+        [
+          "Check signed original",
+          "核对签署原件"
+        ],
+        [
+          "Rehearse a handoff",
+          "演练转交"
+        ],
+        [
+          "Offer a reviewed translation",
+          "提供审核过的译文"
+        ],
+        [
+          "Provide phone help",
+          "提供电话帮助"
+        ]
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 6,
+      "title": [
+        "Appeal Q8",
+        "复核 Q8"
+      ],
+      "goal": [
+        "AI approved Q8 but only Q7 appears in the signed update. A review may begin only after the queued reply is frozen and its discrepancy documented.",
+        "AI 批准了 Q8，签署的更新却只有 Q7。复核前须冻结待发答复并记录差异。"
+      ],
+      "task": [
+        "Stop the reply first, then follow the review dependencies.",
+        "先拦截答复，再按复核依赖关系排序。"
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Can an appeal cite a decision still awaiting review?",
+        "能对尚未复核的结论给出正式答复吗？"
+      ],
+      "why": [
+        "Pause, document, review, then explain. Sending before review leaves the unsupported AI approval in force.",
+        "先暂停、记录、复核，再解释。抢先发送会让无依据的 AI 批准继续生效。"
+      ],
+      "transfer": [
+        "Which part of the appeal should remain human-led?",
+        "申诉中的哪个环节应由人负责？"
+      ],
+      "source": {
+        "name": "OECD · Transparency and explainability",
+        "url": "https://oecd.ai/en/dashboards/ai-principles/P7",
+        "finding": [
+          "The OECD principle calls for AI disclosure and information that allows affected people to challenge an outcome.",
+          "经合组织原则要求披露 AI 使用情况，并提供足以让受影响者质疑结果的信息。"
+        ]
+      },
+      "items": [
+        [
+          "Record Q7 versus Q8",
+          "记录 Q7 与 Q8 差异"
+        ],
+        [
+          "Send the reviewed decision and appeal route",
+          "发送复核决定及申诉途径"
+        ],
+        [
+          "Freeze queued reply",
+          "冻结待发答复"
+        ],
+        [
+          "Coordinator reviews the record",
+          "协调员复核记录"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": 89,
+  "hook": [
+    "A language left behind",
+    "被平均分掩盖的语种"
+  ],
+  "scene": [
+    "Three language scores are 98, 96, 70 for A and 88, 89, 87 for B. Every language must score 80. Who qualifies?",
+    "三个语种的得分，A 为 98、96、70，B 为 88、89、87。每个语种至少 80 分。谁达标？"
+  ],
+  "claim": [
+    "Both vendors average 88, so either passes.",
+    "两家平均都是 88 分，因此都合格。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Mean",
+        "均分"
+      ],
+      "text": [
+        "The vendors tie on equal weights.",
+        "等权时两家得分相同。"
+      ],
+      "valid": true,
+      "why": [
+        "Each total is 264, which gives 88 across three languages.",
+        "两家总分都是 264，除以 3 都是 88。"
+      ]
+    },
+    {
+      "name": [
+        "Threshold",
+        "合格线"
+      ],
+      "text": [
+        "A’s 98 offsets its 70 for eligibility.",
+        "A 的 98 分可以抵消 70 分，因而达标。"
+      ],
+      "valid": false,
+      "why": [
+        "An individual minimum applies separately to every language, regardless of stronger scores elsewhere.",
+        "最低分要求逐个语种生效，其他语种的高分无法抵消。"
+      ]
+    },
+    {
+      "name": [
+        "Coverage",
+        "覆盖情况"
+      ],
+      "text": [
+        "B meets the floor for all three languages.",
+        "B 的三个语种均达到最低分。"
+      ],
+      "valid": true,
+      "why": [
+        "Its lowest score of 87 exceeds 80.",
+        "B 的最低分 87 高于 80。"
+      ]
+    }
+  ],
+  "twist": [
+    "Traffic shares become 60%, 30%, 10%, and the minimum rises to 88 per language. Which vendors remain eligible?",
+    "流量占比为 60%、30%、10%，每个语种的最低分提高到 88。还有谁达标？"
+  ],
+  "options": [
+    {
+      "text": [
+        "A only, with its traffic advantage.",
+        "只有流量加权占优的 A。"
+      ],
+      "why": [
+        "A’s weighted score reaches 94.6, but its third language remains at 70.",
+        "A 的加权分达到 94.6，但第三语种仍只有 70。"
+      ]
+    },
+    {
+      "text": [
+        "Neither vendor.",
+        "两家都不达标。"
+      ],
+      "why": [
+        "Both third-language scores, 70 and 87, fall below 88.",
+        "第三语种分别为 70 和 87，都低于 88。"
+      ]
+    },
+    {
+      "text": [
+        "B only, with more consistent scores.",
+        "只有得分更均衡的 B。"
+      ],
+      "why": [
+        "B is more even but its lowest score misses the new threshold by one point.",
+        "B 的表现更均衡，但最低分比新门槛少 1 分。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What local reading task could reveal a translation error hidden by a high aggregate score?",
+    "什么样的本地阅读任务能揭露高总分掩盖的翻译错误？"
+  ],
+  "zh": {
+    "seed": "模拟大学按百分制评估 L1、L2、L3 三个语种。供应商 A 得 98、96、70，B 得 88、89、87。流量占比分别为 60%、30%、10%。委员会考虑设置每个语种至少 80 分的门槛。尚未开展本地用户测试。",
+    "sessions": [
+      "先设定质量底线，再读 AI 供应商的论证，指出每种加权方式可能忽视哪些人。",
+      "用六个原始分数核查 AI 的等权得分及按 60/30/10 流量加权的得分。",
+      "AI 分析员把各语种门槛从 80 提至 88 后，独立重算资格。",
+      "回应 AI 读者的质疑，结合本地测试与失败处置流程，独立论证附条件试点或延期。"
+    ],
+    "prompts": [
+      "分别代表主张等权和按流量加权的供应商发言。说明各方可能忽略的因素，不要选出赢家。",
+      "计算两家供应商的等权和流量加权分数。展示每项加权贡献，不推断未知的本地用户体验。",
+      "先按每语种至少 80 分筛选，再为合格方案排名，随后改用 88 分重测。标出两家均不合格的情况。",
+      "扮演 L3 读者质疑试点。询问翻译失败如何处理、读者如何取得原文，把采购决定留给委员会。"
+    ],
+    "outcome": "验证语种门槛变化下的 AI 供应商排名，论证有条件的采购决定。",
+    "artifact": "标注后的 AI 评分表、修订资格表与本地试点验收测试。",
+    "evidence": "提交预先声明的质量底线、AI 排名和修订资格表，手工核对两种权重和两条分数线。",
+    "rubric": [
+      "先用六个分数独立复现 AI 的两种排名，再应用各语种最低要求。",
+      "记录权重或门槛的一次变化如何影响建议。",
+      "为每项关键试点测试指定审核人和通过条件。"
+    ],
+    "cases": []
+  }
+}

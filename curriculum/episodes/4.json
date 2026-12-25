@@ -1,0 +1,127 @@
+{
+  "id": 4,
+  "hook": [
+    "What broke the ticket router?",
+    "哪种改写让工单分错了？"
+  ],
+  "scene": [
+    "Six tickets have fixed human labels. AI routes all six correctly, then misses two of three paraphrased tickets. The other three remain correct. What changed?",
+    "六张工单已有人工标签。AI 首轮全对，三张改写后错了两张，另三张仍正确。结果怎么变了？"
+  ],
+  "claim": [
+    "AI reports 67% accuracy on the paraphrased subset.",
+    "AI 报告改写子集的准确率是 67%。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Changed tickets",
+        "改写工单"
+      ],
+      "text": [
+        "One of the three rewritten tickets was routed correctly.",
+        "三张改写工单中一张分流正确。"
+      ],
+      "valid": true,
+      "why": [
+        "Three changed requests minus two mistakes leaves one correct routing.",
+        "三张减去两张错误，剩一张正确。"
+      ]
+    },
+    {
+      "name": [
+        "Full retest",
+        "整组复测"
+      ],
+      "text": [
+        "Four out of six tickets reached the right desk on retest.",
+        "复测中六张有四张送达正确部门。"
+      ],
+      "valid": true,
+      "why": [
+        "Three unchanged successes and one rewritten success give four correct routes.",
+        "三张未变的正确工单加一张改写后正确的，共四张。"
+      ]
+    },
+    {
+      "name": [
+        "Desk comparison",
+        "分流比较"
+      ],
+      "text": [
+        "A keyword rule would also miss the same two requests.",
+        "关键词规则也会错分同样两张工单。"
+      ],
+      "valid": false,
+      "why": [
+        "The given results concern AI alone, with no paired keyword predictions.",
+        "现有结果只来自 AI，没有配套的关键词预测。"
+      ]
+    }
+  ],
+  "twist": [
+    "A seventh ticket says ‘Reset login to pay fees’. Your policy requires a human for mixed requests. How should it enter the benchmark?",
+    "第七张工单写着“重置登录以缴费”。规则要求混合请求交给人工，如何把它纳入测试？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Record a separate triage test and preserve the six original labels.",
+        "单列人工分流测试，保留原六张标签。"
+      ],
+      "why": [
+        "The seventh case tests referral behavior without changing the six-ticket comparison.",
+        "第七例能单独检验转交行为，原六张仍可公平对照。"
+      ]
+    },
+    {
+      "text": [
+        "Count it as another finance example in both rounds.",
+        "两轮都把它算作财务工单。"
+      ],
+      "why": [
+        "The payment goal hides a second task involving account access.",
+        "缴费目的掩盖了另一项账户登录任务。"
+      ]
+    },
+    {
+      "text": [
+        "Replace one AI error with this mixed case.",
+        "用混合工单替换一张 AI 分错的工单。"
+      ],
+      "why": [
+        "Changing the test set after scoring destroys the paired comparison.",
+        "评分后替换测试样本会破坏配对比较。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What paraphrase would let you isolate whether the router relies on nouns or actions?",
+    "怎样改写工单，才能判断分流器更依赖名词还是动作？"
+  ],
+  "zh": {
+    "seed": "各部门的训练工单如下。图书馆：Return a book（还书）、Renew a novel（续借小说）、Borrow a journal（借期刊）、Find a shelf（找书架）。财务处：Pay a fee（缴费）、Check tuition（查学费）、Request refund（申请退款）、Print invoice（打印发票）。信息技术部：Reset my login（重置登录）、Fix wifi（修无线网络）、Change password（改密码）、Install software（装软件）。未标注测试集依次为 Return a novel、Find a journal、Refund a fee、Print tuition invoice、Reset password、Fix my login。",
+    "sessions": [
+      "封存六张工单的部门标签，根据十二个样本定下关键词规则，与 AI 的分流线索比较。",
+      "让 AI 分类器处理六张留出工单，对照独立确定的标签统计两套系统的预测。",
+      "用 AI 测试三项改写和一项混合请求，保留原标签并更新混淆矩阵。",
+      "回应 AI 对人工转交规则的质疑，引用一个具体歧义或实际分流错误说明理由。"
+    ],
+    "prompts": [
+      "只从十二张训练工单提取分流线索。指出一个可能的歧义，不给六个测试项打标签。",
+      "按训练样本依次分类六条测试消息，逐条给出部门或“不明确”以及简短依据。",
+      "将第一条改为“Take back my borrowed story”，第三条改为“Reverse my payment”，末条改为“Cannot sign in”，重新分流六条请求。另指出“Reset login to pay fees”是否需要人工分诊。",
+      "用一条跨部门请求质疑笔记中的人工转交规则，追问哪些已观察到的错误值得增加复核。"
+    ],
+    "outcome": "对照固定关键词规则，测量同义改写对 AI 工单分流的影响并说明人工转交依据。",
+    "artifact": "18 张工单的基准测试、两张混淆矩阵、模型改写审查和转交规则。",
+    "evidence": "将原文与改写后的 AI 分类结果和封存的人工答案并列，核实六张工单在混淆矩阵中的每项变化。",
+    "rubric": [
+      "训练集与测试集没有重复工单。",
+      "两张混淆矩阵按预先确定的标签核对 AI 和关键词规则各六项预测，包括不明确项。",
+      "转交规则有一例歧义请求或分流错误及一项实测改写作为依据。"
+    ],
+    "cases": []
+  }
+}

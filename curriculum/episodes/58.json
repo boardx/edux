@@ -1,0 +1,127 @@
+{
+  "id": 58,
+  "hook": [
+    "Twelve checks or fourteen?",
+    "核查的是十二项还是十四项？"
+  ],
+  "scene": [
+    "Ada made eight slides. Bo checked claims 1–12. Cy translated four captions and checked claims 3 and 7. AI proposed headings. How should credit read?",
+    "Ada 制作 8 页幻灯片，Bo 核查第 1 至 12 项说法，Cy 翻译 4 条图注并核查第 3、7 项，AI 提议标题。贡献该怎样写？"
+  ],
+  "claim": [
+    "AI reports fourteen distinct claims verified by the team.",
+    "AI 报告团队核实了 14 项不同的说法。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Distinct items",
+        "不同项目"
+      ],
+      "text": [
+        "The team reviewed fourteen different claims.",
+        "团队审查了 14 项不同的说法。"
+      ],
+      "valid": false,
+      "why": [
+        "Cy checked two items already present in Bo’s list, so the set still contains twelve.",
+        "Cy 核查的两项已在 Bo 的清单里，合并后仍只有 12 项。"
+      ]
+    },
+    {
+      "name": [
+        "Shared checks",
+        "共同核查"
+      ],
+      "text": [
+        "Two claims had more than one reviewer.",
+        "有两项说法经多人核查。"
+      ],
+      "valid": true,
+      "why": [
+        "Both Bo and Cy checked claims 3 and 7.",
+        "Bo 和 Cy 都检查了第 3 项和第 7 项。"
+      ]
+    },
+    {
+      "name": [
+        "Translation",
+        "翻译"
+      ],
+      "text": [
+        "AI translated all four captions.",
+        "AI 翻译了全部四条图注。"
+      ],
+      "valid": false,
+      "why": [
+        "The record credits Cy with translation and mentions AI only for heading suggestions.",
+        "记录将翻译归于 Cy，AI 只参与了标题建议。"
+      ]
+    }
+  ],
+  "twist": [
+    "Cy disputes a credit line that lists only translation. Which replacement accounts for the overlap?",
+    "Cy 对只列翻译的贡献说明提出异议。哪项修订体现了共同核查？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Cy translated four captions and also reviewed claims 3 and 7 with Bo.",
+        "Cy 翻译了四条图注，并与 Bo 共同核查第 3、7 项。"
+      ],
+      "why": [
+        "This names the additional work and keeps the two reviewers attached to the same claims.",
+        "这样既写明额外工作，也将两名审核人对应到相同项目。"
+      ]
+    },
+    {
+      "text": [
+        "Cy checked two new claims beyond Bo’s twelve.",
+        "Cy 在 Bo 的 12 项外另核查了 2 项。"
+      ],
+      "why": [
+        "The numbers identify overlap, so the two checks cannot expand the set.",
+        "编号显示两次检查有重叠，不能扩大不同项目的集合。"
+      ]
+    },
+    {
+      "text": [
+        "Cy alone verified claims 3 and 7.",
+        "只有 Cy 核查了第 3、7 项。"
+      ],
+      "why": [
+        "This removes Bo’s documented contribution to both checks.",
+        "这会删除 Bo 在两项核查中的已有贡献记录。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What evidence would let a contributor correct an omission after the credit statement is published?",
+    "贡献说明公布后，贡献者可以用哪些证据要求补正遗漏？"
+  ],
+  "zh": {
+    "seed": "最初可见的文件只列出 Ada 制作了 8 页幻灯片。后续审查日志显示 Bo 核查了 12 项说法，Cy 翻译了 4 条图注，模型提议了标题。团队只需描述各人角色，不要排名。首轮仅用幻灯片清单。",
+    "sessions": [
+      "先根据幻灯片清单写一条署名说明，再让 AI 汇总可见工作。",
+      "根据新记录还原核查和翻译贡献，将贡献者证言与 AI 台账对照。",
+      "两项说法出现共同审核人时，质疑 AI 的归属判断，协商修正角色描述。",
+      "利用模型对申诉流程的核查，为最终声明和更正期限辩护。"
+    ],
+    "prompts": [
+      "只根据可见的八页幻灯片清单写一条暂定贡献说明。指出一种该记录无法证明的贡献。",
+      "现在使用后续审查日志建立角色台账，每人附一句证据，另起一行列模型辅助。不要给贡献者排名。",
+      "Cy 也核查了 Bo 最初 12 项中的第 3 项和第 7 项。修订暂定台账，区分共同工作与不同项目，标出需向贡献者确认的问题。",
+      "扮演对遗漏有异议的贡献者，询问谁审查证据以及何时能更正。检验流程，不要发布最终贡献声明。"
+    ],
+    "outcome": "依据证据和贡献者确认，追溯显性及幕后工作，修正 AI 贡献归属记录。",
+    "artifact": "按版本保存的 AI 贡献草稿、贡献台账与角色扮演者签署的更正记录。",
+    "evidence": "保留仅依据幻灯片的归属和修订后的 AI 台账，对照 12 项编号核实两项共同检查，并记录每名贡献者的回应。",
+    "rubric": [
+      "每项 AI 归属都有修订记录支持或标记为未确认，包括两项重叠核查。",
+      "声明区分核验、翻译、制作和工具辅助。",
+      "更正流程指定一名审核人及提出异议的截止时间。"
+    ],
+    "cases": []
+  }
+}

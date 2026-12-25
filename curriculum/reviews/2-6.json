@@ -1,0 +1,48 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8.5,
+    7,
+    7.5
+  ],
+  "problem": "我把删 H 后的改善归因于 G 位置，没有察觉输入集合也改变了。",
+  "source": "https://aclanthology.org/2024.tacl-1.9/",
+  "finding": "长上下文研究显示相同信息所在位置可能影响表现。这里用三个短简报练习控制变量，不假定有相同效应。",
+  "change": "加入变动一个因素的交互反例，补充错误后操作建议。",
+  "check": "可解释同时改顺序和模型时的归因问题。",
+  "next": "能否将提示改动与具体失误一一对应？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "AI reports that moving G to the front fixed the venue. The editor also changed models. What would isolate position?",
+        "AI 报告把 G 放在首位就修复了场地错误。但编辑还换了模型。怎样单独检验位置？"
+      ],
+      "choices": [
+        [
+          "Repeat with one model and rotate the same three briefs.",
+          "固定一个模型，轮换相同三份简报。"
+        ],
+        [
+          "Keep both models and delete a different brief each time.",
+          "保留两个模型，每次另删一份简报。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "Only the first design keeps both model and evidence set fixed. It tests an order effect in these runs, not a universal rule.",
+        "只有前一种同时固定了模型与证据集合。该实验只检验这些试次的顺序效应。"
+      ]
+    },
+    "rescue": [
+      [
+        "Underline one supplied phrase per claim. Which required field has no phrase to underline?",
+        "为每个主张划出简报中的原词。哪个必填字段找不到原词？"
+      ],
+      [
+        "Write down what changed in each run. If both example order and model changed, restore one before comparing.",
+        "列出每次变化。样例顺序和模型若同时变动，先还原一个再比较。"
+      ]
+    ]
+  }
+}

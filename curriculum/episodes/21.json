@@ -1,0 +1,131 @@
+{
+  "id": 21,
+  "hook": [
+    "Would you sit here?",
+    "这个座位能坐吗？"
+  ],
+  "scene": [
+    "Six of ten library visitors leave despite 12 empty seats, nine with bags and three near a printer. Which change deserves a trial?",
+    "图书馆有12个空座，9个放着包，3个靠近打印机，10位访客却走了6位。先试哪种改动？"
+  ],
+  "claim": [
+    "Moving the table will bring back six readers because the printer drove them away.",
+    "把桌子搬走就能留住6位读者，因为他们都嫌打印机吵。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Seat map",
+        "座位图"
+      ],
+      "text": [
+        "Only three of the twelve empty seats are clear of bags.",
+        "12个空座中只有3个没放包。"
+      ],
+      "valid": true,
+      "why": [
+        "Subtracting the nine seats with bags leaves three clear seats, all next to the printer.",
+        "从12个空座中扣掉放包的9个，剩下3个都靠近打印机。"
+      ]
+    },
+    {
+      "name": [
+        "Exit remark",
+        "离场留言"
+      ],
+      "text": [
+        "One departing visitor’s question about returning bag owners explains all six departures.",
+        "一位离场访客询问包的主人会不会回来，这足以解释六人离开的原因。"
+      ],
+      "valid": false,
+      "why": [
+        "One remark suggests uncertainty for that speaker, while the other visitors may have different reasons.",
+        "这句话能说明发言者拿不准，其他人离开的原因仍然未知。"
+      ]
+    },
+    {
+      "name": [
+        "Sound check",
+        "噪声核查"
+      ],
+      "text": [
+        "The seat locations establish that a running printer interrupted readers.",
+        "座位位置足以证明打印机运转时干扰了读者。"
+      ],
+      "valid": false,
+      "why": [
+        "Location is recorded, but there is no observation of the printer running or of a reader reacting.",
+        "记录里只有位置，没有打印机运行情况或读者反应。"
+      ]
+    }
+  ],
+  "twist": [
+    "Staff confirm the bags reserve seats, and the printer is silent today. How would you isolate the effect of clearer information?",
+    "馆员确认放包的座位有人预留，今天打印机停用。怎样单独检验信息更清楚有何影响？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Move the table and add a sign together.",
+        "同时移动桌子、增加标牌。"
+      ],
+      "why": [
+        "Any change in seating could come from either the layout or the message.",
+        "就座情况若有变化，布局和标牌都可能是原因。"
+      ]
+    },
+    {
+      "text": [
+        "Alternate a status sign and no sign with the same layout.",
+        "保持布局不变，交替展示和撤下座位状态牌。"
+      ],
+      "why": [
+        "Holding the layout and printer state fixed makes the information change easier to interpret across comparable periods.",
+        "在相近时段固定布局和打印机状态，更容易判断信息变化的作用。"
+      ]
+    },
+    {
+      "text": [
+        "Compare today’s departures with yesterday’s noisy lunch period.",
+        "把今天的离场人数与昨天嘈杂的午间比较。"
+      ],
+      "why": [
+        "The printer state changes across days, so you cannot separate noise from the sign’s effect.",
+        "两天的打印机状态不同，难以分清噪声和标牌的影响。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How could you record whether visitors notice the sign without prompting them to read it?",
+    "怎样在不提醒访客阅读的前提下，记录他们有没有注意到标牌？"
+  ],
+  "zh": {
+    "seed": "虚构的 Reed Bay 图书馆共有40个座位，正午清点时空着12个。其中9个放着包，3个靠近打印机。随后进来的10位访客有6位没坐就走了。一位说：“我看不出谁还会回来。”另一位说：“我十分钟后要打电话。”本周馆员只能改一块标牌或挪一张桌子。",
+    "sessions": [
+      "先写下自己对离场原因的解释，再用座位数量和原话核查 AI 的两种假设。",
+      "画出标牌和移动桌子两个方案，展示给访客前记录 AI 对两种方案的不同预测。",
+      "交替安排展示顺序，比较 AI 预测与4次配对走查的结果，检查先看某方案会不会影响后续选择。",
+      "根据预测落空的地方修改一个设计细节，回应 AI 对拥挤程度的质疑，并为现场试验的停止规则辩护。"
+    ],
+    "prompts": [
+      "提出两种相互竞争的离场原因解释，各引用一条线索，区分线索能说明什么和你推断了什么。",
+      "分别预测担心放包占座和介意噪声的访客看到两种方案后首先会做什么。注明预测是假设，指出一种两种解释都说得通的结果。",
+      "考虑访客4误以为壁龛里的座位已被预留，质疑测试设计。指出一种顺序效应，提出一个中性追问，不得虚构观察。",
+      "假设午间更安静且首日出现一次争议，质疑拟议决策。就停止规则问两个问题，不要替我选方案。"
+    ],
+    "outcome": "用配对走查检验 AI 对空座的两种解释，并论证调整后的图书馆试验。",
+    "artifact": "带注释的平面图、与4份选择记录并列的 AI 预测及一页试验决策书",
+    "evidence": "提交最初解释、AI 对选择的预测和修改后的图纸，标出哪条行动记录促使你改动设计。",
+    "rubric": [
+      "为两种竞争性解释各找出对应观察，并标注不确定之处。",
+      "比较 AI 预测与4组配对选择，说明一个例外或推广限制。",
+      "论证一项设计修改和一条可衡量的试验停止规则。"
+    ],
+    "cases": [
+      "馆员确认放包的9个座位 B1–B9 都有人暂时预留。3个没放包的座位 P1–P3 共用一张靠近嘈杂打印机的桌子。安静的壁龛能放下这张桌子。馆员可在入口设牌说明座位现状，或把这张三人桌移进壁龛。访客有一项15分钟的阅读任务。",
+      "4位同伴各看两种方案。访客1和3先看标牌，2和4先看移桌。每次都说：“你有15分钟阅读时间，请展示你首先会做什么。”可以问馆员或离开。若没有同伴，按先标牌后移桌的顺序使用以下练习记录。访客1先选 P1 后选 P2，觉得都能坐。访客2先离开，后选 P3 避开噪声。访客3两次都向馆员询问包的情况。访客4先选 P2，后来觉得壁龛像是已被预留而离开。",
+      "Reed Bay 可在两个午间时段试行一项改动，每天观察最先到达的10人。原始记录为10人中有6人离开。馆员提醒，午间结束后放包占座的规则会变。图书馆仅允许匿名计数和自愿留言。若发生预留座位争议，必须立即暂停。"
+    ]
+  }
+}

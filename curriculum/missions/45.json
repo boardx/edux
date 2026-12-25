@@ -1,0 +1,644 @@
+{
+  "id": 45,
+  "comparator": {
+    "name": "Feedback Loops: Vertical Feedback · University of Michigan on Coursera",
+    "url": "https://www.coursera.org/learn/vertical-feedback",
+    "duration": [
+      "1 week to complete at 10 hours a week",
+      "1 周，每周 10 小时"
+    ],
+    "scope": [
+      "Michigan addresses giving feedback across hierarchies. Here you act on conflicting reader comments in one short equipment notice, then test two edits.",
+      "密歇根大学讨论跨层级提供反馈。本课只针对一张器材通知处理相互冲突的意见并测试两版修改，耗时较短。"
+    ]
+  },
+  "project": [
+    "Spend 20 minutes editing a projector notice, then log two blind reader checks. Attach your draft, annotated AI alternative, timed revision and a practice decision supported by reader answers.",
+    "用 20 分钟修改投影设备通知，再记录两次盲读测试。附初稿、标注过的 AI 版本、计时修订稿和基于读者回答的练习决定。"
+  ],
+  "projectMinutes": 30,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 4,
+      "title": [
+        "Read for action",
+        "读完就要行动"
+      ],
+      "goal": [
+        "A desk note says to collect a projector kit at North Desk before 3 pm and return it there by 5 pm. AI suggests more detail.",
+        "通知要求下午 3 点前在北服务台取投影套件，最迟下午 5 点原处归还。AI 建议补充细节。"
+      ],
+      "task": [
+        "Keep only the two operational statements supported by the note.",
+        "仅保留通知支持的两项操作说明。"
+      ],
+      "items": [
+        [
+          "Collect before 3 pm",
+          "下午 3 点前领取"
+        ],
+        [
+          "Desk opens at 9 am",
+          "上午 9 点开门"
+        ],
+        [
+          "Return to North by 5 pm",
+          "最迟下午 5 点归还北台"
+        ],
+        [
+          "Collect on Tuesday",
+          "周二领取"
+        ]
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "What information does the note leave unspecified?",
+        "通知没有交代哪些信息？"
+      ],
+      "why": [
+        "The note supplies location and two deadlines. Inventing Tuesday or opening hours could send someone to a closed desk.",
+        "通知给出地点和两个时限。虚构周二或开门时间可能让人白跑。"
+      ],
+      "transfer": [
+        "Which missing detail would you verify with staff first?",
+        "你会先找员工核实哪项缺失信息？"
+      ],
+      "source": {
+        "name": "CDC · Clear Communication Index",
+        "url": "https://www.cdc.gov/ccindex/tool/faq.html",
+        "finding": [
+          "The index evaluates the main message and requested action as well as how numbers are presented.",
+          "该指数同时评价主要信息、行动要求和数字呈现方式。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "One question per check",
+        "一次只核查一个问题"
+      ],
+      "goal": [
+        "A blind test records pickup location and return deadline. Readers also mention wording preferences and an unanswered question about dates.",
+        "盲读测试记录领取地点和归还时限。读者也会表达措辞偏好并询问尚未给出的日期。"
+      ],
+      "task": [
+        "Classify each comment by the specific issue it raises.",
+        "把每条意见匹配到对应问题。"
+      ],
+      "items": [
+        [
+          "Where do I go?",
+          "我要去哪？"
+        ],
+        [
+          "Which day?",
+          "哪一天？"
+        ],
+        [
+          "I like a warmer tone",
+          "我喜欢更亲切的语气"
+        ],
+        [
+          "How late can I return it?",
+          "最迟几点归还？"
+        ]
+      ],
+      "targets": [
+        [
+          "Missing date",
+          "日期缺失"
+        ],
+        [
+          "Return limit",
+          "归还时限"
+        ],
+        [
+          "Pickup place",
+          "领取地点"
+        ],
+        [
+          "Style preference",
+          "风格偏好"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which comment identifies a measurable retrieval task?",
+        "哪条评论指出了可测量的信息查找任务？"
+      ],
+      "why": [
+        "Where and how late are task checks. A date requires staff confirmation and a tone preference cannot supply it.",
+        "地点和时限可以实测，日期须由员工确认，语气偏好无法填补日期。"
+      ],
+      "transfer": [
+        "What single question would test whether readers found the return desk?",
+        "怎样用一个问题检验读者是否找到归还地点？"
+      ],
+      "source": {
+        "name": "GOV.UK Design System · Labels and headings",
+        "url": "https://design-system.service.gov.uk/get-started/labels-legends-headings/",
+        "finding": [
+          "The design system recommends focusing a form page on one thing so users can understand what is being asked.",
+          "设计系统建议一页表单聚焦一件事，方便用户理解提问。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "A test that gives nothing away",
+        "不泄露答案的测试"
+      ],
+      "goal": [
+        "A first-time reader must locate pickup and return information without being told the correct desk or time.",
+        "首次阅读者须自行找到领取和归还信息，不能被告知正确地点或时间。"
+      ],
+      "task": [
+        "Choose a realistic prompt that tests both facts without a hint.",
+        "选择能同时测试两项事实且不暗示答案的真实任务。"
+      ],
+      "items": [
+        [
+          "Find North Desk in the first line",
+          "在首行找北服务台"
+        ],
+        [
+          "You need the kit. Where will you go and when must it be back?",
+          "你要借设备，去哪取、何时必须归还？"
+        ],
+        [
+          "Confirm the 5 pm return",
+          "确认下午 5 点归还"
+        ]
+      ],
+      "effects": [
+        [
+          "The place and its position are disclosed.",
+          "泄露了地点及所在行。"
+        ],
+        [
+          "The learner must retrieve both facts.",
+          "读者需自行找到两项事实。"
+        ],
+        [
+          "The time is already supplied.",
+          "时间已经给出。"
+        ]
+      ],
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Could someone answer by repeating the moderator’s words?",
+        "能否只复述主持人的话就答对？"
+      ],
+      "why": [
+        "A real borrowing task asks for an action. Naming the location or time in the question contaminates the result.",
+        "实际借用任务要求作出行动。提问时直接给地点或时间会污染结果。"
+      ],
+      "transfer": [
+        "What would you say if the reader asks you to confirm the answer?",
+        "读者要求你确认答案时会怎样回应？"
+      ],
+      "source": {
+        "name": "Nielsen Norman Group · Task scenarios",
+        "url": "https://www.nngroup.com/articles/task-scenarios-usability-testing/",
+        "finding": [
+          "The authors recommend realistic tasks that prompt action without telling participants how to use the interface.",
+          "作者建议让真实任务引发行动，同时避免透露界面操作方法。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "A notice in four lines",
+        "四行通知"
+      ],
+      "goal": [
+        "The desk requests a title first, then actions in the order a borrower performs them. Optional background goes last.",
+        "服务台要求先标题，随后按借用者的实际操作顺序写步骤，背景信息放最后。"
+      ],
+      "task": [
+        "Arrange the four lines for a reader rushing to class.",
+        "为赶课的读者排列四行。"
+      ],
+      "items": [
+        [
+          "Return by 5 pm",
+          "最迟下午 5 点归还"
+        ],
+        [
+          "Projector loan",
+          "投影设备借用"
+        ],
+        [
+          "About the lending program",
+          "借用项目背景"
+        ],
+        [
+          "Collect at North before 3 pm",
+          "下午 3 点前到北台领取"
+        ]
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "What must happen before a return is possible?",
+        "归还之前必须先发生什么？"
+      ],
+      "why": [
+        "Title, collection, return, background. Leading with background would push the urgent pickup instruction down.",
+        "先标题、领取、归还，最后写背景。把背景提到前面会挤走紧急的领取指令。"
+      ],
+      "transfer": [
+        "What should come first in a notice aimed only at current borrowers?",
+        "专为已借用者写通知，什么应放在最前？"
+      ],
+      "source": {
+        "name": "Digital.gov · Organize the information",
+        "url": "https://digital.gov/guides/plain-language/principles/organize/",
+        "finding": [
+          "Federal plain-language guidance recommends starting with the information readers most need.",
+          "美国联邦简明语言指南建议将读者最需要的信息置于开头。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "title": [
+        "The word before matters",
+        "注意“之前”"
+      ],
+      "goal": [
+        "Pickup must occur strictly before 15:00. A reader leaves class at 14:45 and travels in whole minutes.",
+        "领取须严格早于 15:00。读者 14:45 下课，路程以整分钟计。"
+      ],
+      "task": [
+        "Set the longest travel time that still allows pickup on arrival.",
+        "设置抵达即可领取的最长整分钟路程。"
+      ],
+      "range": [
+        0,
+        20,
+        15
+      ],
+      "unit": [
+        "travel minutes",
+        "路程分钟"
+      ],
+      "answer": [
+        14
+      ],
+      "hint": [
+        "Does arriving at the stated limit satisfy a strict cutoff?",
+        "恰好抵达上限算提前吗？"
+      ],
+      "why": [
+        "15:00 − 14:45 = 15 minutes. Subtract one for a strict boundary, leaving 14. Fifteen arrives too late.",
+        "相差 15 分钟，严格早于须再减 1，最长 14 分钟。走 15 分钟就晚了。"
+      ],
+      "transfer": [
+        "How would the wording change if 15:00 were acceptable?",
+        "若 15:00 也可领取，措辞要怎样改？"
+      ],
+      "source": {
+        "name": "Google · Dates and times style guide",
+        "url": "https://developers.google.com/style/dates-times",
+        "finding": [
+          "The style guide recommends precise times when possible and unambiguous clock labels.",
+          "该写作指南建议尽量使用精确时刻和明确的时间标记。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "The desk just closed",
+        "服务台临时关闭"
+      ],
+      "goal": [
+        "Staff now confirm North is closed. South handles both pickup and return with the same limits. A generated revision still refers readers to North.",
+        "员工确认北台关闭，南台承接领取与归还，时限不变。生成稿仍引导读者去北台。"
+      ],
+      "task": [
+        "Choose the two replacement lines that preserve both original time limits and the new location.",
+        "选两条同时保留旧时限和新地点的替换句。"
+      ],
+      "items": [
+        [
+          "North reopens at 4 pm",
+          "北台下午 4 点重开"
+        ],
+        [
+          "Collect at South before 3 pm",
+          "下午 3 点前到南台取"
+        ],
+        [
+          "Return to North by 5 pm",
+          "最迟下午 5 点还北台"
+        ],
+        [
+          "Return to South by 5 pm",
+          "最迟下午 5 点还南台"
+        ]
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "hint": [
+        "Which fact changed and which facts stayed fixed?",
+        "什么变了，什么保持不变？"
+      ],
+      "why": [
+        "Both actions moved to South. Routing even one action back to North risks a failed handoff.",
+        "取还都移到南台，任一操作仍指向北台都会有交接失败的风险。"
+      ],
+      "transfer": [
+        "What should a correction banner say to someone already at North?",
+        "对已经到达北台的人，更正横幅应写什么？"
+      ],
+      "source": {
+        "name": "GOV.UK Design System · Error message",
+        "url": "https://design-system.service.gov.uk/components/error-message/",
+        "finding": [
+          "The guidance pairs a clear explanation of the problem with the steps needed to fix it.",
+          "指南强调说明哪里出了问题，并给出可操作的纠正步骤。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Match headings to questions",
+        "让标题对应问题"
+      ],
+      "goal": [
+        "A mobile notice separates place, collection cutoff, return cutoff and emergency help. Each heading must predict the answer below it.",
+        "手机通知分为地点、领取截止、归还截止和紧急帮助。每个标题都应预告下面的答案。"
+      ],
+      "task": [
+        "Pair each heading with its line in the updated notice.",
+        "把各标题配到更新通知的对应内容。"
+      ],
+      "items": [
+        [
+          "Where to go",
+          "去哪里"
+        ],
+        [
+          "Pickup limit",
+          "领取时限"
+        ],
+        [
+          "Return limit",
+          "归还时限"
+        ],
+        [
+          "If the desk is locked",
+          "服务台上锁时"
+        ]
+      ],
+      "targets": [
+        [
+          "No later than 5 pm",
+          "最迟下午 5 点"
+        ],
+        [
+          "South Desk",
+          "南服务台"
+        ],
+        [
+          "Call the duty clerk",
+          "联系值班员"
+        ],
+        [
+          "Before 3 pm",
+          "下午 3 点前"
+        ]
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Which time limit rules out arrival exactly at the hour?",
+        "哪项时限不接受整点抵达？"
+      ],
+      "why": [
+        "South is the location, 3 pm governs collection and 5 pm return. Swapping headings could cause a late pickup.",
+        "地点是南台，3 点限制领取，5 点限制归还。调换标题可能导致领取迟到。"
+      ],
+      "transfer": [
+        "What heading would still make sense when read in isolation?",
+        "哪种标题单独读出时仍清楚？"
+      ],
+      "source": {
+        "name": "W3C WAI · Writing for Web Accessibility",
+        "url": "https://www.w3.org/WAI/tips/writing/",
+        "finding": [
+          "W3C recommends short descriptive headings that organize related content into recognizable sections.",
+          "W3C 建议用简短而明确的标题把相关内容分成可识别的部分。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Count every starter",
+        "所有开始者都要算"
+      ],
+      "goal": [
+        "Eight readers start the notice task. Six give both correct answers, one gives only the desk and one quits. Completion requires both facts.",
+        "8 人开始测试，6 人答对两项，1 人只答地点，1 人退出。完成要求两项都对。"
+      ],
+      "task": [
+        "Set the completion percentage among all readers who started.",
+        "调出所有开始者中的完成百分比。"
+      ],
+      "range": [
+        0,
+        100,
+        85
+      ],
+      "unit": [
+        "percent",
+        "百分比"
+      ],
+      "answer": [
+        75
+      ],
+      "hint": [
+        "Where should the unfinished attempt appear?",
+        "未完成的尝试应放在哪里？"
+      ],
+      "why": [
+        "6 ÷ 8 × 100 = 75%. Excluding the dropout or accepting partial success would inflate completion.",
+        "6 ÷ 8 × 100 = 75%。排除退出者或把部分成功算完成都会高估结果。"
+      ],
+      "transfer": [
+        "What would a separate pickup-only rate reveal?",
+        "单列领取地点答对率有什么用？"
+      ],
+      "source": {
+        "name": "GOV.UK · Measuring completion rate",
+        "url": "https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate",
+        "finding": [
+          "The denominator includes started attempts that fail or stop partway through.",
+          "分母包含已经开始但失败或中途退出的尝试。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Blind comparison",
+        "盲读对照"
+      ],
+      "goal": [
+        "Both drafts need neutral labels before a new reader sees them. Record unprompted answers before checking the desk note or revealing authorship.",
+        "两版草稿先匿名编号再交新读者。须先记录无提示回答，再对照通知，最后揭示作者。"
+      ],
+      "task": [
+        "Build a test that keeps authorship hidden through scoring.",
+        "排序，让评分完成前作者始终保密。"
+      ],
+      "items": [
+        [
+          "Record reader answers",
+          "记录读者回答"
+        ],
+        [
+          "Reveal authors",
+          "揭示作者"
+        ],
+        [
+          "Label drafts X and Y",
+          "将草稿标为 X、Y"
+        ],
+        [
+          "Score against staff note",
+          "对照员工通知评分"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "When could knowing which version AI wrote affect the result?",
+        "什么时候知道哪版是 AI 写的可能影响结果？"
+      ],
+      "why": [
+        "Label, observe, score, reveal. Naming the author before scoring could influence how ambiguous answers are interpreted.",
+        "先编号、观察、评分，最后揭晓。提前说明作者可能影响对模糊回答的解读。"
+      ],
+      "transfer": [
+        "How would you counterbalance which notice gets seen first?",
+        "如何平衡两个版本先后展示的顺序？"
+      ],
+      "source": {
+        "name": "GOV.UK · Moderated usability testing",
+        "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+        "finding": [
+          "Moderated testing observes people attempting specific tasks and requires tasks chosen for the research question.",
+          "主持式可用性测试观察参与者实际完成任务，任务须与研究问题匹配。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Spend the next twenty minutes",
+        "接下来的二十分钟"
+      ],
+      "goal": [
+        "Both drafts yielded correct locations for two readers. Both readers missed the return limit on draft X. One liked its friendly tone.",
+        "两名读者从两版都找对了地点，却都在 X 版漏掉归还时限。一人喜欢 X 的亲切语气。"
+      ],
+      "task": [
+        "Choose the next 20-minute practice most directly addressing the observed failure.",
+        "选择最直接针对已观察失败的下一轮 20 分钟练习。"
+      ],
+      "items": [
+        [
+          "Revise the return line and retest it",
+          "改写归还行并复测"
+        ],
+        [
+          "Add a warmer greeting",
+          "添加更亲切的问候"
+        ],
+        [
+          "Rewrite the pickup location",
+          "重写领取地点"
+        ]
+      ],
+      "effects": [
+        [
+          "The same failure can be measured again.",
+          "可以再测同一处失败。"
+        ],
+        [
+          "The preference does not address retrieval.",
+          "偏好没有触及信息查找困难。"
+        ],
+        [
+          "Both readers already located pickup.",
+          "两位读者已找到领取地点。"
+        ]
+      ],
+      "answer": [
+        0
+      ],
+      "hint": [
+        "Which outcome was missed twice?",
+        "哪项结果连续两人都没做到？"
+      ],
+      "why": [
+        "Both misses concern return time. Another greeting changes an untested feature, and two readers cannot establish a universal preference.",
+        "两次错误都涉及归还时间。改问候语调整了未测试的特征，两位读者也不足以证明普遍偏好。"
+      ],
+      "transfer": [
+        "Which result would convince you to stop revising this line?",
+        "什么结果能让你停止修改这一行？"
+      ],
+      "source": {
+        "name": "Macnamara et al. · Deliberate practice",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24986855/",
+        "finding": [
+          "The meta-analysis treats deliberate practice as structured activity aimed at improving a particular performance.",
+          "这项荟萃分析把刻意练习界定为以提高特定表现为目的的结构化活动。"
+        ]
+      }
+    }
+  ]
+}

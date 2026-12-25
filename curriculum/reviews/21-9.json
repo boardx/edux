@@ -1,0 +1,47 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "备忘录勾选了争议项，却没有在离场率低时处理一次争议的机会。",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/20804289/",
+  "finding": "Butler 用新推论题检验跨情境迁移。这里即时测验不推断长期效果。",
+  "change": "新增用食堂练习的延试判断。",
+  "check": "一次争议可否决延试。",
+  "next": "如何把走查结果写成设计改动？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "A café extends a trial only with at most six exits and zero disputes. Five leave. One disputes a seat.",
+        "食堂试点要求最多六人离场且零争议才能延长。五人离场，一人对座位有争议。"
+      ],
+      "choices": [
+        [
+          "Extend because exits are low.",
+          "离场少，延长。"
+        ],
+        [
+          "Pause to review the dispute.",
+          "暂停并查清争议。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "Five passes the exit limit. One dispute fails the other condition. Both must pass.",
+        "五人符合离场上限，一次争议违反另一条件，两项必须同时通过。"
+      ]
+    },
+    "edits": [
+      {
+        "step": 8,
+        "goal": [
+          "Four visitors each try both plans. Half try the table move first, half the sign.",
+          "四人各试两方案。半数先看移桌，半数先看标牌。"
+        ]
+      }
+    ]
+  }
+}

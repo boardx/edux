@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Calculate cost per trip and read a point-based rubric.",
+    "能计算每趟费用，并读懂分项评分表。"
+  ],
+  "outcomes": [
+    [
+      "Mark one assumption in the AI memo. Build an unseen problem with different trip counts and a one-time fee to test it.",
+      "批注 AI 建议书中的一项假设，设计一道改变趟数并加入一次性附加费的未见题来检验它。"
+    ],
+    [
+      "Write a key for both divisions and the revised choice. Apply it equally to spoken and written answers.",
+      "写出两道除法和重新选线的评分依据，对口述和书面回答采用相同标准。"
+    ],
+    [
+      "Compare two markers’ independent scores, revise one vague descriptor and budget all marking and moderation for 60 students.",
+      "比较两名评分者的独立评分，修订一项含糊的描述，并核算 60 人的批改与复核时间。"
+    ]
+  ],
+  "standard": [
+    "Submit a one-page plan separating AI critique from a 30-minute solo check. Include a worked key, two independent ratings of the same response, a second calibration sample and at most 300 minutes of marking including moderation.",
+    "提交一页方案，分开 AI 批注与 30 分钟独立考核。附解题过程、两人对同一回答的独立评分和另一份校准样本。批改含复核共不超过 300 分钟。"
+  ],
+  "boundary": [
+    "AI supplies the common argument and can test a rubric’s wording. You check the key and calibrate criteria with a second marker. Learners complete the solo task without AI.",
+    "AI 提供统一论证，可帮助测试评分措辞。你负责核验答案并与另一名评分者校准标准。学生须在独立环节停用 AI。"
+  ],
+  "transfer": [
+    "Next week 80 students compare lab plans with setup fees. How would you change the unseen figures and reserve 60 of 300 marking minutes for review while keeping both response formats equivalent?",
+    "一周后，80 名学生要比较收取安装费的实验方案。如何更换独立题数据，在 300 分钟批改时间中预留 60 分钟复核，并保持两种作答方式等效？"
+  ],
+  "evidence": {
+    "url": "https://www.cmu.edu/teaching/assessment/assesslearning/rubrics.html",
+    "title": "Carnegie Mellon University · Creating and Using Rubrics",
+    "finding": [
+      "Carnegie Mellon describes how criteria, descriptors and performance levels support consistency across graders. Here both markers check the same cost evidence.",
+      "卡内基梅隆大学介绍了评价维度、表现描述和等级如何帮助评分者一致执行标准。本课要求两人核查相同的费用计算证据。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "A student has no AI account. The required task is to critique the same generated argument and independently verify its costs. Choose a route preserving both evidence requirements.",
+        "一名学生没有 AI 账号。任务要求点评相同的生成论证并独立核实成本。 选择保留两项证据要求的途径。"
+      ],
+      "options": [
+        [
+          "Print the shared AI excerpt and request annotations plus calculations",
+          "打印统一 AI 摘录，要求标注和算式"
+        ],
+        [
+          "Excuse the critique and score only arithmetic",
+          "免去点评，只评算术"
+        ],
+        [
+          "Replace the shared argument with a free-choice essay",
+          "改用自选论文"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Use one printed AI excerpt, annotate the assumption, then hand in your own calculation. Write “supplied excerpt, no personal account” beside the annotation. A paper-only route preserves both checks.",
+        "统一打印 AI 摘录，标出假设，再交个人算式。可在批注旁写“使用所发摘录，未用个人账号”。纸笔即可保留两项核验。"
+      ]
+    },
+    {
+      "stem": [
+        "For the independent oral check, A costs $240 for 30 trips. B now costs $210 plus a $30 fee for 32 trips. Minimize cost per trip. Choose the defense that withstands a question about the fee.",
+        "独立口试时，A 跑 30 趟花 240 美元。B 跑 32 趟花 210 美元，另收 30 美元。目标是最低单趟成本。 选出经得起附加费追问的论证。"
+      ],
+      "options": [
+        [
+          "Tie, each bill is $240",
+          "平局，账单都是 240 美元"
+        ],
+        [
+          "B saves $0.50 per trip after the fee",
+          "计入附加费后 B 每趟省 0.50 美元"
+        ],
+        [
+          "B costs $6.56 per trip",
+          "B 每趟约 6.56 美元"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "240 ÷ 30 = 8 and (210 + 30) ÷ 32 = 7.50. Ignoring the fee exaggerates B’s advantage.",
+        "240 ÷ 30 = 8，(210 + 30) ÷ 32 = 7.50。忽略附加费会夸大 B 的优势。"
+      ]
+    },
+    {
+      "stem": [
+        "An audio response says “B is $7 per run, less than A at $10.” No division is given. AI awards both marks for fluency. The calculation mark needs both divisions.",
+        "录音说“B每趟7美元，比A的10美元低”，没说除法。AI 因表达流畅给满分。计算分要求两道除法。"
+      ],
+      "options": [
+        [
+          "Give the comparison mark only.",
+          "只给比较分。"
+        ],
+        [
+          "Give both marks for correct prices.",
+          "单价对就给两分。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "The comparison is explicit. A listener still cannot reconstruct either calculation. Apply this rule to written work too.",
+        "比较清楚，但听者不能还原两道除法。书面回答也按同一标准。"
+      ]
+    },
+    {
+      "stem": [
+        "New bids. A $90 for 10 trips. B $80 for 10 plus a $20 fee. A learner says “B is cheaper at $8” and gives no divisions. AI awards full marks. Reassess.",
+        "新报价A为90美元10趟，B为80美元10趟另加20美元。学生只说“B每趟8美元更便宜”，未列算式。AI 给满分。复核得分。"
+      ],
+      "options": [
+        [
+          "Zero. Both the calculation evidence and the decision fail.",
+          "零分，计算证据与决策均未达标。"
+        ],
+        [
+          "One mark for the lower invoice before fees.",
+          "按未含费账单更低给一分。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "A costs 90/10 = $9. B costs (80+20)/10 = $10. The learner omits the working and selects the wrong carrier.",
+        "A为90/10=9美元，B为(80+20)/10=10美元。既未展示算式，又选错承运方。"
+      ]
+    }
+  ]
+}

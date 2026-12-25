@@ -1,0 +1,40 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    9,
+    9
+  ],
+  "problem": "A–F 先表示筛选标题，后来 A–D 又变成校区报告，交接时可能将 B 的更正误算为新增的合格标题。",
+  "source": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+  "finding": "Cochrane 强调一个研究可能对应多份报告，需保留报告间的关联。本课的两套字母编号必须独立。",
+  "change": "为报告样例切换资料范围，增加检索版本与全量集合的两次交接复盘。",
+  "check": "第 8 项明确独立样例，末页可区分命中记录、报告和研究。",
+  "next": "学生能否在真实数据库中适配各平台不同的短语与字段语法？",
+  "patch": {
+    "edits": [
+      {
+        "step": 8,
+        "goal": [
+          "Separate report exercise. Do not reuse the A–F title key. Report A describes Harbor. B explicitly corrects A. C describes an independent Hill cohort. D lacks a place and date.",
+          "独立的报告练习，不沿用 A–F 标题编号。报告 A 为港口校区摘要，B 明确更正 A，C 来自独立的山丘组。D 缺地点和日期。"
+        ],
+        "transfer": [
+          "Which identifiers would link D to an existing cohort? Keep this decision separate from the search hit count.",
+          "哪些标识能把 D 与原有群体关联？将这个判断与检索命中数分开记录。"
+        ]
+      }
+    ],
+    "bridge": [
+      [
+        "Freeze your six title labels and both query strings. Predict one title the expanded query should recover and one it may retrieve by mistake.",
+        "锁定六条人工标签与两条式子。预测扩展后应找回的一个标题和可能误收的一个标题。"
+      ],
+      [
+        "Hand over complete ID sets before you explain changes. Distinguish search misses, screening exclusions and multiple reports of one study.",
+        "先交出完整编号集再解释差异。分清检索漏掉的记录、筛选排除项与同一研究的多份报告。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    9,
+    8.5
+  ],
+  "problem": "报价表三行与买方合同相邻，复核员容易把按段贡献套到固定套餐。尚缺买方读得懂的续约处理文本。",
+  "source": "https://openstax.org/books/principles-managerial-accounting/pages/3-3-perform-break-even-sensitivity-analysis-for-a-single-product-under-changing-business-situations",
+  "finding": "OpenStax 单产品敏感性分析比较变量改变后的盈亏。课堂方案保留人工复核并要求买方确认变更。",
+  "change": "增加合同变更对照样例及分开填写单价基准和固定报价的模板。",
+  "check": "七分钟情境需填成本、差额及经确认的替代条件。",
+  "next": "由独立报价员用学生表格复算两个边界及七分钟续约风险。",
+  "patch": {
+    "exemplar": [
+      [
+        "Weak clause: “If review slows, we guarantee the same volume by removing the final check.”",
+        "薄弱条款“复核变慢时删去终审，以保证原交付量。”"
+      ],
+      [
+        "Better: “Keep human review. If measured time exceeds the assumption, present a revised volume and total before renewal. Require written approval.” This protects scope and budget.",
+        "改写“保留人工复核。若实测超出假设，在续约前另报数量和总价，经书面同意才变更。”同时保留质量与预算约束。"
+      ]
+    ],
+    "template": [
+      "Echo Desk quote in USD\nBaseline $5 per clip: cost ___, contribution ___, break-even with 3 / 6 minutes ___, one fewer ___\nFixed offer: ___ clips for ___, each extra ___, approval ___\nSix-minute total cost ___, balance ___\nSeven-minute total cost ___, balance ___\nQuality maintained ___, buyer must confirm ___ before renewal.",
+      "Echo Desk 报价，单位美元\n基线每段5美元，成本___，贡献___，3与6分钟保本量___，各少一段___\n固定报价，含___段，收___，超额每段___，批准条件___\n六分钟总成本___，结余___\n七分钟总成本___，结余___\n保留质检___，续约前买方须确认___。"
+    ]
+  }
+}

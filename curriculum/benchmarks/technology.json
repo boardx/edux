@@ -1,0 +1,210 @@
+[
+  {
+    "id": 63,
+    "name": "Macquarie University / Coursera · Excel Skills for Business: Essentials",
+    "url": "https://www.coursera.org/learn/excel-essentials",
+    "duration": [
+      "3 weeks at 10 hours a week",
+      "3 周，每周 10 小时"
+    ],
+    "scope": [
+      "Coursera estimates three weeks for the six-week Excel syllabus covering formulas, formatting and charts. EX tests one trip-budget formula against empty rows, fare changes and the seat limit.",
+      "Coursera 进度栏估计三周学完，教学大纲按六周安排公式、格式与图表。EX 集中检验一条考察预算公式，检查空行、票价变化与座位上限。"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Harvard · CS50's Introduction to Databases with SQL",
+    "url": "https://pll.harvard.edu/course/cs50s-introduction-databases-sql",
+    "duration": [
+      "7 weeks, 6–12 hours per week",
+      "7 周，每周 6–12 小时"
+    ],
+    "scope": [
+      "CS50 covers relational design and querying. EX isolates a join error and checks whether a library report preserves every book with zero loans.",
+      "CS50 涵盖关系数据库设计与查询。EX 追查一处连接错误，核实图书馆报表能否保留全部零借阅书籍。"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Harvard · CS50's Introduction to Programming with Python",
+    "url": "https://pll.harvard.edu/course/cs50s-introduction-programming-python",
+    "duration": [
+      "9 weeks, 3–9 hours per week",
+      "9 周，每周 3–9 小时"
+    ],
+    "scope": [
+      "Harvard teaches Python from functions through testing and file handling. EX uses six prewritten verdicts to check one AI-generated archive policy function.",
+      "哈佛课程从函数讲到测试和文件处理。EX 用六个预先确定的判定结果，核验 AI 为档案规则生成的一个函数。"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Johns Hopkins University / Coursera · Introduction to AI: Key Concepts and Applications",
+    "url": "https://www.coursera.org/learn/core-concepts-in-ai",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The survey connects annotation agreement with AI data quality. EX compares human and AI labels for bilingual museum texts and revises the labeling guide.",
+      "对照课在 AI 基础中讲解标注一致性和数据质量。EX 对比双语博物馆文本中的人机标注，修订判定指南。"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "University of Washington / Coursera · Machine Learning: Classification",
+    "url": "https://www.coursera.org/learn/ml-classification",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Washington develops classifiers and compares their errors. EX starts with supplied error tables and prices two kinds of recycling mistakes to choose a threshold.",
+      "华盛顿大学讲授分类器的构建和误差比较。EX 从已有错误表出发，给两类回收误判计价以选择阈值。"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "The Skill Valley / Coursera · AI Inventory Planning and Replenishment",
+    "url": "https://www.coursera.org/learn/ai-inventory-planning-replenishment",
+    "duration": [
+      "4 hours to complete",
+      "4 小时"
+    ],
+    "scope": [
+      "The reference links demand forecasting to inventory replenishment. EX backtests two bakery forecasts, checks the data cutoff and chooses a batch size.",
+      "对照课把需求预测与库存补货结合。EX 回测两组面包店预测，检查数据截止时间并确定烘焙量。"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "UC Davis / Coursera · Geospatial Analysis with ArcGIS",
+    "url": "https://www.coursera.org/learn/geospatial-analysis",
+    "duration": [
+      "1 week at 10 hours a week",
+      "1 周，每周 10 小时"
+    ],
+    "scope": [
+      "The ArcGIS course includes network and service-area analysis. EX compares two campus access measures and tests whether assumed participation changes the site ranking.",
+      "对照课使用 ArcGIS 开展网络和服务区分析。EX 对比两项校园可达性指标，检验参与假设是否改变选址排名。"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Johns Hopkins University / Coursera · Reproducible Research",
+    "url": "https://www.coursera.org/learn/reproducible-research",
+    "duration": [
+      "8 hours to complete",
+      "8 小时"
+    ],
+    "scope": [
+      "The reference teaches scripts and reproducible reporting. EX asks a peer to rerun one meter notebook and challenge it with resets and duplicate rows.",
+      "对照课教授分析脚本和可复现报告。EX 要求同伴重跑一份仪表读数笔记本，检验归零和重复行的影响。"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Edureka / Coursera · Building RAG Applications with Vector Databases",
+    "url": "https://www.coursera.org/learn/building-rag-applications-vector-databases",
+    "duration": [
+      "4 hours to complete",
+      "4 小时"
+    ],
+    "scope": [
+      "The reference builds and evaluates vector retrieval pipelines. EX checks six answers against their passages to separate missed evidence from misinterpretation.",
+      "对照课搭建并评估向量检索流程。EX 对照原文检查六个答案，分辨漏检证据与读错原文。"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Edureka / Coursera · Building LLM Applications with Tools and Retrieval",
+    "url": "https://www.coursera.org/learn/llm-applications-tools-retrieval",
+    "duration": [
+      "1 week at 10 hours a week",
+      "1 周，每周 10 小时"
+    ],
+    "scope": [
+      "The reference connects Python tools, schemas and retrieval to language models. EX traces the inputs and outputs of a single room lookup, including a missing key.",
+      "对照课将 Python 工具、数据结构和检索接入语言模型。EX 追踪一个教室查询工具的输入输出，并复测缺少字段时的行为。"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Board Infinity / Coursera · AI Agent Architecture: Reasoning, Memory, and LangGraph",
+    "url": "https://www.coursera.org/learn/ai-agent-architecture-reasoning-memory-and-langgraph",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The reference implements short- and long-term agent memory. EX uses a paper state table to verify preference corrections across two fresh sessions.",
+      "对照课实现智能体的短期与长期记忆。EX 用纸面状态表核查偏好修正能否在两次新会话中生效。"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Edureka / Coursera · Multi-Agent Systems with LangGraph",
+    "url": "https://www.coursera.org/learn/multi-agent-systems-with-langgraph",
+    "duration": [
+      "1 week at 10 hours a week",
+      "1 周，每周 10 小时"
+    ],
+    "scope": [
+      "LangGraph lessons implement interrupts, approvals and recovery. EX tests a publication decision when a human stays silent or the approved event time changes.",
+      "对照课用 LangGraph 实现中断、审批与恢复。EX 检验审批人沉默或已批活动时间改变时，发布决定能否正确执行。"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "IBM / Coursera · Prompt and Model Versioning, Releases, and Evaluation",
+    "url": "https://www.coursera.org/learn/prompt-and-model-versioning-releases-and-evaluation",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "IBM covers versioning, regression tests and releases. EX compares two support prompts using blind scoring and a release threshold set before seeing held-out cases.",
+      "IBM 课程涉及版本控制、回归测试与发布。EX 对两版客服提示词盲评，在查看留出案例前设定发布阈值。"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Board Infinity / Coursera · Designing Multi-Agent Systems: Collaboration and Workflows",
+    "url": "https://www.coursera.org/learn/designing-multi-agent-systems-collaboration-and-workflows",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The reference builds workflows with distinct reviewers and executors. EX holds calls constant to compare the factual accuracy of self-editing and a separate editor.",
+      "对照课搭建执行和审核角色分离的协作流程。EX 固定调用次数，对比自行改稿与独立编辑的事实准确性。"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "UC Santa Cruz / Coursera · AI Agent Architecture with the Model Context Protocol",
+    "url": "https://www.coursera.org/learn/ai-agent-architecture-with-the-model-context-protocol",
+    "duration": [
+      "7 hours to complete",
+      "7 小时"
+    ],
+    "scope": [
+      "UC Santa Cruz explores context costs and agent routing. EX imposes a four-call ceiling and tracks unanswered requests when a timetable expires.",
+      "加州大学圣克鲁兹分校探讨上下文成本和智能体路由。EX 设置四次调用上限，统计时刻表失效时未答复的请求。"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "IBM / Coursera · RAG and Agentic AI Capstone Project",
+    "url": "https://www.coursera.org/learn/rag-and-agentic-ai-capstone-project",
+    "duration": [
+      "1 week at 10 hours a week",
+      "1 周，每周 10 小时"
+    ],
+    "scope": [
+      "IBM integrates retrieval and specialized agents for recommendations. EX tests a campus parts adviser against eight baseline cases and demonstrates recovery from an outage.",
+      "IBM 结课项目结合检索与专用智能体生成推荐。EX 用八个基线案例核验校园零件顾问，演示服务中断后的恢复。"
+    ]
+  }
+]

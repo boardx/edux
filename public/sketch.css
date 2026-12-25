@@ -1,0 +1,33 @@
+.sx-studio{border:1px solid #cbd8ee;margin:20px 0;background:#fbfcff;padding:14px 17px;border-radius:15px;font-size:15px;overflow-wrap:anywhere}
+.sx-studio summary{font-weight:680;color:#163c95}
+.sx-studio :is(button,input,select,textarea){min-width:0;max-width:100%;font:inherit}
+.sx-studio :is(button,input,select){min-height:42px;border-radius:10px;border:1px solid #c5d0e4;padding:8px 12px;background:#fff}
+.sx-studio :is(input,select,textarea){display:block;width:100%;margin:5px 0 10px;font-size:16px;font-weight:450}
+.sx-studio input[aria-invalid=true]{border:2px solid #a7391b}
+.sx-studio button{font-size:14px;font-weight:640;line-height:1.3}
+.sx-studio button:hover{border-color:#3261cb}
+.sx-studio button[aria-pressed=true],.sx-studio .sx-save{background:#214ed4;color:white;border-color:#214ed4}
+.sx-studio button:disabled{opacity:.55;cursor:default}
+.sx-studio label{display:block;font-weight:620}
+.sx-switch,.sx-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.sx-switch button{flex:1;min-width:0}
+.sx-board{display:block;width:100%;height:auto;max-width:640px;margin:14px auto 8px;border-radius:10px;background:white;outline:1px solid #d7dff0}
+.sx-board:focus-visible{outline:3px solid #214ed4;outline-offset:3px}
+.sx-studio[data-sketch="21"] .sx-board{touch-action:none;cursor:crosshair;user-select:none}
+.sx-studio .sx-description,.sx-studio small,.sx-studio .sx-status,.sx-studio [data-model]{display:block;font-size:13px;color:#445575;line-height:1.55}
+.sx-studio .sx-description{margin-bottom:15px}
+.sx-nudge button{min-width:44px;font-size:18px}
+.sx-studio .sx-check,.sx-studio .sx-denominator{background:#edf3ff;border-radius:9px;color:#153975;padding:10px 12px;font-size:14px}
+.sx-studio .sx-inputs{display:grid;grid-template-columns:auto repeat(2,minmax(0,1fr));align-items:center;gap:8px}
+.sx-studio .sx-inputs input{margin:0}
+.sx-studio .sx-inputs b{font-size:13px}
+.sx-studio .sx-data{border:0;padding:0;min-width:0}
+.sx-data legend{color:#495879;font-size:14px;margin:5px 0 10px}
+@media(max-width:520px){
+ .sx-studio{padding:12px 9px}
+ .sx-studio :is(button,input,select){padding-inline:8px}
+ .sx-studio .sx-nudge button{flex:1}
+ .sx-studio .sx-items .sx-row:first-child button{flex:1 1 40%}
+ .sx-studio .sx-nudge button:last-child{font-size:14px;min-width:62px}
+ .sx-studio .sx-modes button{flex:1 1 auto}
+}

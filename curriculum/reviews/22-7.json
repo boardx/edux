@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8,
+    7.5,
+    8
+  ],
+  "problem": "模拟研究助理两次配对全错后仍只有概念提示。最后排序的提示只问需要追踪的环节，没有说明怎样追溯误码。",
+  "source": "https://www.gov.uk/service-manual/user-research/taking-notes-and-recording-user-research-sessions",
+  "finding": "政府研究记录指南主张把可见可听事件与个人解读分开，并在会后去除个人信息。",
+  "change": "提供前后半段的记录复原路径，重写发布顺序提示。",
+  "check": "错误后能用原话编号追查猜测并以反例反查报告。",
+  "next": "如何在报告中把提问、证据与修订动作勾连？",
+  "patch": {
+    "rescue": [
+      [
+        "Write down the speaker and the exact event. Cross out any emotion you supplied. Ask about just one moment.",
+        "写发言者和具体事件，划掉自己加上的情绪。一次只追问一个时刻。"
+      ],
+      [
+        "Trace each code to an excerpt ID. If wording differs, mark a paraphrase. For a guessed motive record what would disprove it.",
+        "沿编号把编码追到摘录。措辞改变标为转述，动机猜测另写能推翻它的证据。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 10,
+        "hint": [
+          "Draw an arrow from a claim to its supporting excerpt. Which identifier must exist before you can draw it? When can C challenge the claim?",
+          "从主张画箭头连到依据。画箭头前须先有哪个编号？何时才能用 C 质疑主张？"
+        ]
+      }
+    ]
+  }
+}

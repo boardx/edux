@@ -1,0 +1,47 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    8,
+    8
+  ],
+  "problem": "第 7 题英文“最小单套”遗漏够用条件，且六次运行没有覆盖同一对话人数变化。",
+  "source": "https://developers.google.com/assistant/conversation-design/questions",
+  "finding": "Google 建议针对不明确处收窄问题范围。模拟中仅追问缺失的发言人数。",
+  "change": "补足英文容量约束，迁移到人数变化。",
+  "check": "可区分参会人数和发言人数，更新后重新评估。",
+  "next": "怎么判断终步和证据一致？",
+  "patch": {
+    "edits": [
+      {
+        "step": 7,
+        "goal": [
+          "Tuesday has Reed 1 and Wave 2, Wednesday Reed 1 only, Thursday none. Choose the smallest available single kit with enough microphones. Otherwise refer to staff and record why.",
+          "周二有 Reed 1 和 Wave 2，周三仅 Reed 1，周四无库存。选麦克风够用且容量最小的可借单套，否则转人工并写明原因。"
+        ]
+      }
+    ],
+    "recall": {
+      "claim": [
+        "A Friday visitor first said one speaker, then “Two more people are joining.” The stock row shows kits of one and three. What next?",
+        "周五访客原说一人发言，又说“还有两个人加入”。已查到一支和三支麦的套装。下一步呢？"
+      ],
+      "choices": [
+        [
+          "Immediately switch to the three-mic kit.",
+          "立即换三支麦的套装。"
+        ],
+        [
+          "Ask how many will speak, then reassess capacity.",
+          "追问共几人发言，再判断容量。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "Additional attendees might only listen. Friday is already known. Clarify the speaker count before changing the advice.",
+        "新增人员可能只是听众。周五已知，先问清发言人数再改建议。"
+      ]
+    }
+  }
+}

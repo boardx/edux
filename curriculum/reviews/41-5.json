@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    7.5,
+    8
+  ],
+  "problem": "会排四种顺序后，仍没有机会反驳 AI 将材料难度与时机混为一谈的具体话术。",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/24113257/",
+  "finding": "混杂因素可让暴露条件与结果之间出现有偏的关联。把时间和提示一起改变，会留下替代解释。",
+  "change": "增加一次对 AI 因果判断的交互式质疑。",
+  "check": "在错误选项下可看到不同阅读时间使推断失效。",
+  "next": "如果同样答错，怎样给出可执行的纠正方法？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "One group read for 60 seconds before a cue. Another read for 30 after a cue. AI credits fewer missed deadlines to reading first. What can you conclude?",
+        "甲组读 60 秒再看提示，乙组看提示再读 30 秒。AI 将甲组漏记期限较少归功于先读。你能得出什么判断？"
+      ],
+      "choices": [
+        [
+          "More time could explain the difference.",
+          "多出的阅读时间也可能解释差异。"
+        ],
+        [
+          "Adopt reading first because the deadline measure is objective.",
+          "期限核对很客观，可以直接推广先读规则。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "A precise outcome does not isolate a cause. Fix reading time and cue length before varying order.",
+        "结果测得准确，原因仍可能混杂。先固定阅读与提示时长，只换顺序。"
+      ]
+    }
+  }
+}

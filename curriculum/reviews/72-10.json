@@ -1,0 +1,41 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8,
+    8,
+    8
+  ],
+  "problem": "迁移题显示更正后可发现重复，最后仍缺一份能说明更正、核实、署名三者区别的交接片段。",
+  "source": "https://www.w3.org/TR/prov-overview/",
+  "finding": "W3C PROV 通过实体、操作和参与者追溯来源。模拟将 F 两版本与不同角色对应。",
+  "change": "加入核准证据、独立活动数及同伴实测标准。",
+  "check": "查到 I 的角色、修订 F、Noor 决定和去签名后的阻断预期。",
+  "next": "待同伴在独立副本实际复验。",
+  "patch": {
+    "criteria": [
+      [
+        "A–J retain source and draft. B, C and H show missing or uncertain fields. D, E and J link to earlier entries.",
+        "A 到 J 保留原文和草稿。B、C、H 写明待核字段。D、E、J 关联先到稿。"
+      ],
+      [
+        "I is evidence for F. I can trace Ari’s check and Noor’s single approval to the revised F.",
+        "I 作为 F 的证据。我能追溯 Ari 核实和 Noor 对修订版 F 的唯一批准。"
+      ],
+      [
+        "A peer removed the signer in a copy. I logged the expected block, actual outcome and next owner. Leave unchecked until tested.",
+        "同伴在副本去掉署名。我已记录预期阻断、实际结果和后续负责人。未测时不勾选。"
+      ]
+    ],
+    "exemplar": [
+      [
+        "“F and I were both approved.”",
+        "“F 和 I 都通过了。”"
+      ],
+      [
+        "“F v1 retained 07/08/27. Ari confirmed I. F v2 records 2027-07-08 and Noor’s approval.” Count one decision. The correction is evidence for the date.",
+        "“F 初版保留 07/08/27。Ari 确认 I。F 第二版记录 2027-07-08 和 Noor 的批准。”只计一个决定，更正稿提供日期依据。"
+      ]
+    ]
+  }
+}

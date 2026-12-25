@@ -1,0 +1,127 @@
+{
+  "id": 40,
+  "hook": [
+    "More users, fewer renewals?",
+    "用户增加，续约如何？"
+  ],
+  "scene": [
+    "Weekly users grew from 30 to 75 across five departments. Four were eligible to renew and one did. Is expansion justified?",
+    "5个院系的周用户数从30增至75，4个院系到期可续约，1个续了。该扩大试点吗？"
+  ],
+  "claim": [
+    "Usage growth shows that most eligible departments will renew.",
+    "用量增长说明多数到期院系都会续约。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Growth",
+        "增长"
+      ],
+      "text": [
+        "Weekly usage grew by 150% relative to the starting count.",
+        "周用户数相较起点增长150%。"
+      ],
+      "valid": true,
+      "why": [
+        "The gain of 45 users divided by the initial 30 is 1.5, or 150%.",
+        "增加45人，除以最初30人得到1.5，即增长150%。"
+      ]
+    },
+    {
+      "name": [
+        "Renewal",
+        "续约"
+      ],
+      "text": [
+        "The renewal rate among eligible departments was 20%.",
+        "到期可续约院系的续约率是20%。"
+      ],
+      "valid": false,
+      "why": [
+        "One renewal among four eligible departments gives 25%, with the fifth outside this decision window.",
+        "到期的4个院系中1个续约，续约率25%，第五个尚未到期。"
+      ]
+    },
+    {
+      "name": [
+        "Buyer motive",
+        "买方动机"
+      ],
+      "text": [
+        "Rising usage shows why the other departments did not renew.",
+        "用量增长揭示了其他院系没有续约的原因。"
+      ],
+      "valid": false,
+      "why": [
+        "No buyer statements or budget details explain those decisions.",
+        "没有买方陈述或预算详情可解释这些决策。"
+      ]
+    }
+  ],
+  "twist": [
+    "Budget is USD 1,500. Expansion costs 1,500, a renewal test 900 and handover 500. Each needs 400 more for support. Which affordable action directly tests renewal?",
+    "预算1500美元。扩张花1500、续约试验900、交接500，每个方案均须另留400做支持。哪个方案既付得起又直接测试续约？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Expand to more departments.",
+        "向更多院系扩张。"
+      ],
+      "why": [
+        "The support reserve takes expansion to USD 1,900, above the available budget.",
+        "加上支持预留款，扩张需要1900美元，超过预算。"
+      ]
+    },
+    {
+      "text": [
+        "Close and hand over the service.",
+        "关闭服务并交接。"
+      ],
+      "why": [
+        "USD 900 fits the budget, but closure does not directly test another renewal cycle.",
+        "900美元在预算内，但关闭服务不能直接测试下一轮续约。"
+      ]
+    },
+    {
+      "text": [
+        "Run the renewal experiment.",
+        "开展续约试验。"
+      ],
+      "why": [
+        "The test and reserve cost USD 1,300, leaving USD 200 while directly examining renewal behavior.",
+        "试验和预留合计1300美元，剩200美元，可直接观察续约行为。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What result and review date would make you reverse your committee vote?",
+    "什么结果会让你在下一次复审时改变投票？你会定在哪一天复审？"
+  ],
+  "zh": {
+    "seed": "一项虚构的五院系试点，周用户从30人增至75人。4个院系符合续约条件，1个续约，第5个仍在首期。委员会总预算1500美元，考虑花1500美元扩张、900美元做续约试验或500美元关闭并交接。买方动机和收入未知。",
+    "sessions": [
+      "先记录初步决定并计算续约资格，再让 AI 为扩大试点辩护。",
+      "让 AI 论证关闭，对照使用量、到期买家和未观察到的成本检查双方论点。",
+      "新增支持开销减少可用于再做实验的预算后，重新评估 AI 提案。",
+      "举行委员会听证，回应 AI 的不同意见，为继续或关闭服务制定带日期的规则并辩护。"
+    ],
+    "prompts": [
+      "仅根据已有试点数据论证扩张。展示分母并标明付费意愿假设。",
+      "提出支持关闭的最强反方论点。指出扩张和关闭两方共同依赖的一项事实，以及一个未知动机。",
+      "委员会现在必须为每个选项额外预留400美元支持费。重算方案费用，指出哪些论点依赖不存在的资金。",
+      "扮演持异议的委员，质疑拟议决定并询问哪个日期的哪些续约证据能扭转决定。表决和备忘录留给委员会。"
+    ],
+    "outcome": "质询两种对立的 AI 投资主张，用续约资格、支持成本和机会成本论证决策。",
+    "artifact": "含批注版 AI 论点、更正后的续约表及异议的委员会备忘录",
+    "evidence": "提交首次投票、双方 AI 论点批注、听证后的投票，附核实过的续约资格数和更新的支持预算。",
+    "rubric": [
+      "用符合条件的院系计算续约率，区分买方留存与用户增长。",
+      "用原始计数和新预算核查每个 AI 立场，标注涉及未知动机的主张。",
+      "说明改变决定的条件、复审日及现有用户支持方案。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    7.5,
+    7.5
+  ],
+  "problem": "第五项先开三个选择，再提示控制桌位。自己写对照时，没学过怎样记录可观察结果。",
+  "source": "https://www.itl.nist.gov/div898/handbook/pri/section1/pri13.htm",
+  "finding": "NIST 实验设计要求先设目标、选过程变量，执行后核查假设。",
+  "change": "用找水机案例示范单变量与测量条件。",
+  "check": "例题同时给出不动的条件、可改因素与记录指标。",
+  "next": "动画上的人数能否与因果判断分开？",
+  "patch": {
+    "worked": [
+      [
+        "A café moves a water station and paints an arrow. Queues shrink. Did the arrow help?",
+        "咖啡馆移动饮水台又画上箭头，排队变短。箭头有用吗？"
+      ],
+      [
+        "Fix the station and staffing. Randomly alternate matched periods with and without arrows. Record seconds to find water, checking that the station stayed open.",
+        "固定水台与人手，在可比时段随机切换有无箭头。记录找到水台的秒数，核查水台是否一直开放。"
+      ]
+    ]
+  }
+}

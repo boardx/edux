@@ -1,0 +1,41 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "馆员有图板与四行记录，但读到最后的延试结论时仍不明确两张草图应怎样改。首次误判时也缺少区分机制与行为的具体动作。",
+  "source": "https://www.gov.uk/service-manual/design/making-prototypes",
+  "finding": "GOV.UK 原型指南建议以低成本探索、比较方案。这里将观察转化成可重画的局部改动。",
+  "change": "补图纸批注、从记录回到改图的提示和可插入的试点备忘录。",
+  "check": "可在图板旁引用访客编号，留下方案、预测、反例与独立停止规则。",
+  "next": "检验新手能否只凭文字地图完成同样的设计审查。",
+  "patch": {
+    "rescue": [
+      [
+        "Point to what a camera could record. Write any explanation on a second line marked “hypothesis”.",
+        "指出摄像机能拍到的动作。把解释另写一行，标作假设。"
+      ],
+      [
+        "Trace one visitor across both plans. A question is an action. Its cause still needs a follow-up.",
+        "沿两图追踪一位访客。询问是一个动作，原因仍需追问。"
+      ]
+    ],
+    "bridge": [
+      [
+        "Circle one suspected cause. Which feature can the drawing change while leaving the others fixed?",
+        "圈出一个可疑原因。草图能只改哪个特征，其他保持不变？"
+      ],
+      [
+        "Pick a walkthrough row that challenges the AI. Annotate a change on a plan before judging the separate trial.",
+        "从走查表中选一行质疑 AI，在图上标一处改动，再判断独立试点。"
+      ]
+    ],
+    "template": [
+      "To the librarian\nPlan A, AI prediction and counterexample ___\nPlan B, AI prediction and counterexample ___\nVisitor ___ did ___. Redraw ___ because ___. Keep ___ fixed.\nSeparate trial: exits ___ / 20, disputes ___. Extend or pause ___ because ___.",
+      "致馆员\n甲图，AI 预测及反例___\n乙图，AI 预测及反例___\n访客___做了___。我将改画___，依据___，保持___不变。\n独立试点，离场___/20，争议___。建议延长或暂停___，因为___。"
+    ]
+  }
+}

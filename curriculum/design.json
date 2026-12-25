@@ -1,0 +1,875 @@
+{
+  "sources": [
+    {
+      "name": "Stanford d.school · Design Thinking Bootleg",
+      "url": "https://dschool.stanford.edu/tools/design-thinking-bootleg",
+      "insight": "Designers can move between modes as they learn. Students revisit the problem after seeing where a prototype fails."
+    },
+    {
+      "name": "MIT OpenCourseWare · D-Lab II Design",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/intro/",
+      "insight": "Design reviews link experiments to later revisions. Each team records which criticism changed its prototype and why."
+    },
+    {
+      "name": "IDEO.org · Participatory Prototyping",
+      "url": "https://www.designkit.org/methods/participatory-prototyping.html",
+      "insight": "People affected by a service can shape how it gets tested. Teams give a partner authority to revise the test itself."
+    },
+    {
+      "name": "W3C WAI · Involving Users in Evaluating Web Accessibility",
+      "url": "https://www.w3.org/WAI/test-evaluate/involving-users/",
+      "insight": "Testing with disabled people and checking standards answer different questions. Students state exactly which barriers and users their evidence covers."
+    },
+    {
+      "name": "Microsoft Research · Guidelines for Human-AI Interaction",
+      "url": "https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/",
+      "insight": "A design needs to work when AI gets an answer wrong. Students test how a user discovers and reverses an error."
+    },
+    {
+      "name": "Aalto University · Basics of Service Design",
+      "url": "https://www.aalto.fi/en/open-university-course-list/basics-of-service-design-january-february-2027",
+      "insight": "A service can be prototyped collaboratively. Students act out handoffs and inspect what the customer experiences between them."
+    },
+    {
+      "name": "MIT Sloan · New Enterprises, Target Customer Assignment",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/pages/assignments/assignment-3/",
+      "insight": "A narrow first market makes a value claim easier to test. Teams justify the segment they postpone as well as the one they select."
+    },
+    {
+      "name": "The Open University · Entrepreneurship, From Ideas to Reality",
+      "url": "https://www.open.edu/openlearn/money-business/entrepreneurship-ideas-reality/content-section-overview",
+      "insight": "An enterprise must deliver value while covering the resources it uses. Students include review labor and payment timing in a service budget."
+    },
+    {
+      "name": "Singapore Management University · Lean LaunchPad Singapore",
+      "url": "https://iie.smu.edu.sg/node/711",
+      "insight": "Researchers learn from prospective customers outside the lab. A real conversation can overturn the use case a model predicts."
+    },
+    {
+      "name": "University of Cape Town · Becoming a Changemaker",
+      "url": "https://learningstore.uct.ac.za/product?catalog=Becoming-Changemaker",
+      "insight": "Social innovation begins with inquiry into a local problem and the resources already present. Students include affected groups in defining success."
+    },
+    {
+      "name": "MIT Sloan · New Enterprises, Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/pages/lecture-notes/",
+      "insight": "Segmentation, the cost of acquiring customers and distribution decisions interact. Students recompute a launch proposal after changing the sales channel."
+    },
+    {
+      "name": "National University of Singapore · National GRIP",
+      "url": "https://www.nus.edu.sg/grip/programme/",
+      "insight": "Turning a research result into a venture requires checking market need. Students define separate milestones for technical performance and customer demand."
+    }
+  ],
+  "courses": [
+    {
+      "id": 21,
+      "title": "Design Thinking with AI",
+      "titleZh": "AI 时代的设计思维",
+      "question": "Why do students leave a library with empty seats, and what would persuade them to stay?",
+      "questionZh": "图书馆明明有空位，学生为什么还会离开？怎样改才能让他们留下？",
+      "outcome": "Test two AI explanations for empty seats against paired walkthroughs and justify a revised library trial.",
+      "level": "Foundation",
+      "artifact": "Annotated floor plans, AI predictions beside four choice logs and a one-page trial decision",
+      "sessions": [
+        "Record your own explanation for departures, then check two AI hypotheses against the seat count and exact remarks.",
+        "Sketch a sign and a moved table, then extract contrasting AI predictions for each plan before showing either to visitors.",
+        "Compare the AI predictions with four paired walkthroughs, alternating the order to detect possible carryover.",
+        "Revise one feature after a prediction fails and defend a field stopping rule against an AI challenge about crowding."
+      ],
+      "lab": "Ask AI to explain the departures using only the counts and remarks. Mark invented motives, test predictions on both plans and annotate a specific feature that changed after observation.",
+      "rubric": [
+        "Trace two rival explanations to observations and flag their uncertainties.",
+        "Compare AI predictions with four paired choices, including an exception or a limit on generalization.",
+        "Justify one revised feature and a measurable trial stop rule."
+      ],
+      "refs": [
+        0,
+        1
+      ],
+      "kit": {
+        "case": "At fictional Reed Bay Library, a noon count shows 12 empty seats out of 40. Nine of the empty seats have bags on them and three are beside the printer. Six of the next ten visitors leave without sitting. One says, ‘I couldn’t tell who was coming back.’ Another says, ‘I have a call in ten minutes.’ Staff can change a sign or rearrange one table this week.",
+        "agenda": [
+          "Draw the 12 seats, write how many are usable and predict one reason for leaving before seeing the AI response.",
+          "Have pairs label each claim as observed, reported or inferred. Ask which visitors the two remarks describe.",
+          "Collect two AI explanations and check each cited clue against the original remarks. Draw a paper sign and a revised table layout, then ask a neighboring team to choose a seat in each.",
+          "Compare predictions with the quick trial. Write a new problem statement and one question for a visitor who leaves."
+        ],
+        "example": "I would test a sign explaining how to check whether an unattended seat is available. Nine of 12 empty seats carried bags, but we do not know how many owners were returning. If visitors understand the sign and still avoid seats near the printer, I would investigate noise before adding more signs.",
+        "debrief": "Why would it be a mistake to report that six people left because of bags? What would you have to observe next?"
+      },
+      "native": {
+        "brief": "AI predicts which seats visitors will use, and you test its explanations by changing the sign or moving a table.",
+        "briefZh": "AI 预测访客会选哪些座位，你用更换标牌和移动桌子的对照测试检验它的解释。",
+        "seed": "At fictional Reed Bay Library, a noon count shows 12 empty seats out of 40. Nine of the empty seats have bags on them and three are beside the printer. Six of the next ten visitors leave without sitting. One says, ‘I couldn’t tell who was coming back.’ Another says, ‘I have a call in ten minutes.’ Staff can change a sign or rearrange one table this week.",
+        "prompts": [
+          "Propose two competing explanations for departures. Quote one clue for each and separate what the clue shows from what you infer.",
+          "Predict the first action of a visitor worried about bags and one bothered by noise under each plan. Label predictions as hypothetical and identify a result both explanations could fit.",
+          "Challenge the test by considering visitor 4 mistaking the alcove for reserved space. Flag an order effect and propose a neutral follow-up without inventing any new observations.",
+          "Challenge the proposed decision under a quieter lunch period and one dispute on day one. Ask two questions about the stopping rule without choosing a plan."
+        ],
+        "evidence": "Submit your original explanation, the AI choice predictions and a revised drawing showing which recorded action changed your design."
+      }
+    },
+    {
+      "id": 22,
+      "title": "Interviewing Beyond the Script",
+      "titleZh": "从访谈提纲走向真实需求",
+      "question": "Can an AI summary explain why a student skipped office hours without inventing a motive?",
+      "questionZh": "AI 能否解释学生为何没去答疑，又不擅自猜测动机？",
+      "outcome": "Audit AI coding of missed tutorials against speaker corrections and conduct a neutral follow-up that changes a finding.",
+      "level": "Foundation",
+      "artifact": "Annotated AI coding, interview guide, approved notes and a corrected findings memo",
+      "sessions": [
+        "Code the three remarks independently and check the AI themes against the eight unused bookings.",
+        "Identify your own leading questions before using AI as a rehearsal partner to expose implied answers.",
+        "Test the AI interview sequence on a fictional speaker, logging approved words separately from suggested interpretations.",
+        "Challenge the AI reading with the speaker’s correction and defend your recommendation while preserving C’s exception."
+      ],
+      "lab": "Give AI the fictional remarks only. Compare its labels with your own codes, rehearse neutral probes and cite the exact line that changes one interpretation after clarification.",
+      "rubric": [
+        "Include three recent-event prompts free of suggested solutions.",
+        "Audit each AI theme against a quoted phrase and keep one conflicting account.",
+        "Show how a speaker correction changes the recommendation while five absences remain unexplained."
+      ],
+      "refs": [
+        0,
+        2,
+        8
+      ],
+      "kit": {
+        "case": "At fictional Marlin College, 8 of 20 reserved tutorial slots went unused. Three people who missed a slot offered comments. A said, ‘I thought I needed a finished draft.’ B said, ‘My shift ended after the last bus.’ C said, ‘I fixed the problem, but the booking page had no cancel button.’ A draft report says that all eight missed slots came from anxiety about unfinished work.",
+        "agenda": [
+          "Vote on the report, underline your evidence and independently label each speaker’s obstacle before seeing AI labels.",
+          "Ask pairs to code A, B and C separately. Circle the five absences that remain unexplained on an eight-box grid.",
+          "Compare the three AI codes with the grid. In groups of three, rotate interviewer, speaker and observer using one remark per round. Mark any new role-play detail as hypothetical.",
+          "Invite teams to read a revised two-sentence report and one question that could change their interpretation."
+        ],
+        "example": "A mentions a perceived prerequisite. I would ask, ‘Walk me through what you read when you booked.’ C points to a cancellation problem, so I would inspect the booking flow separately. Five cases have no account and the frequency of either cause is unknown.",
+        "debrief": "Which follow-up lets A tell us where the belief came from without suggesting that the instructor caused it?"
+      },
+      "native": {
+        "brief": "AI groups missed appointments by cause, and you check its labels against each speaker’s words and follow-up corrections.",
+        "briefZh": "AI 给缺席原因分类，你要用当事人的原话和后续澄清核对这些标签。",
+        "seed": "At fictional Marlin College, 8 of 20 reserved tutorial slots went unused. Three people who missed a slot offered comments. A said, ‘I thought I needed a finished draft.’ B said, ‘My shift ended after the last bus.’ C said, ‘I fixed the problem, but the booking page had no cancel button.’ A draft report says that all eight missed slots came from anxiety about unfinished work.",
+        "prompts": [
+          "Code A, B and C separately with a short obstacle label, exact supporting words and an unknown. Flag any leap from a belief to an emotional cause.",
+          "Play a skeptical interview coach. Identify the assumption in each proposed question and offer one neutral opener for Tuesday, leaving the other questions for the interviewer.",
+          "Test the guide against the conflict between “Bring any work so far” and a classmate’s routine. Flag one leading probe and one fact you cannot infer from the card.",
+          "Audit the proposed findings against A’s correction and C’s cancellation difficulty. Ask which claim would fail if the other five cases had unrelated causes, without rewriting the memo."
+        ],
+        "evidence": "Show your original codes, the AI labels and the amended finding with the speaker’s exact correction and the unresolved count."
+      }
+    },
+    {
+      "id": 23,
+      "title": "Designing for AI Mistakes",
+      "titleZh": "让 AI 的错误可发现、可纠正",
+      "question": "How can a student catch a wrong deadline before a calendar assistant saves it?",
+      "questionZh": "日历助手保存前，学生如何发现并改正错误的截止日期？",
+      "outcome": "Measure how source visibility changes people’s ability to catch and reverse AI scheduling errors.",
+      "level": "Intermediate",
+      "artifact": "Two calendar flows, raw and corrected AI extractions and a four-person repair log",
+      "sessions": [
+        "Mark three deadlines on a paper calendar before comparing them with AI extraction of the course announcement.",
+        "Prompt AI for dated event cards containing evidence spans and build confirmations with and without the source text.",
+        "Have four peers test both versions after an AI update introduces an exception for the evening group.",
+        "Replay an already saved mistake, question the AI recovery advice and defend which controls to release."
+      ],
+      "lab": "Compare an AI calendar with a handwritten answer key, then introduce a missed exception even if the model was accurate. Label the planted error and record detection and repair on both displays.",
+      "rubric": [
+        "Distinguish the outline and both final deadlines in the reference calendar.",
+        "Check AI extractions against your calendar and distinguish observed errors from planted ones.",
+        "Report attempts, detected errors and successful corrections before and after saving."
+      ],
+      "refs": [
+        4,
+        1
+      ],
+      "native": {
+        "brief": "AI extracts deadlines and updates one group’s schedule while you test whether people can find and undo a wrong date.",
+        "briefZh": "AI 提取截止日期并更新某一组的日程，你要测试用户能否发现并撤销错误的改动。",
+        "seed": "At fictional Fen College the outline is due 3 May. The final is due 10 May. The evening group gets two extra days on the final only. The assistant can propose a date, show its source and request confirmation before saving.",
+        "prompts": [
+          "Extract separate event dates for both groups and both assignments. Quote the phrase behind each date and identify any calculation.",
+          "Generate terse confirmation text for the evening final in two versions, with and without the evidence phrase. Keep the date identical.",
+          "The evening extension changes to three days after the original event was saved. Produce one corrected proposal and one clearly labeled test card that forgets the update, preserving all other dates.",
+          "Challenge the proposed recovery flow with a user who has already saved the old date. Identify an unresolved risk and ask what the test log can establish."
+        ],
+        "evidence": "Attach the handwritten calendar, both AI snapshots and a before-and-after repair trace checked against the changed extension."
+      }
+    },
+    {
+      "id": 24,
+      "title": "Co-Design Across Languages",
+      "titleZh": "多语言环境中的共同设计",
+      "question": "Would two language communities follow the same steps to borrow lab equipment?",
+      "questionZh": "两种语言的使用者看完说明，能按同样的步骤借到实验设备吗？",
+      "outcome": "Revise an AI translation with a fluent reviewer so readers can perform four equivalent equipment return decisions.",
+      "level": "Intermediate",
+      "artifact": "Bilingual loan card with marked AI revisions and two independent action walkthroughs",
+      "sessions": [
+        "List four borrowing decisions yourself and compare them with an AI translation into a language a peer can review.",
+        "Have a fluent co-designer edit AI wording after acting out the return deadline without the source text.",
+        "Test revised AI instructions against a closed desk and a missing adapter using readers of both versions.",
+        "Resolve one disputed term through a second walkthrough and justify your wording against an AI ambiguity audit."
+      ],
+      "lab": "Ask AI to translate the loan rules in two styles. Ask a fluent reader to act out the timing and route without seeing the source, then correct a disputed term and repeat after the closure notice.",
+      "rubric": [
+        "Trace four operational decisions in both languages.",
+        "Check AI wording against a fluent reader’s independent account of the deadline and drop-off.",
+        "Demonstrate the effect of one co-designer edit in an exception case."
+      ],
+      "refs": [
+        2,
+        5
+      ],
+      "native": {
+        "brief": "AI translates a loan card, and you check with a fluent reader whether the same deadlines and exceptions survive.",
+        "briefZh": "AI 翻译借用说明，你请熟悉目标语言的读者实测，核对期限和例外情况是否表达准确。",
+        "seed": "Fictional Lake Studio lends kits on Friday. Show a campus card to collect. Return by noon on the next teaching day. Monday is a teaching day. Use locker B if the desk is closed. Report any missing adapter to the desk before depositing the kit. Translate into the language in the learner note or use Chinese.",
+        "prompts": [
+          "Translate the four loan rules in two styles, plain and formal, using the requested language. Flag an operational ambiguity in the source.",
+          "Revise the plain version using the reader’s terminology correction. List any timing or action changes introduced by the revision.",
+          "Monday becomes a holiday, Tuesday is the next teaching day, the desk is closed and the adapter is missing. Update both language versions and mark any step the rules leave unresolved.",
+          "Question whether the revised term still works for a closed desk and missing item. Ask for evidence from the walkthroughs without choosing the final wording."
+        ],
+        "evidence": "Submit the original AI text, the co-designer’s edit and the second reader’s retold actions checked against the holiday change."
+      }
+    },
+    {
+      "id": 25,
+      "title": "Accessible Forms in Practice",
+      "titleZh": "无障碍表单设计实践",
+      "question": "Can someone recover from a rejected grant application field using only a keyboard?",
+      "questionZh": "只用键盘，申请人能否找到并修正资助申请表里的错误？",
+      "outcome": "Repair AI-generated form errors by independently testing keyboard reachability, field guidance and retained entries.",
+      "level": "Intermediate",
+      "artifact": "Five-field form, original and revised AI error copy and keyboard test log",
+      "sessions": [
+        "Trace the expected focus order yourself before asking AI to predict how rejected date and destination fields behave.",
+        "Compare AI error rewrites with the actual validation rules and build a keyboard-operable prototype.",
+        "Retest the AI focus advice with two simultaneous errors and a peer who uses only the keyboard.",
+        "Defend the tested repairs against an AI critique and identify user groups and standards checks still outside the study."
+      ],
+      "lab": "Give AI “Invalid” and “Error 42” plus the June and destination rules. Trigger both errors yourself and follow its directions using only keys, checking that valid entries survive.",
+      "rubric": [
+        "List a reproducible key sequence for both errors.",
+        "Check each AI message against the validation rule and demonstrate a successful repair without lost entries.",
+        "State which assistive technologies and users still require evaluation."
+      ],
+      "refs": [
+        3,
+        4
+      ],
+      "native": {
+        "brief": "AI rewrites confusing form errors, and you verify with a keyboard that users can reach and fix both fields.",
+        "briefZh": "AI 改写表单报错提示，你要只用键盘验证用户能否找到并修正两个错误。",
+        "seed": "A fictional travel form has project, date, destination, amount and purpose fields in that order. Date must be in June. Destination requires city and country. The trial uses Atlas, 1 July, Lima, 90 and Workshop. Submitting shows “Invalid” for date and “Error 42” for destination, then focus stays on Submit.",
+        "prompts": [
+          "Predict where keyboard navigation could fail for this trial. Distinguish facts given in the scenario from guesses about software behavior.",
+          "Write two field-specific error messages and propose a focus sequence. Use only the stated rules and preserve valid fields.",
+          "Now both errors occur and correcting the first clears the destination. Design a keyboard-only retest to catch that regression without claiming to run it.",
+          "Audit the reported repair for unsupported accessibility claims. Ask what remains unknown about screen reader output and disabled users’ experiences."
+        ],
+        "evidence": "Provide the old and AI-revised messages alongside key-by-key evidence that both invalid fields can be fixed with valid values preserved."
+      }
+    },
+    {
+      "id": 26,
+      "title": "Service Design Behind the Screen",
+      "titleZh": "屏幕背后的服务设计",
+      "question": "Who takes responsibility when a help bot sends the same request to two campus offices?",
+      "questionZh": "当机器人把同一个求助请求发给两个部门时，谁来负责？",
+      "outcome": "Test an AI dispatcher’s routing decisions for duplicated work and rebuild the handoff around a single accountable owner.",
+      "level": "Intermediate",
+      "artifact": "Service blueprint with AI routing history, ownership corrections and timed rehearsals",
+      "sessions": [
+        "Predict ownership of a room change on paper and compare it with the AI dispatcher’s suggested route.",
+        "Draw the requester’s view above the AI ticket history and mark every transition without confirmed ownership.",
+        "Rehearse revised AI dispatch when a duplicate arrives, the timetable lead is absent and a late reply reopens the case.",
+        "Time the revised service, then defend the human handoff rule against an AI challenge about premature closure."
+      ],
+      "lab": "Ask AI to dispatch the studio move and projector request. Recreate the route with physical tickets, checking who reports completion and whether the second message creates duplicate work.",
+      "rubric": [
+        "Identify one owner at each open stage.",
+        "Compare AI ticket assignments with role-player actions and demonstrate how a duplicate is detected.",
+        "Report elapsed time and unresolved steps before and after revision."
+      ],
+      "refs": [
+        5,
+        4
+      ],
+      "native": {
+        "brief": "AI routes a room change to campus offices while you check that no request is duplicated or left without an owner.",
+        "briefZh": "AI 把换教室的请求分派给不同部门，你要检查是否重复派单或无人跟进。",
+        "seed": "Fictional Cove University has a timetable desk for rooms, facilities for equipment and a help desk for unresolved cases. Ticket R7 says “The studio moved from 2A to 3B but the projector is still in 2A.” R8 arrives two minutes later and says “3B has no projector for the same studio class.” Both refer to Tuesday at ten.",
+        "prompts": [
+          "Route R7 and R8 to the listed offices. Propose an owner and a visible status at each step and flag any duplicate uncertainty.",
+          "Turn the proposed route into a chronological ticket history, separating internal tasks from requester updates. Mark assumptions about closure.",
+          "The timetable lead is absent and a late reply says the projector never arrived after the room task closed. Revise the ticket history and show who can reopen it without duplicating a move.",
+          "Challenge the proposed final owner with a missing delivery confirmation. Ask for a rehearsal step that proves the request cannot silently disappear."
+        ],
+        "evidence": "Submit the first AI route and the revised handoff with a physical ticket trace proving who owned the duplicate and reopened request."
+      }
+    },
+    {
+      "id": 27,
+      "title": "Creative Alternatives Under Constraint",
+      "titleZh": "限制条件下的创意发散",
+      "question": "Can a team produce genuinely different ways to share one projector across three classes?",
+      "questionZh": "三个班只有一台投影仪，团队能想出几种原理不同的共享方案？",
+      "outcome": "Separate original mechanisms from renamed AI ideas, then select a feasible way to share a projector across three classes.",
+      "level": "Foundation",
+      "artifact": "Six paired concept sketches, AI idea clusters and a timed classroom allocation",
+      "sessions": [
+        "Draw three independent strategies for one projector before asking AI for six responses to the same constraints.",
+        "Hide the AI labels and have peers group concepts by how they change space, time or instruction.",
+        "Act out two contrasting AI schedules after a longer transfer delay and identify the class that loses access.",
+        "Defend your revised plan against an AI objection that one class receives too little teaching time."
+      ],
+      "lab": "Ask AI for six ways to teach the diagram. Compare unlabeled ideas with your own, replace duplicates and test their timing by moving a paper projector between three desks.",
+      "rubric": [
+        "Present six sketches grouped into at least three operating principles.",
+        "Check the AI schedule against a timed rehearsal including every transfer.",
+        "Identify one class losing access and defend a practical compensation."
+      ],
+      "refs": [
+        0,
+        1
+      ],
+      "native": {
+        "brief": "AI generates ways to share a projector, and you test which ideas are distinct and feasible in a ten-minute class.",
+        "briefZh": "AI 提出投影仪共享方案，你要分辨哪些做法原理不同，并实测能否在十分钟内完成。",
+        "seed": "Fictional Delta College has three simultaneous ten-minute classes in rooms A, B and C. One projector begins in A. Each move between rooms takes two minutes. There is no network. Every class needs to learn the same diagram of a water cycle. Paper, pencils and a common hallway are available.",
+        "prompts": [
+          "Propose six ways to teach the diagram within the constraints. Describe the mechanism without a marketing name and identify any borrowed assumption.",
+          "Group the proposals by what changes for students, then give a minute-by-minute schedule for two contrasting mechanisms. Flag ideas that differ only in wording.",
+          "A crowded hallway now makes every projector move take three minutes. Rework the two schedules and expose the waiting time for each room.",
+          "Challenge the selected schedule from the least-served classroom’s perspective. Ask how a teacher would check understanding without more equipment."
+        ],
+        "evidence": "Pair your initial sketches with unlabeled AI ideas and annotate a revised timetable using the transfer delays measured in rehearsal."
+      }
+    },
+    {
+      "id": 28,
+      "title": "Human and AI Prototype Critiques",
+      "titleZh": "比较真人与 AI 的原型反馈",
+      "question": "Which parts of a studio critique assistant are worth automating?",
+      "questionZh": "设计工作室的讲评助手，哪些环节值得自动化？",
+      "outcome": "Compare a human simulation of a critique assistant with actual AI responses and defend a boundary for automated feedback.",
+      "level": "Intermediate",
+      "artifact": "Operator cards, paired human and AI critiques, observed revisions and an automation decision",
+      "sessions": [
+        "Predict which critique needs human judgment, write three operator cards and collect an AI critique of a fictional poster.",
+        "Disclose the simulation to volunteers and compare operator responses with AI cards under the same time limit.",
+        "Run question-first and change-first rounds after AI receives new information about the poster’s audience.",
+        "Inspect an AI challenge to the proposed division of labor and defend one decision reserved for the human critic."
+      ],
+      "lab": "Give AI only the written poster description. Tag each observation as visible in the description or invented, then compare what a volunteer changes after a human card and after an AI response.",
+      "rubric": [
+        "Explain the simulation and the use of AI to participants.",
+        "Check AI claims against the description and record a visible revision under each response type.",
+        "Justify a boundary on automation with one unscripted exchange."
+      ],
+      "refs": [
+        1,
+        4
+      ],
+      "native": {
+        "brief": "AI critiques a poster alongside a human operator, and you decide which feedback earns a useful revision.",
+        "briefZh": "AI 和模拟助手的真人分别讲评海报，你要观察哪些反馈真正促成了有效修改。",
+        "seed": "Fictional art school brief. A poster has a blue title, six unlabeled arrows and no legend. No image, audience or intended reading order has been provided. A human operator can ask a question, suggest an edit or decline to infer missing information. Allow 30 seconds per response.",
+        "prompts": [
+          "Critique this description in under 45 words. Separate direct observations from uncertain inferences and avoid pretending to see an image.",
+          "Create two short response cards for the same poster, one beginning with a question and the other with a proposed revision. Keep both under 30 words.",
+          "The intended audience is now first-year visitors and the arrows represent alternative routes, with no fixed order. Update both cards and identify one earlier inference that deserves review.",
+          "Question the proposed automation boundary using a volunteer who rejects the suggested edit. Ask what evidence shows the feedback changed the design for the better."
+        ],
+        "evidence": "Submit the initial human card, the AI critique before and after the audience change and a poster edit checked against the written brief."
+      }
+    },
+    {
+      "id": 29,
+      "title": "Designing a Repair Service",
+      "titleZh": "维修与循环服务设计",
+      "question": "How could a campus keep damaged headphones in use without creating an endless repair queue?",
+      "questionZh": "如何让损坏的耳机恢复使用，同时避免维修积压？",
+      "outcome": "Find and repair a capacity error in an AI-assisted return service using a physical simulation of a five-day queue.",
+      "level": "Advanced",
+      "artifact": "Return label, annotated AI ledgers, token counts and a revised assessment schedule",
+      "sessions": [
+        "Predict the busiest assessment day before asking AI to draw the headset return stages and calculate queues.",
+        "Prototype an AI triage label and route sample faults by hand, separating assessment from release.",
+        "Move one assessment slot between days and reconcile AI forecasts against five rounds of physical tokens.",
+        "Defend a weekly pilot after an AI audit challenges your peak backlog and specialist hold counts."
+      ],
+      "lab": "Ask AI to calculate daily queues with unused slots expiring. Reconstruct every arrival with tokens, check totals and retest a revised schedule that preserves the weekly capacity.",
+      "rubric": [
+        "Reconcile 21 arrivals with assessments and pending items.",
+        "Validate AI routing with a physical test that keeps specialist holds out of circulation.",
+        "Compare peak end-of-day backlogs with the same total assessment capacity."
+      ],
+      "refs": [
+        5,
+        1
+      ],
+      "native": {
+        "brief": "AI predicts a repair queue, and you move physical tokens through five days to check the forecast and revise staffing.",
+        "briefZh": "AI 预测维修排队情况，你用实物模拟五天的收件与评估，再调整排班。",
+        "seed": "A fictional campus receives 6, 2, 8, 1 and 4 damaged headsets over five days, starting with no backlog. Four assessments are available per day and unused slots expire. Fault cards include worn pads, intermittent sound and unknown damage requiring specialist assessment. Assessment does not itself authorize reuse.",
+        "prompts": [
+          "Map the return stages and propose a day-by-day assessment ledger showing starting backlog, arrivals, used slots and closing backlog.",
+          "Draft a short intake label for each fault card. Show where an item awaiting specialist assessment must be kept and mark any assumption about release.",
+          "Move one slot from day four to day three while keeping total capacity fixed. Recalculate all five days and flag any day when capacity would expire.",
+          "Challenge the proposed schedule by asking whether a specialist hold has been counted as both pending assessment and completed. Request evidence for the peak queue claim."
+        ],
+        "evidence": "Show both AI ledgers beside daily token counts and identify which revised shift affects peak backlog without releasing a held item."
+      }
+    },
+    {
+      "id": 30,
+      "title": "Defending a Design Decision",
+      "titleZh": "设计决策与证据答辩",
+      "question": "Would you launch a faster tutoring sign-up if more first-time users gave up?",
+      "questionZh": "预约辅导更快了，但放弃的首次使用者更多了，还该上线吗？",
+      "outcome": "Cross-examine an AI launch argument with completion and timing evidence, then defend a revised tutoring sign-up test.",
+      "level": "Advanced",
+      "artifact": "Design review dossier with annotated AI argument, two charts, revised screen and retest rule",
+      "sessions": [
+        "Compute completion from raw counts before asking AI to frame the case for a faster tutoring flow.",
+        "Chart completion and finishers’ times separately and challenge AI comparisons that exclude abandoned attempts.",
+        "Hold a design review after AI proposes a shorter form and new timing evidence becomes available for dropouts.",
+        "Revise a screen and defend an explicit retest threshold against an AI critic who favors speed."
+      ],
+      "lab": "Ask AI to make a launch argument from the two trials. Rebuild every rate by hand, annotate which users contribute to each time measure and amend the brief when abandonment times appear.",
+      "rubric": [
+        "Compute the completion change in percentage points.",
+        "Audit the AI argument by identifying who contributed to each median and which causal claims lack evidence.",
+        "Link a revision and a numerical retest threshold to a specific criticism."
+      ],
+      "refs": [
+        1,
+        3
+      ],
+      "native": {
+        "brief": "AI argues for a faster sign-up, and you test whether its case survives the missing experiences of people who quit.",
+        "briefZh": "AI 主张上线更快的预约流程，你要把中途放弃者的经历纳入分析，再评估这个主张。",
+        "seed": "Fictional Bright Hall tested tutoring sign-up with 20 first-time users in each version. In the old version 18 finished with a median of 90 seconds among finishers. In the new version 14 finished with a median of 55 seconds among finishers. The new form asks for an optional biography. Allocation method is unknown.",
+        "prompts": [
+          "Make a short argument for launching the new version using only the supplied counts and times. Label the population for each claim.",
+          "List the denominators and missing observations behind the argument. Propose one testable screen change without assuming the biography caused abandonment.",
+          "The six new-flow dropouts spent 20, 35, 70, 90, 95 and 110 seconds before quitting. Revisit the timing claim and flag any combined median you cannot compute from these data.",
+          "Act as a reviewer prioritizing speed and challenge the proposed completion threshold. Ask what trial result would change the decision without making it yourself."
+        ],
+        "evidence": "Submit initial rates, the AI launch argument with denominator corrections and a revised retest rule checked against the dropout data."
+      }
+    },
+    {
+      "id": 31,
+      "title": "AI Venture Studio",
+      "titleZh": "AI 创业工作室",
+      "question": "Which campus team would have a reason to buy an AI assistant for its weekly reports?",
+      "questionZh": "校园里哪个团队有理由为 AI 周报助手付费？",
+      "outcome": "Test an AI reporting venture with a verified time comparison and defend a paid pilot decision that could end the venture.",
+      "level": "Foundation",
+      "artifact": "One-page venture brief, original and corrected AI reports, timed comparison and pilot decision sheet",
+      "sessions": [
+        "Rank three campus segments before using AI to draft an events report and checking its claims against public totals.",
+        "Produce manual and AI versions from a second week of counts, timing verification and correction as well as drafting.",
+        "Challenge AI savings estimates by interviewing a coordinator about all four steps of the reporting process.",
+        "Test the two-week proposal against AI objections and independently decide whether either result warrants a paid offer."
+      ],
+      "lab": "Ask AI to turn attendance counts into two sentences and list unknowns. Check arithmetic and unsupported causes by hand, log end-to-end labor and revise the pilot after hearing the coordinator’s time breakdown.",
+      "rubric": [
+        "Use two facts to select a segment and explain why another must wait.",
+        "Compare manual and AI reports against the same counts, including correction time and a factual check.",
+        "Specify a decision maker, an observable buying signal and a numerical stop rule."
+      ],
+      "refs": [
+        6,
+        8,
+        11
+      ],
+      "kit": {
+        "case": "At fictional Harbor Institute, the events office spends 90 minutes each week turning public totals into a report. Its director can approve a small pilot. The mentoring team spends 150 minutes on private notes and has no permission to share them. The chess club spends 20 minutes on public totals and has no budget. Event attendance last week was 40 at talks and 60 at workshops. This week the counts are 55 and 65. These are visits, with possible repeat visitors.",
+        "agenda": [
+          "Ask teams to vote for a first customer based on minutes alone and record the result.",
+          "Draw columns for time, input access and buying authority. Revisit each choice and circle the missing evidence.",
+          "Have pairs write a report manually, then request the AI update using public counts. Compare every number by hand and flag any unsupported claim about unique people or causes.",
+          "Ask each pair to pitch a two-week test to a classmate playing the director. Record one condition that would end it."
+        ],
+        "example": "I would approach events first. Visits rose from 100 to 120, a 20% increase, with talks accounting for 15 of the 20 extra visits. The data cannot establish why. I would pause the pilot if either checked report took over 60 minutes or contained a numerical error, then ask whether the director would authorize a paid trial.",
+        "debrief": "Why does the time saved on a two-sentence exercise give us limited evidence about a 90-minute reporting process?"
+      },
+      "native": {
+        "brief": "AI drafts campus reports, and you measure whether checking its claims still leaves enough time savings to justify a pilot.",
+        "briefZh": "AI 起草校园周报，你要把核对和改错的时间也算进去，再判断是否值得试点。",
+        "seed": "At fictional Harbor Institute, the events office spends 90 minutes each week turning public totals into a report. Its director can approve a small pilot. The mentoring team spends 150 minutes on private notes and has no permission to share them. The chess club spends 20 minutes on public totals and has no budget. Event attendance last week was 40 at talks and 60 at workshops. This week the counts are 55 and 65. These are visits, with possible repeat visitors.",
+        "prompts": [
+          "Draft a two-sentence events update from the public figures and list what remains unknown. Label the attendance unit precisely and use no private notes.",
+          "Write a fresh two-sentence update for the second pair of weeks, then flag unsupported claims in the supplied practice draft. Keep the two reporting periods separate.",
+          "Challenge a 60-minute reporting target using the coordinator’s four steps. Estimate the best case if drafting alone disappears and identify which additional step would require a new experiment.",
+          "Question the proposed decisions under cards A and B using the director’s 75-minute and accuracy conditions. Ask what evidence distinguishes a request for a quote from a paid extension without making the purchase decision."
+        ],
+        "evidence": "Attach your initial segment ranking, raw and corrected AI updates and a revised pilot threshold checked against both staff time and director approval."
+      }
+    },
+    {
+      "id": 32,
+      "title": "The Price of an AI Workflow",
+      "titleZh": "AI 工作流如何定价",
+      "question": "Can an AI caption review service cover its costs when every clip still needs a human check?",
+      "questionZh": "每段字幕都需人工复核，AI 字幕服务该如何定价才能覆盖成本？",
+      "outcome": "Validate AI pricing formulas at both review speeds and defend a package that meets a departmental spending ceiling.",
+      "level": "Intermediate",
+      "artifact": "Annotated AI pricing formulas, independent threshold checks, scenario table and buyer offer",
+      "sessions": [
+        "Estimate the monthly surplus first, then test AI formulas at three, six and twelve review minutes per clip.",
+        "Build a package bill independently and compare it with the AI calculation just below and above the 100-clip limit.",
+        "Stress-test AI projections at seasonal volumes, recalculating one loss and one positive result by hand.",
+        "Defend a quote under the buyer ceiling after an AI critic challenges the review-time assumption."
+      ],
+      "lab": "Ask AI for contribution and whole-clip break-even formulas. Check the threshold and one clip below at both speeds, then test whether a 12-minute review causes an invalid break-even claim.",
+      "rubric": [
+        "Convert hourly wages to a per-clip cost with units.",
+        "Verify AI break-even formulas against adjacent whole volumes at both speeds and reject invalid negative-contribution results.",
+        "Specify an overage rule and a scenario where the quoted offer loses money."
+      ],
+      "refs": [
+        7,
+        10
+      ],
+      "kit": {
+        "case": "Fictional Echo Desk charges USD 5 per three-minute clip. Transcription costs USD 0.50 per clip. A reviewer earns USD 24 per hour and needs three minutes per clip. Monthly software and coordination cost USD 330 in total. The department expects 120 clips next month. For the exercise, assume no other costs and compare a second case with six minutes of review per clip.",
+        "agenda": [
+          "Ask students to estimate monthly surplus and name the expense they are least certain about.",
+          "Build a cost table in pairs and convert three minutes of review to hours before multiplying by the hourly rate.",
+          "Run the AI formula check and test the whole-clip threshold and one below it by hand at three and six minutes. Increase review to twelve minutes and inspect how the formula handles negative contribution.",
+          "Invite a buyer role-player to request a flat monthly price. Ask teams to define a volume limit and explain which assumption needs a trial."
+        ],
+        "example": "Review costs USD 1.20 per clip, leaving USD 3.30 toward fixed costs. At 100 clips the service breaks even. At 120 it has USD 66 left. Six-minute reviews leave USD 2.10 per clip, so 158 clips are needed and 120 would lose USD 78. I would measure review time in a small trial before offering an unlimited plan.",
+        "debrief": "Why could a team that accurately predicts its transcription bill still set a price that loses money?"
+      },
+      "native": {
+        "brief": "AI builds a pricing model, and you check its break-even rules and defend a quote when human review takes longer.",
+        "briefZh": "AI 建立定价模型，你要核验盈亏平衡点，并解释人工复核变慢时该如何报价。",
+        "seed": "Fictional Echo Desk charges USD 5 per three-minute clip. Transcription costs USD 0.50 per clip. A reviewer earns USD 24 per hour and needs three minutes per clip. Monthly software and coordination cost USD 330 in total. The department expects 120 clips next month. For the exercise, assume no other costs and compare a second case with six minutes of review per clip.",
+        "prompts": [
+          "Write spreadsheet-style formulas for per-clip labor, contribution and minimum whole clips to break even. Include a guard for nonpositive contribution and a test at twelve review minutes.",
+          "Model the two offers at 99, 100, 101 and 120 clips. Show the formula for extra clips and keep the monthly overhead separate from revenue.",
+          "Stress-test 60, 120 and 180 clips at three and six minutes per review. Return six rows of costs and surplus under both offers with units and a check for the 180-clip overage.",
+          "Act as a skeptical buyer and test the proposed quote at 120 clips and seven review minutes. Ask about the ceiling, overage consent and evidence of demand without setting the final price."
+        ],
+        "evidence": "Show the initial AI formulas, hand checks on both sides of each threshold and the change you made to the offer after a slower-review test."
+      }
+    },
+    {
+      "id": 33,
+      "title": "Testing Demand Before Building",
+      "titleZh": "开发之前先验证需求",
+      "question": "Does interest in a reading-list tool turn into a commitment to try it?",
+      "questionZh": "对书单工具感兴趣的教师，会真的安排时间试用吗？",
+      "outcome": "Distinguish stated interest from action by correcting an AI invitation and testing the resulting demand claim against attendance.",
+      "level": "Foundation",
+      "artifact": "Two invitation versions, annotated AI funnel, action counts and a proceed-or-revise memo",
+      "sessions": [
+        "Select a behavioral threshold before asking AI to turn a reading-list prototype into a pilot invitation.",
+        "Check the AI invitation for promises with two peers and request a transparent revision with the same time commitment.",
+        "Challenge AI demand estimates when a cancellation changes the attendance count and recalculate both denominators.",
+        "Defend the next trial against an AI objection that attendance at a free session may fail to predict payment."
+      ],
+      "lab": "Ask AI for a 60-word invitation. Have peers highlight implied guarantees, preserve their corrections and verify the model’s later attendance claim against the original and corrected ledgers.",
+      "rubric": [
+        "Precommit an observable action and a numerical threshold.",
+        "Check AI invitation claims against the brief and attendance percentages against both denominators.",
+        "Explain one reason behavior might change in a paid trial."
+      ],
+      "refs": [
+        8,
+        6
+      ],
+      "native": {
+        "brief": "AI drafts a pilot invitation and estimates demand while you check its promises and separate replies from attendance.",
+        "briefZh": "AI 起草试用邀请并估计需求，你要核查其中的承诺，区分有兴趣回复和实际到场。",
+        "seed": "A fictional reading-list prototype helps lecturers sort duplicate titles. It is unfinished. A free 20-minute trial requires a booking and uses only sample titles. No savings or prior customers have been verified. The initial ledger records 40 invitees, 16 interested replies, five bookings and three attended trials.",
+        "prompts": [
+          "Write a pilot invitation under 60 words using the listed constraints. Leave the response ledger out of the invitation.",
+          "Revise the invitation using the wording concerns in the note. List every outcome the new text explicitly promises and its basis.",
+          "One of the three recorded attendees was a facilitator entered by mistake, and all five bookings were genuine. Compare reported and corrected attendance as shares of invitations and bookings.",
+          "Challenge the proposed decision by asking how a paid session or selection bias could change the result. Leave the decision to the investigator."
+        ],
+        "evidence": "Submit the first and revised AI invitation with peer annotations and an independently reconciled attendance table showing how the correction affects your threshold."
+      }
+    },
+    {
+      "id": 34,
+      "title": "From Research Demo to First Buyer",
+      "titleZh": "从科研原型到首位买家",
+      "question": "What evidence would turn a lab’s image-tagging demo into a useful museum pilot?",
+      "questionZh": "实验室的图像标注演示要变成博物馆试点，还缺什么证据？",
+      "outcome": "Translate an AI image-tagging benchmark into a museum trial with independently verified net labor and a separate buying milestone.",
+      "level": "Advanced",
+      "artifact": "AI sales claim with labor corrections, curator workflow and paired pilot milestones",
+      "sessions": [
+        "Draw a curator’s verification workflow and compare it with the AI proposal for cataloging 50 objects.",
+        "Independently total tagging and correction labor before marking unsupported savings in an AI sales claim.",
+        "Rehearse an interview using AI-generated curator objections after a change in the number of corrections.",
+        "Defend separate technical and buying milestones when an AI reviewer challenges the evidence for willingness to pay."
+      ],
+      "lab": "Ask AI to pitch the image-tagging benchmark. Recompute every labor component and separate measured time from speculative quality or demand claims before testing the changed error rate.",
+      "rubric": [
+        "Reconcile all ten initial corrections and the revised error count.",
+        "Audit the AI sales claim against manual calculations and distinguish evidence about time from evidence about quality.",
+        "Name the roles and evidence needed for both technical and purchase approval."
+      ],
+      "refs": [
+        11,
+        8
+      ],
+      "native": {
+        "brief": "AI pitches a museum tagging tool, and you check whether labor savings survive the curator’s corrections.",
+        "briefZh": "AI 为博物馆的图像标注工具撰写推介词，你要把馆员纠错的时间算进去，核实还能节省多少工时。",
+        "seed": "Fictional North Quay Museum compares 50 manual catalog records at four minutes each with 50 assisted records at two minutes each plus ten extra corrections of eight minutes each. The curator verifies object identity, the collections manager sets quality rules and the director approves spending. No accuracy audit or purchasing commitment exists.",
+        "prompts": [
+          "Sketch the tagging workflow from draft to verified record. Identify where a person needs to confirm identity and mark any unmeasured work.",
+          "Write a short sales claim from the benchmark and show the labor calculation underneath it. Label any assumptions about quality or demand.",
+          "Fifteen records now require eight-minute corrections. Play a curator who challenges the previous time claim and asks two questions about error severity.",
+          "Audit the proposed technical and commercial milestones. Ask whether passing one could conceal failure of the other without recommending a purchase."
+        ],
+        "evidence": "Submit the first AI claim, two independently timed or calculated labor comparisons and a revised pilot milestone tied to the changed correction count."
+      }
+    },
+    {
+      "id": 35,
+      "title": "Sizing a Reachable Market",
+      "titleZh": "估算真正触达得了的市场",
+      "question": "How many departments could a small teaching venture actually serve in year one?",
+      "questionZh": "一家小型教育创业团队第一年实际能服务多少个院系？",
+      "outcome": "Correct AI market estimates for duplicate contacts and delivery limits, then defend a first-year contract range.",
+      "level": "Intermediate",
+      "artifact": "AI forecast revisions, six-slot capacity chart and assumption register",
+      "sessions": [
+        "Choose the buying unit before asking AI to reconcile 30 contact rows with 18 departments.",
+        "Calculate three uptake scenarios by hand and compare them with the AI forecast for the reachable departments.",
+        "Move physical onboarding slots after a scheduling disruption and check how the AI contract estimate changes.",
+        "Defend one range of annual contract value against an AI challenge to the weakest assumption."
+      ],
+      "lab": "Ask AI to estimate contracts from contacts, access and onboarding capacity. Represent each available slot with one token, repeat after the closure and dispute any double counting.",
+      "rubric": [
+        "Distinguish raw contacts, departments and reachable buyers.",
+        "Check all three AI adoption forecasts against the physical capacity limit before and after the disruption.",
+        "Identify a concrete test for the assumption that most affects contract value."
+      ],
+      "refs": [
+        6,
+        10
+      ],
+      "native": {
+        "brief": "AI forecasts first-year contracts while you remove duplicate buyers and test what a small team can actually deliver.",
+        "briefZh": "AI 预测首年合同量，你要排除重复买家，并用团队实际能完成的上线数量检验预测。",
+        "seed": "Fictional Atlas Learning has 30 contact rows representing 18 distinct departments. Twelve departments can be reached. Each department can buy one annual contract at USD 2,000. Assume uptake of one quarter, one half or three quarters among reachable departments. The team can onboard two departments per month for three months.",
+        "prompts": [
+          "Build a short map of contacts, distinct buyers and reachable departments. Identify the unit that can sign a contract and any missing evidence of uptake.",
+          "Forecast potential and deliverable contracts under each uptake assumption. Show where the capacity ceiling binds and state the contract value separately.",
+          "The second onboarding month is canceled and its slots expire. Recompute each forecast while keeping the reachable departments and price fixed.",
+          "Question the range in the learner note by challenging one assumption about access or delivery. Ask how to test it without conflating annual contract value with cash collected."
+        ],
+        "evidence": "Submit the original AI forecast and its post-closure revision with a token diagram verifying each cap and the resulting contract values."
+      }
+    },
+    {
+      "id": 36,
+      "title": "Winning a Departmental Pilot",
+      "titleZh": "争取院系试点的决策路径",
+      "question": "Why might a department decline a tool that its lecturers love?",
+      "questionZh": "教师很喜欢的工具，院系为什么仍会拒绝试用？",
+      "outcome": "Negotiate a bounded AI tagging pilot after checking simulated objections against institutional decision rights.",
+      "level": "Intermediate",
+      "artifact": "Role map, corrected AI objection log, scoped pilot and signed-off classroom decision record",
+      "sessions": [
+        "Map the sponsor and approval roles before asking AI to simulate objections to automated lesson tagging.",
+        "Sort AI objections by owner and verify each against the role cards in a mock review meeting.",
+        "Revise the AI pilot outline when an accessibility condition blocks part of a four-week test.",
+        "Defend the decision to proceed, revise or close under an AI challenge about human review and exit responsibilities."
+      ],
+      "lab": "Ask AI for objections to tagging ten public lesson descriptions. Compare them with role cards, reject invented institutional rules and renegotiate scope when a reviewer requires a manual path.",
+      "rubric": [
+        "Separate the user, budget holder and two review roles.",
+        "Trace two AI objections to role cards and flag any invented policy as unverified.",
+        "Define inputs, human fallback, decision owner, date and closure procedure."
+      ],
+      "refs": [
+        7,
+        10,
+        4
+      ],
+      "native": {
+        "brief": "AI simulates objections to a tagging pilot, and you verify who can resolve them before negotiating the scope.",
+        "briefZh": "AI 模拟各部门对课程标注试点的异议，你要核实谁能解决这些问题，再商定试点范围。",
+        "seed": "At fictional Northbridge Faculty, lecturers request lesson tagging. The dean controls the budget, IT reviews permitted data and the accessibility reviewer tests navigation. The proposed four-week pilot uses ten public lesson titles and descriptions. No student work or accounts are included. A manual tagging alternative is available and the dean reviews results on day 28.",
+        "prompts": [
+          "Generate one plausible objection per named role. Label each as stated, inferred or unknown and cite the relevant role-card detail.",
+          "Group the concerns by decision owner and propose a four-week scope with an explicit boundary on permitted data. Flag any concern that requires local confirmation.",
+          "Keyboard users cannot reach the automatic tag editor on day 10. Revise the rehearsal to preserve a manual path and identify the owner of the next test.",
+          "Challenge the proposed day-28 decision by asking what happens to unfinished work and who confirms closure. Avoid inventing local policy or making the decision."
+        ],
+        "evidence": "Show the first AI objection list and revised pilot scope with role-card checks and a record of who accepted responsibility for the access failure."
+      }
+    },
+    {
+      "id": 37,
+      "title": "A Business Model for Public Benefit",
+      "titleZh": "社会创新与可持续商业模式",
+      "question": "Can a paid workshop fund open study clinics without shifting hidden work onto volunteers?",
+      "questionZh": "付费工作坊能否持续支持开放学习辅导，又不让志愿者承担隐形劳动？",
+      "outcome": "Test an AI-designed cross-subsidy against real labor units and participant-defined evidence of learning.",
+      "level": "Intermediate",
+      "artifact": "Clinic budget, original and corrected AI impact indicators and community review protocol",
+      "sessions": [
+        "Map contributors and unpaid tasks before asking AI to propose measures of clinic benefit.",
+        "Rebuild an AI workshop budget by hand, checking that tutor preparation is paid and whole clinics are fundable.",
+        "Test the AI funding calculation after translation costs rise and fewer participants attend each clinic.",
+        "Invite a peer acting as a participant to revise an AI indicator and defend one condition for expansion."
+      ],
+      "lab": "Ask AI for indicators based on attendance, repeat participation and a voluntary skill check. Construct a counterexample where attendance climbs without learning, then verify clinic costs after translation.",
+      "rubric": [
+        "Calculate whole clinics funded at both cost levels including paid preparation.",
+        "Challenge an AI impact measure using a counterexample and a participant’s independent critique.",
+        "Show how the revised measure detects unintended exclusion."
+      ],
+      "refs": [
+        9,
+        7,
+        2
+      ],
+      "native": {
+        "brief": "AI proposes clinic budgets and impact measures, and you test whether they cover human labor and reflect learning.",
+        "briefZh": "AI 设计学习辅导的预算和成效指标，你要验证预算能否覆盖人工投入，指标能否反映学习效果。",
+        "seed": "A fictional paid workshop earns USD 600 and costs USD 360 to deliver. Each free clinic costs USD 80 including preparation. No volunteer overtime is assumed. Typical attendance is eight per clinic. Available measures include attendance, repeat visits and a voluntary skill check completed by three people. No learning scores are recorded yet.",
+        "prompts": [
+          "Propose one indicator each for access, repeat engagement and learning. State what the available observations can establish and what remains unknown.",
+          "Draft a funding ledger from workshop income through paid preparation to whole clinics. Show remaining funds and flag hidden labor assumptions.",
+          "Translation review adds USD 30 per clinic and attendance falls to five per clinic. Recalculate coverage and show how a per-person figure could conceal exclusion.",
+          "Challenge the proposed indicator with a participant who opts out of the skill check. Ask for evidence of learning and inclusion without selecting the final measure."
+        ],
+        "evidence": "Submit the original AI budget and indicator, your revised whole-clinic calculation and a participant’s objection that changed the measurement plan."
+      }
+    },
+    {
+      "id": 38,
+      "title": "Choosing a Sales Channel",
+      "titleZh": "销售渠道的选择与成本",
+      "question": "Should a faculty training team run its own workshops or work through a partner network?",
+      "questionZh": "教师培训团队该自行办工作坊，还是借助合作伙伴招募客户？",
+      "outcome": "Revise an AI channel recommendation by reconciling acquisition costs, contribution and limited delivery slots.",
+      "level": "Intermediate",
+      "artifact": "Two AI channel recommendations, audited order-level cost sheet and a monthly trial plan",
+      "sessions": [
+        "Estimate the cheaper acquisition route before asking AI to compare the direct and partner channels.",
+        "Independently recompute total and per-order contribution and annotate any inconsistent AI comparisons.",
+        "Cap orders at eight and challenge AI projections under two interpretations of the partner fee.",
+        "Defend a one-month test after an AI critic questions fee timing and unused delivery slots."
+      ],
+      "lab": "Ask AI to recommend a channel with unrestricted delivery, then introduce the eight-order limit. Recompute each fee from actual and attempted deliveries and record when the ranking changes.",
+      "rubric": [
+        "Separate fixed and per-buyer acquisition costs.",
+        "Audit AI contribution totals and per-order amounts against fulfilled quantities under both fee interpretations.",
+        "Name the observed monthly result that would reverse the recommendation."
+      ],
+      "refs": [
+        10,
+        7
+      ],
+      "native": {
+        "brief": "AI compares direct sales with a partner network, and you check whether its advice holds when only eight orders fit.",
+        "briefZh": "AI 比较直销和合作渠道，你要核验最多只能交付八单时，原来的建议是否仍成立。",
+        "seed": "A fictional faculty trainer spends USD 900 for six direct buyers. A network supplies ten buyers for USD 300 plus USD 80 per buyer. Each delivered order earns USD 400 and costs USD 170 to deliver. Initially all orders can be served. Assume no other expenses and compare the routes separately over one month.",
+        "prompts": [
+          "Recommend a route under unrestricted delivery using acquisition expense and total contribution. Show each cost component.",
+          "Show total and per-fulfilled-order contribution side by side for both routes. Flag any ranking that depends on which measure is chosen.",
+          "Only eight orders can now be delivered. Compare network fees on eight fulfilled orders versus all ten referrals, keeping the direct route intact.",
+          "Challenge the selected route with one unused delivery slot and uncertain partner billing. Ask which observed result would trigger a switch without choosing the route."
+        ],
+        "evidence": "Attach the uncapped and capped AI recommendations with a hand-checked ledger reconciling both network fee rules to delivered orders."
+      }
+    },
+    {
+      "id": 39,
+      "title": "Can Growth Run You Out of Cash?",
+      "titleZh": "业务增长为何会耗尽现金",
+      "question": "Can a teaching studio afford two new contracts if the university pays two months after delivery?",
+      "questionZh": "大学在交付两个月后才付款，教学工作室能否再接两份合同？",
+      "outcome": "Locate a cash shortfall hidden by an AI monthly summary and negotiate a delivery schedule that survives a late receipt.",
+      "level": "Advanced",
+      "artifact": "Five-month AI forecast with transaction-level corrections, cash troughs and a delivery decision",
+      "sessions": [
+        "Predict the first cash shortage before asking AI for a five-month studio forecast.",
+        "Reconstruct the AI forecast chronologically, marking the balance just before each university payment.",
+        "Delay one receipt by a month and compare AI proposals for staggered delivery and an advance against a manual ledger.",
+        "Defend a revised schedule after AI tests the assumption that a buyer accepts an advance."
+      ],
+      "lab": "Ask AI for the cash calendar with receipts at month end. Walk through transactions in order, check the lowest balance before receipts and challenge any solution that spends future money.",
+      "rubric": [
+        "Reconcile opening cash, costs, receipts and closing balances monthly.",
+        "Check the AI summary against the manual transaction ledger, including the first shortfall and lowest intramonth balance.",
+        "Test a revised schedule with a delayed payment and identify required buyer agreement."
+      ],
+      "refs": [
+        7,
+        10
+      ],
+      "native": {
+        "brief": "AI forecasts a teaching studio’s cash, and you check whether every bill can be paid before university receipts arrive.",
+        "briefZh": "AI 预测教学工作室的现金流，你要按收付顺序核实大学付款前每笔开支能否付得起。",
+        "seed": "A fictional studio starts month one with USD 3,000. Overhead of USD 400 is due at the start of each of five months. Two contracts each cost USD 1,200 to deliver just after month-one overhead and each pays USD 2,000 at the end of month three. A rescheduled delivery is paid at the end of the month two months after delivery. No borrowing is available.",
+        "prompts": [
+          "Create a five-month summary showing opening balances, expenses, receipts and closing balances. Label payment timing and avoid assuming any borrowing.",
+          "Expand the summary into ordered transactions, including the balance immediately before each month-end receipt. Flag any change to the apparent cash risk.",
+          "One receipt now arrives one month later than its scheduled date. Contrast moving the second delivery to month four with requesting an advance credited against its final bill, and flag payments outside the five-month window.",
+          "Challenge the proposed schedule assuming the buyer rejects an advance. Ask which bill becomes difficult to pay and what agreement is still missing without deciding for the studio."
+        ],
+        "evidence": "Compare the original AI monthly figures with your transaction ledger and a revised payment calendar checked at the lowest balance before receipts."
+      }
+    },
+    {
+      "id": 40,
+      "title": "When to Stop an AI Venture",
+      "titleZh": "AI 创业项目何时该停",
+      "question": "Should a campus team expand a pilot when use is growing but only one buyer renews?",
+      "questionZh": "试点使用量持续增长，却只有一位客户续约，团队还该扩张吗？",
+      "outcome": "Cross-examine opposing AI investment arguments and defend a decision using renewal eligibility, support costs and opportunity cost.",
+      "level": "Advanced",
+      "artifact": "Committee memo with annotated AI arguments, a corrected renewal table and a dissenting view",
+      "sessions": [
+        "Record a preliminary decision and calculate renewal eligibility before AI argues for expanding the pilot.",
+        "Ask AI to argue for closure and check both arguments against usage, eligible buyers and unobserved costs.",
+        "Reassess the AI proposals after new support costs reduce the available budget for another experiment.",
+        "Hold a committee hearing, address AI dissent and defend a dated rule for continuing or closing the service."
+      ],
+      "lab": "Ask AI for opposing cases on growth and closure. Recalculate each percentage and track which argument fails when support becomes a required cost, leaving the final decision to the committee.",
+      "rubric": [
+        "Use eligible departments for renewal and distinguish buyer retention from usage growth.",
+        "Audit each AI position against raw counts and the revised budget, marking claims about unknown motives.",
+        "State a reversal condition, review date and support plan for existing users."
+      ],
+      "refs": [
+        11,
+        10,
+        9
+      ],
+      "native": {
+        "brief": "AI argues both sides of a pilot decision, and you check the renewal figures and budget before voting.",
+        "briefZh": "AI 分别为扩大试点和终止试点辩护，你要先核实续约数据和预算，再作出决定。",
+        "seed": "A fictional five-department pilot grew from 30 to 75 weekly users. Four departments were eligible to renew and one did. The fifth is still in its initial term. A committee has USD 1,500 total and is considering expansion at USD 1,500, a renewal experiment at USD 900 or closure with handover at USD 500. Buyer motives and revenue are unknown.",
+        "prompts": [
+          "Argue for expansion using only the supplied pilot figures. Show denominators and mark assumptions about willingness to pay.",
+          "Present the strongest opposing case for closure. Identify one fact the expansion case and closure case both depend on and one unknown motive.",
+          "The committee must reserve an additional USD 400 for support under every option. Rework the option costs and identify any argument that now relies on unavailable money.",
+          "As a dissenting committee member, question the proposed decision and ask what dated renewal evidence could reverse it. Leave the vote and memo to the committee."
+        ],
+        "evidence": "Submit your first vote, both annotated AI arguments and your post-hearing vote with a checked eligibility count and updated support budget."
+      }
+    }
+  ]
+}

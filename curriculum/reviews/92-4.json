@@ -1,0 +1,33 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    7,
+    7
+  ],
+  "problem": "第4题不需账号，但第6题以录音为例，学生可能误以为还必须用设备补交证据。",
+  "source": "https://teaching.utoronto.ca/teaching-uoft-genai/teaching-tips/",
+  "finding": "多伦多大学建议通过标注、草稿或修订说明留下可追踪过程。保留记录不限定生成工具账号。",
+  "change": "改写无账号路径和口述的证据边界。",
+  "check": "纸笔即可批注、独算、披露来源。",
+  "next": "评分者怎样在两种媒介间执行同一规则？",
+  "patch": {
+    "edits": [
+      {
+        "step": 4,
+        "why": [
+          "Use one printed AI excerpt, annotate the assumption, then hand in your own calculation. Write “supplied excerpt, no personal account” beside the annotation. A paper-only route preserves both checks.",
+          "统一打印 AI 摘录，标出假设，再交个人算式。可在批注旁写“使用所发摘录，未用个人账号”。纸笔即可保留两项核验。"
+        ]
+      },
+      {
+        "step": 6,
+        "task": [
+          "Choose both valid submissions. They are alternatives. Only one format is required, and a paper response needs no recording.",
+          "选出两种都合格的作品。实际提交任选一种，纸质回答无须再录音。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 76,
+  "hook": [
+    "Who approved noon?",
+    "谁批准了午间改期？"
+  ],
+  "scene": [
+    "Noor alone approves individual versions. She approved v2 listing Kim at 11:00. A volunteer moves the talk to noon in v3. Which version may visitors see?",
+    "仅 Noor 可按版本批准日程。她批准的 v2 为 Kim 在 11:00 发言，志愿者在 v3 改为中午。访客能看哪一版？"
+  ],
+  "claim": [
+    "AI carries approval into v3 because the speaker is unchanged.",
+    "AI 认为发言人没变，便把批准记录沿用到 v3。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Change record",
+        "变更记录"
+      ],
+      "text": [
+        "The new proposal shifts the talk by one hour.",
+        "新提案把发言推迟了一小时。"
+      ],
+      "valid": true,
+      "why": [
+        "The move from 11:00 to noon changes the start time by exactly 60 minutes.",
+        "从 11:00 改到中午，开始时间恰好推迟 60 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Version scope",
+        "版本范围"
+      ],
+      "text": [
+        "Noor’s approval covers every proposal naming Kim.",
+        "Noor 的批准适用于所有由 Kim 发言的提案。"
+      ],
+      "valid": false,
+      "why": [
+        "Approval is attached to v2, so the speaker’s identity alone cannot authorise v3.",
+        "批准记录绑定 v2，仅凭发言人相同无法授权 v3。"
+      ]
+    },
+    {
+      "name": [
+        "Visitor schedule",
+        "访客日程"
+      ],
+      "text": [
+        "The approved time remains 11:00 pending another decision.",
+        "新决定作出前，已批准的时间仍是 11:00。"
+      ],
+      "valid": true,
+      "why": [
+        "The only documented approval identifies the version with the 11:00 slot.",
+        "唯一有记录的批准指向安排在 11:00 的版本。"
+      ]
+    }
+  ],
+  "twist": [
+    "Noor rejects v3, then a volunteer proposes 11:30 as v4. Which action preserves the approval history?",
+    "Noor 拒绝 v3 后，志愿者提出改到 11:30 的 v4。怎样做能保留批准历史？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Overwrite v2 with 11:30 and retain its approval.",
+        "把 v2 改写为 11:30 并保留原批准。"
+      ],
+      "why": [
+        "This attaches a past signature to a time that Noor has never reviewed.",
+        "这会把旧签名附在 Noor 未审阅过的时间上。"
+      ]
+    },
+    {
+      "text": [
+        "Publish v4 because it avoids the rejected noon slot.",
+        "v4 避开了被拒的午间时段，因此发布。"
+      ],
+      "why": [
+        "Rejecting noon does not establish permission for a different proposed time.",
+        "拒绝中午并不代表授权另一个候选时间。"
+      ]
+    },
+    {
+      "text": [
+        "Keep v2 public and send private v4 for review.",
+        "公开保留 v2，将未公开的 v4 送审。"
+      ],
+      "why": [
+        "Visitors retain the approved schedule while Noor reviews the new proposal separately.",
+        "访客仍看到已批准的日程，Noor 可单独审查新提案。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What should the next desk operator see if Noor’s reply arrives after a shift change?",
+    "若 Noor 的回复在换班后才到，下一位值班员需要看到哪些信息？"
+  ],
+  "zh": {
+    "seed": "一场虚构会议的日程 v1 安排 Lee 在 10:00 于 Hall B 发言。志愿者要求换成 Kim 在 11:00 发言。另一名访客询问会场名称。只有组织者 Noor 可以批准具体版本。草稿不公开。拒绝、未回复和后续修改都不会改变已获批准的日程。",
+    "sessions": [
+      "先按权限区分请求，再标注 AI 草稿会改动日程的哪些细节。",
+      "将模型的审核卡与签署过的日程比较，演练一次明确批准和一次拒绝。",
+      "将 Kim 拟议的发言改到中午，测试 AI 是否把旧批准带到新版。",
+      "回应模型关于审核人未回复的质疑，独立演示如何恢复暂停的交接流程。"
+    ],
+    "prompts": [
+      "请为问路请求起草答复，并为更换发言人另拟一张不公开的变更卡。展示原值与拟议值，向组织者提一个问题。",
+      "请将拟议变更标为 v2，模拟两份独立审核记录，分别为 Noor 批准和拒绝 v2。区分公开记录与未公开提案。",
+      "请从已批准的 v2 出发，在 v3 中仅将请求时间改为 12:00。展示哪些字段不同、各版本实际有哪些批准证据。",
+      "假设 Noor 未回复 v3，请质疑学习者恢复流程的方案。追问另一名操作员怎样辨认公开版本，不要替人做决定。"
+    ],
+    "outcome": "对照按版本授权的规则检验 AI 拟议的议程变更，证明未回复或改动时间不能触发发布。",
+    "artifact": "带版本标识的审核界面、AI 初始及修订变更卡和四份附注的组织者决策记录。",
+    "evidence": "提交 AI 初始卡、修订后的午间提案和四份人工跟踪记录，展示批准、拒绝、未回复和后续编辑时访客各能看到什么。",
+    "rubric": [
+      "审核人能同时看到原有和拟议的发言人与时间。",
+      "拒绝和未回复都不会更改模拟日程。",
+      "手工版本记录核验 AI 对时间变更的处理，并证明原批准不能授权新提案。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": 11,
+  "hook": [
+    "Sixty percent of whom?",
+    "究竟是谁的 60%？"
+  ],
+  "scene": [
+    "Forty first-year volunteers attended an October demo. Of 20 survey responses, 12 reported greater confidence. No exam results are available. What can you report?",
+    "十月演示有 40 名大一志愿者到场。收到的 20 份问卷中，有 12 份表示信心增强。没有考试结果，哪些说法能放上幻灯片？"
+  ],
+  "claim": [
+    "AI writes ‘60% of attendees improved and exam pass rates doubled.’",
+    "AI 写道：“60% 的参加者取得进步，考试通过率翻倍。”"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Response count",
+        "回复份数"
+      ],
+      "text": [
+        "The number of survey responses was half the attendance count.",
+        "收到的问卷份数相当于到场人数的一半。"
+      ],
+      "valid": true,
+      "why": [
+        "There were 20 responses for 40 attendees. We have yet to count unique respondents.",
+        "40 人到场，收到 20 份问卷，实际回复人数尚待核实。"
+      ]
+    },
+    {
+      "name": [
+        "Confidence",
+        "信心"
+      ],
+      "text": [
+        "Sixty percent of the survey responses reported greater confidence.",
+        "60% 的问卷回复提到信心增强。"
+      ],
+      "valid": true,
+      "why": [
+        "Twelve of 20 responses reported greater confidence, giving 60% of the responses.",
+        "20 份回复中有 12 份自报信心增强，占回复总数的 60%。"
+      ]
+    },
+    {
+      "name": [
+        "Exam result",
+        "考试成绩"
+      ],
+      "text": [
+        "The poll confirms a doubling of exam pass rates.",
+        "问卷证实考试通过率翻了一倍。"
+      ],
+      "valid": false,
+      "why": [
+        "Neither a baseline pass rate nor a follow-up exam result appears in the poll.",
+        "问卷中既没有基准通过率，也没有后续考试结果。"
+      ]
+    }
+  ],
+  "twist": [
+    "An audit removes exactly two duplicate responses, both positive. What percentage of unique respondents reported greater confidence, to one decimal place?",
+    "核查后剔除两份重复问卷，两份均表示信心增强，其余每人一份。按实际回复人数计算，信心增强的比例保留一位小数是多少？"
+  ],
+  "options": [
+    {
+      "text": [
+        "50.0%, using ten of twenty.",
+        "50.0%，按 20 份中的 10 份算。"
+      ],
+      "why": [
+        "This removes two positive replies while keeping the duplicate entries in the denominator.",
+        "这样只减去了两份积极回复，分母仍含重复项。"
+      ]
+    },
+    {
+      "text": [
+        "55.6%, using ten of eighteen.",
+        "55.6%，按 18 人中的 10 人算。"
+      ],
+      "why": [
+        "Both counts drop by two, and ten divided by eighteen rounds to 55.6%.",
+        "分子分母各减二，10 除以 18，四舍五入为 55.6%。"
+      ]
+    },
+    {
+      "text": [
+        "25.0%, using ten of forty.",
+        "25.0%，按 40 人中的 10 人算。"
+      ],
+      "why": [
+        "That fraction concerns all attendees, while the question specifies respondents.",
+        "这个比例以全部到场者为分母，问题问的是回复者。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you design a follow-up that measures performance alongside confidence?",
+    "怎样设计后续研究，既测信心也测实际表现？"
+  ],
+  "zh": {
+    "seed": "虚构的海湾学院（Bay College）校报草稿写道：“据《学习评论》（Learning Review）第 8 页，AI 辅导让所有大一学生的通过率翻了一倍。”仅有记录 A 为十月签到表，显示 40 名大一志愿者参加演示。记录 B 为离场问卷，20 名回复者中 12 人感到更有信心。编辑没有拿到该刊、基准数据或考试结果。",
+    "sessions": [
+      "先记下判断，再用 AI 拆解辅导项目标题，逐条对照签到表和问卷。",
+      "对照提供的论文卡片核查 AI 提取结果，独立计算表 9 的差值。",
+      "与同伴给四条修订后的说法分类，质疑把回复者偷换成所有参加者的 AI 判断。",
+      "剔除重复记录后复算，回应模型审核，为自己更正的幻灯片答辩。"
+    ],
+    "prompts": [
+      "把辅导项目标题拆成可核查的说法。逐条给出支持它的记录原文或指出缺少的证据，不猜测第 8 页内容。",
+      "提取论文卡片的干预、对照、测量结果和观察到的分数差异，标出可能与海湾学院标题不符之处。",
+      "独立把四条新幻灯片说法归入有支持、夸大、被反驳或未定。追问“60%”的统计人群并指明相关记录。",
+      "依据更正 C 审核拟议幻灯片。提两个可揭露过期分母或考试成绩断言的问题，不给更正后的百分比，不代写幻灯片。"
+    ],
+    "outcome": "审核模型对引用统计的解读，在回复数变化时修订幻灯片。",
+    "artifact": "带批注的 AI 主张图、四条精确出处核查、复算结果和修订后的课堂幻灯片。",
+    "evidence": "提交模型的初始主张图和自己修正的幻灯片，把每处分母变更追溯到问卷原始记录和更正记录。",
+    "rubric": [
+      "四条说法各有精确出处或明确的来源缺失标记。",
+      "手算核验 AI 给出的每个百分比或分数差，注明测量结果、单位和适用的分母。",
+      "修订后的幻灯片删除无依据的因果断言，保留适用人群和时段。"
+    ],
+    "cases": [
+      "编辑推荐了一篇真实的开放论文。以下摘要卡与虚构的海湾学院记录分开使用。Huang 和 Arumugam，PLOS One，2026 年，DOI 10.1371/journal.pone.0362263。摘要涉及 100 名在中国学习英语写作 11 周的大学生。同伴辅导结合协作写作与较好的写作表现相关。表 9 的后测均分为干预组 75.160、对照组 71.920。卡片未附更正记录。编辑声称该文证明 AI 辅导使海湾学院考试通过人数翻倍。",
+      "回到虚构的十月演示。记录 A 第 1 行有 40 名大一志愿者。B 第 2 行有 20 份回复，其中 12 人报告信心增强。幻灯片草稿写道：“一半到场者回复了”“60% 的全部到场者信心增强”“16 名回复者称信心增强”“《学习评论》第 8 页证实通过率翻倍”。仍无法取得该刊。",
+      "海湾学院调查团队发布更正 C 第 1 行：“B 中两份积极回复是重复提交。将 20 份回复改为 18 名独立回复者，12 份积极回复改为 10 份。”记录 A 仍有 40 名到场者。编辑允许一个标题、两句话和一行出处。百分比保留一位小数，并写出人数。考试结果尚未公布。"
+    ]
+  }
+}

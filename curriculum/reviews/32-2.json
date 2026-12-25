@@ -1,0 +1,33 @@
+{
+  "scores": [
+    7,
+    7.5,
+    7,
+    7,
+    7
+  ],
+  "problem": "第四项把六分钟复核写在音频计费旁，第十项只给总成本，没有显示两条计量轨。",
+  "source": "https://aws.amazon.com/transcribe/pricing/",
+  "finding": "AWS Transcribe 按音频秒数计量，和人工时薪的计费单位不同。单价采用教学假设。",
+  "change": "在第四项补双轨复算，并在最后一项明确区分报价和预算。",
+  "check": "反馈同时出现360音频分钟与720人工分钟，末题说明每段人工增加的代价。",
+  "next": "能否让学生先确认要向谁报价、哪种方案要被压力测试？",
+  "patch": {
+    "edits": [
+      {
+        "step": 4,
+        "why": [
+          "One pass uses 120 × 3 = 360 audio minutes. Review consumes 120 × 6 = 720 staff minutes. A second listen adds labour, not another transcription unless you resubmit audio.",
+          "一次转写用120×3=360音频分钟。复核需120×6=720人工分钟。复听会增加人工，仅重新送入音频才增加转写量。"
+        ]
+      },
+      {
+        "step": 10,
+        "hint": [
+          "Compare the quote with the budget, then with each cost. One extra minute costs 24 ÷ 60 dollars on every clip.",
+          "先把报价与预算比较，再分别对比两种成本。每段多一分钟，人工会增加24÷60美元。"
+        ]
+      }
+    ]
+  }
+}

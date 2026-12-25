@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    7.5
+  ],
+  "problem": "能看出跨页非漏检，却说不出 F 被哪个概念组挡住。",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/help/",
+  "finding": "PubMed 帮助说明 OR 允许命中至少一个术语。模拟题按字面匹配，便于将漏检定位到概念组。",
+  "change": "增加两组同义词的旁例和第三题错因。",
+  "check": "学习者能追溯两个概念组各自漏掉哪个词，并解释单改一组为何不够。",
+  "next": "如何保留人工裁决的可复现性？",
+  "patch": {
+    "worked": [
+      [
+        "A practice index contains ‘classmate notes on drafts’. Why does ‘peer review’ AND ‘essays’ miss it?",
+        "练习索引有一条 classmate notes on drafts。为何 “peer review” AND “essays” 会漏掉它？"
+      ],
+      [
+        "Both phrase groups fail. Try (‘peer review’ OR ‘classmate notes’) AND (‘essays’ OR ‘drafts’). Fixing only one group still fails the AND test.",
+        "两组短语都没匹配。试 (“peer review” OR “classmate notes”) AND (“essays” OR “drafts”)。只修一组仍过不了 AND 条件。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 3,
+        "transfer": [
+          "In title F, which phrase is missing from each group of your query?",
+          "对照标题 F，你的检索式两个概念组各缺什么短语？"
+        ]
+      }
+    ]
+  }
+}

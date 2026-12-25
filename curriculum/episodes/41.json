@@ -1,0 +1,131 @@
+{
+  "id": 41,
+  "hook": [
+    "Did waiting help Lee?",
+    "晚一点看提示真的有用吗？"
+  ],
+  "scene": [
+    "Jo read with immediate hints and recalled 2/4 facts in 4 minutes, while Lee delayed hints and recalled 4/4 in 6 minutes on another notice.",
+    "Jo 先看提示，4 分钟记住 2/4 项，Lee 读另一份通知后才看提示，6 分钟记住 4/4 项。"
+  ],
+  "claim": [
+    "The AI tutor credits the extra two facts entirely to delaying the hint.",
+    "AI 助教认为，多记住两项完全得益于推迟查看提示。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Reading cost",
+        "阅读用时"
+      ],
+      "text": [
+        "Lee spent 1.5 minutes per recalled fact.",
+        "Lee 每记住一项用了 1.5 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "Six minutes divided by four recalled facts gives 1.5 minutes per fact.",
+        "6 分钟除以记住的 4 项，结果是每项 1.5 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Timing effect",
+        "提示时机"
+      ],
+      "text": [
+        "Changing only the hint timing explains the score gap.",
+        "只改变提示出现时间就能解释分差。"
+      ],
+      "valid": false,
+      "why": [
+        "The readers, notices and total reading times all differed, so the comparison cannot isolate timing.",
+        "读者、通知和总用时都不同，这组比较无法单独检验提示时机。"
+      ]
+    },
+    {
+      "name": [
+        "Missing deadline",
+        "遗漏期限"
+      ],
+      "text": [
+        "Jo forgot the registration deadline.",
+        "Jo 忘了报名截止时间。"
+      ],
+      "valid": false,
+      "why": [
+        "A total of two tells us how many facts Jo recalled, without identifying which two.",
+        "总分只说明 Jo 记住了两项，无法判断具体是哪两项。"
+      ]
+    }
+  ],
+  "twist": [
+    "Four new readers get two comparable notices and one minute per trial. How should you test timing?",
+    "四名新读者各读两份难度相近的通知，每次一分钟，怎样检验提示时机？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Give everyone the immediate hint first.",
+        "所有人第一轮都先看提示。"
+      ],
+      "why": [
+        "Practice on the first trial could help everyone on the delayed trial.",
+        "第一轮的练习可能让所有人在延后提示的第二轮表现更好。"
+      ]
+    },
+    {
+      "text": [
+        "Balance notice and hint order across readers.",
+        "让不同读者按不同顺序阅读通知和查看提示。"
+      ],
+      "why": [
+        "Each notice appears under both timings and each timing gets a turn first, reducing order bias.",
+        "每份通知都能测试两种时机，两种时机也都有机会排在第一轮，减少顺序偏差。"
+      ]
+    },
+    {
+      "text": [
+        "Reserve the shorter notice for delayed hints.",
+        "只对较短的通知延后提示。"
+      ],
+      "why": [
+        "Shorter text could make the delayed condition easier even if hint timing has no effect.",
+        "即使提示时机不起作用，短文本也可能让延后提示组占优。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you score a reader who remembered every detail except the registration deadline?",
+    "如果读者只漏了报名截止时间，你会怎样给这次阅读评分？"
+  ],
+  "zh": {
+    "seed": "校园工作坊通知写道“周四 14:00 在 4 号实验室集合，请带纸质草图，报名截止到周二中午。”AI 提示写道“周四下午带上草图来 4 号实验室。”地点、包含星期的准确集合时间、包含形式的所需物品和报名截止时间各算一项。一次使用不同通知的虚构试测中，Jo 立即看提示，4 分钟记住 2/4 项；Lee 初读后看提示，6 分钟记住 4/4 项；Ari 不看提示，5 分钟记住 3/4 项。",
+    "sessions": [
+      "预测容易漏掉的一项，再把新生成的 AI 提示与工作坊通知和三份试测成绩作比较。",
+      "编写两份相互匹配的工作室通知，先用四项答案表核对两条 AI 提示，再测试读者。",
+      "平衡先看与后看 AI 提示的顺序，给无辅助回忆评分，并检验模型对呈现顺序的质疑。",
+      "用画廊通知回应 AI 对多个时间点的追问，并根据记录为自己的阅读规则辩护。"
+    ],
+    "prompts": [
+      "为赶时间的读者把工作坊原通知压缩成恰好 12 个英文单词，只给出新提示，不作解释，也不列试测分数。",
+      "为两份工作室通知各写一条六个英文单词的提示，按相同顺序只写房间、集合日和物品大类。若作者更改了房间号，请用新号码。",
+      "针对“延后提示更好”的说法，从四种顺序中指出一种可能的顺序效应，提出一个跨读者比较问题，不要计算或解读分数。",
+      "扮演把公众开放时间当成集合时间的参展人，追问所提阅读规则如何区分各时间的适用对象及一项报名风险，不要给出正确日程。"
+    ],
+    "outcome": "测量 AI 提示的时机与遗漏对回忆表现的影响，并说明如何核对截止时间。",
+    "artifact": "计时阅读记录，附成对的 AI 提示、遗漏评分和修订后的一页阅读规程。",
+    "evidence": "提交预判的遗漏、原版和修订版 AI 提示、各条件下的用时与四项成绩，以及核对画廊通知后对阅读规则的修改。",
+    "rubric": [
+      "记录写明两种条件下的阅读用时及正确回忆项数。",
+      "将 AI 提示与原通知逐项对照，量化时机差异，并检验另一种可能的解释。",
+      "规程明确何时打开 AI 提示以及如何检查遗漏。"
+    ],
+    "cases": [
+      "工作坊办公室需要平行测试。A 使用 2 号工作室、周一 09:00、打印地图、前一周周五 12:00 前报名。B 使用 8 号工作室、周三 15:00、打印门票、当周周一 12:00 前报名。两份通知句式相同，提示只能提地点、集合日和物品大类。不要让待测读者看到答案。开展新一轮课堂试测时，交换材料前私下替换两份通知的房间号和具体时刻。",
+      "将提示和通知分开呈现，读者看提示 15 秒、看通知 45 秒。即时组先看提示，延后组先看通知。每次读完后有 60 秒闭卷回忆。分配四种顺序，分别为 A 即时后 B 延后、B 延后后 A 即时、A 延后后 B 即时、B 即时后 A 延后。若没有新材料，可按上述顺序使用虚构分数。读者 1 两轮得 2、4 分，读者 2 得 3、3 分，读者 3 得 4、2 分，读者 4 得 3、3 分。读者 1 和 3 只在即时组漏了截止时间。",
+      "选好规则前遮住新通知。提示是“周二在 6 号画廊办展，带上照片。”完整通知是“周二 11:30 在 6 号画廊集合，带上打印照片。周日 18:00 前报名。画廊 12:00 向公众开放。”沿用四项评分规则。测试结束时，报名处询问参展人的日历必须记录哪一个时间。"
+    ]
+  }
+}

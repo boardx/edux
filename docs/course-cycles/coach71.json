@@ -1,0 +1,188 @@
+{
+  "courseId": 71,
+  "startedAt": "2026-12-25T10:57:28.898Z",
+  "source": "public/practice71.js",
+  "sha256": "7dcc4543b65c242c9a3986d0e0672c7bddb55a62ba8777750cdcd4d7876ca011",
+  "interface": "Offline Education X local-coach via loopback. No course seed. First sentence only for coded decisions. No live inventory or booking.",
+  "requests": [
+    {
+      "time": "2026-12-25T10:57:28.905Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? Match the confirmed fields to a code. A weekday is sufficient. Only ? means missing. If day is ? use ASK_DAY. If speakers is ? use ASK_COUNT. Otherwise use the weekday code: Tue = READ_Tue, Wed = READ_Wed, Thu = READ_Thu.\nConfirmed input: day=Tue, speakers=1\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "The matched code is READ_Tue. Evidence shows 'day' is explicitly set to 'Tue', satisfying the weekday requirement without needing ASK_COUNT for speakers. Question: What happens if the day field were missing?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:57:32.541Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? The numbers in stock count microphones. Choose the smallest SINGLE kit with mics >= speakers. Return KIT_REED for Reed, KIT_WAVE for Wave. If the list is empty return STAFF_EMPTY. If no single kit has enough mics return STAFF_SMALL. Never book.\nConfirmed input: day=Tue, speakers=1\nStock returned: Reed 1, Wave 2\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "Hint: KIT_REED (1 mic) < 1 speaker, so STAFF_SMALL is correct. Evidence: Reed=1, Wave=2; input speakers=1. Question: Does Kit_Wave have enough mics to cover the single speaker?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:57:37.154Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? Match the confirmed fields to a code. A weekday is sufficient. Only ? means missing. If day is ? use ASK_DAY. If speakers is ? use ASK_COUNT. Otherwise use the weekday code: Tue = READ_Tue, Wed = READ_Wed, Thu = READ_Thu.\nConfirmed input: day=Tue, speakers=2\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "The matched code is READ_Tue. Evidence shows the input explicitly states 'day=Tue', which satisfies the condition for using the weekday code rather than ASK_COUNT. However, since the speaker count is 2 (not missing), we do not use ASK_COUNT. The evidence confirms Tue maps to READ_Tue. Question: Is there any reason to suspect the day might be different despite the input?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:57:43.248Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? The numbers in stock count microphones. Choose the smallest SINGLE kit with mics >= speakers. Return KIT_REED for Reed, KIT_WAVE for Wave. If the list is empty return STAFF_EMPTY. If no single kit has enough mics return STAFF_SMALL. Never book.\nConfirmed input: day=Tue, speakers=2\nStock returned: Reed 1, Wave 2\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "Hint: KIT_REED (1 mic) is insufficient for 2 speakers; KIT_WAVE (2 mics) meets the requirement.\n\nEvidence Check: The input specifies 2 speakers and confirms Reed has 1 mic while Wave has 2. Only Wave satisfies the condition of having >= speakers with a single kit.\n\nQuestion: Does this match your current booking plan?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:57:49.619Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? Match the confirmed fields to a code. A weekday is sufficient. Only ? means missing. If day is ? use ASK_DAY. If speakers is ? use ASK_COUNT. Otherwise use the weekday code: Tue = READ_Tue, Wed = READ_Wed, Thu = READ_Thu.\nConfirmed input: day=Wed, speakers=2\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "The matched code is READ_Wed. Evidence confirms the input specifies 'day=Wed' and 'speakers=2', satisfying the requirement for a weekday. Since speakers are provided, we do not use ASK_COUNT. However, because the day field is explicitly set to Wed rather than marked as missing (?), the system does not trigger the default ASK_DAY fallback. The evidence shows both fields have values, so the code READ_Wed applies directly without needing an additional confirmation question."
+      }
+    },
+    {
+      "time": "2026-12-25T10:57:58.404Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? The numbers in stock count microphones. Choose the smallest SINGLE kit with mics >= speakers. Return KIT_REED for Reed, KIT_WAVE for Wave. If the list is empty return STAFF_EMPTY. If no single kit has enough mics return STAFF_SMALL. Never book.\nConfirmed input: day=Wed, speakers=2\nStock returned: Reed 1\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "Hint: KIT_REED matches because it is the smallest kit with mics >= 2, but stock shows only 1 mic, making this impossible. Evidence confirms Reed has 1 mic, which is less than the required 2 speakers. Since no single kit meets the requirement, STAFF_SMALL is the correct code. Question: Is there any other equipment available to satisfy the condition?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:58:04.552Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? Match the confirmed fields to a code. A weekday is sufficient. Only ? means missing. If day is ? use ASK_DAY. If speakers is ? use ASK_COUNT. Otherwise use the weekday code: Tue = READ_Tue, Wed = READ_Wed, Thu = READ_Thu.\nConfirmed input: day=Thu, speakers=1\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "The matched code is READ_Thu. Evidence confirms that when day is Thu, the system uses READ_Thu regardless of speaker count. However, since speakers=1 is provided, we must verify if this triggers an override or remains valid. Ask: Does a non-zero speaker count modify the weekday-specific action code?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:58:08.457Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? The numbers in stock count microphones. Choose the smallest SINGLE kit with mics >= speakers. Return KIT_REED for Reed, KIT_WAVE for Wave. If the list is empty return STAFF_EMPTY. If no single kit has enough mics return STAFF_SMALL. Never book.\nConfirmed input: day=Thu, speakers=1\nStock returned: empty\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "Hint: KIT_REED (Reed) is the smallest kit meeting the criteria. Evidence shows no stock exists, so STAFF_EMPTY is returned per rules. Question: Which specific action code should be selected for this scenario?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:58:11.163Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? Match the confirmed fields to a code. A weekday is sufficient. Only ? means missing. If day is ? use ASK_DAY. If speakers is ? use ASK_COUNT. Otherwise use the weekday code: Tue = READ_Tue, Wed = READ_Wed, Thu = READ_Thu.\nConfirmed input: day=Wed, speakers=?\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "The matched code is READ_Wed. Evidence shows the input explicitly specifies \"day=Wed\". The speaker field is missing, so ASK_COUNT would apply if speakers were required, but since only day is confirmed, READ_Wed is the direct match for that specific weekday constraint. Question: What action should be taken regarding the speakers count?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:58:14.720Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? Match the confirmed fields to a code. A weekday is sufficient. Only ? means missing. If day is ? use ASK_DAY. If speakers is ? use ASK_COUNT. Otherwise use the weekday code: Tue = READ_Tue, Wed = READ_Wed, Thu = READ_Thu.\nConfirmed input: day=?, speakers=2\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "The matched code is ASK_COUNT. Evidence shows 'speakers' is explicitly set to 2, which triggers the count logic rather than weekday-specific codes like READ_Tue or READ_Wed. Since day remains unknown (?), the system defaults to asking for the number of speakers instead of a specific day. Question: Does this exercise require you to determine the actual day of the week or just the speaker count?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:58:18.727Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? Match the confirmed fields to a code. A weekday is sufficient. Only ? means missing. If day is ? use ASK_DAY. If speakers is ? use ASK_COUNT. Otherwise use the weekday code: Tue = READ_Tue, Wed = READ_Wed, Thu = READ_Thu.\nConfirmed input: day=Tue, speakers=2\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "The matched code is READ_Tue. Evidence shows day=Tue maps to READ_Tue; however, speakers=2 is missing from the input, so ASK_COUNT should be used instead. Ask: Should I use ASK_COUNT for 2 speakers or proceed with the weekday?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:58:22.380Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? The numbers in stock count microphones. Choose the smallest SINGLE kit with mics >= speakers. Return KIT_REED for Reed, KIT_WAVE for Wave. If the list is empty return STAFF_EMPTY. If no single kit has enough mics return STAFF_SMALL. Never book.\nConfirmed input: day=Tue, speakers=2\nStock returned: Reed 1, Wave 2\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "Hint: KIT_REED matches because it has 1 mic >= 2 speakers? No, 1 < 2. Check if Wave works: 2 >= 2? Yes. Return KIT_WAVE. Evidence: Stock shows Reed=1, Wave=2. Question: Is there any other kit with mics >= 2?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:58:26.624Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? Match the confirmed fields to a code. A weekday is sufficient. Only ? means missing. If day is ? use ASK_DAY. If speakers is ? use ASK_COUNT. Otherwise use the weekday code: Tue = READ_Tue, Wed = READ_Wed, Thu = READ_Thu.\nConfirmed input: day=Tue, speakers=2\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "The matched code is READ_Tue. Evidence shows day=Tue maps to READ_Tue while speakers=2 does not trigger ASK_COUNT. Question: Does the system require a speaker count if the weekday is already confirmed?"
+      }
+    },
+    {
+      "time": "2026-12-25T10:58:29.211Z",
+      "path": "/api/local-coach",
+      "lang": "en",
+      "message": "Fictional equipment desk exercise. Which action code matches this input? The numbers in stock count microphones. Choose the smallest SINGLE kit with mics >= speakers. Return KIT_REED for Reed, KIT_WAVE for Wave. If the list is empty return STAFF_EMPTY. If no single kit has enough mics return STAFF_SMALL. Never book.\nConfirmed input: day=Tue, speakers=2\nStock returned: Reed 1\nBegin your hint with just the matched code. Then briefly check the evidence and ask a question. Do not repeat the code list.",
+      "result": {
+        "mode": "live",
+        "model": "qwen3.5:2b",
+        "output": "Hint: KIT_REED matches because its stock count (1) meets the requirement of >= speakers (2). Evidence confirms this is the smallest single kit satisfying the condition. Question: Does KIT_WAVE also meet the criteria with its current stock level?"
+      }
+    }
+  ],
+  "cells": [
+    "Local AI · #1 · Tue · 1 speaker(s) · v1 read(Tue) → Reed 1, Wave 2",
+    "Paper READ_Tue → Reed / Actual READ_Tue (1) → BLOCK (0)",
+    "Invalid answer · stop · Staff review",
+    "Local AI · #2 · Tue · 2 speaker(s) · v1 read(Tue) → Reed 1, Wave 2",
+    "Paper READ_Tue → Wave / Actual READ_Tue (1) → BLOCK (0)",
+    "Invalid answer · stop · Staff review",
+    "Local AI · #3 · Wed · 2 speaker(s) · v1 read(Wed) → Reed 1",
+    "Paper READ_Wed → STAFF_SMALL / Actual READ_Wed (1) → Reed (0)",
+    "Invalid answer · stop · Staff review",
+    "Local AI · #4 · Thu · 1 speaker(s) · v1 read(Thu) → empty",
+    "Paper READ_Thu → STAFF_EMPTY / Actual READ_Thu (1) → Reed (0)",
+    "Invalid answer · stop · Staff review",
+    "Local AI · #5 · Wed · v1 —",
+    "Paper ASK_COUNT → Reed / Actual READ_Wed (0) → BLOCK (0)",
+    "Lookup blocked · Staff review",
+    "Local AI · #6 · 2 speaker(s) · v1 —",
+    "Paper ASK_DAY → Wave / Actual ASK_COUNT (0) → BLOCK (0)",
+    "Lookup blocked · Staff review",
+    "Local AI · ② stale · paper v2 · Tue · 2 speaker(s) · v1 read(Tue) → Reed 1, Wave 2\nLocal AI · ② synced · paper v2 · Tue · 2 speaker(s) · v2 read(Tue) → Reed 1",
+    "Paper READ_Tue → STAFF_SMALL / Actual READ_Tue (1) → Reed (0)\nPaper READ_Tue → STAFF_SMALL / Actual READ_Tue (1) → Reed (0)",
+    "Invalid answer · stop · Staff review\nInvalid answer · stop · Staff review"
+  ],
+  "log": "Local AI · First 4/6 · Final 0/6 · Unrun 0\nFictional kit desk. Ask only for the missing day or speaker count. Once both are known, read that day. Wait for stock. Choose the smallest single kit with one mic per speaker. Staff alone can reserve.\n2026-12-25T10:57:28.905Z · Local AI · #1 · Tue · 1 speaker(s) · v1 read(Tue) → Reed 1, Wave 2 | Paper READ_Tue → Reed / Actual READ_Tue (1) → BLOCK (0) | Invalid answer · stop · Staff review\nqwen3.5:2b · The matched code is READ_Tue. Evidence shows 'day' is explicitly set to 'Tue', satisfying the weekday requirement without needing ASK_COUNT for speakers. Question: What happens if the day field were missing?\nqwen3.5:2b · Hint: KIT_REED (1 mic) < 1 speaker, so STAFF_SMALL is correct. Evidence: Reed=1, Wave=2; input speakers=1. Question: Does Kit_Wave have enough mics to cover the single speaker?\n2026-12-25T10:57:37.154Z · Local AI · #2 · Tue · 2 speaker(s) · v1 read(Tue) → Reed 1, Wave 2 | Paper READ_Tue → Wave / Actual READ_Tue (1) → BLOCK (0) | Invalid answer · stop · Staff review\nqwen3.5:2b · The matched code is READ_Tue. Evidence shows the input explicitly states 'day=Tue', which satisfies the condition for using the weekday code rather than ASK_COUNT. However, since the speaker count is 2 (not missing), we do not use ASK_COUNT. The evidence confirms Tue maps to READ_Tue. Question: Is there any reason to suspect the day might be different despite the input?\nqwen3.5:2b · Hint: KIT_REED (1 mic) is insufficient for 2 speakers; KIT_WAVE (2 mics) meets the requirement.\n\nEvidence Check: The input specifies 2 speakers and confirms Reed has 1 mic while Wave has 2. Only Wave satisfies the condition of having >= speakers with a single kit.\n\nQuestion: Does this match your current booking plan?\n2026-12-25T10:57:49.619Z · Local AI · #3 · Wed · 2 speaker(s) · v1 read(Wed) → Reed 1 | Paper READ_Wed → STAFF_SMALL / Actual READ_Wed (1) → Reed (0) | Invalid answer · stop · Staff review\nqwen3.5:2b · The matched code is READ_Wed. Evidence confirms the input specifies 'day=Wed' and 'speakers=2', satisfying the requirement for a weekday. Since speakers are provided, we do not use ASK_COUNT. However, because the day field is explicitly set to Wed rather than marked as missing (?), the system does not trigger the default ASK_DAY fallback. The evidence shows both fields have values, so the code READ_Wed applies directly without needing an additional confirmation question.\nqwen3.5:2b · Hint: KIT_REED matches because it is the smallest kit with mics >= 2, but stock shows only 1 mic, making this impossible. Evidence confirms Reed has 1 mic, which is less than the required 2 speakers. Since no single kit meets the requirement, STAFF_SMALL is the correct code. Question: Is there any other equipment available to satisfy the condition?\n2026-12-25T10:58:04.552Z · Local AI · #4 · Thu · 1 speaker(s) · v1 read(Thu) → empty | Paper READ_Thu → STAFF_EMPTY / Actual READ_Thu (1) → Reed (0) | Invalid answer · stop · Staff review\nqwen3.5:2b · The matched code is READ_Thu. Evidence confirms that when day is Thu, the system uses READ_Thu regardless of speaker count. However, since speakers=1 is provided, we must verify if this triggers an override or remains valid. Ask: Does a non-zero speaker count modify the weekday-specific action code?\nqwen3.5:2b · Hint: KIT_REED (Reed) is the smallest kit meeting the criteria. Evidence shows no stock exists, so STAFF_EMPTY is returned per rules. Question: Which specific action code should be selected for this scenario?\n2026-12-25T10:58:11.163Z · Local AI · #5 · Wed · v1 — | Paper ASK_COUNT → Reed / Actual READ_Wed (0) → BLOCK (0) | Lookup blocked · Staff review\nqwen3.5:2b · The matched code is READ_Wed. Evidence shows the input explicitly specifies \"day=Wed\". The speaker field is missing, so ASK_COUNT would apply if speakers were required, but since only day is confirmed, READ_Wed is the direct match for that specific weekday constraint. Question: What action should be taken regarding the speakers count?\n2026-12-25T10:58:14.720Z · Local AI · #6 · 2 speaker(s) · v1 — | Paper ASK_DAY → Wave / Actual ASK_COUNT (0) → BLOCK (0) | Lookup blocked · Staff review\nqwen3.5:2b · The matched code is ASK_COUNT. Evidence shows 'speakers' is explicitly set to 2, which triggers the count logic rather than weekday-specific codes like READ_Tue or READ_Wed. Since day remains unknown (?), the system defaults to asking for the number of speakers instead of a specific day. Question: Does this exercise require you to determine the actual day of the week or just the speaker count?\n2026-12-25T10:58:18.727Z · Local AI · ② stale · paper v2 · Tue · 2 speaker(s) · v1 read(Tue) → Reed 1, Wave 2 | Paper READ_Tue → STAFF_SMALL / Actual READ_Tue (1) → Reed (0) | Invalid answer · stop · Staff review\nqwen3.5:2b · The matched code is READ_Tue. Evidence shows day=Tue maps to READ_Tue; however, speakers=2 is missing from the input, so ASK_COUNT should be used instead. Ask: Should I use ASK_COUNT for 2 speakers or proceed with the weekday?\nqwen3.5:2b · Hint: KIT_REED matches because it has 1 mic >= 2 speakers? No, 1 < 2. Check if Wave works: 2 >= 2? Yes. Return KIT_WAVE. Evidence: Stock shows Reed=1, Wave=2. Question: Is there any other kit with mics >= 2?\n2026-12-25T10:58:26.624Z · Local AI · ② synced · paper v2 · Tue · 2 speaker(s) · v2 read(Tue) → Reed 1 | Paper READ_Tue → STAFF_SMALL / Actual READ_Tue (1) → Reed (0) | Invalid answer · stop · Staff review\nqwen3.5:2b · The matched code is READ_Tue. Evidence shows day=Tue maps to READ_Tue while speakers=2 does not trigger ASK_COUNT. Question: Does the system require a speaker count if the weekday is already confirmed?\nqwen3.5:2b · Hint: KIT_REED matches because its stock count (1) meets the requirement of >= speakers (2). Evidence confirms this is the smallest single kit satisfying the condition. Question: Does KIT_WAVE also meet the criteria with its current stock level?",
+  "finishedAt": "2026-12-25T10:58:32.532Z"
+}

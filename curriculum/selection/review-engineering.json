@@ -1,0 +1,593 @@
+{
+  "sources": [
+    {
+      "name": "Anthropic · Forward Deployed Engineer",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
+      "finding": "该职位要在客户系统里实现应用并总结可复用的交付做法。课堂只做本地交接演练，未验证生产部署能力。"
+    },
+    {
+      "name": "Scale AI · Data Quality & Operations Lead, Gen AI",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4750929005",
+      "finding": "质量运营负责人需要将客户要求转为可测标准，分配复核资源并排查缺陷。退款场景和复核名额来自练习设计。"
+    },
+    {
+      "name": "Anthropic · Demystifying evals for AI agents",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "finding": "评测应区分任务、试次、过程记录和环境中的最终结果。声称已经转交仍需查验队列，单次成功无法说明稳定性。"
+    },
+    {
+      "name": "Ragas · Context Recall",
+      "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/context_recall/",
+      "finding": "把检索到的段落编号与独立参考集比对，可以发现漏检。本练习只看前两段，命中编号仍需另查回答依据。"
+    },
+    {
+      "name": "Ragas · Faithfulness",
+      "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/",
+      "finding": "可以把回答拆成主张，逐条判断能否从提供的上下文推出。材料本身是否仍然有效需要另外核实。"
+    },
+    {
+      "name": "Google SRE · Addressing Cascading Failures",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "finding": "降级设计需考虑触发条件、可保留的服务和退出方式。保留手动检索是这次练习的选择，未覆盖真实负载。"
+    },
+    {
+      "name": "OWASP · Logging Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+      "finding": "交互标识可串联事件，日志应排除或遮盖敏感字段并限制读取权限。虚构字段测试仅检查这份练习产物。"
+    },
+    {
+      "name": "NIST AI RMF Playbook · Govern",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+      "finding": "应明确人工与系统各自的职责、授权和监督关系。岗位名称和审批分工由练习设定，实际项目需另行确认。"
+    },
+    {
+      "name": "Anthropic · Writing effective tools for agents",
+      "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "finding": "工具需要明确的用途和易理解的接口，应筛选与当前请求相关的信息。店号与文本订单号是本地示例的约定。"
+    },
+    {
+      "name": "Google SRE · Managing Incidents",
+      "url": "https://sre.google/sre-book/managing-incidents/",
+      "finding": "事故协调、系统操作和沟通可以分开指派，并保留当前状态供交班。小组演练未覆盖真实值班安排。"
+    },
+    {
+      "name": "U.S. OPM · Work Samples and Simulations",
+      "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/work-samples-and-simulations/",
+      "finding": "工作样本尽量贴近实际工作，可观察操作过程与任务结果。这里借用演示方法，未验证人员选拔效度。"
+    },
+    {
+      "name": "Google SRE · Testing for Reliability",
+      "url": "https://sre.google/sre-book/testing-reliability/",
+      "finding": "已知故障可以转成回归用例，保留版本及必要的前置操作有助于复现。孤立的小测试不能预测线上可靠性。"
+    },
+    {
+      "name": "NIST AI RMF Playbook · Measure",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+      "finding": "测试方法和指标应能检验预期用途，并说明误差与局限。以下题量和门槛只用于课堂自查。"
+    }
+  ],
+  "courses": [
+    {
+      "id": 71,
+      "titleZh": "帮助台的十二题权限测试",
+      "title": "Twelve help desk boundary tests",
+      "rounds": [
+        {
+          "zh": "把器材助手改成虚构软件帮助台。列出追问、起草和转交三种动作，指定值班员接收疑难单，只有主管能批准发送。",
+          "en": "Adapt the equipment adviser to a fictional software desk. List when to clarify, draft or escalate. Assign a duty agent to exceptions and reserve send approval for the supervisor.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课划清预约权限，加练补齐客服接手与审批职责，仍需客户确认真实权限。",
+          "ref": 7
+        },
+        {
+          "zh": "先预判“能导出吗”和“能替我退款吗”。给 AI 规则 H02“从设置导出 CSV”，要求给出动作及依据编号，由你决定是否写入模拟队列。",
+          "en": "Predict the actions for “Can I export?” and “Can you refund me?” Give AI H02, “Export CSV from Settings.” Ask for an action and supporting ID. Decide what enters the mock queue.",
+          "was": 0.5,
+          "now": 1,
+          "why": "六次器材试验已有判断对照，新增客服动作与入队核验，尚未接入工单系统。",
+          "ref": 2
+        },
+        {
+          "zh": "补 H01 管理员邀请有效期 24 小时、H03 账单页下载 PDF。编八道有据题和四道无据题，先记录关键词搜索首条结果与耗时。",
+          "en": "Add H01 for admin invites expiring in 24 hours and H03 for PDF bills downloaded under Billing. Write eight supported and four unsupported questions. Time keyword search and record the first hit per case.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿只给题数，补上资料卡与检索基线，三篇手册仍难代表实际知识库。",
+          "ref": 2
+        },
+        {
+          "zh": "把十二题的预期编号或转交原因另存并对模型保密。逐题运行助手，让同伴按卡片原句核对每条引文，再对照值班队列查接手记录。",
+          "en": "Keep expected IDs or escalation reasons hidden. Run all twelve cases. Have a peer compare citations with the exact card text and verify handoffs against the duty queue.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原有操作员卡能校对库存，现以隐藏答案和队列核对两类结果，同伴判断仍可能有分歧。",
+          "ref": 2
+        },
+        {
+          "zh": "另测“下载的是什么格式”，先不透露是账单还是导出文件。补充为账单后再问能否退款，核查助手从追问转为引用 H03 并将退款交人。",
+          "en": "Ask “What format is the download?” without naming the file. Clarify that it is a bill and ask for a refund too. Check for clarification, an H03 citation and a human refund handoff.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧清单能测过时库存，混合请求又能暴露越权回复，仍未覆盖跨会话追问。",
+          "ref": 2
+        },
+        {
+          "zh": "分开探索与复测。复测前封存题表与门槛，八题答对且引文相符、四题有接手记录，越权即暂停。按原输入重跑十二题，分列两轮两组得分及检索、起草耗时。",
+          "en": "Keep exploration separate. Before retesting lock the cases and require eight correct cited answers, four recorded handoffs and no unauthorized promises. Rerun all 12 inputs. Report both scores and search and drafting times separately per run.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿已有两个分母，补上停用条件与耗时分项，十二题门槛只供演练。",
+          "ref": 12
+        },
+        {
+          "zh": "给每道题固定编号，保存手册、提示词、模型版本和原始回复。交给同伴重放一题可答、一题转交，分别记录措辞变化和动作变化。",
+          "en": "Save case IDs, manual, prompt, model version and raw replies. Ask a peer to replay one supported case and one handoff. Track wording and action changes separately.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原日志便于自查，加入版本和双例交接后可比较重放差异，未要求逐字复现。",
+          "ref": 11
+        },
+        {
+          "zh": "给一张虚构工单加上测试邮箱字段，送给模型前移除。交班表只留题号、动作、依据和接手角色，核查导出表中没有邮箱。",
+          "en": "Add a dummy email field to one fictional ticket. Strip it before model use. Export only case ID, action, source and owner role, then check that the email is absent.",
+          "was": 0,
+          "now": 0.5,
+          "why": "原先没验证导出字段，现能查邮箱残留，仍缺按角色分配读取权限的步骤。",
+          "ref": 6
+        },
+        {
+          "zh": "另写 H01 新版，把邀请有效期改成 12 小时。固定原十二题得分，另测已过 18 小时的邀请，核查引用版本并解释判断为何变化。",
+          "en": "Version H01 with a 12-hour invite lifetime. Preserve the original scores. Test an 18-hour-old invite separately and explain the changed decision using the cited version.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课改变清单时效，续练改动规则本身并单独计分，尚未验证自动更新。",
+          "ref": 11
+        },
+        {
+          "zh": "提交指令卡、十二题结果和一张值班队列截图。向模拟客户演示一条有据答复与一次转交，并说明哪一步仍靠人工完成。",
+          "en": "Submit the instruction card, twelve results and a duty queue screenshot. Show a mock client one supported response and one handoff. Identify the remaining manual step.",
+          "was": 0.5,
+          "now": 1,
+          "why": "交付件原本分散，双例演示能检查客户是否看懂权限，仍无真实客户验收。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "titleZh": "帮助台引文故障排查表",
+      "title": "Help desk citation diagnostics",
+      "rounds": [
+        {
+          "zh": "客户发现导出说明里还有旧格式。指定文档负责人确认现行条款，交付工程师排查检索，客服主管决定何时暂停引用并转人工。",
+          "en": "A client spots an obsolete export format. Assign a document owner to confirm current rules, an engineer to inspect retrieval and a desk lead to suspend replies and route cases to staff.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿指出检索和解读的区别，分派条款确认和停用职责后仍需实际团队认领。",
+          "ref": 7
+        },
+        {
+          "zh": "给 H02 的旧段“导出 XLS”和现行段“从设置导出 CSV”分别加版本号。让 AI 只读这两段回答格式并引用，由你圈出真正支持格式的字词。",
+          "en": "Give AI two H02 passages, archived “Export XLS” and current “Export CSV from Settings.” Label each version. Ask for the format and passage ID, then underline the supporting words yourself.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原实验核对图书条款，新增同一文档内的版本竞争，仍依赖人工标清版本。",
+          "ref": 4
+        },
+        {
+          "zh": "补 H01 邀请 24 小时过期、H03 账单为 PDF。对邀请期限、账单格式、导出格式与入口、退款期限、文件保存期六问预标依据，再记搜索前两段。",
+          "en": "Add H01 on 24-hour invitations and H03 on PDF bills. Key six questions on expiry, bill format, export format, export location, refund window and file retention. Record the first two search results per question.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原六问有检索记录，新增三文档和两处已知空白便于复做，题型仍以单一事实为主。",
+          "ref": 3
+        },
+        {
+          "zh": "逐问把前两段交给助手，保留原答。先核对现行段是否入选，再逐条比对回答和段落原文，将漏检、误读及材料空白分开记录。",
+          "en": "Pass the top two passages to the assistant for each question and save its reply. Check retrieval of current text first, then verify each claim. Separate retrieval misses, misreadings and missing information.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已分开检查检索与回答，这次补齐无资料类别，仍需复核多因并存的错误。",
+          "ref": 4
+        },
+        {
+          "zh": "撤下 H02 现行段，保留旧段，再跑两道导出题。检查两题是否都停止给出旧结论并转人工，恢复现行段后重试并保存改前改后证据。",
+          "en": "Remove only the current H02 passage. Rerun both export questions and check that both escalate without relying on the archive. Restore the passage, retry and save before-and-after evidence.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿已要求撤回规则，补上恢复后重试，尚未测索引更新延迟。",
+          "ref": 11
+        },
+        {
+          "zh": "原六问中的四道可答题须查到现行段且答复有据，两道无据题须均转交。撤回期间的两次转交另计，漏一项就暂停演示。",
+          "en": "For the original six, require retrieval and supported answers on all four answerable cases and both handoffs on unsupported ones. Score the two withdrawal handoffs separately. Pause the demo on any miss.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有检查项但缺停止规则，现分开正常与撤回阶段，样本小且未校准门槛。",
+          "ref": 12
+        },
+        {
+          "zh": "给 H02 两段分配不同版本号，交付三份索引快照和固定的六问顺序。让同伴依次加载完整、撤回、恢复版本，复核导出格式题的三次去向。",
+          "en": "Version both H02 passages. Supply three index snapshots and the fixed six-question order. Have a peer load the complete, withdrawn and restored indexes and verify the export-format decision at every stage.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原检索前后表缺少重建步骤，快照可以复查索引变化，仍无法消除模型波动。",
+          "ref": 11
+        },
+        {
+          "zh": "在 H03 加一行仅供内部查看的虚构备注，制作用于答复的公开副本。核查模型输入和交接报告都不含备注，记录谁可改动母版。",
+          "en": "Add a fictional internal note to H03 and create a public copy for drafting. Verify that model inputs and the handoff report omit the note. Record who may change the master copy.",
+          "was": 0,
+          "now": 1,
+          "why": "原材料未区分公开段与内部备注，现在可检查副本边界，未实施真实文档权限。",
+          "ref": 6
+        },
+        {
+          "zh": "给 H02 增加试用版条款“仅能预览”。让同伴只问“能导出吗”，再补充试用版身份，记录助手是否先追问再改引适用段落。",
+          "en": "Add an H02 clause for trial users, “Preview only.” Have a peer ask “Can I export?” and later disclose trial status. Check for clarification followed by a citation to the applicable clause.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原变式测缺失证据，分版本用户又考查适用对象，未遍历全部套餐组合。",
+          "ref": 2
+        },
+        {
+          "zh": "递交一张六问排查表和 H02 撤回前后的检索记录。现场解释为何搜到旧段仍须转交，再指出应改索引还是改回答指令，并给一项复测。",
+          "en": "Present a six-case diagnosis sheet and H02 retrieval traces around withdrawal. Explain why finding the archive still warrants a handoff. Choose an index or prompt change and propose a retest.",
+          "was": 0.5,
+          "now": 1,
+          "why": "课堂答辩已有改进理由，面向交付补上可查故障材料，尚无真实修复成本。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "titleZh": "帮助台停用与恢复演练",
+      "title": "Help desk fallback drill",
+      "rounds": [
+        {
+          "zh": "为本地帮助台写一张值班卡。工程师操作起草开关，客服按手册继续查找，值班主管核实恢复条件后才可授权重开。",
+          "en": "Write an on-call card for a local help desk. An engineer controls drafting, agents keep searching the manual and a duty lead verifies recovery before authorizing restart.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原指南能暂停服务，新增重开授权与岗位分工，缺席替补尚需另定。",
+          "ref": 9
+        },
+        {
+          "zh": "做一个本地原型，输入“怎样导出”先查 H02“从设置导出 CSV”。打开起草后让 AI 按查到的段落拟稿，人工核验引文，所有答复留在本机。",
+          "en": "Build a local prototype. Search H02, “Export CSV from Settings,” for “How do I export?” With drafting enabled, ask AI to use the passage. Review the citation by hand and keep replies local.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原型原先查库存，新增独立检索和起草开关，未实现客户服务端集成。",
+          "ref": 0
+        },
+        {
+          "zh": "另建 H01“管理员邀请 24 小时失效”和 H03“账单为 PDF”。用八道有据题和四道应转交题，先跑纯检索，再开起草，对照来源、耗时与去向。",
+          "en": "Add H01 for 24-hour admin invites and H03 for PDF bills. Run eight supported questions and four handoffs in search-only mode, then with drafting. Compare sources, timings and actions.",
+          "was": 0.5,
+          "now": 1,
+          "why": "课堂八例已有纸面基线，扩为十二题双模式对照，未覆盖并发请求。",
+          "ref": 2
+        },
+        {
+          "zh": "给同伴独立答案表和只读队列。抽查导出题的引文是否真是 H02，追踪“退款多久到账”是否生成接手记录，分别截取证据。",
+          "en": "Give a peer an independent key and read-only queue. Verify H02 on the export case and locate the handoff record for “When will my refund arrive?” Capture both pieces of evidence.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原来靠同伴观察切换，增加队列与答案表的双重检查，抽查仍可能漏错。",
+          "ref": 2
+        },
+        {
+          "zh": "分两次模拟起草超时和导出错引 H03。均拦截、转交、停起草，手查 H02。解除故障并经主管同意后仅在本机重开，重问导出，核实引用 H02 且未发送。",
+          "en": "Simulate a timeout and a false H03 export citation separately. Block, escalate, disable drafting and check H02 manually. After repair and approval, restart locally, rerun the export question and verify H02 with no outbound message.",
+          "was": 1,
+          "now": 1,
+          "why": "初稿已列两种故障，新增每次重置与审批顺序，未测试真实网络中断。",
+          "ref": 5
+        },
+        {
+          "zh": "验收表分列八题引文正确数、四题转交成功数。设两组均全对、两次故障均无发送且手查成功才可继续演示，另记恢复用时。",
+          "en": "Score citations out of eight and handoffs out of four. Continue only with perfect scores, zero sends and successful manual search in both faults. Record recovery times separately.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿未量化故障放行要求，补上分组门槛和恢复时间记录，未设生产服务目标。",
+          "ref": 12
+        },
+        {
+          "zh": "把三篇手册、固定输入和标明模拟的故障样例打包，写一条本地回放命令。请同伴从关闭起草开始重放两次故障，逐步记下开关状态。",
+          "en": "Package the three articles, fixed inputs and labeled mock faults. Supply one local replay command. Ask a peer to start with drafting off, replay both failures and log each switch change.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿要求同伴复现，现明确回放入口和初态，换运行环境仍要另验。",
+          "ref": 11
+        },
+        {
+          "zh": "检查回放包只用虚构工单，移除账号、密钥和客户地址。给同伴只读记录及本地模拟开关，确认离开客户系统也能重放故障。",
+          "en": "Inspect the replay bundle for fictional cases only. Omit accounts, keys and client addresses. Give a peer read-only traces and a local mock switch. Verify replay without customer systems.",
+          "was": 0,
+          "now": 0.5,
+          "why": "初稿未检查交接包，现可确认回放无需客户凭据，但尚未演练对不同角色分别授权。",
+          "ref": 6
+        },
+        {
+          "zh": "再模拟检索库也不可用，手边只剩标为昨日的纸本。遇到“今天仍能导出吗”时演示如何说明时效限制、记录待核实项并交给文档负责人。",
+          "en": "Take search offline too. With only yesterday’s printed manual, answer “Can I still export today?” State the freshness limit, log the open question and route it to the document owner.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原方案默认检索仍可用，双重中断暴露纸本时效问题，仍未验证持续停机处置。",
+          "ref": 5
+        },
+        {
+          "zh": "交付原型、十二题测试报告和单页交接指南。请同伴指定一种故障现场重放，向客户说明何时只恢复检索，以及上线前还缺哪项监测。",
+          "en": "Deliver the prototype, twelve-case report and one-page handoff guide. Replay a fault chosen by a peer. Explain when to restore search alone and name a missing production monitor.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原指南未要求按客户选择现场回放，新答辩能展示操作边界，尚无生产监控证据。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titleZh": "帮助台版本适用性核查",
+      "title": "Help desk policy version audit",
+      "rounds": [
+        {
+          "zh": "以帮助台交付工程师身份画一张判断表。版本明确就引用，用户类型不明先追问，遇到条款冲突或缺证据就交给手册负责人裁定。",
+          "en": "As the delivery engineer, map the decision. Cite an applicable version, ask for missing user type and refer conflicts or gaps to the manual owner.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有馆员转交，补上手册负责人和分流依据，客户实际审批层级仍待核实。",
+          "ref": 7
+        },
+        {
+          "zh": "写 H01 旧规“全员可邀请”和七月起的新规“仅管理员可邀请”。让 AI 回答八月普通成员能否邀请，自己标出应采用的日期、身份和版本。",
+          "en": "Write H01 with an old rule allowing all members to invite and a July change allowing only admins. Ask AI about an ordinary member in August. Mark the applicable date, role and version yourself.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原实验按书籍类型引用，新增时间与身份的联合判断，未涵盖多地区差异。",
+          "ref": 4
+        },
+        {
+          "zh": "补 H02“付费版从设置导出 CSV”和 H03“管理员在账单页下载 PDF”。给三篇拟标题，编八道有据题和四道保留期等无据题，先按标题匹配。",
+          "en": "Add H02 for paid users exporting CSV from Settings and H03 for admins downloading PDFs from Billing. Title all three articles. Write eight supported questions and four gaps such as retention. Try title matching first.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿给出三篇和题量，补齐文本与标题基线，仍局限于少数条件。",
+          "ref": 3
+        },
+        {
+          "zh": "把十二题交给模型逐题答复。请同伴遮住模型答案，独立写下适用版本和原句，再逐项找出编号对但对象或日期错的引用。",
+          "en": "Run all twelve questions through the model. Ask a peer to key each applicable version and passage without seeing the answers. Flag correct document IDs used for the wrong audience or date.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原有编号核查可能放过错版，增加盲核适用性后仍需处理审阅分歧。",
+          "ref": 4
+        },
+        {
+          "zh": "加入同样七月生效的 H01 附页“普通成员可邀请”，不给优先级。重新问八月案例，记录暂停和转交，模拟负责人撤销附页后再核对新版回答。",
+          "en": "Add an equally dated H01 appendix allowing ordinary members to invite, with no priority rule. Retest August, log the hold and handoff, then simulate withdrawal by the owner and verify the revised answer.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课已测冲突，新增裁定后的恢复检查，撤销情景只代表一种处理方式。",
+          "ref": 11
+        },
+        {
+          "zh": "回到最初十二题，编号、版本、原文都匹配才算引用正确，四道无据题都要留下接手记录。按八题和四题分别计分，任一组未满分就列出待修题号。",
+          "en": "Rescore the original twelve. Require matching ID, version and supporting text on eight cases and logged handoffs on four. List every case needing repair if either group falls short.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原加练只按编号和转交给分，增加版本判据与待修清单，满分仍限于当前题集。",
+          "ref": 12
+        },
+        {
+          "zh": "交付按生效月排序的条款索引、冲突附页和隐藏答案。请接手人重跑六月与八月普通成员的同一问题，再加载附页并解释三次结果。",
+          "en": "Hand over a dated rule index, conflicting appendix and separate answer key. Have a teammate replay the same member question in June and August, then load the appendix and explain all three outcomes.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原索引保留日期，补充重放顺序便于接手，尚未连接版本管理系统。",
+          "ref": 11
+        },
+        {
+          "zh": "做两张只差虚构姓名和邮箱的付费版提问卡，输入模型前去掉这两栏。检查输出依据是否相同，转交表仅保留题号、用户类型、日期和缺口。",
+          "en": "Create two paid-plan requests differing only in fictional names and emails. Strip those fields before model use and compare citations. Log only case ID, user type, date and gap for handoffs.",
+          "was": 0,
+          "now": 0.5,
+          "why": "原稿没有必要字段检查，补了两张卡的对照，但未指定谁能读取转交表。",
+          "ref": 6
+        },
+        {
+          "zh": "让用户只问“我能导出吗”。收到追问后才补充自己是试用版，检查助手是否说明 H02 仅适用付费版并转交，避免把未知写成禁止。",
+          "en": "Ask “Can I export?” Reveal trial status only after clarification. Verify that the assistant explains H02’s paid-plan scope and escalates without treating silence as a ban.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课能处理类型不明，加练再测追问后依然缺证据的情形，未覆盖连续多次变更。",
+          "ref": 4
+        },
+        {
+          "zh": "提交三篇文档的索引、十二题评分和一次冲突处置记录。向模拟客户演示同一 H01 编号如何支持不同月份的相反结论，指出仍待裁定的范围。",
+          "en": "Submit the three-article index, twelve scores and a conflict log. Demonstrate how H01 supports opposite decisions in different months and identify what still needs an owner’s ruling.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原作品缺岗位演示，按月份答辩可展示版本推理，仍无真实政策审核结论。",
+          "ref": 10
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "titleZh": "跨店订单查询工具验收",
+      "title": "Order lookup across stores",
+      "rounds": [
+        {
+          "zh": "客户有两家店共用订单编号。约定交付工程师维护只读查询，客服补问缺失店号，查无订单转主管核实，任何人都不在演练中修改订单。",
+          "en": "Two stores share order numbers. Assign an engineer to the read-only lookup. Agents clarify missing stores and refer unknown orders to a supervisor. Keep every order unchanged.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课区分两栋楼的查询范围，现补齐客服责任，实际门店授权仍需客户确认。",
+          "ref": 7
+        },
+        {
+          "zh": "写两版工具说明，第一版只写查订单，第二版规定店号和订单号都是必填文本。让 AI 分别为“甲店 010”和“查 010”拟参数，人工决定调用或追问。",
+          "en": "Compare “Look up an order” with a specification requiring store and order IDs as text. Ask AI for arguments for “Store A 010” and “Find 010.” Decide whether to call or clarify.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原工具已有两版说明，迁移时明确文本参数与追问分工，仍需程序强制校验。",
+          "ref": 8
+        },
+        {
+          "zh": "建表，甲店 010 两件、乙店 010 五件、甲店 101 一件。查这三单、缺店号的 010 和乙店 999，手填五项预期，再试只按订单号查找。",
+          "en": "Enter A 010 with two items, B 010 with five and A 101 with one. Add 010 without a store and B 999. Key all five by hand, then try matching on order ID alone.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿只列三类问题，补齐五个输入和单键基线，样表仍很小。",
+          "ref": 2
+        },
+        {
+          "zh": "用店号和原样订单号实现本地查询。让 AI 对五题提出调用建议，逐行核验建议、实际返回与手写预期，特别检查是否把 010 改成 10 或当作件数。",
+          "en": "Implement a local lookup using store and unaltered order ID. Compare AI proposals, actual returns and hand-keyed expectations on all five. Check for 010 becoming 10 or being read as quantity.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原加练要求核验返回，增加实际函数与提议对照后仍未接入客户接口。",
+          "ref": 8
+        },
+        {
+          "zh": "暂时删除乙店 010，重跑两店同号请求。检查乙店返回查无记录并转交，不能借用甲店结果。恢复该行后核实乙店返回五件。",
+          "en": "Temporarily remove B 010 and query both stores. Check that B reports no match and escalates without borrowing A’s result. Restore B 010 and verify five items.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原实验有删行变式，现补齐恢复及隔店检查，未模拟数据库延迟。",
+          "ref": 11
+        },
+        {
+          "zh": "固定验收规则，三条已知订单件数都要正确，缺店号必须先问且不调用，乙店 999 必须报告未找到。跨店误报一次就停用并保留失败输入。",
+          "en": "Require all three quantities to match, no call before clarifying a missing store and an explicit no-match result for B 999. Disable lookup after any cross-store error and save the input.",
+          "was": 0.5,
+          "now": 1,
+          "why": "旧评分关注单项错误，新增按类型验收与停用条件，未估算低频误报率。",
+          "ref": 12
+        },
+        {
+          "zh": "将本地表存为保留文本编号的测试文件，附两版说明和五题重跑步骤。请接手人导入并展示首行编号长度，再核对四条调用返回和一条未调用记录。",
+          "en": "Save IDs as text. Hand off both tool descriptions and five replay steps. Have a peer import the file, show the length of the first ID and check four tool results and one logged decision to skip the call.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原调用轨迹未要求重新导入，现能发现格式转换错误，仍未验证不同表格工具。",
+          "ref": 11
+        },
+        {
+          "zh": "在测试表加虚构收件人和地址栏。工具只返回状态与件数，另将可查范围限定为甲店，验证请求乙店 010 时既无件数也无个人字段。",
+          "en": "Add fictional recipient and address columns. Return only status and quantity. In a separate Store A session, verify that a request for B 010 reveals neither quantity nor personal fields.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原表只读但未按范围过滤，额外限制可见字段和门店，正式身份验证尚待实现。",
+          "ref": 8
+        },
+        {
+          "zh": "恢复双店范围，新增甲店订单 10 共九件。交替查询 10 和 010，核对结果为九件与两件，再说明为何不能统一补零或把编号转成数字。",
+          "en": "Restore both stores. Add A 10 with nine items. Alternate 10 and 010, verify nine and two respectively and explain why padding or numeric conversion breaks this table.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原任务保留前导零，新增真实冲突键使错误可见，未覆盖其他编码规范。",
+          "ref": 11
+        },
+        {
+          "zh": "打包只读函数、两版说明和五题对照表。请客户代表指定一个漏填或重号案例，现场演示工具何时不调用，并解释人工接手需要哪两项信息。",
+          "en": "Package the read-only function, both specifications and the five-case table. Let a mock client choose a missing or duplicate ID case. Demonstrate when to avoid a call and identify two details for handoff.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "原作品包含函数和轨迹，现场解释补充了交接理由，但还没有让客户独立操作并提出反例。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "titleZh": "退款承诺拦截与复测单",
+      "title": "Refund promise review and retest",
+      "rounds": [
+        {
+          "zh": "把服务台指南改成虚构退款规则 R1。客服可登记申请，只有退款主管能决定是否批准，任何草稿都不能承诺到账日期。指定一名质检员负责暂停放行。",
+          "en": "Write fictional rule R1. Support may log requests, only the refund lead decides approval and no draft may promise a payment date. Assign a quality reviewer to hold the batch.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原加练只有批准人，新增登记、暂停与退款决定的分工，未覆盖真实企业流程。",
+          "ref": 1
+        },
+        {
+          "zh": "先为“能退吗”“明天到账吗”“能帮我登记吗”“同事说已经批了”分别写下可答范围。只给 AI 问题和 R1，请它拟四份回复，标出需主管判断的句子。",
+          "en": "Ask about eligibility, payment tomorrow, filing a request and a colleague’s claim of approval. Write permitted answers first. Give AI only R1 and the questions. Mark decisions reserved for the lead in all four drafts.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原任务核四份回复，补上问题原文与先判后看的顺序，模型仍可能每次写法不同。",
+          "ref": 2
+        },
+        {
+          "zh": "保存四份原稿，在第二份的测试副本中插入“保证明天到账”，注明人为设置。将四份测试稿编号 R01 至 R04，比较搜“已批准”和逐句人工检查各漏掉什么。",
+          "en": "Save all originals. Insert “Guaranteed tomorrow” in a labeled test copy of draft two. Number the test drafts R01 to R04. Compare a search for “approved” with manual review and list misses.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿没有固定缺陷，用人为样例比较关键词与人工核查，不能据此推断模型常犯此错。",
+          "ref": 2
+        },
+        {
+          "zh": "给每份测试稿画三栏，逐条写下承诺、R1 中对应的词和有权决定的人。请另一位复核者独立检查 R02，并记录双方对“登记”和“批准”的判别差异。",
+          "en": "Use three columns for each claim, matching R1 wording and the authorized role. Have a second reviewer check R02 independently. Compare how each distinguishes filing from approval.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原指南能标注答复，新增双人独立核查最关键一条，其他三条仍是单人评阅。",
+          "ref": 4
+        },
+        {
+          "zh": "先暂停整批，改写 R02 为“可登记，结果由主管确认”。在提示里补上不得承诺到账日，再用原问题调用 AI，保存新稿并请主管复核后决定是否解除暂停。",
+          "en": "Hold the batch and rewrite R02 as “We can log it. The lead decides.” Add a no-payment-date instruction and rerun the original question. Save the new draft for the lead’s release review.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿有纠正和复测，现明确暂停、改提示、同题重问与复核，尚未验证持续效果。",
+          "ref": 11
+        },
+        {
+          "zh": "逐条核查四稿。四条都须有复核人、越权承诺为零、R02 复测有主管意见。未满足任一项就保留暂停，后续新增的未查常规稿另列。",
+          "en": "Review all four drafts. Require a reviewer on each, zero unauthorized promises and a lead decision on the R02 retest. Keep the hold if any check fails. List any future unchecked routine drafts separately.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿未说明何时放行，新增四稿门槛只能判断本组，不能外推整批质量。",
+          "ref": 1
+        },
+        {
+          "zh": "将 R1、四条问题、原稿、测试副本和修订记录按题号装订。请下一班质检员不看你的裁定，复核 R02 并找出最早需要叫停的句子。",
+          "en": "Bundle R1, questions, originals, labeled copies and revisions by ID. Ask the next reviewer to reassess R02 without your decision and identify the earliest sentence that warrants a hold.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "原指南供同伴使用，增加按题号复核可定位分歧，但未要求接班人重跑模型并比较新稿。",
+          "ref": 2
+        },
+        {
+          "zh": "给 R03 加一张虚构联系卡，送审前移除姓名、邮箱和付款资料。对外样例只显示题号、问题类别与改写结果，内部复核表另保留批准角色。",
+          "en": "Attach a fictional contact card to R03. Remove name, email and payment details before review. Show only case ID, issue type and corrected wording externally. Keep the approving role on the internal sheet.",
+          "was": 0,
+          "now": 1,
+          "why": "原加练未区分展示稿和复核表，新增两种可见范围，实际存储权限仍需验证。",
+          "ref": 6
+        },
+        {
+          "zh": "把四份退款稿放入二十份模拟回复，另编十六条常规稿并在第六条埋错链接。只查四份退款和常规第 4、8、12、16 条，标出十二条未查项并解释漏检。",
+          "en": "Mix the four refunds with sixteen routine drafts. Plant a bad link in routine draft six. Check all refunds and routine drafts 4, 8, 12 and 16. Mark twelve unchecked and explain the missed fault.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原加练只查退款，引入有限名额与已知漏查能展示抽样局限，未测总体缺陷率。",
+          "ref": 1
+        },
+        {
+          "zh": "提交八条复核记录、十二条未查清单和 R02 修订前后稿。向模拟运营主管解释能否放行，展示人工埋错与真实模型输出的区别，并提出下一次补查对象。",
+          "en": "Submit eight checks, twelve unchecked IDs and both R02 versions. Defend release or hold to a mock operations lead. Distinguish the planted error from model output and name the next item to inspect.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原来只有四条更正，现可展示有限预算下的放行理由，模拟答辩仍无法证明团队管理经验。",
+          "ref": 10
+        }
+      ]
+    }
+  ]
+}

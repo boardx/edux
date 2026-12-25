@@ -1,0 +1,127 @@
+{
+  "id": 45,
+  "hook": [
+    "Where did 9 am come from?",
+    "早上九点从哪儿来的？"
+  ],
+  "scene": [
+    "The desk note says “Collect at North Desk before 3 pm and return there by 5 pm.” Readers want clarity. Can you trust the revision?",
+    "柜台便条写着“下午 3 点前在北服务台领取，下午 5 点前原处归还”。读者希望说得更清楚，改写可信吗？"
+  ],
+  "claim": [
+    "AI writes “North Desk opens at 9 am. Collect by 3 and return by 5.”",
+    "AI 改成“北服务台早上 9 点开门，3 点前领取，5 点前归还”。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Opening time",
+        "开放时间"
+      ],
+      "text": [
+        "The desk opens at nine.",
+        "服务台九点开门。"
+      ],
+      "valid": false,
+      "why": [
+        "The note gives a collection cutoff but says nothing about opening time.",
+        "便条只写了领取截止时间，没有说何时开门。"
+      ]
+    },
+    {
+      "name": [
+        "Return point",
+        "归还地点"
+      ],
+      "text": [
+        "The original sends returns to North Desk.",
+        "原便条要求归还到北服务台。"
+      ],
+      "valid": true,
+      "why": [
+        "“There” refers back to the only desk named in the original note.",
+        "“原处”指向便条中唯一提到的北服务台。"
+      ]
+    },
+    {
+      "name": [
+        "Reader success",
+        "读者表现"
+      ],
+      "text": [
+        "The revision makes readers more accurate.",
+        "改写让读者回答得更准确。"
+      ],
+      "valid": false,
+      "why": [
+        "No reader has yet attempted the same retrieval questions on both drafts.",
+        "还没有读者针对两个版本回答相同的信息查找问题。"
+      ]
+    }
+  ],
+  "twist": [
+    "East Desk takes over both tasks with times unchanged. Which edit should enter the blind test?",
+    "领取和归还都改到东服务台，时间不变，哪一版适合进入盲测？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Collect at North Desk before 3 pm, return at East by 5 pm.",
+        "下午 3 点前去北服务台领取，5 点前到东服务台归还。"
+      ],
+      "why": [
+        "The change applies to collection as well as return.",
+        "领取和归还都已改到新地点。"
+      ]
+    },
+    {
+      "text": [
+        "East Desk opens at nine for pickup and returns.",
+        "东服务台九点开放领取和归还。"
+      ],
+      "why": [
+        "This imports the unsupported opening time and drops both deadlines.",
+        "这沿用了无依据的开门时间，还漏掉两项期限。"
+      ]
+    },
+    {
+      "text": [
+        "East Desk handles pickup before 3 pm and returns by 5 pm.",
+        "东服务台办理领取和归还，下午 3 点前领取，5 点前归还。"
+      ],
+      "why": [
+        "The location and two time limits survive, with no new assumption about opening.",
+        "地点和两个时限都保留了，也没有擅自假设开门时间。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How could you tell whether a reader remembered the old note instead of using the new one?",
+    "怎样判断读者是凭旧便条的记忆作答，还是实际读懂了新版本？"
+  ],
+  "zh": {
+    "seed": "服务台便条写着“下午 3 点前在北服务台领取投影设备，下午 5 点前原处归还”。未注明日期和开门时间。一位读者想增加细节，另一位想减少文字。编辑有 20 分钟。读者需要找到领取地点和归还时间。",
+    "sessions": [
+      "写出领取说明，预测可能发生的错误，再与两条 AI 读者反应比较。",
+      "请 AI 调和增加细节和缩短篇幅的相反要求，对照便条核实新增信息。",
+      "加入北服务台关闭的新情况，盲测 AI 修订版和个人改写版，核对地点与归还时间。",
+      "借助 AI 对测试的质疑，说明哪项修改值得再练习 20 分钟。"
+    ],
+    "prompts": [
+      "以第一人称写两条简短的便条阅读反应，一人关心在哪儿找设备，另一人快速查找时间。标注猜测，暂不改写。",
+      "将两条读者意见融合成不超过 18 个英文单词的草稿，另列增加的事实。",
+      "北服务台因维修关闭，领取和归还都改由东服务台负责，时间不变。按原词数上限给出盲测用新稿，不作评论。",
+      "追问草稿顺序或读者对服务台的熟悉程度是否影响测试。要求提供修改改善信息查找的证据，不要评出优胜者。"
+    ],
+    "outcome": "判断哪种 AI 改写能在 20 分钟编辑任务中帮助读者找到领取和归还信息。",
+    "artifact": "修改前后的说明，附 AI 改动、两次读者盲测结果和练习选择。",
+    "evidence": "提交最初预测、成对的 AI 和人工改写，核对两处服务台信息变更前后的读者答案。",
+    "rubric": [
+      "各条意见均对应具体读者任务或标为偏好。",
+      "盲测读者核对 AI 稿和人工稿的地点及归还时间，作者依据适用的服务台通知逐项追溯答案。",
+      "修改理由引用一个测量结果并指出一项局限。"
+    ],
+    "cases": []
+  }
+}

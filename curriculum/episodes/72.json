@@ -1,0 +1,131 @@
+{
+  "id": 72,
+  "hook": [
+    "Two dates in one cell",
+    "一个日期，两种读法"
+  ],
+  "scene": [
+    "Pier Gallery receives ‘Clay Night, 05/06/27, Studio B’ from a submitter whose date convention is unknown. Can it go directly to editor review?",
+    "Pier Gallery 收到“Clay Night, 05/06/27, Studio B”，投稿人的日期习惯未知。能直接送交编辑审核吗？"
+  ],
+  "claim": [
+    "AI fills in 6 May 2027 and marks every field complete.",
+    "AI 填入 2027 年 5 月 6 日，并标记字段完整。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Venue",
+        "地点"
+      ],
+      "text": [
+        "The original names Studio B as the room.",
+        "原文指定地点为 Studio B。"
+      ],
+      "valid": true,
+      "why": [
+        "The venue is explicitly present even though the date needs clarification.",
+        "虽然日期待确认，但地点已明确写出。"
+      ]
+    },
+    {
+      "name": [
+        "Month",
+        "月份"
+      ],
+      "text": [
+        "The first number establishes May as the event month.",
+        "第一个数字能证明活动在五月。"
+      ],
+      "valid": false,
+      "why": [
+        "The first number could be the day, making 5 June another plausible reading.",
+        "第一个数字也可能是日，因此还可以读作 6 月 5 日。"
+      ]
+    },
+    {
+      "name": [
+        "Completeness",
+        "完整性"
+      ],
+      "text": [
+        "Every field has enough source evidence for review.",
+        "所有字段都有足够的原文证据，可送审。"
+      ],
+      "valid": false,
+      "why": [
+        "A filled date cell hides uncertainty about which month the submitter intended.",
+        "日期单元格虽然填满了，却掩盖了投稿人所指月份的不确定性。"
+      ]
+    }
+  ],
+  "twist": [
+    "The submitter confirms 6 May 2027. An earlier complete listing matches title, date and room. Repeats must be held. What now?",
+    "投稿人确认是 2027 年 5 月 6 日。已有完整记录的标题、日期、地点都相同。规则要求暂缓重复项。现在怎么办？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Hold the later entry and link it to the first.",
+        "暂缓后一条并关联到首条。"
+      ],
+      "why": [
+        "All three comparison fields match and the link preserves the origin of the repeated submission.",
+        "三个比对字段均相同，保留关联也能追溯重复投稿来源。"
+      ]
+    },
+    {
+      "text": [
+        "Send both entries for independent approval.",
+        "把两条记录分别送审。"
+      ],
+      "why": [
+        "Two approval paths could release the same listing twice despite the matching key.",
+        "两条审批路径可能使键值相同的活动重复发布。"
+      ]
+    },
+    {
+      "text": [
+        "Delete the earlier entry because its date came first.",
+        "删除较早提交的那条记录。"
+      ],
+      "why": [
+        "The later clarification confirms the match but gives no instruction to replace the original.",
+        "后续澄清确认了重复关系，却没有要求替换原始投稿。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How could a reviewer reconstruct the original ambiguity after the date is corrected?",
+    "日期修正后，复核人怎样还原最初的歧义？"
+  ],
+  "zh": {
+    "seed": "虚构的 Pier Gallery 对相同标题、日期和场地只接受一场活动。四条投稿依次为 A“Open Loom, 4 May 2027, Hall C”、B“Clay Night, 05/06/27, Studio B”、C“Print Club, 11 May 2027”、D“Open Loom, 2027-05-04, Hall C”。投稿人使用不同日期习惯。信息不全需澄清，重复记录暂缓，首次完整投稿需编辑审核。",
+    "sessions": [
+      "预测 A 至 D 应如何流转，用画线标出的原文核查 AI 提取的字段。",
+      "建立审核表，核查 AI 对字段缺失、活动重复和无签名批准的处理建议。",
+      "与模型重新处理 E 至 H，找出只检查是否填满会漏掉的错误。",
+      "交接两条未见过的投稿，回应 AI 复核人对更正历史和授权的质疑。"
+    ],
+    "prompts": [
+      "请提取 A 至 D 的来源编号、标题、ISO 日期和场地，引用每个值对应的原文。不确定字段留空，审核决定交给服务台。",
+      "请拟定表格规则，处理不完整投稿、重复和署名审批。应用于 A 至 D，指出 A 标为已批准却没有审核人时会发生什么。",
+      "请直接从 E 至 H 的投稿重新提取字段，逐项与模拟提取器的猜测比较。报告冲突及可能重复的组合键，不要批准任何事项。",
+      "请审查学习者对 I 和 J 的处理，追问编辑怎样核验 F 的更正历史，以及删去 Noor 的名字会发生什么。不要决定是否发布。"
+    ],
+    "outcome": "通过核查字段来源、重复键和署名审批，将 AI 提取的活动信息转入受控审核队列。",
+    "artifact": "无代码投稿表，附 AI 提取记录、可追溯原文的更正、审核决定及交接测试。",
+    "evidence": "提交模型初次提取结果与已核查台账，附 F 日期、H 缺失场地和更正后唯一一次署名批准的证据。",
+    "rubric": [
+      "AI 提取的字段有原文依据，否则留空，争议值保留在更正日志。",
+      "四条样例投稿均进入正确队列，包括重复项。",
+      "没有具名审核人的决定，任何记录都不能离开审核表。"
+    ],
+    "cases": [
+      "回到 Pier Gallery 原始投稿 A 至 D。额外的 Clay Night 只是演练，不进入台账。编辑 Noor 可批准或拒绝完整的原始投稿。协调人 Ari 追问缺失信息并处理暂缓的重复项。确定日期均显示为 YYYY-MM-DD。比较标题和场地时去除首尾空格、忽略大小写。日期须用 ISO 格式或拼出月份名称。",
+      "新到四条投稿。E“open loom, 4 May 2027, hall c”、F“Paper Birds, 07/08/27, Room 2”、G“Open Loom, 4 May 2027, Hall D”、H“Map Lab, 31 May 2027”。模拟提取器把 F 设为 2027-07-08，给 H 填入 Room 2，将 E 和 G 都标为 A 的重复项，其余字段照录。",
+      "将已保存的 A 至 H 表格和两条新投稿交给新操作员。I“Paper Birds, 8 July 2027, Room 2”、J“OPEN LOOM, 2027-05-04, Hall D”。发布前标出标题和场地相同且尚未解决的旧投稿，以便比较。Ari 后来确认 I 是对 F 的更正。Noor 只批准更正后的 F 一次，J 仍暂缓。不会实际发布任何记录。"
+    ]
+  }
+}

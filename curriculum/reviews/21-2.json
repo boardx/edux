@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7,
+    7,
+    7,
+    7
+  ],
+  "problem": "甲移桌乙贴牌，若直接把两个图的差异当标牌效果，就与第五项的单因子思路冲突。",
+  "source": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+  "finding": "NIST 区组设计在干扰因素的各水平内比较处理条件。日期是模拟中的区组。",
+  "change": "重写第九项目标与解释，明确探索与验证的边界。",
+  "check": "第九项必须保留同一桌位，每日包含有牌和无牌。",
+  "next": "能否把发现转写为开场的设计决策？",
+  "patch": {
+    "edits": [
+      {
+        "step": 9,
+        "goal": [
+          "Moving the table and posting a sign differed in the walkthrough. Now isolate the sign. Use the same table and printer setting. Monday is quiet, Tuesday is exam rush. Both conditions can run each day.",
+          "走查同时改变了桌位和标牌。现在只验证标牌，固定桌位和打印机设置。周一清静，周二考试高峰，两天均可试有牌和无牌。"
+        ],
+        "why": [
+          "Compare sign versus no sign within each day, with random assignment. A Monday–Tuesday contrast also changes crowding. The walkthrough suggested a question but did not isolate the sign.",
+          "每天内部随机安排有牌和无牌并在日内比较。跨日对比还改变了拥挤度。走查提出了问题，未隔离标牌效应。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7,
+    8,
+    7,
+    7.5,
+    7.5
+  ],
+  "problem": "第一项让我做减法，第九项才看出要拆开混杂条件。开始时不清楚自己要向谁提交何种设计。",
+  "source": "https://www.designcouncil.org.uk/our-resources/the-double-diamond/",
+  "finding": "Design Council 的发现阶段强调接触受影响者，允许根据观察重新界定问题。",
+  "change": "用馆员委托串起空座记录、方案对照与终局决策。",
+  "check": "首屏同时出现两图、四人走查及待核验的 AI 解释。",
+  "next": "如何在不直接给答案时演示设计验证方法？",
+  "patch": {
+    "brief": [
+      "The librarian has one lunch break to try a change. Sketch two floor plans and use four walkthroughs to challenge the AI noise story. Recommend a trial and a reason to stop.",
+      "馆员只有一个午休可以试改。画两张平面图，用四人走查检验 AI 的噪声解释，再建议试什么、何时停止。"
+    ]
+  }
+}

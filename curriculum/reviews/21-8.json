@@ -1,0 +1,31 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8,
+    8.5,
+    8
+  ],
+  "problem": "模拟馆员能区分两批数据，却不能判断试点备忘录有没有把观察结果交代给接班人。",
+  "source": "https://www.gov.uk/service-manual/user-research/sharing-user-research-findings",
+  "finding": "GOV.UK 建议及早向团队共享研究发现，围绕下一步决策留存记录。",
+  "change": "加入馆员逐项检查的版本、走查及决策标准。",
+  "check": "三条勾选覆盖预测、四人顺序和新一批停止条件。",
+  "next": "能否用新数据检验停止规则，而非记忆9这个数字？",
+  "patch": {
+    "criteria": [
+      [
+        "Both plans label the entry, table and printer. Each has an AI prediction I could disprove.",
+        "两图标出入口、桌和打印机，各附一条可被推翻的 AI 预测。"
+      ],
+      [
+        "My four walkthrough rows keep viewing order and separate asking, sitting and leaving.",
+        "四行走查保留观看顺序，区分询问、入座和离开。"
+      ],
+      [
+        "My recommendation names one change and checks exits and disputes in the separate 20-person trial.",
+        "建议只改一处，单独检查20人试点的离场数和争议数。"
+      ]
+    ]
+  }
+}

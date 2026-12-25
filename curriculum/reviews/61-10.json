@@ -1,0 +1,41 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8,
+    8
+  ],
+  "problem": "迁移题能比较分母，但作品中“第四天有雨”仍可能变成整周的失败原因。缺少核验说明和图文一致性标准。",
+  "source": "https://service-manual.ons.gov.uk/data-visualisation/guidance/annotations",
+  "finding": "ONS 建议简短注释放在相关数据点旁。模拟作品用第 4 天峰值示范。",
+  "change": "加入数据、图文、决策三项自查及因果措辞对比。",
+  "check": "可在禁用颜色后读回比例，并找出 AI 说法的两个漏洞。",
+  "next": "后续需由真实读者检查无图可读性。",
+  "patch": {
+    "criteria": [
+      [
+        "I can rebuild both rates from the boarded and failed counts for the same five mornings.",
+        "我能从同五个早晨的上车和未上车人次重算两线比率。"
+      ],
+      [
+        "My count table and zero-based bars name each route. The text gives both rates, the gap in points and the source.",
+        "次数表和零起点条形都标明线路。文字给出两个比率、百分点差和来源。"
+      ],
+      [
+        "I name the trial route, explain a limit of the AI claim and state when to reassess.",
+        "我写明试车线路、AI 说法的证据局限和复查条件。"
+      ]
+    ],
+    "exemplar": [
+      [
+        "“Rain stranded 26 students.”",
+        "“下雨困住了 26 名学生。”"
+      ],
+      [
+        "“Dock, day 4 — 26 failed attempts. Rain recorded.” Place this beside the peak. The log tracks attempts and cannot isolate the effect of rain.",
+        "“Dock 第四天未上车 26 人次，当天有雨。”将这句放在峰值旁。日志只记人次，无法单独识别降雨的影响。"
+      ]
+    ]
+  }
+}

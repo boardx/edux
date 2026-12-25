@@ -1,0 +1,127 @@
+{
+  "id": 94,
+  "hook": [
+    "Who actually answered?",
+    "谁真正回答了问卷？"
+  ],
+  "scene": [
+    "A club emailed 30 members. Ten responded and eight liked the event. Nobody was asked if they would attend. Which feedback would improve the report?",
+    "社团向 30 名成员发邮件。10 人回复，8 人喜欢活动。没人被问到是否会参加。什么反馈能改进报告？"
+  ],
+  "claim": [
+    "Keep the sentence ‘80% of campus will attend’ because the arithmetic checks out.",
+    "保留“全校 80% 的人会参加”，算术没错。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Response rate",
+        "回复率"
+      ],
+      "text": [
+        "One third of invited members responded.",
+        "受邀成员有三分之一回复。"
+      ],
+      "valid": true,
+      "why": [
+        "The response rate is 10 replies divided by 30 invitations.",
+        "回复率是 10 份回复除以 30 份邀请。"
+      ]
+    },
+    {
+      "name": [
+        "Preference",
+        "喜好"
+      ],
+      "text": [
+        "Eight in ten respondents liked the event.",
+        "每 10 名回复者有 8 人喜欢活动。"
+      ],
+      "valid": true,
+      "why": [
+        "This fraction describes the responding members and the question actually asked.",
+        "这个比例对应实际回复的成员和实际询问的内容。"
+      ]
+    },
+    {
+      "name": [
+        "Turnout",
+        "出席情况"
+      ],
+      "text": [
+        "Eight members confirmed they would attend.",
+        "8 人确认将会出席。"
+      ],
+      "valid": false,
+      "why": [
+        "A positive opinion does not establish attendance plans, which the survey omitted.",
+        "喜欢活动不能证明有出席计划，问卷没问这一点。"
+      ]
+    }
+  ],
+  "twist": [
+    "Six more members reply, two positively. Which question helps the writer update the claim without supplying the answer?",
+    "又有 6 人回复，其中 2 人表示喜欢。哪个问题能帮助作者自己更新结论？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Why did four people cancel attendance?",
+        "为什么有 4 人取消参加？"
+      ],
+      "why": [
+        "The new replies contain no evidence of bookings or cancellations.",
+        "新回复没有提供报名或取消的证据。"
+      ]
+    },
+    {
+      "text": [
+        "Can you paste ‘10 of 16 liked it’?",
+        "能否直接粘贴“16 人中有 10 人喜欢”？"
+      ],
+      "why": [
+        "The figures are correct but the question does the writer’s reasoning for them.",
+        "数字正确，但已替作者完成推理。"
+      ]
+    },
+    {
+      "text": [
+        "How did the positive count and respondent total change?",
+        "喜欢的人数和回复总数分别怎样变化？"
+      ],
+      "why": [
+        "The writer must update both counts and keep the conclusion tied to respondents.",
+        "作者需要自己更新两个数，并把结论限定在回复者中。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What extra survey question would let you distinguish liking an event from intending to attend?",
+    "补问什么能区分喜欢活动和计划出席？"
+  ],
+  "zh": {
+    "seed": "模拟报告写道“社团 10 名回复者中有 8 人喜欢活动，因此全校需求旺盛”。社团发邮件给 30 名成员，10 人回复，8 人喜欢活动。没有调查社团以外的人，也没有测量出席意愿。",
+    "sessions": [
+      "先标出从社团样本跳到全校需求的推断，再请 AI 提出两条调查反馈问题。",
+      "比较同伴的直接改写、AI 的表扬和问题，对照 30 份邀请核查每项事实假设。",
+      "新增 6 份回复后重算肯定答复数，请同伴依据模型的分母提示修改。",
+      "回答 AI 编辑的问题，说明哪条意见改变了句子、哪项论断仍缺乏依据。"
+    ],
+    "prompts": [
+      "针对报告的抽样和解读提出两个问题。不要重写报告或添加调查证据。",
+      "针对同一句话分别给出泛泛的表扬和一个很具体的反馈问题。比较各自引导作者思考什么，不要给出改写稿。",
+      "现在又有 6 名社团成员回复，其中 2 人表示喜欢。为仍写着“10 人中有 8 人”的草稿提供反馈，提醒分母变化，不要代算。",
+      "对修订句提两个编辑问题，一问谁回复了，二问喜欢能否预测出席。把最终措辞留给作者。"
+    ],
+    "outcome": "选择有调查证据支持的 AI 反馈，展示它怎样改变学生自己的推断。",
+    "artifact": "原始与修订后的调查结论、采纳和拒绝的 AI 反馈及数字核对。",
+    "evidence": "展示首句、采纳和拒绝的 AI 意见各一条，以及手工核对人数和群体范围后的修订论断。",
+    "rubric": [
+      "指出草稿中的具体问题并解释其重要性。",
+      "对照原始和更新人数核查两条 AI 意见，拒绝直接推断全校需求。",
+      "展示一处可追溯的改进，同时让作者自己决定措辞。"
+    ],
+    "cases": []
+  }
+}

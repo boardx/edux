@@ -1,0 +1,127 @@
+{
+  "id": 36,
+  "hook": [
+    "Who can say yes?",
+    "谁能拍板？"
+  ],
+  "scene": [
+    "Lecturers want AI lesson tags. The dean controls funding, IT reviews data and the accessibility reviewer tests navigation. Ten public descriptions are proposed. Who approves what?",
+    "教师想用 AI 标注课程。院长管预算，信息部门审数据，无障碍评审测试导航。拟用10份公开课程描述。谁有权决定什么？"
+  ],
+  "claim": [
+    "Because the descriptions are public, lecturers can approve spending and skip navigation checks.",
+    "课程描述已经公开，教师就能自行批准支出并跳过导航测试。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Budget",
+        "预算"
+      ],
+      "text": [
+        "The dean controls the pilot budget.",
+        "试点预算由院长掌握。"
+      ],
+      "valid": true,
+      "why": [
+        "The stated role assigns funding authority to the dean, even when lecturers initiate a request.",
+        "题中把经费权限交给院长，即便请求由教师发起也一样。"
+      ]
+    },
+    {
+      "name": [
+        "Inputs",
+        "输入范围"
+      ],
+      "text": [
+        "The pilot proposal includes student accounts.",
+        "试点提案包含学生账号。"
+      ],
+      "valid": false,
+      "why": [
+        "Only ten public descriptions are identified as proposed inputs.",
+        "提案只列出10份公开课程描述作为输入。"
+      ]
+    },
+    {
+      "name": [
+        "Navigation",
+        "导航"
+      ],
+      "text": [
+        "Public data establishes keyboard access to the editor.",
+        "数据公开足以证明键盘能操作编辑器。"
+      ],
+      "valid": false,
+      "why": [
+        "Data availability and editor navigation require different checks.",
+        "数据是否公开与编辑器能否导航是两个不同的检查项目。"
+      ]
+    }
+  ],
+  "twist": [
+    "On day 10 keyboard users cannot reach the editor. A manual path exists and the dean reviews on day 28. What should the team do?",
+    "第10天发现键盘用户无法进入编辑器。已有人工路径，第28天院长复审。现在怎么做？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Continue automatically and ask the dean to test access on day 28.",
+        "继续全自动操作，第28天请院长测试可达性。"
+      ],
+      "why": [
+        "This leaves users blocked and bypasses the assigned navigation reviewer.",
+        "这会继续把部分用户挡在外面，也绕过了负责导航的评审者。"
+      ]
+    },
+    {
+      "text": [
+        "Use manual tagging and assign a navigation retest before review.",
+        "先用人工标注，复审前安排导航复测。"
+      ],
+      "why": [
+        "The fallback preserves participation while the reviewer checks whether the barrier has been removed.",
+        "备用路径能维持参与，评审者可核查障碍是否已消除。"
+      ]
+    },
+    {
+      "text": [
+        "Expand to student accounts to test a different permission level.",
+        "扩大到学生账号，测试不同权限。"
+      ],
+      "why": [
+        "This changes the data boundary without addressing the known keyboard problem.",
+        "这样改变了数据范围，却未处理已知键盘问题。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What evidence should the dean request before closing the pilot and its outstanding tasks?",
+    "院长在结束试点和关闭未完成任务前，应要求哪些证据？"
+  ],
+  "zh": {
+    "seed": "在虚构的 Northbridge 学院，教师提出课程标注需求。院长掌管预算，信息部门审核允许使用的数据，无障碍评审员测试导航。拟开展为期4周的试点，使用10门公开课程的标题和描述，不含学生作业或账号。可改用人工标注，院长在第28天审查结果。",
+    "sessions": [
+      "先画出发起人和审批角色，再让 AI 模拟对自动课程标注的异议。",
+      "按负责人整理 AI 异议，在模拟评审会上逐条对照角色卡。",
+      "无障碍条件阻碍4周测试中的一部分后，修订 AI 试点提纲。",
+      "回应 AI 关于人工审查和退出责任的质疑，论证继续、调整或结束的决定。"
+    ],
+    "prompts": [
+      "为每个角色提出一项合理异议。区分明示、推断和未知，并引用角色卡的相关细节。",
+      "按决策负责人分组，提出有明确数据边界的4周范围。标记需向当地机构确认的事项。",
+      "第10天键盘用户无法进入自动标签编辑器。修改演练以保留人工路径，指出谁负责下一次测试。",
+      "询问未完成工作如何处理、谁确认关闭，质疑第28天的拟议决定。不要虚构当地政策或代为决策。"
+    ],
+    "outcome": "对照院校决策权限核查模拟异议，协商范围明确的 AI 标注试点。",
+    "artifact": "角色图、更正的 AI 异议清单、试点范围和课堂模拟签批的决策记录",
+    "evidence": "展示 AI 首版异议与修订后的试点范围，附角色卡核查结果和无障碍故障责任认领记录。",
+    "rubric": [
+      "区分用户、预算负责人和两类评审角色。",
+      "为两条 AI 异议找出角色卡依据，标明虚构政策未经核实。",
+      "定义输入、人工备用路径、决策负责人、日期和关闭程序。"
+    ],
+    "cases": []
+  }
+}

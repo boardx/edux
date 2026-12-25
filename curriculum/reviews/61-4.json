@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    7,
+    7
+  ],
+  "problem": "第 3 题英文说较高的条，现场却为横条。滑块从 8 开始，数值比和长度比易混淆。",
+  "source": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+  "finding": "ONS 指出用长度表示数据的条形图应从零起。模拟条形观察起点变化。",
+  "change": "改为横向长度并说明两种滑块读法。",
+  "check": "能解释 8 起点下的可见长度和第 7 题竖线意义。",
+  "next": "情境范围如何关联建议？",
+  "patch": {
+    "lens": [
+      [
+        "Watch the red start value below the bars. Move it left and compare each label minus the start. The printed rates stay fixed.",
+        "看条下方红色起点。向左调，分别用两个标签数减去起点。标签所示的比率保持不变。"
+      ],
+      [
+        "The upright marker is one possible failure count. Move it right while it still touches both ranges. Endpoints count.",
+        "竖线代表一种可能的失败次数。向右移动，保持它同时触及两个范围，端点也算。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 3,
+        "task": [
+          "Adjust the start until the Dock bar extends 2.5 times as far as the Hill bar.",
+          "调整起点，使 Dock 横条长度恰为 Hill 的 2.5 倍。"
+        ]
+      }
+    ]
+  }
+}

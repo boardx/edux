@@ -1,0 +1,644 @@
+{
+  "id": 44,
+  "comparator": {
+    "name": "Become a Journalist: Report the News! · Coursera",
+    "url": "https://www.coursera.org/specializations/become-a-journalist",
+    "duration": [
+      "2 months to complete at 10 hours a week",
+      "2 个月，每周 10 小时"
+    ],
+    "scope": [
+      "The specialization covers reporting, interviewing and publication across media. Our shorter deadline exercise concentrates on one contested quote in two languages.",
+      "对照专项课程涵盖跨媒体报道、采访和出版。本课聚焦一条有争议的双语引文，用时较短。"
+    ]
+  },
+  "project": [
+    "Commission two AI headlines, track the modal verbs through a back-translation and file a release memo with an approved fallback and correction plan.",
+    "生成两条 AI 标题，通过回译追踪情态动词，提交注明获批备用稿及更正计划的发布备忘录。"
+  ],
+  "projectMinutes": 28,
+  "rounds": [
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "The cost of a word",
+        "一词之差"
+      ],
+      "goal": [
+        "Kai approved “We may extend weekend hours after a vote.” The AI editor proposes several alternatives.",
+        "Kai 批准了“投票后我们可能延长周末开放时间”。AI 编辑给出若干替换说法。"
+      ],
+      "task": [
+        "Match each phrase to the meaning a reader would infer here.",
+        "将每个短语与读者在此语境下的理解配对。"
+      ],
+      "items": [
+        [
+          "May extend",
+          "可能延长"
+        ],
+        [
+          "Will extend",
+          "将会延长"
+        ],
+        [
+          "Already extended",
+          "已经延长"
+        ],
+        [
+          "Will not extend",
+          "不会延长"
+        ]
+      ],
+      "targets": [
+        [
+          "Future commitment",
+          "未来承诺"
+        ],
+        [
+          "Negative future statement",
+          "未来否定"
+        ],
+        [
+          "Open possibility",
+          "可能发生"
+        ],
+        [
+          "Completed change",
+          "变更已完成"
+        ]
+      ],
+      "hint": [
+        "Which verb puts the change in the past?",
+        "哪种说法把变化写成过去发生的事？"
+      ],
+      "why": [
+        "Only “may” keeps the outcome open here. “Will” turns a possibility into a commitment.",
+        "此处只有“可能”保留未决状态，“将会”把可能性写成承诺。"
+      ],
+      "transfer": [
+        "Which phrase in your field carries similar uncertainty?",
+        "你的专业里哪个短语也承载类似的不确定性？"
+      ],
+      "source": {
+        "name": "Cambridge English Grammar Today · Possibility",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/may-might-and-could",
+        "finding": [
+          "Cambridge describes modal verbs such as “may” as expressing possibility and cautions that speakers differ over their precise strength.",
+          "剑桥指出 may 等情态动词表达可能性，不同说话人对具体强度的理解会有差异。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "answer": [
+        0,
+        2
+      ],
+      "title": [
+        "Headline boundary",
+        "标题边界"
+      ],
+      "goal": [
+        "The story says a weekend extension is possible after a vote. No date or result is known.",
+        "报道说投票后可能延长周末开放时间，日期和结果都未知。"
+      ],
+      "task": [
+        "Select headlines supported by the story, before checking publication permissions.",
+        "先不考虑发布许可，选出正文支持的标题。"
+      ],
+      "items": [
+        [
+          "Weekend extension possible after vote",
+          "投票后或延长周末开放时间"
+        ],
+        [
+          "Vote scheduled for Friday",
+          "投票定于周五"
+        ],
+        [
+          "Longer weekend hours remain possible",
+          "周末开放时间仍可能延长"
+        ],
+        [
+          "Students win longer hours",
+          "学生争取到延长开放"
+        ]
+      ],
+      "hint": [
+        "Is the date of publication also the date of voting?",
+        "刊发日也是投票日吗？"
+      ],
+      "why": [
+        "Two lines preserve possibility. Friday and a successful vote are both unsupported additions.",
+        "两条标题保留可能性。周五和表决通过都缺少依据。"
+      ],
+      "transfer": [
+        "What evidence would let you announce the result?",
+        "宣布结果还需要什么依据？"
+      ],
+      "source": {
+        "name": "IPSO · Editors’ Code, Accuracy",
+        "url": "https://www.ipso.co.uk/wp-content/uploads/2025/02/IPSO-Editors-code.digital-download-V1.pdf#page=4",
+        "finding": [
+          "The accuracy clause addresses unsupported headlines and distinguishes fact from conjecture.",
+          "准确性条款涵盖正文不支持的标题，并要求区分事实与推测。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 4,
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "title": [
+        "Follow a direct quote",
+        "追溯直接引语"
+      ],
+      "goal": [
+        "The desk must obtain the approved sentence, mark changes in the AI draft, remove unsupported changes and only then check the restored quotation.",
+        "编辑部须取得已批准原句，标记 AI 稿改动，去掉无依据的变化，最后核对还原的引语。"
+      ],
+      "task": [
+        "Rebuild the audit in dependency order.",
+        "按依赖关系还原核查流程。"
+      ],
+      "items": [
+        [
+          "Restore the original modal",
+          "恢复原情态动词"
+        ],
+        [
+          "Retrieve approved sentence",
+          "调取获批原句"
+        ],
+        [
+          "Check restored wording",
+          "核对还原的措辞"
+        ],
+        [
+          "Mark the changed modal",
+          "标出变动的情态动词"
+        ]
+      ],
+      "hint": [
+        "Which version is your reference?",
+        "哪个版本是核对依据？"
+      ],
+      "why": [
+        "A comparison needs a source, and the final check needs the restoration. Checking only the AI draft leaves the altered quote intact.",
+        "先有来源才能比较，先还原才能终检。只看 AI 稿会保留被改动的引语。"
+      ],
+      "transfer": [
+        "Who keeps the reference copy in your newsroom?",
+        "你所在编辑部由谁保存核对底稿？"
+      ],
+      "source": {
+        "name": "AP · Statement of News Values and Principles",
+        "url": "https://www.ap.org/wp-content/uploads/2026/02/THE-ASSOCIATED-PRESS-STATEMENT-OF-NEWS-VALUES-AND-PRINCIPLES-1.pdf#page=15",
+        "finding": [
+          "AP guidance stresses accurate representation of speakers and faithful translation of quotations between languages.",
+          "美联社规范强调准确传达发言者的意思，跨语言引语须忠实翻译。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        12
+      ],
+      "title": [
+        "Protect review time",
+        "保留审核时间"
+      ],
+      "goal": [
+        "It is 15:30. Publication is at 16:00. The final check requires 8 minutes and layout needs 10 more. Tasks cannot overlap.",
+        "现在 15:30，16:00 发刊。终检需 8 分钟，排版还需 10 分钟，任务不得重叠。"
+      ],
+      "task": [
+        "Allocate the maximum time for AI revision before the two final tasks.",
+        "给最后两项任务前的 AI 修订分配最长可用时间。"
+      ],
+      "range": [
+        0,
+        30,
+        20
+      ],
+      "unit": [
+        "minutes",
+        "分钟"
+      ],
+      "hint": [
+        "What is the total protected time?",
+        "必须保留的时间共多少？"
+      ],
+      "why": [
+        "30 − 8 − 10 = 12 minutes. Allowing 20 minutes would force an eight-minute overrun or a skipped check.",
+        "30 减 8 再减 10 等于 12 分钟。给 20 分钟会超时 8 分钟或跳过审核。"
+      ],
+      "transfer": [
+        "What could you remove from the issue if layout takes longer?",
+        "若排版超时，可以删去哪部分内容？"
+      ],
+      "source": {
+        "name": "IFJ · Global Charter of Ethics, Article 5",
+        "url": "https://www.ifj.org/fileadmin/user_upload/Global_Charter_of_Ethics_EN.pdf#page=1",
+        "finding": [
+          "The charter puts verification of facts and sources ahead of urgency in distributing news.",
+          "该宪章将事实和来源核验置于传播时效之前。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "answer": [
+        1
+      ],
+      "title": [
+        "A promise to Kai",
+        "给 Kai 的承诺"
+      ],
+      "goal": [
+        "At 15:55 Kai rejects “will” and goes offline. This paper requires new approval for every rewrite. Include Kai’s view by 16:00.",
+        "15:55，Kai 拒绝“将会”后离线。校报规定每次改写都要重新批准，16:00 前须刊出 Kai 的观点。"
+      ],
+      "task": [
+        "Choose the wording allowed by the paper’s promise.",
+        "按校报承诺选择允许刊发的版本。"
+      ],
+      "items": [
+        [
+          "Use “might” in a new sentence",
+          "换用“也许”另写一句"
+        ],
+        [
+          "Print the approved original unchanged",
+          "原样刊登获批原文"
+        ],
+        [
+          "Use a shorter translated quote",
+          "使用更短的译文"
+        ]
+      ],
+      "effects": [
+        [
+          "A new sentence lacks approval.",
+          "新句尚未经批准。"
+        ],
+        [
+          "The existing permission covers this wording.",
+          "现有许可涵盖原文。"
+        ],
+        [
+          "The shortened version needs approval too.",
+          "缩短版也须获批。"
+        ]
+      ],
+      "hint": [
+        "Can similar meaning establish permission?",
+        "意思相近能否证明已获许可？"
+      ],
+      "why": [
+        "Only the exact approved text satisfies both the local promise and the deadline. Similar meaning alone does not authorize a rewrite.",
+        "只有获批原文同时满足校报承诺和期限，近义表达本身不构成授权。"
+      ],
+      "transfer": [
+        "What if Kai withdrew the original too?",
+        "如果 Kai 也撤回了原文许可呢？"
+      ],
+      "source": {
+        "name": "Reuters · Journalistic Standards",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "finding": [
+          "Reuters stresses that selected quotations should represent the speaker’s intended meaning. The approval rule here is specific to this fictional paper.",
+          "路透社强调选取的引语应忠实传达发言者原意。本题的审批规则由虚构校报自行设定。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "A blind return trip",
+        "盲回译"
+      ],
+      "goal": [
+        "An independent translator receives only the Chinese AI draft after identifying details are removed. A reviewer later compares the English return with the approved quote.",
+        "独立译者只接收去除身份信息的 AI 中文稿，之后由审核人将英文回译与获批原文比较。"
+      ],
+      "task": [
+        "Build the blind check without exposing the English source to the translator.",
+        "排列盲检步骤，避免让回译者看到英文原文。"
+      ],
+      "items": [
+        [
+          "Remove identifying details",
+          "去除身份信息"
+        ],
+        [
+          "Compare returned text with source",
+          "将回译与原文比较"
+        ],
+        [
+          "Generate Chinese draft",
+          "生成中文稿"
+        ],
+        [
+          "Back-translate the cleaned draft",
+          "回译处理后的草稿"
+        ]
+      ],
+      "hint": [
+        "Which draft must exist before it can be cleaned?",
+        "先有哪份稿件才能去除信息？"
+      ],
+      "why": [
+        "Generate, clean, return and compare. Giving the source to the second translator could conceal a shift in meaning.",
+        "先生成、去标识、回译，再比较。让回译者看到原文可能掩盖语义偏移。"
+      ],
+      "transfer": [
+        "Which modal change should trigger a second review?",
+        "哪种情态变化应触发复审？"
+      ],
+      "source": {
+        "name": "WHO · Translation adaptation workflow",
+        "url": "https://iris.who.int/bitstream/handle/10665/339846/9789240019966-eng.pdf#page=41",
+        "finding": [
+          "The handbook describes a translation check using a second translator who has not seen the original English content.",
+          "手册介绍的翻译核查方法使用未看过英文原文的第二名译者。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "title": [
+        "Route the edits",
+        "分派改动"
+      ],
+      "goal": [
+        "The desk routes meaning changes to language review, quote permission to Kai, result claims to the fact desk and spacing to layout.",
+        "编辑部将语义变化交语言审核、引语授权交 Kai、结果主张交事实核查、间距交排版。"
+      ],
+      "task": [
+        "Route each isolated issue to its owner.",
+        "给每个独立问题指定负责人。"
+      ],
+      "items": [
+        [
+          "May translated as must",
+          "可能被译成必须"
+        ],
+        [
+          "Missing approval for rewrite",
+          "改写缺批准"
+        ],
+        [
+          "Reported vote tally",
+          "报道中的票数"
+        ],
+        [
+          "Double space",
+          "重复空格"
+        ]
+      ],
+      "targets": [
+        [
+          "Fact desk",
+          "事实核查"
+        ],
+        [
+          "Language reviewer",
+          "语言审核"
+        ],
+        [
+          "Layout",
+          "排版"
+        ],
+        [
+          "Kai",
+          "Kai 本人"
+        ]
+      ],
+      "hint": [
+        "Which issue concerns authority rather than wording?",
+        "哪项涉及权限而非措辞？"
+      ],
+      "why": [
+        "A language check detects changed certainty, but it cannot grant permission on Kai’s behalf.",
+        "语言审核能识别确定程度的变化，却不能替 Kai 授权。"
+      ],
+      "transfer": [
+        "How would you route a sentence with two risks?",
+        "同时存在两种风险的句子应如何分派？"
+      ],
+      "source": {
+        "name": "European Commission · Translation quality",
+        "url": "https://translation.ec.europa.eu/languages-and-translation-european-commission/translation-quality_en",
+        "finding": [
+          "The Commission considers the consequences and likelihood of translation errors, including the effects of time pressure and expertise.",
+          "欧委会考虑翻译错误的后果和发生概率，包括时间压力和专业能力的影响。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        3
+      ],
+      "title": [
+        "The human review queue",
+        "人工审核队列"
+      ],
+      "goal": [
+        "One editor has 17 minutes. Each AI headline needs four minutes of individual review. Reserve five minutes to release the edition.",
+        "一名编辑有 17 分钟，每条 AI 标题须单独审核 4 分钟，还须预留 5 分钟发刊。"
+      ],
+      "task": [
+        "Set the largest number of headlines that can be checked completely.",
+        "设定能完整审核的最多标题数。"
+      ],
+      "range": [
+        0,
+        6,
+        5
+      ],
+      "unit": [
+        "headlines",
+        "条标题"
+      ],
+      "hint": [
+        "How much time remains after the reserve?",
+        "扣除预留时间还剩多少？"
+      ],
+      "why": [
+        "(17 − 5) ÷ 4 = 3. Four headlines would need 21 minutes including release.",
+        "（17 减 5）除以 4 等于 3。四条加上发刊共需 21 分钟。"
+      ],
+      "transfer": [
+        "What would you do with the unreviewed drafts?",
+        "怎样处理尚未审核的草稿？"
+      ],
+      "source": {
+        "name": "AP · Newsroom standards for artificial intelligence",
+        "url": "https://www.ap.org/the-definitive-source/announcements/ap-updates-newsroom-standards-for-artificial-intelligence/",
+        "finding": [
+          "AP describes human editorial review and editing before publication of AI-generated material.",
+          "美联社介绍了发布 AI 生成材料前由新闻工作者审核和编辑的流程。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        1,
+        3
+      ],
+      "title": [
+        "Trace the vote",
+        "核实表决"
+      ],
+      "goal": [
+        "A vote result appears in an AI chat. The desk accepts only original records from the voting body with the outcome explicitly stated.",
+        "AI 对话中出现一项投票结果。编辑部只接受表决机构明确列出结果的原始记录。"
+      ],
+      "task": [
+        "Select all qualifying records.",
+        "选择所有合格记录。"
+      ],
+      "items": [
+        [
+          "AI summary citing no document",
+          "无来源的 AI 摘要"
+        ],
+        [
+          "Signed minutes with vote totals and outcome",
+          "列出计票和结果的签署纪要"
+        ],
+        [
+          "Meeting calendar invitation",
+          "会议日历邀请"
+        ],
+        [
+          "Official resolution recording adoption",
+          "记载通过结果的正式决议"
+        ]
+      ],
+      "hint": [
+        "Does scheduling a vote show its outcome?",
+        "安排投票等于公布结果吗？"
+      ],
+      "why": [
+        "Both signed minutes and a resolution record the result. An invitation confirms only scheduling.",
+        "签署纪要和正式决议都记录了结果，邀请只说明安排。"
+      ],
+      "transfer": [
+        "How would you handle conflicting official records?",
+        "两份正式记录相互冲突时怎么办？"
+      ],
+      "source": {
+        "name": "Society of Professional Journalists · Code of Ethics",
+        "url": "https://www.spj.org/spj-code-of-ethics/",
+        "finding": [
+          "The code recommends checking information before publication and seeking original sources where possible.",
+          "伦理准则建议在发布前核实信息，尽可能追溯原始来源。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        0
+      ],
+      "title": [
+        "Correct the record",
+        "公开更正"
+      ],
+      "goal": [
+        "The website mistakenly announced approval. The vote remains pending. Editors must correct the claim and tell returning readers what changed.",
+        "网站误报提案获批，投票仍未进行。编辑须修正错误并告诉回访读者改了什么。"
+      ],
+      "task": [
+        "Choose a transparent recovery.",
+        "选择透明的补救措施。"
+      ],
+      "items": [
+        [
+          "Correct the headline and explain the premature claim",
+          "修改标题并说明误报获批"
+        ],
+        [
+          "Silently replace the headline",
+          "静默更换标题"
+        ],
+        [
+          "Add “updated” without changing the claim",
+          "只写“已更新”，保留原说法"
+        ]
+      ],
+      "effects": [
+        [
+          "Readers see the current status and previous error.",
+          "读者看到现状和原先的错误。"
+        ],
+        [
+          "Readers cannot identify the earlier error.",
+          "读者无法识别早先的错误。"
+        ],
+        [
+          "The false approval remains visible.",
+          "错误的获批说法仍在。"
+        ]
+      ],
+      "hint": [
+        "What would a reader who saw the first version need?",
+        "看过第一版的读者需要知道什么？"
+      ],
+      "why": [
+        "The correction needs both a true status and an explanation. An unexplained swap cannot alert readers who relied on the first headline.",
+        "既要说明真实状态，也要解释改动，静默替换无法提醒相信旧标题的读者。"
+      ],
+      "transfer": [
+        "Which other channels need the correction?",
+        "还有哪些渠道也要更正？"
+      ],
+      "source": {
+        "name": "GOV.UK · Write change notes",
+        "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/tone-of-voice/change-notes/",
+        "finding": [
+          "The guidance recommends including changed information in public notes so users can understand the update itself.",
+          "指南建议在公开更新说明中列明变更内容，让读者直接了解更新。"
+        ]
+      }
+    }
+  ]
+}

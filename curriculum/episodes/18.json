@@ -1,0 +1,127 @@
+{
+  "id": 18,
+  "hook": [
+    "Where did ten minutes go?",
+    "少掉的十分钟去了哪？"
+  ],
+  "scene": [
+    "Workshop minutes are 25, 35, blank and 60. A blank means unrecorded. The primary mean uses observed durations only. Can you reproduce AI’s result?",
+    "工作坊时长依次为 25、35、空白、60 分钟。空白表示未记录，主要均值只用实测值。能复算出 AI 的结果吗？"
+  ],
+  "claim": [
+    "AI reports a 30-minute average across four rows.",
+    "AI 报告四行数据的平均时长是 30 分钟。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Recorded total",
+        "记录总时长"
+      ],
+      "text": [
+        "The recorded durations sum to 120 minutes.",
+        "已记录的时长共 120 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The three recorded numbers add to 25 + 35 + 60 = 120.",
+        "三个有记录的数相加为 25 + 35 + 60 = 120。"
+      ]
+    },
+    {
+      "name": [
+        "Workshop three",
+        "第三场工作坊"
+      ],
+      "text": [
+        "The third workshop lasted zero minutes.",
+        "第三场工作坊持续了零分钟。"
+      ],
+      "valid": false,
+      "why": [
+        "A missing duration leaves its actual length unknown.",
+        "时长缺失意味着实际长度未知。"
+      ]
+    },
+    {
+      "name": [
+        "Primary mean",
+        "主要均值"
+      ],
+      "text": [
+        "The primary calculation divides by four.",
+        "主要计算的除数是 4。"
+      ],
+      "valid": false,
+      "why": [
+        "Only three durations were observed, so the specified mean is 120 divided by three, or 40.",
+        "只观测到三场时长，按规定 120 除以 3 得 40。"
+      ]
+    }
+  ],
+  "twist": [
+    "The supervisor requests a hypothetical zero for the blank as a sensitivity check. What should the analysis folder retain?",
+    "主管要求假设空白为零做敏感性检验。分析资料夹应保留什么？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Overwrite the blank and report 30 as the sole result.",
+        "用零覆盖空白，只报告 30。"
+      ],
+      "why": [
+        "Overwriting hides the original missing value and makes the primary calculation hard to reproduce.",
+        "覆盖会隐藏原始缺失值，导致主要计算难以复现。"
+      ]
+    },
+    {
+      "text": [
+        "Average 30 and 40 into one result of 35.",
+        "把 30 和 40 平均为一个结果 35。"
+      ],
+      "why": [
+        "The two figures answer different assumptions and the protocol never specifies averaging them.",
+        "两个数基于不同假设，方案没有要求把它们平均。"
+      ]
+    },
+    {
+      "text": [
+        "Keep the raw rows, primary 40 and labeled alternative 30.",
+        "保留原始行、主要结果 40 和标明假设的备选结果 30。"
+      ],
+      "why": [
+        "This makes the denominator change visible and both results independently reproducible.",
+        "这样可以看出分母的变化，两项结果均可独立复算。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How could a colleague distinguish changed model wording from a changed calculation?",
+    "同事怎样分辨模型只是换了说法，还是改变了计算方式？"
+  ],
+  "zh": {
+    "seed": "模拟工作坊日志以分钟为单位，每场一行。W1 = 25，W2 = 35，W3 = 空白，W4 = 60。空白表示时长未记录，主要均值只纳入实测值。保留全部四行原始数据。",
+    "sessions": [
+      "固定四行输入及缺失值规则，再将 AI 首次计算的均值与自己的结果比较。",
+      "获取第二次 AI 计算，记录完整提示、日期、模型标识和所有措辞或数字变化。",
+      "假设空白为零，让同伴直接根据保存的原始记录核验模型的两种均值。",
+      "回应 AI 的可复现性审查，说明哪项变化影响除数、哪项仅改变文字。"
+    ],
+    "prompts": [
+      "计算实测平均时长，报告所用行、合计、除数、单位和缺失值约定。",
+      "忽略此前回复，仅根据原始日志再次计算实测均值。依次列出纳入行、总和、除数、结果和单位。",
+      "仅做敏感性检验，将 W3 重新视为观测到的零。重新计算，指出引起变化的那条规则。",
+      "审核学员的可复现性日志，询问复跑时输入是否完全相同，以及评审如何区分用词变化与分母变化。"
+    ],
+    "outcome": "复现模型辅助的时长估算，分离单独改变缺失数据约定造成的影响。",
+    "artifact": "可复现性资料夹，含原始行、三份带日期的 AI 回复、约定变化和同伴复算。",
+    "evidence": "归档两次 AI 计算及假设为零时的回复，附提示词、日期和解释除数变化的独立复算。",
+    "rubric": [
+      "保留四条原始记录和缺失值规则。",
+      "独立复算采用三个实测值，得到 40 分钟。",
+      "AI 日志区分重复推理和输入变化，并将两项数值结果与同伴的手算核对。"
+    ],
+    "cases": []
+  }
+}

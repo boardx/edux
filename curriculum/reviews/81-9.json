@@ -1,0 +1,41 @@
+{
+  "scores": [
+    9,
+    8.5,
+    9,
+    8.5,
+    8.5
+  ],
+  "problem": "交班模板可填完却仍可能以总体错误率代替高风险类别判断。",
+  "source": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+  "finding": "NIST 要求依据测量结果决定风险优先级和处置。让每个依据连到一个行动。",
+  "change": "加入三项自查和一句修订示范。",
+  "check": "能按两组分母、人工渠道和重启凭证逐项检查。",
+  "next": "更换截止与提前量后能独立判定吗？",
+  "patch": {
+    "criteria": [
+      [
+        "I report both denominators and explain which errors matter most.",
+        "写出两种分母，解释哪类错误后果最大。"
+      ],
+      [
+        "My notice gives the portal time and a staffed route without promising approval.",
+        "公告含关窗时间和有人值守的渠道，不承诺获批。"
+      ],
+      [
+        "I name who pauses, who checks and what permits restart.",
+        "指明谁暂停、谁核查、凭什么重启。"
+      ]
+    ],
+    "exemplar": [
+      [
+        "Only 4% wrong. Go live.",
+        "只错4%，上线。"
+      ],
+      [
+        "Four of 20 date replies were late. Pause generated dates and retain the staffed desk because a missed deadline may be irreversible.",
+        "20条日期答复中4条把时间说晚。错过申请可能无法补救，暂停自动报日期，保留值班台。"
+      ]
+    ]
+  }
+}

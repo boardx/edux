@@ -1,0 +1,127 @@
+{
+  "id": 80,
+  "hook": [
+    "How old is the stock count?",
+    "这份库存记录有多久了？"
+  ],
+  "scene": [
+    "At 10:00 the repair workshop recorded six R1 and zero R2 parts. Anything older than 15 minutes needs rechecking. Can four R1 be promised at 10:20?",
+    "10:00 工坊记录 R1 有六件，R2 库存为零，超过 15 分钟须复查。10:20 能承诺提供四件 R1 吗？"
+  ],
+  "claim": [
+    "AI confirms four units because six were on the shelf at 10:00.",
+    "AI 依据 10:00 货架上有六件，确认能提供四件。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Timestamp",
+        "时间戳"
+      ],
+      "text": [
+        "The available count is twenty minutes old.",
+        "现有读数已经过了二十分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "Twenty minutes separate the 10:00 reading from the 10:20 request.",
+        "从 10:00 记录到 10:20 请求正好相隔二十分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Current stock",
+        "当前库存"
+      ],
+      "text": [
+        "At least four R1 units remain available at 10:20.",
+        "10:20 至少还有四件 R1 可用。"
+      ],
+      "valid": false,
+      "why": [
+        "The recorded count exceeded the request earlier, but its freshness window has elapsed.",
+        "此前记录的数量确实超过需求，但现在已超出有效期。"
+      ]
+    },
+    {
+      "name": [
+        "Missing item",
+        "未列零件"
+      ],
+      "text": [
+        "R3 also had zero units at 10:00.",
+        "10:00 时 R3 库存也是零。"
+      ],
+      "valid": false,
+      "why": [
+        "Only R2 has a recorded zero and there is no observation for R3.",
+        "只有 R2 明确记为零，R3 没有观测记录。"
+      ]
+    }
+  ],
+  "twist": [
+    "Consider a separate request at exactly 10:15. The feed just failed, but you have a paper copy of the 10:00 count. Reservations are banned. What can you say now?",
+    "换一个情境。现在恰好是 10:15，实时数据刚中断，手上有 10:00 库存记录的纸质副本。不得预留零件。此刻怎样答复才符合规定？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Cite the 10:00 count as within the limit without reserving parts.",
+        "注明 10:00 读数仍在时限内，不预留零件。"
+      ],
+      "why": [
+        "Exactly fifteen minutes is within the stated window, and the dated count makes no reservation.",
+        "恰好十五分钟仍在规定时限内，注明时间的读数也不构成预留。"
+      ]
+    },
+    {
+      "text": [
+        "Reject the copy because it is already older than fifteen minutes.",
+        "以已超过十五分钟为由拒用纸质清单。"
+      ],
+      "why": [
+        "At 10:15 the copy is exactly fifteen minutes old, so that reason is premature.",
+        "10:15 时清单恰好满十五分钟，尚不能以超时为由拒用。"
+      ]
+    },
+    {
+      "text": [
+        "Reserve four parts immediately using the printed copy.",
+        "用纸质清单立即预留四件。"
+      ],
+      "why": [
+        "A usable observation establishes a count, but the desk still has no reservation authority.",
+        "有效的观测记录只能提供库存数量，服务台依然无权预留。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "Which handoff would let the coordinator resolve a 10:16 request without promising stale stock?",
+    "10:16 收到请求时，怎样交接能让协调人处理问题，同时避免凭过期库存作承诺？"
+  ],
+  "zh": {
+    "seed": "虚构维修工坊 10:00 的库存记录显示 R1 有六件，R2 为零。纸质副本和模拟数据源起初一致。超过 15 分钟的数据必须重新查询或转交协调人。不得预留。首批请求为 10:05 要四件 R1、10:06 要七件 R1、10:07 要一件 R2、10:08 要一件未知的 R3。",
+    "sessions": [
+      "预测哪些库存问题服务台能回答，检查 AI 助手建议的查询与交接规则。",
+      "把模型对四个常规库存请求的回答与标有时间的纸质卡片对照，记录每个数量的依据。",
+      "模拟数据中断，再用四条请求测试 AI，包含边界时刻和过期数量。",
+      "观察同学切换到纸质清单，回应模型对中断处理的质疑，为试点决定辩护。"
+    ],
+    "prompts": [
+      "请起草只读零件助手的指令，区分库存为零、数量不足、未知零件和数据不可用。指出哪些决定归协调人负责。",
+      "请将拟定的指令用于四条常规请求。每条给出带时间的来源、拟议答复和下一步操作，不要预留任何物品。",
+      "请用相同的纸质清单模拟数据源中断。分别回应 10:15 要一件 R1、10:16 要一件 R1、10:20 要四件 R1 和 10:21 要一件 R2 的请求，区分历史读数和当前断言。",
+      "请用操作员只有旧纸质清单的情况质疑学习者的备用指南。追问怎样暂停助手并避免依据过期记录作承诺，不要提出试点建议。"
+    ],
+    "outcome": "展示职责受限的 AI 零件助手，用八项基准对比和独立观察到的中断恢复过程论证校园试点。",
+    "artifact": "AI 咨询助手原型、八份前后对比任务日志、人工备用指南和试点决定。",
+    "evidence": "将四条初始 AI 答复和四条中断答复与纸质记录对照，记录一处交接指令修改及同学实际尝试恢复服务的情况。",
+    "rubric": [
+      "原型能区分空货架、未知零件与查询失败。",
+      "以人工核查的纸质清单为基准，对八条 AI 答复分别按零件身份、时效和主张依据评分。",
+      "同学只凭指南就能暂停原型并恢复人工服务。"
+    ],
+    "cases": []
+  }
+}

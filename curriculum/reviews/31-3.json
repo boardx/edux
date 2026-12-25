@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7,
+    8,
+    7.5,
+    7.5,
+    7.5
+  ],
+  "problem": "入口是筛团队，终局却要作采购建议，筛选时缺少委托人视角。",
+  "source": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/pages/assignments/assignment-3/",
+  "finding": "MIT 创业课以首个可管理市场和放弃其他市场的理由作为审核要点。",
+  "change": "让学生以向主任提案的角色明确筛选、计时与采购边界。",
+  "check": "开场指出试点结果只能支持下一步审批。",
+  "next": "怎样帮助学生分清试验节省与已实现销售？",
+  "patch": {
+    "brief": [
+      "Harbor’s director can trial one weekly report tool. Select a team, correct the AI pitch and compare two timed pilots. Recommend whether to request a quote. A demo earns no revenue.",
+      "主任只试一款周报工具。选团队、改 AI 推销稿，再比较两组计时试点，建议是否索取报价。演示不产生收入。"
+    ]
+  }
+}

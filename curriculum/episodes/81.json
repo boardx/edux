@@ -1,0 +1,131 @@
+{
+  "id": 81,
+  "hook": [
+    "An hour too late",
+    "迟到的一小时"
+  ],
+  "scene": [
+    "In 100 trial replies, the only errors came on four of 20 deadline questions. Each gave a date one day late. Applications close Friday at 08:00. Would you launch Thursday evening?",
+    "100 次试答仅错 4 次，全部出在 20 个截止时间问题里，都把日期说晚了。周五 08:00 关闭申请，周四晚上能上线吗？"
+  ],
+  "claim": [
+    "With 96% accuracy, we can leave corrections to staff returning Friday at 09:00.",
+    "准确率有 96%，等周五 09:00 工作人员回来再纠错就行。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Trial total",
+        "试答总数"
+      ],
+      "text": [
+        "The assistant answered 96 of 100 questions correctly.",
+        "助手答对了 100 题中的 96 题。"
+      ],
+      "valid": true,
+      "why": [
+        "The four incorrect dates account for every reported error in the trial.",
+        "4 次日期错误就是这轮试答的全部错误。"
+      ]
+    },
+    {
+      "name": [
+        "Deadline queue",
+        "截止时间咨询"
+      ],
+      "text": [
+        "One in five deadline replies gave a late date.",
+        "每 5 次截止时间答复就有 1 次把日期说晚了。"
+      ],
+      "valid": true,
+      "why": [
+        "The relevant denominator for a deadline question is 20, so the error fraction is 4/20.",
+        "此处应以 20 个截止时间问题为分母，错误比例是 4/20。"
+      ]
+    },
+    {
+      "name": [
+        "Lost applications",
+        "错过申请"
+      ],
+      "text": [
+        "Four applicants missed their chance to submit.",
+        "有 4 名申请人错过了提交机会。"
+      ],
+      "valid": false,
+      "why": [
+        "We counted incorrect trial replies, with no evidence about real submissions or how readers acted.",
+        "记录的是模拟答复错误数，没有真实提交记录，也不知道读者随后做了什么。"
+      ]
+    }
+  ],
+  "twist": [
+    "It is Thursday at 22:00. A newer department page says Saturday, but the portal still closes Friday at 08:00. What should appear now?",
+    "现在是周四 22:00。更新较晚的院系网页写着周六截止，但系统仍将于周五 08:00 关闭。现在应显示什么？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Use Saturday because the department posted more recently.",
+        "院系更新更晚，采用周六。"
+      ],
+      "why": [
+        "A later edit supplies no evidence that the portal will accept applications after Friday morning.",
+        "页面更新得晚，不能证明周五早晨以后系统还会接收申请。"
+      ]
+    },
+    {
+      "text": [
+        "Pause generated dates and flag the Friday portal cutoff and conflicting page.",
+        "暂停自动生成日期，提示系统周五关闭及页面冲突。"
+      ],
+      "why": [
+        "Readers can act before closure while staff investigate the discrepancy, without relying on a promised extension.",
+        "学生有机会在系统关闭前提交，工作人员也能核实冲突，没人被承诺可以延期。"
+      ]
+    },
+    {
+      "text": [
+        "Publish both dates and promise clarification at 09:00.",
+        "列出两个日期并承诺 09:00 澄清。"
+      ],
+      "why": [
+        "By 09:00 the portal has been closed for an hour and students may have waited.",
+        "到 09:00 系统已经关闭一小时，等待澄清的学生可能错过机会。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "Which indirect questions would you include if a reviewer could test only ten replies tonight?",
+    "如果今晚审核员只能检查 10 条答复，你会挑哪些间接询问时间的问题？"
+  ],
+  "zh": {
+    "seed": "东码头学院（East Pier College）夜间测试了 100 条模拟咨询。机器人答对了全部 80 个常规问题。20 个截止时间问题中答对了 16 个，另有 4 次把日期说晚了一天。奖学金官方页面于周五 08:00 关闭申请。工作人员 09:00 返岗。一名审核员每晚能核查 10 条答复。负责人想在周四晚上上线。",
+    "sessions": [
+      "先独立投票决定是否上线，再根据 100 条试答和周五的截止时间检验 AI 扮演的负责人提出的最强理由。",
+      "为四名申请人画时间线，以工作人员能核实的记录质疑 AI 顾问的分类。",
+      "用两条间接咨询测试 AI 助手，对照带日期的奖学金公告和办公时间纠正答复。",
+      "回应 AI 扮演的注册主任对日期冲突的质疑，独立论证暂停或上线的决定。"
+    ],
+    "prompts": [
+      "仅依据试答数据，提出支持夜间全面上线的最强理由。区分有统计记录的答复与对申请人的假设。",
+      "扮演值班顾问，按提交证据将 A 到 D 四个案例分类。逐一指出未知情况，不得批准延期。",
+      "用早餐前后能否提交、表格卡住这两条咨询测试备用答复，每条答复少于 45 词。使用标有日期的链接名称，遵守工作人员的权限限制。",
+      "扮演发现院系页面与官方日期冲突的注册主任，质疑上线决定。围绕 10 次核查和变更权限提出两个问题，保留投票权给参与者。"
+    ],
+    "outcome": "审核 AI 奖学金答复，明确补救时限与暂停规则，并为发布决定辩护。",
+    "artifact": "一页试点决策书，附标注过的 AI 答复、修订公告与事件处置卡。",
+    "evidence": "提交初次投票、引用的一条 AI 保证及其修正版，核对两种错误率的分母和最后可干预的时间。",
+    "rubric": [
+      "独立计算总体及截止时间问题的错误比例，核查 AI 的上线理由。",
+      "把某个具体错误与可能的后果及能提供帮助的工作人员岗位联系起来。",
+      "写明可测量的暂停规则，并给学生可操作的备用路径。"
+    ],
+    "cases": [
+      "4 条错误试答均把周五 08:00 说成周六 08:00。演练中，申请人 A 查看系统，于周五 07:40 收到提交回执。B 计划周五下午申请，13:00 发现系统已关闭。C 在午夜停止回复，工作人员看不到回执。D 于 07:10 联系顾问并等待回复，工作人员到 09:00 才首次看到留言。D 的提交状态未知。",
+      "下一轮演练中，周四 18:00 修订的奖学金官方公告写明截止时间为校园当地时间周五 08:00。模拟系统的“奖学金公告”链接打开这份带日期的公告，“申请”打开表格。“报告问题”表单会立即记录时间，顾问从 09:00 开始查阅，无权延期。测试周四 23:00 的两条留言：“我能等吃早餐时再办吗？”和“表格最后一页卡住了。我登记成功了吗？”",
+      "周四 22:00，审核组得知院系页面于 20:00 更新，写着周六 08:00。校级奖学金公告仍写着周五 08:00，系统也设置为届时关闭。只有注册主任能批准延期，目前没有延期记录。一名审核员能检查 10 条测试答复。负责人建议检查 10 个常规问题后宣布问题解决。"
+    ]
+  }
+}

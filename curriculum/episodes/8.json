@@ -1,0 +1,127 @@
+{
+  "id": 8,
+  "hook": [
+    "What does the April spike prove?",
+    "四月的跃升能说明什么？"
+  ],
+  "scene": [
+    "January to April visits were 48, 52, 51 and 70. No causes were recorded. Which parts of a generated caption can you publish?",
+    "一到四月的访问次数依次为 48、52、51、70，未记录变化原因。生成的图注中哪些内容能发布？"
+  ],
+  "claim": [
+    "AI credits the April festival for a record gain of 22 visits over March.",
+    "AI 把四月比三月多出的 22 次访问归功于节庆活动，还称这创下了纪录。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Monthly change",
+        "环比变化"
+      ],
+      "text": [
+        "April exceeds March by 22 visits.",
+        "四月比三月多 22 次访问。"
+      ],
+      "valid": false,
+      "why": [
+        "April minus March is 70 − 51 = 19. The 22 compares April with January.",
+        "70 减 51 等于 19，22 是四月与一月的差值。"
+      ]
+    },
+    {
+      "name": [
+        "Four-month peak",
+        "四个月峰值"
+      ],
+      "text": [
+        "April has the most visits in the displayed period.",
+        "四月是图示时段访问次数最多的月份。"
+      ],
+      "valid": true,
+      "why": [
+        "Seventy exceeds 48, 52 and 51 within this four-month window.",
+        "这四个月里，70 高于 48、52 和 51。"
+      ]
+    },
+    {
+      "name": [
+        "Festival impact",
+        "节庆影响"
+      ],
+      "text": [
+        "The festival brought in the extra visitors.",
+        "节庆活动带来了新增访客。"
+      ],
+      "valid": false,
+      "why": [
+        "The series measures visits and contains no record of visitors’ motives or festival exposure.",
+        "数列记录访问次数，没有记录来访动机或访客是否接触到节庆活动。"
+      ]
+    }
+  ],
+  "twist": [
+    "A reader must recover every value from a text message without the image. Which caption works?",
+    "读者看不到图，要从一条文字消息还原全部数据。应选哪条图注？"
+  ],
+  "options": [
+    {
+      "text": [
+        "April peaked at 70 following a small March dip.",
+        "三月略降后，四月达到 70 的峰值。"
+      ],
+      "why": [
+        "The January and February values cannot be recovered from that description.",
+        "读者无法据此推算一月和二月的数值。"
+      ]
+    },
+    {
+      "text": [
+        "January through April visits were 48, 52, 51 and 70 respectively.",
+        "一至四月访问次数依次为 48、52、51、70。"
+      ],
+      "why": [
+        "Month order, measurement unit and every count are explicit.",
+        "月份顺序、计量单位和每个数值都明确给出。"
+      ]
+    },
+    {
+      "text": [
+        "Visits climbed 22 overall with the largest increase in April.",
+        "访问总增幅为 22 次，四月涨幅最大。"
+      ],
+      "why": [
+        "A net change and a ranking cannot recover the four separate values.",
+        "净增量和涨幅排名无法还原四个独立数值。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What would you ask a reader to reconstruct to test the caption’s clarity?",
+    "你会请读者还原哪些信息，以检验图注够不够清楚？"
+  ],
+  "zh": {
+    "seed": "一张访问量图的横轴是月份，纵轴是访问次数。图中数值为一月 48、二月 52、三月 51、四月 70，未记录变化原因。",
+    "sessions": [
+      "先画折线图并写初稿，再与 AI 根据四个数值写的图注比较。",
+      "把同一数列画成柱状图并制成表格，检查两份模型摘要的单位和月份顺序。",
+      "让读者根据 AI 图注还原数值，再复算最大变化量，检验对四月节庆的说法。",
+      "回应模型对无障碍可读性的审查，用源数据表和读者还原结果说明每处修订。"
+    ],
+    "prompts": [
+      "依据给出的数值为看不到图的读者描述折线图，注明单位和月份。",
+      "用相同数据写一条柱状图图注和一份表格摘要，突出相邻月份的最大变化。",
+      "宣传团队提出“四月节庆带来了创纪录的增长”。只用已记录的数据改写一条图注回应这一要求，标明无依据的推断。",
+      "审查学员图注有无标签缺失或无依据的解释，追问读者不看图能还原哪些数值。"
+    ],
+    "outcome": "通过衡量读者能还原多少信息，识别 AI 图注遗漏的数字和虚构的原因。",
+    "artifact": "三份修订后的图表说明，附源数值、AI 原稿和数据还原错误记录。",
+    "evidence": "保留提出节庆说法前后的 AI 图注，将读者还原的月度序列逐一与四个原值核对。",
+    "rubric": [
+      "三份说明均标明单位及时间范围。",
+      "读者能根据说明或附表还原四个源数值。",
+      "对照源数据表核查 AI 的说法，将增加 19 次访问的事实与未核实的原因区分开。"
+    ],
+    "cases": []
+  }
+}

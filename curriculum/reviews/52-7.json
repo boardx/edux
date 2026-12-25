@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "个人能改三句话，项目却要求一张决策表。发言纠正与小组行动如何对应，在第 5 项到第 10 项之间缺少承接。",
+  "source": "https://web.mit.edu/brlewis/www/minutes/benefits.html",
+  "finding": "MIT 托管的会议纪要示例将决定和负责落实的任务并列。课堂活动还应单列未决异议。",
+  "change": "用中途证据卡和结课状态卡衔接原话、决定与行动。",
+  "check": "每条证据可指向负责人，未决分歧保留两项提议。",
+  "next": "表格能否保留时间变化和沉默者的状态？",
+  "patch": {
+    "bridge": [
+      [
+        "Keep one line each for Noor, Ben and Mei. Beside the original channel, mark one condition or objection the summary must preserve.",
+        "给 Noor、Ben 和 Mei 各留一行。紧挨着原始渠道，标出摘要必须保留的一项条件或异议。"
+      ],
+      [
+        "Convert each verified line into an owner, action and time. Keep the two fallback proposals separate from confirmed decisions.",
+        "把每条已核对记录转成责任人、动作和时间。把两种后备方案分别列在未决区，与已确认决定分开。"
+      ]
+    ]
+  }
+}

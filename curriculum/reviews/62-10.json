@@ -1,0 +1,41 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8,
+    8,
+    8
+  ],
+  "problem": "同重票已能区分，但只提交 2950 仍无法证明 D 据何补录、E 是否虚填零。",
+  "source": "https://openrefine.org/docs/manual/exporting",
+  "finding": "OpenRefine 允许导出并重用操作历史。课堂特定模拟中批处理漏掉 D，须另列重放差异。",
+  "change": "加入三表验收和补回 D 的重放对照。",
+  "check": "读者能查到 L3 和 S5，用票数证伪 E 填零。",
+  "next": "待后续实测其他工作簿的重放差异。",
+  "patch": {
+    "criteria": [
+      [
+        "Seven source rows remain. Six ticket rows count B once using L3 and preserve the measured zero for C.",
+        "原件七行不变。六行逐票表据 L3 对 B 只计一次，C 保留实测零。"
+      ],
+      [
+        "The log contrasts the AI proposal with S5 and reports the change in ticket count and grams after replay.",
+        "日志对照 AI 提案与 S5，写明重放补录前后票数和克数变化。"
+      ],
+      [
+        "I recomputed grams from the original units and explained why the total for all six tickets is unknown.",
+        "我按原始单位独立复算克数，解释为何六票总量未知。"
+      ]
+    ],
+    "exemplar": [
+      [
+        "“Automated cleanup finished. Total 2,950 g.”",
+        "“自动清洗完成，总重 2,950 克。”"
+      ],
+      [
+        "“Replay yielded four tickets at 2,500 g. Restoring D from S5 added 450 g. The measured subtotal covers five tickets. E is pending.” This exposes the manual step.",
+        "“重放后四票共 2,500 克。依 S5 补回 D，增加 450 克。实测小计覆盖五票，E 待核。”这样能找出人工补录的步骤。"
+      ]
+    ]
+  }
+}

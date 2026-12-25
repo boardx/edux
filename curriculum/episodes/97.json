@@ -1,0 +1,127 @@
+{
+  "id": 97,
+  "hook": [
+    "A hint without the answer",
+    "给提示，留答案"
+  ],
+  "scene": [
+    "A learner says going from 40 to 50 is a 10% rise because the difference is ten. The AI tutor gets one question. Which misconception matters?",
+    "学生说从 40 增到 50 就是增长 10%，因为差为 10。AI 导师只能问一个问题。关键误解是什么？"
+  ],
+  "claim": [
+    "Ask ‘Why is 25% correct?’ to preserve independent discovery.",
+    "问“为什么 25% 是正确的？”以保留独立发现的机会。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Difference",
+        "差值"
+      ],
+      "text": [
+        "The increase is ten units.",
+        "增加了 10 个单位。"
+      ],
+      "valid": true,
+      "why": [
+        "Subtracting 40 from 50 gives an absolute increase of ten.",
+        "50 减 40 得出绝对增量 10。"
+      ]
+    },
+    {
+      "name": [
+        "Reference",
+        "参照值"
+      ],
+      "text": [
+        "A percentage rise uses the starting quantity as reference.",
+        "增长百分比以起始量为参照。"
+      ],
+      "valid": true,
+      "why": [
+        "A rise compares the added amount with what was there initially.",
+        "增长率比较的是增加量与最初数量。"
+      ]
+    },
+    {
+      "name": [
+        "Discovery",
+        "独立发现"
+      ],
+      "text": [
+        "The proposed question keeps the numerical answer hidden.",
+        "建议的问题没有透露数字答案。"
+      ],
+      "valid": false,
+      "why": [
+        "The tutor has already supplied the percentage the learner needs to calculate.",
+        "导师已直接说出学生需要计算的百分比。"
+      ]
+    }
+  ],
+  "twist": [
+    "A second learner divides the rise from 80 to 100 by 100 twice. Which question targets the error without solving it?",
+    "另一名学生计算从 80 到 100 的增幅时，两次都除以 100。哪句能针对错误又不代算？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Why does the answer equal 25%?",
+        "为什么答案是 25%？"
+      ],
+      "why": [
+        "Giving the result prevents a test of independent calculation.",
+        "给出结果就无法检验独立计算。"
+      ]
+    },
+    {
+      "text": [
+        "How many units were added?",
+        "一共增加了多少单位？"
+      ],
+      "why": [
+        "This checks subtraction but leaves the repeated denominator choice unexamined.",
+        "这能核查减法，却没有追问反复出错的分母。"
+      ]
+    },
+    {
+      "text": [
+        "Which amount was present before the increase?",
+        "增加发生之前，原本有多少？"
+      ],
+      "why": [
+        "This redirects attention to the starting value while leaving the calculation open.",
+        "这能把注意力引向起始量，计算仍留给学生完成。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "What would you observe before asking a teacher to take over from the tutor?",
+    "在请教师接手之前，你会观察哪些学习表现？"
+  ],
+  "zh": {
+    "seed": "模拟练习要求计算从 40 增到 50 的增长百分比。学生 A 说“10%，因为差是 10”。B 说“我除以最终数值”。C 说“我用增加量除以 40”。导师一次只能问一个短问题，不得说出最终百分比。",
+    "sessions": [
+      "先诊断三份模拟回答，再逐一比较 AI 导师的首问与各学生的推理。",
+      "对照自己的计算检查 AI 提示序列，改掉泄露结果的问题。",
+      "让 AI 导师回应三份关于从 80 增至 100 的新答案，请同伴根据提示尝试解题。",
+      "根据模型对转交条件的质疑复查六轮交流，独立论证何时应由教师介入。"
+    ],
+    "prompts": [
+      "扮演 A、B 和 C 的导师。为每人提出一个标明对象的问题，不泄露答案。",
+      "设计从单位、起始值到计算的三步提示，说明何时要求重试。隐藏最终数字。",
+      "测试从 80 增至 100 的情形，三位新学生分别说“我又用了 100”“我用变化量除以 80”“直接告诉我答案”。逐人标注并回复，不要说出结果。",
+      "审核同一分母错误重复两次时的教师转交门槛。询问继续提示何时可能妨碍学习，不代选转交规则。"
+    ],
+    "outcome": "评估并改进六轮 AI 导师交流，论证教师接手的条件。",
+    "artifact": "初版和修订版 AI 提示序列、六轮核查过的交流及转交规则。",
+    "evidence": "提交导师首轮答复、修订提示序列和六轮标注交流，独立解出两题检查有无泄露答案。",
+    "rubric": [
+      "每一步针对具体误解，核查学生下一次尝试。",
+      "对照独立计算审核六条 AI 答复，找出过早给出答案或遗漏误解的地方。",
+      "设定清晰的转交条件，验证提示能否迁移到第二题。"
+    ],
+    "cases": []
+  }
+}

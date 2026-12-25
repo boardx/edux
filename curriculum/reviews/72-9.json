@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    8,
+    8
+  ],
+  "problem": "原任务用熟悉的 A 与 D 示范查重，无法判断新日期碰撞时能否保留首稿。",
+  "source": "https://www.w3.org/TR/NOTE-datetime",
+  "finding": "W3C 日期格式说明采用 YYYY-MM-DD 表达完整日期。模拟将明确月份和年在前写法统一。",
+  "change": "加入从待核转向重复的新来稿。",
+  "check": "将标准日期和房间大小写同时统一，后到稿暂缓。",
+  "next": "最终审批是否能由另一人复验？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "K arrived first — Glass, 3 April 2027, Bay A. L says Glass, 03/04/27, bay a. The sender now confirms 2027-04-03 for L. What follows?",
+        "K 先到，Glass，2027年4月3日，Bay A。L 为 Glass，03/04/27，bay a。投稿者刚确认 L 的日期为 2027-04-03。下一步呢？"
+      ],
+      "choices": [
+        [
+          "Link the confirmation, then hold L against K.",
+          "关联确认信息，并将 L 关联 K 暂缓。"
+        ],
+        [
+          "Send L for independent approval now that its date is clear.",
+          "日期明确后把 L 独立送审。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "Both normalize to Glass, 2027-04-03, Bay A. The clarification resolves the date and reveals a later duplicate.",
+        "两条都可统一为 Glass、2027-04-03、Bay A。日期补明确后才发现后到稿重复。"
+      ]
+    }
+  }
+}

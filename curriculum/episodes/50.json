@@ -1,0 +1,127 @@
+{
+  "id": 50,
+  "hook": [
+    "Can a perfect fit still fail?",
+    "人数都坐得下，方案还会失效吗？"
+  ],
+  "scene": [
+    "Four rooms seat 2, 3, 4 and 6. Groups A–F need 2, 4, 3, 5, 2 and 6 places. D must attend. No splitting.",
+    "四个房间分别容纳 2、3、4、6 人，A 至 F 组依次需 2、4、3、5、2、6 座。D 必须参加，不可拆组。"
+  ],
+  "claim": [
+    "AI assigns A, C, B and F to fill all fifteen seats.",
+    "AI 安排 A、C、B、F 组，刚好坐满 15 座。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Occupancy",
+        "使用率"
+      ],
+      "text": [
+        "The proposed groups occupy fifteen seats in total.",
+        "所选小组合计占用 15 座。"
+      ],
+      "valid": true,
+      "why": [
+        "Their sizes add to 2 plus 3 plus 4 plus 6, exactly matching capacity.",
+        "四组人数相加为 2 加 3 加 4 加 6，恰好等于总容量。"
+      ]
+    },
+    {
+      "name": [
+        "Eligibility",
+        "约束核对"
+      ],
+      "text": [
+        "A fully occupied plan meets every requirement.",
+        "坐满所有座位就满足了全部要求。"
+      ],
+      "valid": false,
+      "why": [
+        "The proposed groups exclude D, whose attendance is mandatory.",
+        "所选小组中没有必须参加的 D 组。"
+      ]
+    },
+    {
+      "name": [
+        "Bottleneck",
+        "容量瓶颈"
+      ],
+      "text": [
+        "Only the six-seat room can accommodate D intact.",
+        "只有 6 人间能完整容纳 D 组。"
+      ],
+      "valid": true,
+      "why": [
+        "The three smaller rooms each fall short of the five places D requires.",
+        "其余三个房间都少于 D 组所需的 5 座。"
+      ]
+    }
+  ],
+  "twist": [
+    "After AI feedback you fix the allocation. Which follow-up best demonstrates independent improvement?",
+    "根据 AI 反馈改好分配方案后，哪种后续测试最能体现独立进步？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Submit the corrected version as the sole evidence.",
+        "只提交已改好的版本。"
+      ],
+      "why": [
+        "The revision shows assisted performance but gives no fresh observation of independent work.",
+        "修订版表明在辅助下的表现，却缺少独立操作的新证据。"
+      ]
+    },
+    {
+      "text": [
+        "Solve a matched new case unaided and score both attempts blind.",
+        "独立完成同等难度的新题，对两次作答盲评。"
+      ],
+      "why": [
+        "A new case and shared criteria let reviewers compare two independent performances.",
+        "用新案例和相同标准，评审才能比较两次独立表现。"
+      ]
+    },
+    {
+      "text": [
+        "Ask AI to solve a harder booking case for comparison.",
+        "让 AI 解一道更难的预订题作对照。"
+      ],
+      "why": [
+        "Changing both the performer and the difficulty makes a personal growth claim hard to test.",
+        "同时更换作答者和难度，很难检验个人进步。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you check that a new rehearsal-space task was as hard as this one?",
+    "怎样检验新排练场地任务与这道题难度相当？"
+  ],
+  "zh": {
+    "seed": "四个自习室分别可容纳 2、3、4、6 人。A、B、C、D、E、F 六组依次需要 2、4、3、5、2、6 个座位。任何组都不可拆分或超出房间容量，D 组必须得到房间。向协调员简报你的分配决定及如何处理未满足的请求。",
+    "sessions": [
+      "先选两项熟练标准并完成自习室分配，再请 AI 反馈推理缺口。",
+      "标出哪些 AI 建议改变了决策简报，用相同标准给两个版本评分。",
+      "请 AI 设计一个具有新约束的等难排练场地案例，核实难度后不再求助，独立作答。",
+      "回应 AI 对任务可比性的质疑，用同伴的盲评分数论证一项有边界的成长结论。"
+    ],
+    "prompts": [
+      "检查学习者的初稿有无缺失容量证据或未解释的取舍。提两个诊断性问题，不要给出分配结果。",
+      "具体提出三条关于解释及未获安排小组处理方式的修改建议。所有分配决定和简报改写都交给作者。",
+      "设置一道平行排练题，四个场地容量不变，六个小组改名并重新排序，必须安排一个五人组。仅给变化后的数据和限制，不要提示或解答。",
+      "质疑成长结论，追问第二项任务是否更简单、评审能否看出尝试顺序。不要给样本评分或代写结论。"
+    ],
+    "outcome": "评估接受 AI 反馈后观察到的进步能否迁移到独立完成的分配简报。",
+    "artifact": "初稿、AI 辅助修订稿、独立迁移简报和盲评记录。",
+    "evidence": "同时展示独立初稿、迁移简报和 AI 修订日志，附盲评分数及手工复核容量和优先安排的记录。",
+    "rubric": [
+      "作品集标明初始样本、辅助修订稿和新的独立样本。",
+      "盲评者用相同标准评估两个独立样本，学习者将一项变化追溯到具体 AI 建议。",
+      "成长结论指出一种可能的干扰因素和一项明确的后续测试。"
+    ],
+    "cases": []
+  }
+}

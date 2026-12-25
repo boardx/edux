@@ -1,0 +1,131 @@
+{
+  "id": 22,
+  "hook": [
+    "Eight absences, one story?",
+    "八次缺席，只有一个原因吗？"
+  ],
+  "scene": [
+    "Eight of 20 bookings went unused. Only three absences were explained. A thought a full draft was required, B worked past the last bus, and C had solved the problem. What can you report?",
+    "20 次预约有 8 次未到，仅 3 次有当事人说明。A 以为必须写完初稿，B 下班时末班车已开走，C 已解决问题。你能报告什么？"
+  ],
+  "claim": [
+    "A reminder that partial drafts are welcome would have prevented all eight absences.",
+    "只要提醒学生可以带未完成的初稿，就能避免全部8次缺席。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Booking ledger",
+        "预约台账"
+      ],
+      "text": [
+        "Five of the eight missed bookings have no explanation from the student.",
+        "8次缺席中有5次缺少当事人说法。"
+      ],
+      "valid": true,
+      "why": [
+        "Three people explained their circumstances, leaving five of the eight cases unexplained.",
+        "已有3人说明情况，其余5次仍无解释。"
+      ]
+    },
+    {
+      "name": [
+        "Draft policy",
+        "初稿规定"
+      ],
+      "text": [
+        "A’s account establishes a college requirement for completed drafts.",
+        "A 的说法证明学院规定必须写完初稿。"
+      ],
+      "valid": false,
+      "why": [
+        "A reported a belief, and no actual college instruction has been quoted.",
+        "A 描述的是自己的理解，现有信息没有引用学院的实际规定。"
+      ]
+    },
+    {
+      "name": [
+        "Different obstacle",
+        "另一种障碍"
+      ],
+      "text": [
+        "B’s account raises a transport question worth investigating separately.",
+        "B 的经历提示交通问题值得单独调查。"
+      ],
+      "valid": true,
+      "why": [
+        "The shift ended after the last bus, a specific timing conflict a draft reminder would leave unchanged.",
+        "下班时间晚于末班车，提醒初稿要求解决不了这一时间冲突。"
+      ]
+    }
+  ],
+  "twist": [
+    "A remembers the tutor’s message as “Bring any work so far.” Which follow-up best investigates the mismatch?",
+    "A 回忆老师发的是“带上目前做好的部分”。怎样追问最能查明理解差异？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Ask why the tutor made the rule so strict.",
+        "询问老师为何把规定定得这么严。"
+      ],
+      "why": [
+        "This presumes both a rule and a strict intention before either has been established.",
+        "这个问法先认定有规定，而且老师有意严格要求，两点都没核实。"
+      ]
+    },
+    {
+      "text": [
+        "Ask if a reminder would have solved the problem.",
+        "询问提醒一下是否就能解决问题。"
+      ],
+      "why": [
+        "A hypothetical solution can distract from reconstructing how A interpreted the original message.",
+        "假设一种解决办法可能会让访谈偏离 A 当时如何理解原文。"
+      ]
+    },
+    {
+      "text": [
+        "Ask what happened between reading the message and missing the session.",
+        "请对方回忆读完消息到错过答疑之间发生了什么。"
+      ],
+      "why": [
+        "A sequence invites details about other influences without suggesting a cause or emotion.",
+        "按时间回顾能让对方补充其他影响因素，也不会暗示原因或情绪。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How would you preserve C’s different experience in a two-sentence report to the tutor?",
+    "给老师的报告只能写两句话，你会怎样保留 C 的不同经历？"
+  ],
+  "zh": {
+    "seed": "在虚构的 Marlin 学院，20个已预约的答疑时段中有8个无人出席。3位缺席者作了说明。A 说：“我以为得先写完初稿。”B 说：“我下班时末班车已经开走了。”C 说：“我解决了问题，但预约页面没有取消按钮。”报告初稿把全部8次缺席都归因于担心作业没写完。",
+    "sessions": [
+      "独立给三段话编码，用8个未使用的预约核查 AI 归纳的主题。",
+      "先找出自己写的诱导性问题，再与 AI 排练，找出问法暗示的答案。",
+      "用虚构发言者测试 AI 提议的访谈顺序，把获准记录的原话和建议解释分开写。",
+      "用发言者的更正质疑 AI 解读，为建议辩护并保留 C 这个例外。"
+    ],
+    "prompts": [
+      "分别为 A、B、C 标注简短障碍类别、对应原话和一个未知项。指出从个人看法跳到情绪原因的推断。",
+      "扮演持怀疑态度的访谈教练，指出每个拟议问题中的预设，提供一句关于周二的中性开场白，其他问题留给访谈者。",
+      "对照“带上目前做好的部分”和同学的习惯来检验提纲。指出一个有诱导性的追问和一个无法从角色卡推断的事实。",
+      "根据 A 的更正和 C 取消预约的困难审核拟议结论。询问其余5例若各有其他原因，哪项主张会失效，不要重写备忘录。"
+    ],
+    "outcome": "用发言者的更正核查 AI 对缺席原因的编码，并用中性追问修正一项发现。",
+    "artifact": "带批注的 AI 编码、访谈提纲、经许可的记录和更正后的发现备忘录",
+    "evidence": "展示初始编码、AI 标签和修订后的发现，附上发言者的更正原话和仍未解释的数量。",
+    "rubric": [
+      "写出3个围绕近期事件且不暗示解决方案的问题。",
+      "逐一对照引文核查 AI 主题，保留一个有冲突的说法。",
+      "展示发言者的更正怎样改变建议，并注明仍有5次缺席原因不明。"
+    ],
+    "cases": [
+      "Marlin 团队拟向 A 提三个问题：“严格的初稿要求让你紧张了吗？”“有提醒你就会来吗？”“你为什么不直接给老师发邮件？”发言者记得周二预约、周三读到一条消息、周四错过答疑。访谈者没有更多信息。",
+      "可用这张虚构的 A 角色卡代替自愿同伴访谈。A 周二网上预约。周三老师写道：“带上目前做好的部分。”一位同学后来说自己每次都会先写完初稿。A 以为人人都得这样，于是缺席。发言者允许记录消息和自己的猜测，但要求省略同学的个人信息。",
+      "两位读者审阅虚构的 A 案例。读者1写：“老师要求写完初稿。”读者2写：“A 推断必须写完初稿。”A 回复：“这是我的猜测。老师从没说要写完。”C 补充：“我能看到预约，但还是找不到释放时段的办法。”其余5次未解释的缺席依然没有回复。"
+    ]
+  }
+}

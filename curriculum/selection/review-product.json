@@ -1,0 +1,583 @@
+{
+  "sources": [
+    {
+      "name": "Scale AI · Product Manager, AI Applications",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751108005",
+      "finding": "岗位要求与使用者核实优先级、设定成功指标、界定评测集并审阅结果。工单数量与放行门槛是练习假设。"
+    },
+    {
+      "name": "Scale AI · Data Quality & Operations Lead, Gen AI",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4750929005",
+      "finding": "运营负责人需分配人手，在质检覆盖、成本与风险之间取舍，并调查缺陷成因。八次复核的额度由题目设定。"
+    },
+    {
+      "name": "GOV.UK · Analyse a research session",
+      "url": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
+      "finding": "先按原话或所见行为逐项记录，再归类并讨论发现。几段虚构陈述只能检验推理步骤，不能代表真实用户。"
+    },
+    {
+      "name": "GOV.UK · Using in-depth interviews",
+      "url": "https://www.gov.uk/service-manual/user-research/using-in-depth-interviews",
+      "finding": "开放中性的提问和针对细节的追问可澄清经历。模拟追问没有获得当事人确认的效力。"
+    },
+    {
+      "name": "GOV.UK · Managing user research data and participant privacy",
+      "url": "https://www.gov.uk/service-manual/user-research/managing-user-research-data-participant-privacy",
+      "finding": "只收集必要资料，明确谁能看到研究数据及获准用途。本练习仅借用最少收集和限定共享的做法，不作合规认定。"
+    },
+    {
+      "name": "OpenAI · Evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "finding": "评测应预设目标和指标，涵盖典型与边缘案例，用人工判断校准并在变更后复测。小规模模拟不能估计线上表现。"
+    },
+    {
+      "name": "Google · Thresholds and the confusion matrix",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/thresholding",
+      "finding": "阈值把分数转为动作，相等时的处理取决于实现。混淆矩阵须区分预测与事实，本题的转交分数由教学设定。"
+    },
+    {
+      "name": "scikit-learn · Tuning the decision threshold",
+      "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+      "finding": "决策阈值可以按业务指标选择，调参数据和最终测试应分开。只比较两个候选点无法证明全局最优。"
+    },
+    {
+      "name": "Google · Accuracy, recall, precision, and related metrics",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "finding": "指标选择要结合错误代价与类别占比。准确率相同仍须核对各类错误，具体单价需另外估计。"
+    },
+    {
+      "name": "Google SRE · Canarying releases",
+      "url": "https://sre.google/workbook/canarying-releases/",
+      "finding": "比较候选版本和对照版本的指标，偏差过大可暂停并回退。这里只演练决策逻辑，没有上线流量。"
+    },
+    {
+      "name": "Google SRE · Managing incidents",
+      "url": "https://sre.google/sre-book/managing-incidents/",
+      "finding": "响应中要分派协调和操作职责，维护最新记录并明确交接。教学案例中的人名、时刻和复核顺序由课程设定。"
+    }
+  ],
+  "courses": [
+    {
+      "id": 22,
+      "titleZh": "错派工单需求核查单",
+      "title": "Misrouted ticket research brief",
+      "rounds": [
+        {
+          "zh": "你是分流产品经理，只能先做一项改动。请在增加关键词和增加人工复核入口之间先选一项，写明哪条证据会让客服主管要求你重排。",
+          "en": "As routing PM, choose between extra keywords and a human review option. State what evidence would make the support lead ask you to reconsider.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿要重排需求却未交代决策人，现明确谁提出异议，尚未核实开发成本。",
+          "ref": 0
+        },
+        {
+          "zh": "给虚构访谈 A「发票错了却转给安装组」、B「连不上，被转去查账」各写一个标签。再让 AI 分别引原话标注，保留一处分歧或一致的依据。",
+          "en": "Label two fictional reports first. A says “My invoice was wrong but I got setup.” B says “I couldn't connect and got billing.” Ask AI to quote and label both. Justify one agreement or disagreement.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课会对照人工和模型编码，新增客服原话后可以重做比较，仍受两句短叙述限制。",
+          "ref": 5
+        },
+        {
+          "zh": "加入第三段 C「我既要改账单，又要修安装，系统只让我选一个」。用「提到账单就派财务」作对照，逐条标出该规则遗漏了哪些请求。",
+          "en": "Add C, “I needed billing and setup help but could only pick one.” Test the baseline of routing any billing mention to finance. List needs left unresolved in each account.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原练习给出访谈数量却没有共同对照，新规则暴露混合请求，未涵盖完整派单策略。",
+          "ref": 5
+        },
+        {
+          "zh": "把 A、B、C 各拆成原话、已知去向、未确认原因三栏。请同伴只靠原话圈出「网络中断」的证据，找不到就把它改标为推测。",
+          "en": "Separate quote, known destination and unconfirmed cause for A, B and C. Ask a peer to underline evidence of an outage. Label it a hypothesis if the quote falls short.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已要求逐条追溯，补入无法确认的故障原因以暴露过度推断，仍缺事件日志。",
+          "ref": 2
+        },
+        {
+          "zh": "模拟 B 补充「我登录不了，其他人都能进」。撤回不再成立的归类，改写「是不是系统故障」为中性追问，并写明等答复期间谁接单。",
+          "en": "B adds “I can't sign in but everyone else can.” Retract unsupported labels, replace “Was it an outage?” with a neutral follow-up and name who handles the case meanwhile.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿已有反例却缺临时接单动作，加入更正后的追问和转交，真实答复仍未知。",
+          "ref": 3
+        },
+        {
+          "zh": "给需求清单设两条过审条件。每条需求能定位到 A、B 或 C 的原话，且 C 的两项诉求都被保留。缺任一项就退回修改并标明缺口。",
+          "en": "Require a source quote for each need and both of C’s requests in the list. If either check fails, mark the gap and return the brief for revision.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿要求附原话，新增双诉求完整性检查，过审只代表记录可追溯。",
+          "ref": 2
+        },
+        {
+          "zh": "把初判、AI 标签、B 的更正、最终优先级依次编号。隐藏你的结论，让接手人凭前三列重排两项改动并记录第一处分歧。",
+          "en": "Number the initial codes, AI labels, B’s correction and final priorities. Hide your decision. Have a colleague rank the options from the first three columns and note the first disagreement.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "初稿缺少交接，新增重排练习可发现判断差异，暂未设计两位评审有分歧时的裁决流程。",
+          "ref": 2
+        },
+        {
+          "zh": "设定 C 只同意项目组阅读。另做展示版，移除 C 的原句和可识别细节，只注明有受限材料。列出谁能打开内部底稿。",
+          "en": "Assume only the project team may read C. Remove the quote and identifying details from a display copy. Flag restricted evidence and list who may open the internal notes.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有记录许可但缺分享范围，拆分内部与展示材料可核查权限设计，未实测访问控制。",
+          "ref": 4
+        },
+        {
+          "zh": "收到新话术「账单不是问题，升级以后装不上」。先预测关键词规则会派到哪组，再据否定词修订追问，说明它是否推翻先前优先级。",
+          "en": "Try “Billing is fine, but setup failed after the upgrade.” Predict the keyword route, rewrite the probe to respect the negation and decide whether to change priorities.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原有反例仍在访谈内，新话术单独检验否定表达，无法估计其出现频率。",
+          "ref": 3
+        },
+        {
+          "zh": "交一页需求建议，保留一个反例和一个未决问题。用一分钟回应「为何不直接多加关键词」，指出哪类新访谈能改变决定，并注明材料为虚构。",
+          "en": "Submit one page with a counterexample and an open question. In a minute, answer “Why not just add keywords?” Name evidence that could change the decision and label the material fictional.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有发现备忘录，改成面向产品评审的答辩后可观察取舍，尚未验证用户需求。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titleZh": "十六单分流对照测试",
+      "title": "Sixteen-ticket routing benchmark",
+      "rounds": [
+        {
+          "zh": "产品经理和客服值班长先约定试点条件。十二张明确单至少分对十一张，四张模糊单全转人工。写下谁可停用自动分流，封存约定。",
+          "en": "Agree a pilot rule as PM and support lead. Route at least 11 of 12 clear tickets correctly and hand off all four ambiguous tickets. Name who can halt automation and freeze the rule.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿提出漏转是否阻止试点，补入量化标准与停用人，尚未得到业务方确认。",
+          "ref": 0
+        },
+        {
+          "zh": "先写模型指令，只能返回安装、账单、中断或人工。用额外练习单「账单扣了两次」试跑，人工记录预期后再看 AI 结果。练习单不计分。",
+          "en": "Constrain the model to setup, billing, outage or human review. Predict a route for “Billed twice” before asking AI. Keep this rehearsal outside the scored set.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原来要求比较模型和规则，增加独立试跑与输出范围，单题不能验证稳定性。",
+          "ref": 5
+        },
+        {
+          "zh": "安装、账单、中断各编四单，再编两单信息不足、两单含两类诉求。随机编号，封存答案。按三个类名匹配，零类或多类转人工，另让 AI 盲分同批。",
+          "en": "Write four tickets per team, two underspecified and two with mixed needs. Randomize IDs and seal the key. Match team names, handing off zero or multiple matches. Run AI blind on the same 16.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有十八单样本但岗位题另用十六单，补足构成与关键词对照，人工编题可能偏易。",
+          "ref": 5
+        },
+        {
+          "zh": "按人工答案为行、合法预测为列填两张四乘四表。非法输出另列为失败，计入原组分母，不得记为正确转交。核对每种方法共十六单，请同伴从表格追到原单。",
+          "en": "Create a four-by-four table per method, keyed by expected and valid predicted routes. Log invalid outputs separately as failures in their original denominator, never successful handoffs. Reconcile all 16 cases per method. Trace a row with a peer.",
+          "was": 1,
+          "now": 1,
+          "why": "课堂已有混淆矩阵，新增四类坐标和逐单追查可减少错读，抽一单不能排除其余录入错。",
+          "ref": 6
+        },
+        {
+          "zh": "单独模拟模型对一张混合请求只回「看情况」。保留原结果，把非法输出记为失败并交值班长接手。修订输出约束后重试，勿覆盖首轮分数。",
+          "en": "In a separate drill, make the model return “It depends” for a mixed ticket. Log an invalid response and hand it to the duty lead. Tighten the output rule and retry without changing first-run scores.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿谈漏转却未处理无效标签，新增异常转交和复测，仍未模拟整批中断。",
+          "ref": 5
+        },
+        {
+          "zh": "分开计算各方法的明确单正确数和模糊单转交数。另造一例明确单全对但仅三次转交，按封存条件写出结论，禁止用总分代替两栏。",
+          "en": "Report correct clear routes and ambiguous handoffs separately for each method. Test a case with every clear route correct but only three handoffs. Apply both frozen checks.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原有总分讨论未明示双重门槛，新增只漏转一次的反例，十六单仍无法估算上线风险。",
+          "ref": 8
+        },
+        {
+          "zh": "交接打乱的题表、独立答案、规则、完整提示、模型版本、可见设置、日期和原始回复。请测试员按编号复算两栏，注明重跑与复算的差别。",
+          "en": "Share shuffled tickets, a separate key, rules, prompt, model version, available settings, date and raw replies. Have a tester rescore by ID and distinguish rescoring from rerunning.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课保留预测与标签，补足运行设置和独立复算步骤，重跑模型仍可能得到不同输出。",
+          "ref": 5
+        },
+        {
+          "zh": "检查交给模型的副本，只留随机编号和虚构工单正文。移除客户字段、正确去向与含部门名的文件名，核对评分人能单独取回答案表。",
+          "en": "Audit the model copy for random IDs and fictional text only. Remove customer fields, routes and revealing filenames. Verify the scorer retrieves the answer key separately.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有留出标签，增加文件名泄露和最少输入检查，尚未验证系统权限。",
+          "ref": 5
+        },
+        {
+          "zh": "另写「软件怎么装到新电脑」和「账单能开票吗，服务也断了」两题。先定去向，锁住原规则重测两种方法，另列新题，勿混入十六单。",
+          "en": "Add “How do I get this app on my new PC?” and “Can I get a billing receipt? Service is down too.” Set expected routes first. Test both frozen methods outside the 16-ticket score.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已测同义改写和混合请求，增加独立两题验证分流，仍不足以覆盖自然语言变体。",
+          "ref": 5
+        },
+        {
+          "zh": "提交一页对照报告和匿名逐单表。任选一次错派或另标一条模拟错派，向客服主管演示如何定位它，并答辩哪套方法值得继续小范围试验。",
+          "en": "Submit one comparison page and an anonymous case table. Trace a real test error or a clearly marked simulated miss for the support lead. Defend which method, if any, merits another trial.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿要求说明漏转后果，补入逐单演示和试点选择，无法据此承诺生产效果。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "titleZh": "分流试点发布答辩页",
+      "title": "Routing pilot release brief",
+      "rounds": [
+        {
+          "zh": "你主持分流上线评审。让产品经理签试点建议，客服主管掌握切回人工的决定权。预先写明两道门槛，明确单至少对十一张，模糊单四张全转。",
+          "en": "Chair a routing review. The PM recommends a pilot and the support lead controls rollback. Precommit to at least 11 correct clear routes and all four ambiguous handoffs.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿提出暂停问题却未分派签批和回退权，现可查责任归属，实际组织分工仍待核实。",
+          "ref": 0
+        },
+        {
+          "zh": "只给 AI 一句「两个方案各答对十六单中的十五单」，请它写一段支持试点的理由。你先列出两项缺失信息，再圈出回复中无从核实的前提。",
+          "en": "Tell AI only that each option gets 15 of 16 right. List two missing facts before reading its argument for a pilot. Mark any assumption unsupported by that total.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有 AI 上线论证，岗位初稿缺质询素材，限制输入能检验越界推断但不能预测真实回复。",
+          "ref": 5
+        },
+        {
+          "zh": "建十六行模拟表，前十二行明确、后四行模糊。规则 A 只漏转第十三单，模型 B 只错派第五单，其余全对。把两列初判逐行对齐。",
+          "en": "Build a simulated sheet with 12 clear rows followed by four ambiguous ones. Rule A misses only handoff 13. Model B misroutes only ticket 5. Align both runs row by row.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿只给总数，加入相同样本下两列错单位置，可复建同分反例，结果仍属模拟。",
+          "ref": 5
+        },
+        {
+          "zh": "分别画出两套方案的明确单正确率和模糊单转交率，两图都列分子和分母。请同伴每套各读两图中的一个分子，相加还原各自总分，再核对十六行原表。",
+          "en": "Chart both plans on each of two plots, one for correct clear routes and one for ambiguous handoffs. Label all fractions. Have a peer add both numerators per plan and verify both totals against the 16 rows.",
+          "was": 1,
+          "now": 1,
+          "why": "课堂已有分母核查和双图，增加从图反算总分，仍看不出错派后的真实损失。",
+          "ref": 8
+        },
+        {
+          "zh": "模拟试点次日又有一张模糊单被自动派走。画出客服主管暂停、人工接管、补测和重新审批的顺序，写清遗留工单由谁逐张检查。",
+          "en": "One ambiguous ticket is routed automatically on day two. Diagram suspension, manual takeover, retesting and reapproval. Specify who reviews each ticket left in the queue.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原练习只讨论何时暂停，补入待办清查和恢复顺序，尚未验证实际切换速度。",
+          "ref": 9
+        },
+        {
+          "zh": "把两张图逐项对照既定门槛。分别写出 A 和 B 能否进入受控试点，指出哪一项未过关。恢复前要求同批重测达标且新增漏转例已修复。",
+          "en": "Apply both criteria to A and B and name any failed check. For resumption, require a passing replay of the original set and a verified fix for the new miss.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有数值复测意识，新增分组准入及故障复测条件，无法排除未见错误。",
+          "ref": 9
+        },
+        {
+          "zh": "给评审人图表说明，写明行号范围、两条计数公式和门槛版本。让他在 A 的副本上把第十三单改成转人工，记录哪张图与哪项建议随之变化。",
+          "en": "Give reviewers row ranges, two counting formulas and a versioned rule. Have them change row 13 in a copy of A to a handoff. Log the chart and recommendation affected.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿交图未要求重算，单格改动可检验图表联动，仍依赖原数据质量。",
+          "ref": 5
+        },
+        {
+          "zh": "拆成对外图表和内部复盘表。前者仅留模拟分组计数，后者加错单号和复测状态。说明哪些角色可以改门槛，模型只读汇总，不可代签。",
+          "en": "Publish only simulated counts in the presentation copy. Keep failed IDs and retest status in a separate review sheet. Name who can change thresholds. AI sees aggregates and cannot sign.",
+          "was": 0,
+          "now": 0.5,
+          "why": "原稿缺少发布范围，新增两个版本和签批责任，目前只交权限说明，无法确认技术隔离。",
+          "ref": 4
+        },
+        {
+          "zh": "新增一张明确单和一张模糊单，只在扩展表里分析。先把原门槛换成比例并向上取整，再假设 B 两张都分对，解释是否仍有试点资格。",
+          "en": "Add one clear and one ambiguous ticket on a separate sheet. Convert both original criteria to proportions and round required counts up. Test whether B still qualifies if it gets both right.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿固定十六单，扩样后需要重新推导整数门槛，这一换算未验证统计把握度。",
+          "ref": 8
+        },
+        {
+          "zh": "用一页展示两图、负责人、试点范围及回退规则。面对「总分相同为何只放行一个」的质询，指到具体错单，并列出试点首日要监测的指标。",
+          "en": "Present the two charts, owner, pilot scope and rollback rule on one page. Defend different decisions at the same total score by pointing to individual cases. Name a day-one monitoring metric.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有设计答辩，新增逐单证据和首日观察项，尚无真实试点反馈。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titleZh": "同分错派成本决策表",
+      "title": "Cost of two routing errors",
+      "rounds": [
+        {
+          "zh": "替产品经理准备试点成本表，客服主管核准工时假设。把「十二张明确单至少对十一张，四张模糊单全转」写在表首，区分最低成本和试点资格。",
+          "en": "Build a pilot cost sheet for the PM. Support validates time assumptions. Require 11 clear hits and every ambiguous handoff. Separate the cheapest option from permission to pilot.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿要求给错误计价，现明确成本和放行的责任边界，假设尚无运营记录支撑。",
+          "ref": 0
+        },
+        {
+          "zh": "先写下你更担心的错误。让 AI 只根据「两套方案都对了十五单，共十六单」拟一段选型建议，标出它自行假设的错误类型或追问的缺失单价。",
+          "en": "Record which error worries you more. Ask AI to choose using only the two scores of 15 out of 16. Identify any invented error type or missing price it asks for.",
+          "was": 0.5,
+          "now": 1,
+          "why": "课堂有模型建议，岗位加练新增信息受限的选型任务，单次回复不能说明建议可靠性。",
+          "ref": 5
+        },
+        {
+          "zh": "画十二张明确单、四张模糊单的两行账。A 只漏转一张模糊单，B 只错派一张明确单。设前者多花五分钟、后者多花两分钟，正确件增量记零。",
+          "en": "Use 12 clear and four ambiguous tickets. A misses one handoff. B misroutes one clear ticket. Assume five extra minutes for a miss, two for a misroute and zero added time otherwise.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿缺可复算单价，现指定两笔增量工时，未计系统和日常人工开销。",
+          "ref": 8
+        },
+        {
+          "zh": "不用 AI，分别算两套的准确率、转交召回率与增量工时。明确单错派仍属分流错误，请同伴检查它有没有被误记成漏转人工。",
+          "en": "Compute accuracy, handoff recall and added minutes by hand. Have a peer check that a clear ticket sent to the wrong team counts as a routing error without becoming a missed handoff.",
+          "was": 1,
+          "now": 1,
+          "why": "原课可手算错误代价，加入错派与漏转的分类复核，未覆盖多次转派的累计代价。",
+          "ref": 8
+        },
+        {
+          "zh": "模拟收到一份把 B 的错派成本留空的表。先标出不能比较的项目，请主管补填假设，保留旧版和修订版，再检查把空白当零会夸大多少收益。",
+          "en": "Blank out B’s misroute cost. Mark comparisons on hold, request the assumed value from support and preserve both sheets. Quantify the false saving if the blank were treated as zero.",
+          "was": 0,
+          "now": 1,
+          "why": "初稿没有缺价处理，新增暂停和补数步骤，仍无法验证填入值是否符合实际。",
+          "ref": 1
+        },
+        {
+          "zh": "把漏转代价改成变量，保持普通错派两分钟。求两种成本相等时的值，再用一、二、五分钟逐一验证。即便 A 较省时，也要单列转交门槛。",
+          "en": "Vary the cost of a missed handoff while a misroute costs two minutes. Find the break-even point and check it at one, two and five minutes. Show A’s eligibility separately.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿已有平衡点，加入独立转交约束避免用便宜替代达标，临界值仅适用于所给频次。",
+          "ref": 8
+        },
+        {
+          "zh": "把两类单价做成可改的单元格，锁住错误次数，写明分钟单位。让同伴只改普通错派为六分钟，独立记录新的成本排序和未变的放行条件。",
+          "en": "Put both minute costs in editable cells and freeze error counts. Ask a colleague to change only the ordinary misroute cost to six minutes and record the new ranking and unchanged gate.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原有决策表能看结果，加入改单价的复做步骤可检验公式，尚未验证多人协同修改。",
+          "ref": 8
+        },
+        {
+          "zh": "为外部答辩复制一张只含汇总次数、假设单价和公式的表，删除工单正文与员工姓名。另写明谁可改内部费率、谁只读结果。",
+          "en": "Create a presentation sheet with aggregate counts, assumed rates and formulas only. Remove ticket text and staff names. List who may edit internal rates and who only reads results.",
+          "was": 0,
+          "now": 1,
+          "why": "原稿没有成本表的共享范围，拆分可见字段和编辑角色后可检查设计，仍需实际权限验证。",
+          "ref": 4
+        },
+        {
+          "zh": "恢复原单价。另设四批各十二张明确单和四张模糊单。A 只在第二批漏转一次，B 每批错派一张明确单。复算总工时和逐批资格，指出便宜方案在哪批失格。",
+          "en": "Restore rates. Each of four batches has 12 clear and four unclear cases. A misses one handoff in batch two. B misroutes one clear case per batch. Compare costs and batch eligibility.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿固定单批，扩成四批检验总成本与单批资格是否冲突，仍未考察模糊单占比变化。",
+          "ref": 8
+        },
+        {
+          "zh": "交一张含两种错误、三组单价和资格结论的表。请评审提出「改用最便宜方案」的异议，用一组反例作答，并说明需要哪条实际工时记录。",
+          "en": "Submit a sheet with two error types, three price scenarios and eligibility. Counter “Pick the cheapest” with one example. Specify which observed handling time would test your assumptions.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有口头解释，改成可被反例质询的选型表后能检验论证，尚无真实工时证据。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "titleZh": "转人工阈值复测备忘录",
+      "title": "Handoff threshold retest memo",
+      "rounds": [
+        {
+          "zh": "你负责选择自动分流阈值。与客服主管先定模拟准入线，十二张明确单至少十一张派对，四张模糊单全部转人工。指定谁有权因漏转暂停。",
+          "en": "As PM, agree with support on at least 11 of 12 correct clear routes and all four ambiguous handoffs. Record who can suspend the pilot after a missed handoff.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿已设双重门槛，补上暂停权限，仍缺真实队列的风险评估。",
+          "ref": 0
+        },
+        {
+          "zh": "告诉 AI 分数越高越需人工。让它分别按达到 0.5 和达到 0.8 时转交的规则判断 0.49、0.50、0.80，先手写自己的三组预期再对照。",
+          "en": "Higher scores mean more need for review. Predict how 0.49, 0.50 and 0.80 route at cutoffs 0.5 and 0.8. Ask AI to apply both inclusive cutoffs. Compare each pair.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已有阈值等号练习，补上略低于边界的分值，尚未检验浮点实现。",
+          "ref": 6
+        },
+        {
+          "zh": "明确单十一张为 0.2、一张为 0.5，自动去向均正确。模糊单为 0.6、0.8、0.9、0.95。仅发打乱的编号和分数，让 AI 按两阈值分流并封存，基线为 0.8。",
+          "en": "Use eleven clear cases at 0.2 and one at 0.5, all with correct automatic destinations. Use ambiguous scores of 0.6, 0.8, 0.9 and 0.95. Send AI only shuffled IDs and scores. Lock both predictions with 0.8 as baseline.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿没有工单分值，新增固定分布可复算两套规则，未模拟部门间错派。",
+          "ref": 6
+        },
+        {
+          "zh": "以模糊为实际正类，转人工为预测正类。先按规则手填两张混淆矩阵。请同伴将封存预测按编号接回真值，核对每表十六单、实际正类四单，圈出等号影响的单。",
+          "en": "Treat ambiguity as the actual positive and handoff as the predicted positive. Compute two matrices by hand. A peer joins locked AI predictions to labels by ID. Compare matrices, verify 16 cases and four positives each and mark boundary cases.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已独立重建矩阵，补入实际正类核查能发现坐标颠倒，不能发现错误标签。",
+          "ref": 6
+        },
+        {
+          "zh": "在计分表外模拟一单分数为空。写出人工接手路径，恢复评分后填回 0.8，验证两个阈值下都只交接一次，留下异常和恢复两条日志。",
+          "en": "Outside the scored set, simulate a missing score. Assign manual review, restore a score of 0.8 and check for duplicate handoffs under both cutoffs. Log the failure and recovery.",
+          "was": 0,
+          "now": 1,
+          "why": "初稿只有数字分数，新增缺分时的转交和恢复检查，尚未演练并发重试。",
+          "ref": 10
+        },
+        {
+          "zh": "逐项检验两套阈值的明确单命中数和模糊单转交数。找出各自唯一的错误，解释两者总分相同时为何只能推荐一套。先锁定建议再看新样本。",
+          "en": "Check clear hits and ambiguous handoffs at each cutoff. Locate each sole error and justify which equal-scoring option qualifies. Freeze your recommendation before the new batch.",
+          "was": 1,
+          "now": 1,
+          "why": "原稿已有漏转否决规则，补入另一种同分错误，仍只比较两个候选点。",
+          "ref": 7
+        },
+        {
+          "zh": "交接表保留分数原值、真实标签、比较符和动作。让同伴在副本中把「大于等于」改成「大于」，仅重算 0.5 阈值，指出变化的行并恢复原式。",
+          "en": "Share raw scores, labels, operators and actions. In a copy, change the 0.5 rule from inclusive to strictly greater. Ask a peer to identify changed rows and restore the original.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿有矩阵但缺公式核查，比较符复测可暴露实现差异，仍未审核生产代码。",
+          "ref": 6
+        },
+        {
+          "zh": "给打分脚本的输入只留随机单号与模拟分数，把实际标签单独交给评审。用一行示例说明为什么模型输入里不能出现「应转人工」字段。",
+          "en": "Give the decision script random IDs and simulated scores only. Keep true labels with the reviewer. Show one row explaining how an expected-handoff field would leak the answer.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "原课区分新样本，加入标签隔离示例，但未逐行核对其他字段是否也泄露答案。",
+          "ref": 5
+        },
+        {
+          "zh": "保持所选阈值不变，另测三张明确单 0.1、0.3、0.45 和一张模糊单 0.49。解释出现的漏转，另提改进假设，禁止回填原成绩。",
+          "en": "Hold the chosen cutoff fixed. Test clear scores 0.1, 0.3 and 0.45 with one ambiguous score of 0.49. Explain the missed handoff and propose a change without rewriting old scores.",
+          "was": 1,
+          "now": 1,
+          "why": "原课有留出测试，补入边界下方的故障例可推翻原建议，四单不能估算总体漏转率。",
+          "ref": 7
+        },
+        {
+          "zh": "在一页备忘录并列原十六单和新四单的结果。回应「再降一次阈值就能上线吗」，列明暂停决定、下一批要收集的临界分数和独立复测人。",
+          "en": "Show the original 16 and the four new cases separately. Answer “Can we just lower the cutoff and launch?” State your hold decision, boundary cases needed and independent retest owner.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原有备忘录重在选择阈值，新增反例后的决策答辩，复测人尚未实际执行下一轮。",
+          "ref": 0
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "titleZh": "替补复核与双渠道放行日志",
+      "title": "Backup review and release log",
+      "rounds": [
+        {
+          "zh": "模拟早班由 Sam 起草，Lou 主审，Ren 放行。Lou 缺席，Inez 十点一刻接班。写明谁能暂停邮件和聊天队列，谁不能自批。",
+          "en": "Assign Sam to draft, Lou to review and Ren to release. Inez covers Lou’s absence from a quarter past ten. Name who can hold email and chat and rule out self-approval.",
+          "was": 1,
+          "now": 1,
+          "why": "原课已分配替补，新增双渠道暂停权限，排班仍是虚构情境。",
+          "ref": 10
+        },
+        {
+          "zh": "模拟政策只允许人工审核退款。请 AI 把 R2 旧稿「退款已经到账」改成待审通知，记为第二版。Sam 只拟稿，Inez 独立检查，禁止模型代签。",
+          "en": "Policy permits staff review of refunds only. Ask AI to replace R2’s old “Refund issued” with a pending-review notice as version two. Sam drafts, Inez verifies and AI cannot approve.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿提及旧稿，补入具体越权句和人工分工，未验证真实审批工具。",
+          "ref": 5
+        },
+        {
+          "zh": "模拟退款 R1 至 R4 均待审。常规 N1 至 N16 指向帮助页，N8 链接失效。只查四份退款和 N4、N8、N12、N16。",
+          "en": "Build a 20-row mock queue. R1 to R4 await refund review. N1 to N16 link to help except for a broken link in N8. Review only the four refunds and N4, N8, N12 and N16.",
+          "was": 0.5,
+          "now": 1,
+          "why": "初稿有八次额度和四份退款，补齐抽查编号与已知异常，固定抽样仍会漏检。",
+          "ref": 1
+        },
+        {
+          "zh": "Inez 先以退款政策和有效链接清单为准，逐项核对选中八份的最新版本。记录 R2 的准确措辞和 N8 的错误，未抽中的十二份一律标为未查。",
+          "en": "Inez checks the latest eight selected drafts against the refund rule and valid link list. Quote the reviewed R2 text, record N8’s defect and mark all 12 unselected drafts unchecked.",
+          "was": 1,
+          "now": 1,
+          "why": "课堂已有逐项核对，增加未查状态可防止整批误报通过，无法判定余下十二份质量。",
+          "ref": 1
+        },
+        {
+          "zh": "模拟邮件队列在十点二十分又排入 R2 第一版。按版本号拦截，暂停两个渠道，记录清除旧稿和恢复已审版本的时刻。不得借机增加复核名额。",
+          "en": "At twenty past ten, email requeues R2 version one. Block it by version ID and pause both channels. Log removal and restoration of the reviewed version without spending another content review.",
+          "was": 1,
+          "now": 1,
+          "why": "原稿已要求旧稿插队，新增按版本拦截的操作顺序，未覆盖渠道缓存失效。",
+          "ref": 9
+        },
+        {
+          "zh": "设置放行条件。仅当 R2 两个预览都匹配替补签过的版本且无退款承诺时，Ren 才登记恢复时间。有缺陷的 N8 留待下批复核，未查件不得标为通过。",
+          "en": "Ren records resumption only if both R2 previews match the backup’s approved version and contain no refund promise. Hold N8 for a later review. Do not mark unchecked items as passed.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原稿有恢复时间但缺逐件门槛，增加隔离与双渠道核对，下一批仍需处理遗留项。",
+          "ref": 9
+        },
+        {
+          "zh": "让下一班按时间、渠道、稿号、版本、签批角色和动作重建 R2 的状态。请接班人复述最后一次暂停原因和 N8 的待办，记录其确认时间。",
+          "en": "Give the next shift time, channel, draft ID, version, approval role and action for each R2 event. Ask for the last hold reason and N8’s pending task. Log handoff acknowledgement.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课记录恢复路径，增加接班复述验证日志是否可读，未在真实班次试用。",
+          "ref": 10
+        },
+        {
+          "zh": "检查展示副本，只留模拟稿号、渠道、版本、时间、岗位和动作。删除姓名、联系方式及退款金额。列出起草与复核角色各能修改的字段。",
+          "en": "Keep only fictional draft IDs, channels, versions, times, roles and actions for display. Drop names, contacts and amounts. List fields each drafting or review role may edit.",
+          "was": 0.5,
+          "now": 0.5,
+          "why": "原章程区分审批角色，新增最少共享字段，但还没有测试非复核人试图修改时系统会如何响应。",
+          "ref": 4
+        },
+        {
+          "zh": "另做桌面演练。Inez 也缺席，Lou 十一点才回来。不能让 Sam 兼任主审。推演两条队列最早何时可以重新核验，说明原恢复时间为何失效。",
+          "en": "Run a separate drill with Inez absent too and Lou back at 11 am. Sam cannot review. Determine when both queues could first be rechecked and why the original resumption time no longer holds.",
+          "was": 0.5,
+          "now": 1,
+          "why": "课堂只测试单人缺席，加入双人缺席可检验无替补情形，仍未覆盖长时间中断。",
+          "ref": 10
+        },
+        {
+          "zh": "用双渠道时间线和八次复核表答辩，解释为何 R2 可以单独恢复而整批仍须暂缓。标出 N8 的下一责任人和复核期限，不把模拟签批写成真实授权。",
+          "en": "Defend resuming R2 while holding the batch using both channel timelines and the eight-review sheet. Give N8 an owner and deadline. Label every approval as simulated.",
+          "was": 0.5,
+          "now": 1,
+          "why": "原课有发布日志，新增局部恢复与整批暂缓的答辩，不能据此证明管理实绩。",
+          "ref": 1
+        }
+      ]
+    }
+  ]
+}

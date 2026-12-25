@@ -1,0 +1,663 @@
+{
+  "id": 12,
+  "comparator": {
+    "name": "Introduction to Systematic Review and Meta-Analysis · Johns Hopkins University, Coursera",
+    "url": "https://www.coursera.org/learn/systematic-review",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Johns Hopkins spans question formation through meta-analysis. We rehearse retrieval and screening only, using a small index for a shorter repeatable exercise.",
+      "约翰斯·霍普金斯课程从提问讲到荟萃分析。这里用小型索引反复练习检索和筛选，因而更短。"
+    ]
+  },
+  "project": [
+    "Submit two AI search strings, your hand-labeled six-title key and dated runs on the 13-title index. Reconcile exclusions, page changes and true misses.",
+    "提交两条 AI 检索式、六标题人工答案、十三标题索引的带日期检索结果，核对排除项、换页和真漏检。"
+  ],
+  "projectMinutes": 36,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "Define the eligible reader",
+        "确定目标人群"
+      ],
+      "goal": [
+        "Find university first-year students receiving peer feedback on writing. Titles fully describe these fictional studies.",
+        "查找大学一年级学生接受同伴写作反馈的研究。虚构标题已包含所有资格信息。"
+      ],
+      "task": [
+        "Select eligible studies before asking AI.",
+        "请求 AI 前选出合格研究。"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Which three conditions must all hold?",
+        "哪三个条件必须同时满足？"
+      ],
+      "why": [
+        "Only first-year peer work on writing qualifies. Including teacher review would change the feedback provider.",
+        "只纳入大学一年级同伴评写作。纳入教师评阅会改变反馈者。"
+      ],
+      "transfer": [
+        "Should an unspecified year trigger exclusion or review?",
+        "缺年级的标题应排除还是复核？"
+      ],
+      "source": {
+        "name": "Johns Hopkins University · Systematic reviews",
+        "url": "https://www.coursera.org/learn/systematic-review",
+        "finding": [
+          "The course separates formulation of the research question and eligibility criteria from finding evidence.",
+          "课程将界定研究问题和纳排标准与检索证据分开。"
+        ]
+      },
+      "items": [
+        [
+          "University freshmen peer-review essays",
+          "大学新生互评文章"
+        ],
+        [
+          "Teachers review freshman essays",
+          "教师评阅大学新生文章"
+        ],
+        [
+          "First-year undergraduates give classmates feedback on writing",
+          "大一学生给同学提供写作反馈"
+        ],
+        [
+          "Final-year students review essays",
+          "毕业年级学生互评文章"
+        ],
+        [
+          "First-year students review speeches",
+          "大一学生互评演讲"
+        ]
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "title": [
+        "Build concept groups",
+        "建立概念组"
+      ],
+      "goal": [
+        "Your paper index treats words literally. AI proposes alternatives for provider, task, year and setting.",
+        "纸面索引逐字匹配。AI 为反馈者、任务、年级和环境提出替代用词。"
+      ],
+      "task": [
+        "Match each expression to its concept.",
+        "把表达与概念配对。"
+      ],
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "hint": [
+        "Which term describes a document?",
+        "哪项描述文稿？"
+      ],
+      "why": [
+        "Essays denote the task and freshmen denote year. Interchanging them misgroups synonyms and drops valid titles.",
+        "文章代表任务，新生代表年级。放错组会漏掉合格标题。"
+      ],
+      "transfer": [
+        "Which local synonym would a bilingual index need?",
+        "双语索引应补哪个本地同义词？"
+      ],
+      "source": {
+        "name": "Cornell University Library · Finding primary literature",
+        "url": "https://guides.library.cornell.edu/biog1500/find",
+        "finding": [
+          "Boolean operators tell a database how to connect terms. OR groups alternatives and AND requires combined concepts.",
+          "布尔运算符指定词间关系，OR 合并同义选项，AND 要求概念同时出现。"
+        ]
+      },
+      "items": [
+        [
+          "classmate",
+          "同学"
+        ],
+        [
+          "essays",
+          "文章"
+        ],
+        [
+          "first-year",
+          "一年级"
+        ],
+        [
+          "university",
+          "大学"
+        ]
+      ],
+      "targets": [
+        [
+          "Task",
+          "任务"
+        ],
+        [
+          "Year",
+          "年级"
+        ],
+        [
+          "Setting",
+          "环境"
+        ],
+        [
+          "Provider",
+          "反馈者"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Rewrite a brittle query",
+        "改写脆弱的检索式"
+      ],
+      "goal": [
+        "The titles are “Peer feedback on writing” and “Peer review of essays”. Match both, requiring a peer-feedback phrase and a writing term.",
+        "有两个标题：“同伴反馈 写作”和“同伴评阅 文章”。要命中两题，每次必须同时匹配同伴反馈类短语和写作类词语。"
+      ],
+      "task": [
+        "Choose a query covering both while enforcing both concepts.",
+        "选覆盖两题且同时要求两类概念的检索式。"
+      ],
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Which operators broaden within groups and restrict across groups?",
+        "怎样组内扩展、组间收紧？"
+      ],
+      "why": [
+        "Group alternatives with OR and join concepts with AND. A single OR chain admits titles mentioning only essays.",
+        "同义词用 OR，概念间用 AND。全用 OR 会混入只提文章的标题。"
+      ],
+      "transfer": [
+        "Which irrelevant title would expose a weak query?",
+        "哪个无关标题能暴露检索式缺陷？"
+      ],
+      "source": {
+        "name": "AutoBool · EACL 2026",
+        "url": "https://aclanthology.org/2026.eacl-long.68/",
+        "finding": [
+          "AutoBool optimizes generated Boolean queries against retrieval metrics without requiring ideal reference queries.",
+          "AutoBool 根据检索指标优化生成的布尔检索式，无需标准检索式。"
+        ]
+      },
+      "items": [
+        [
+          "All four phrases with AND",
+          "四词全用 AND"
+        ],
+        [
+          "(“peer feedback” OR “peer review”) AND (writing OR essays)",
+          "（同伴反馈 OR 同伴评阅）AND（写作 OR 文章）"
+        ],
+        [
+          "All four terms with OR",
+          "四词全用 OR"
+        ]
+      ],
+      "effects": [
+        [
+          "Neither title contains all four terms.",
+          "两题均未包含全部四词。"
+        ],
+        [
+          "Both titles meet both concept groups.",
+          "两题均满足两组概念。"
+        ],
+        [
+          "A writing-only title can enter.",
+          "仅谈写作的标题也会进入。"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Score precision",
+        "计算查准率"
+      ],
+      "goal": [
+        "The human key is A, B and F. The baseline search returns A and C. Precision counts eligible hits divided by all hits.",
+        "人工答案为 A、B、F。基线命中 A、C。查准率是合格命中数除以全部命中数。"
+      ],
+      "task": [
+        "Set baseline precision as a percentage.",
+        "设定基线查准率百分比。"
+      ],
+      "answer": [
+        50
+      ],
+      "hint": [
+        "Which count belongs below the line?",
+        "该用哪个数作分母？"
+      ],
+      "why": [
+        "Only A qualifies, so 1 ÷ 2 = 50%. Using all three eligible records would instead measure recall.",
+        "只有 A 合格，1 ÷ 2 = 50%。用全部三条合格记录作分母算的是召回率。"
+      ],
+      "transfer": [
+        "What if B is added without another false hit?",
+        "只增加 B 且不新增误检会怎样？"
+      ],
+      "source": {
+        "name": "Precision of healthcare systematic review searches",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26061680/",
+        "finding": [
+          "Researchers could calculate precision for 94 reviews, using included studies relative to unique retrievals.",
+          "研究者用纳入研究相对去重检索结果的比例，为 94 份综述计算了查准率。"
+        ]
+      },
+      "range": [
+        0,
+        100,
+        33
+      ],
+      "unit": [
+        "percent",
+        "百分比"
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 6,
+      "title": [
+        "Resolve screening disputes",
+        "解决筛选分歧"
+      ],
+      "goal": [
+        "Two reviewers disagree on one title. The workflow requires fixed criteria, independent labels, comparison, adjudication of conflicts and recording the final rationale.",
+        "两名评审对一个标题有分歧。流程要求先锁定规则，独立判断后再比较，将分歧交给裁决者，最后保存裁决理由。"
+      ],
+      "task": [
+        "Arrange the screening workflow.",
+        "排列筛选流程。"
+      ],
+      "answer": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "When does a disagreement become visible?",
+        "何时才看得出分歧？"
+      ],
+      "why": [
+        "Independent labels must precede comparison. Early discussion erases evidence of separate judgments.",
+        "先独立标记再比较。提前讨论会失去独立判断的证据。"
+      ],
+      "transfer": [
+        "How should the team handle translated titles?",
+        "团队怎样处理翻译后的标题？"
+      ],
+      "source": {
+        "name": "Cochrane Handbook · Selecting studies",
+        "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+        "finding": [
+          "Cochrane calls for independent reviewers when making final eligibility determinations for potentially eligible studies.",
+          "Cochrane 要求对可能合格的研究进行最终纳入判断时由独立评审者把关。"
+        ]
+      },
+      "items": [
+        [
+          "Compare labels",
+          "比较标签"
+        ],
+        [
+          "Save adjudication reasons",
+          "保存裁决理由"
+        ],
+        [
+          "Freeze criteria",
+          "锁定标准"
+        ],
+        [
+          "Resolve disagreements",
+          "处理分歧"
+        ],
+        [
+          "Label independently",
+          "独立标记"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "title": [
+        "Page or deletion?",
+        "换页还是删除？"
+      ],
+      "goal": [
+        "Our fictional index returns 01–12 both times. Ten per page. Sorting changes from ascending to descending. AI says 01 and 02 vanished.",
+        "模拟索引两次都命中 01 至 12，每页十条，从升序改为降序。AI 说 01 和 02 消失了。"
+      ],
+      "task": [
+        "Choose the immediate check.",
+        "选首要核查动作。"
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Where does the descending first page end?",
+        "降序首页到几号结束？"
+      ],
+      "why": [
+        "Descending order shows 12 through 03 first. Removing 01 and 02 mistakes a page transition for loss.",
+        "降序首页为 12 至 03。剔除 01、02 会把换页误当丢失。"
+      ],
+      "transfer": [
+        "Which setting belongs in every rerun log?",
+        "每次复跑日志都应保留哪个设置？"
+      ],
+      "source": {
+        "name": "National Library of Medicine · PubMed Help",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/help/",
+        "finding": [
+          "PubMed documents ten initial records per page and Best Match sorting. Our toy index uses numeric sorting instead.",
+          "PubMed 文档说明初始每页十条，按最佳匹配排序。本模拟索引用编号排序。"
+        ]
+      },
+      "items": [
+        [
+          "Exclude both IDs",
+          "排除两条"
+        ],
+        [
+          "Expand the query first",
+          "先扩写检索式"
+        ],
+        [
+          "Compare both complete ID lists",
+          "比较两次完整编号表"
+        ]
+      ],
+      "effects": [
+        [
+          "Two valid hits disappear from your log.",
+          "两条真实命中会从日志消失。"
+        ],
+        [
+          "The new query changes the set under review.",
+          "新检索式改变了待查集合。"
+        ],
+        [
+          "Both page boundaries and losses can be tested.",
+          "既能检查换页也能发现丢失。"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Count across pages",
+        "跨页计数"
+      ],
+      "goal": [
+        "On the ascending page, seven of ten hits qualify. Of records 11 and 12 only 11 qualifies. Reversing order keeps all IDs.",
+        "升序首页十条中七条合格。11、12 中仅 11 合格。倒序保留全部编号。"
+      ],
+      "task": [
+        "Set the total eligible records across both pages.",
+        "设置两页合计合格数。"
+      ],
+      "answer": [
+        8
+      ],
+      "hint": [
+        "How many eligible hits sit below the original cutoff?",
+        "原首页以外还有多少条合格？"
+      ],
+      "why": [
+        "7 + 1 = 8. Reporting only the reversed first page could undercount eligible records.",
+        "7 + 1 = 8。只报倒序首页可能低估合格数。"
+      ],
+      "transfer": [
+        "How would you account for excluded studies?",
+        "怎样记录被排除的研究？"
+      ],
+      "source": {
+        "name": "PRISMA · 2020 Flow Diagram",
+        "url": "https://www.prisma-statement.org/prisma-2020-flow-diagram",
+        "finding": [
+          "PRISMA flow diagrams track counts identified, included and excluded, alongside reasons for exclusion.",
+          "PRISMA 流程图追踪识别、纳入、排除的数量与排除理由。"
+        ]
+      },
+      "range": [
+        0,
+        12,
+        6
+      ],
+      "unit": [
+        "records",
+        "条记录"
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Separate reports from studies",
+        "区分报告与研究"
+      ],
+      "goal": [
+        "A is a Port abstract. B explicitly corrects A. C covers a separate Hill cohort. D lacks site and date.",
+        "A 为港口校区摘要。B 明确更正 A。C 来自独立的山丘组。D 缺地点和日期。"
+      ],
+      "task": [
+        "Match each report to its status.",
+        "匹配报告状态。"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Which documents explicitly refer to each other?",
+        "哪些文档有明确引用关系？"
+      ],
+      "why": [
+        "A and B describe one study. C is distinct and D needs verification. Counting B again inflates the total.",
+        "A、B 属同一研究。C 独立，D 待查。重复计入 B 会夸大总数。"
+      ],
+      "transfer": [
+        "What evidence would resolve D?",
+        "哪些证据能判定 D？"
+      ],
+      "source": {
+        "name": "Cochrane Handbook · Collecting data",
+        "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+        "finding": [
+          "Cochrane distinguishes underlying studies from reports and calls for linking related reports.",
+          "Cochrane 区分研究本身与报告，要求关联同一研究的相关报告。"
+        ]
+      },
+      "items": [
+        [
+          "A original abstract",
+          "A 原始摘要"
+        ],
+        [
+          "B linked update",
+          "B 关联更新"
+        ],
+        [
+          "C Hill sample",
+          "C 山丘样本"
+        ],
+        [
+          "D fragment",
+          "D 片段"
+        ]
+      ],
+      "targets": [
+        [
+          "Separate cohort",
+          "独立组"
+        ],
+        [
+          "Original Port report",
+          "港口原报告"
+        ],
+        [
+          "Unresolved identity",
+          "身份待查"
+        ],
+        [
+          "Correction linked to A",
+          "关联 A 的更正"
+        ]
+      ]
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "Send a reproducible log",
+        "交付可复现日志"
+      ],
+      "goal": [
+        "Another library needs to reconstruct the exact run, including interface, scope and ranking. No reader names are needed.",
+        "另一图书馆要复现原检索，包括界面、范围和排序，无需读者姓名。"
+      ],
+      "task": [
+        "Choose operational fields that determine the rerun.",
+        "选择影响复跑的操作字段。"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "hint": [
+        "Which values can change the results or order?",
+        "哪些值能改变结果或次序？"
+      ],
+      "why": [
+        "Service, date, syntax and settings define the run. Initials cannot replace missing filters.",
+        "平台、日期、语法和设置定义检索。姓名缩写不能补上缺失的过滤条件。"
+      ],
+      "transfer": [
+        "How will you archive a later correction?",
+        "后续修订怎样归档？"
+      ],
+      "source": {
+        "name": "PRISMA-S · Search reporting checklist",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33499930/",
+        "finding": [
+          "PRISMA-S offers 16 reporting items to improve the reproducibility of literature searches.",
+          "PRISMA-S 提供 16 项报告条目，以提高文献检索的可复现性。"
+        ]
+      },
+      "items": [
+        [
+          "Service and date",
+          "平台与日期"
+        ],
+        [
+          "Exact query and fields",
+          "完整检索式及字段"
+        ],
+        [
+          "Reader initials",
+          "读者姓名缩写"
+        ],
+        [
+          "Filters and sort",
+          "过滤与排序"
+        ],
+        [
+          "Editor’s preferred finding",
+          "编辑期待的结论"
+        ]
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 6,
+      "title": [
+        "Reopen the search",
+        "重启检索"
+      ],
+      "goal": [
+        "Preserve the baseline before updating. Export the dated rerun before computing an ID difference and explain the difference last.",
+        "更新前保存基线。先导出带日期的复跑结果，再计算编号差异，最后解释差异。"
+      ],
+      "task": [
+        "Order the handoff to a second team.",
+        "排列交接给第二组的步骤。"
+      ],
+      "answer": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "hint": [
+        "What comparison disappears if you overwrite the original?",
+        "覆盖原件后无法做哪项比较？"
+      ],
+      "why": [
+        "Freeze, rerun, export, compare and explain. Skipping the snapshot makes later drift hard to identify.",
+        "封存、复跑、导出、比较、解释。跳过快照会让后续变化难以识别。"
+      ],
+      "transfer": [
+        "Which difference should trigger a fresh evidence review?",
+        "什么差异需要重新审阅证据？"
+      ],
+      "source": {
+        "name": "PRISMA 2020 · Expanded checklist",
+        "url": "https://www.prisma-statement.org/s/PRISMA_2020_expanded_checklist-yc78.pdf#page=2",
+        "finding": [
+          "The expanded checklist requests the sources consulted and the last search date for each source.",
+          "扩展清单要求注明查询过的来源及逐项最近检索日期。"
+        ]
+      },
+      "items": [
+        [
+          "Compute changed IDs",
+          "计算编号差异"
+        ],
+        [
+          "Explain exclusions and rank shifts",
+          "解释排除及名次变化"
+        ],
+        [
+          "Freeze baseline log",
+          "封存基线日志"
+        ],
+        [
+          "Rerun recorded query",
+          "复跑记录的检索式"
+        ],
+        [
+          "Export dated rerun",
+          "导出带日期的结果"
+        ]
+      ]
+    }
+  ]
+}

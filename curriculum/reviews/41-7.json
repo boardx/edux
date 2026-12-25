@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "我能分别处理通知遗漏和七天回忆测验，但从第 5 项到第 6 项切换时缺少一句说明，容易把提示覆盖率当作学生保持率。",
+  "source": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf#page=40",
+  "finding": "IES 建议在已有基础之后提出深层解释问题。两个相同分母的指标要靠解释对象来区分。",
+  "change": "在中点和作品前插入解释问题，要求分别记录提示覆盖和读者回忆。",
+  "check": "第 5 项连接顺序假设，第 10 项明确交付两类证据。",
+  "next": "学生会怎样组织这两类记录以便他人复核？",
+  "patch": {
+    "bridge": [
+      [
+        "Predict one fact a cue could make more memorable and one it might displace. How will switching order help you test that prediction?",
+        "预测提示可能增强哪项记忆，又可能挤掉哪项。调换顺序怎样检验预测？"
+      ],
+      [
+        "Separate two scores. Coverage audits the cue. Recall tests the reader without it. Carry both to the project and flag missed deadlines separately.",
+        "分开两个分数。覆盖率审核提示，闭卷回忆检验读者。两者都写入作品，另列期限错漏。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 9,
+        "transfer": [
+          "If a cue invents a date and a reader repeats it, what do you log once for the cue and once for recall?",
+          "提示捏造日期，读者照样写错。你要分别在提示核查和回忆记录中记下什么？"
+        ]
+      }
+    ]
+  }
+}

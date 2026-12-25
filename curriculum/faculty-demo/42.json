@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read a venue price sheet and compare capacities, access descriptions and time-stamped quotes.",
+    "能读场地价目表，比较座位数、通行说明和带时间的报价。"
+  ],
+  "outcomes": [
+    [
+      "Seal a choice for 56 guests before viewing AI advice and check all three rooms against three mandatory conditions.",
+      "查看 AI 建议前封存 56 人的初选，按三项硬条件核查三个场地。"
+    ],
+    [
+      "Recompute the proposed saving and spare seats, then identify the first time a written Sky discount could support a decision.",
+      "复算所称节省额和余座，指出首次可依据 Sky 书面折扣作决定的时间。"
+    ],
+    [
+      "Decide for 69 guests and separately test the effect of a 71st guest and a mandatory $5 fee.",
+      "为 69 人作决定，分别检验第 71 位来宾和 5 美元必收费的影响。"
+    ]
+  ],
+  "standard": [
+    "Show Cedar for 56, a pause at 61 and the 11:15 Sky quote. At 12:30, record the 13:00 expiry, one spare seat and $2 headroom. Give an action for each failed limit.",
+    "日志列出 56 人选 Cedar、61 人暂停及 11:15 的 Sky 报价。12:30 记明报价 13:00 到期、余 1 座及 2 美元预算。分别提出超员和超支的应对办法。"
+  ],
+  "boundary": [
+    "AI may pitch a venue and raise objections. You date your first choice, verify the evidence available at each point and authorize any revision yourself.",
+    "AI 可推介场地并提出质疑。你须注明初选时间，核实每个时点已有的证据，自行决定是否修订。"
+  ],
+  "transfer": [
+    "In a week, a coach operator quotes a low fare with a pending boarding fee. What fee or passenger count would reverse your choice, and what proof is needed?",
+    "一周后，包车公司报价较低，但上车附加费待定。费用或人数达到多少会推翻你的选择？还需要什么凭据？"
+  ],
+  "evidence": {
+    "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+    "title": "HM Treasury · The Green Book 2026, Longlist appraisal",
+    "finding": [
+      "The Green Book screens options against objectives and critical success factors, including affordability. Separate required conditions from preferences before comparing prices.",
+      "《绿皮书》按目标和关键成功因素筛选方案，其中包括可负担性。比较价格前先区分硬条件和偏好。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "AI calls a $220 quote a bargain. The team’s cap remains $180, and the room otherwise qualifies. Choose the response that keeps negotiations within authority.",
+        "AI 称 220 美元报价很划算。团队上限仍是 180 美元，房间其余条件合格。 选出能在授权范围内继续谈判的回应。"
+      ],
+      "options": [
+        [
+          "Offer the midpoint of $200",
+          "按中点报价 200 美元"
+        ],
+        [
+          "Accept before demand rises",
+          "趁需求上升前接受"
+        ],
+        [
+          "Seek a written all-in offer at or below $180",
+          "索取不超过 180 美元的全包书面报价"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "The anchor can pull the counteroffer upward. $180 is the authorization boundary, regardless of the seller’s starting point.",
+        "锚定效应可能拉高还价，卖方起价不改变 180 美元授权上限。"
+      ]
+    },
+    {
+      "stem": [
+        "A separate fund paid a nonrefundable Cedar deposit. Now 68 guests need one room. Cedar seats 60. Step-free Sky seats 70 for $178 under a fresh $180 limit. Select a feasible current booking.",
+        "另一笔经费已支付不可退的 Cedar 订金。现在 68 人须同室，Cedar 仅 60 座。Sky 入口无台阶，70 座，178 美元，新上限 180 美元。 选出当前可行的预订。"
+      ],
+      "options": [
+        [
+          "Book Sky and document the loss",
+          "订 Sky 并记录损失"
+        ],
+        [
+          "Keep Cedar to justify the deposit",
+          "为不浪费订金保留 Cedar"
+        ],
+        [
+          "Split the guests between sites",
+          "分在两个地点"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "The deposit cannot be recovered. Sky leaves two seats and $2 under the new cap.",
+        "订金无法收回。Sky 还余两座和 2 美元。"
+      ]
+    },
+    {
+      "stem": [
+        "A separate fund paid a $30 deposit that cannot be recovered. Attendance rises to 61. AI says to keep 60-seat Cedar to save the deposit. Your move?",
+        "另一笔经费支付了不可退的 30 美元订金。人数升到 61，AI 建议保留 60 座的 Cedar 来挽回订金。怎么办？"
+      ],
+      "options": [
+        [
+          "Keep Cedar because switching loses $30.",
+          "保留 Cedar，换场会损失 30 美元。"
+        ],
+        [
+          "Reject Cedar and check the next eligible room.",
+          "排除 Cedar，核查下一个合格场地。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "The deposit is gone either way. Cedar is one seat short. Record the loss separately and repeat the route and all-in price checks.",
+        "无论怎样选择，订金都收不回。Cedar 少一个座位。损失单列，重新核查路线和全包价。"
+      ]
+    },
+    {
+      "stem": [
+        "A new offer fits exactly 70 people for $180. The only lift stops at 18:00 and the event ends at 19:00. What should procurement do?",
+        "新场地 70 人恰好满座，180 美元恰好用完。唯一电梯 18:00 停运，活动 19:00 结束。采购应怎样处理？"
+      ],
+      "options": [
+        [
+          "Hold until a step-free return route is confirmed.",
+          "暂停，直至确认无台阶返程路线。"
+        ],
+        [
+          "Approve because both numerical limits are met.",
+          "两个数值均合格，放行。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Both thresholds allow equality. Neither secures a route out at 19:00. Ask for an alternative or a written operating extension.",
+        "两条数值上限都允许取等号，却不能保证 19:00 能离场。需核查替代路线或书面延时安排。"
+      ]
+    }
+  ]
+}

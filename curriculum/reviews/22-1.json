@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7,
+    7,
+    7.5,
+    6.5,
+    5
+  ],
+  "problem": "第六项仅给 A 原话，项目要求区分三人的原话与 AI。B、C 摘要无法代替可引用材料。",
+  "source": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
+  "finding": "政府研究手册要求逐条记录听到的话并隔离解释。补充的三段话均为课程虚构。",
+  "change": "提供编号、纠正记录和待反驳的 AI 归纳。",
+  "check": "作品能列三条可逐字复核的引文，并给 A 的更正单独编号。",
+  "next": "学生能否识别 C 的两层含义，避免把两种原因计成两人？",
+  "patch": {
+    "resources": [
+      "Fictional, cleared excerpts for this exercise. A1 “I thought I had to finish my draft.” A2 “That was my guess.” B1 “The last bus had already left by the time I got off work.” C1 “I solved it but could not find where to cancel.” AI memo to audit: “All eight stayed away because of anxiety about a mandatory draft.”",
+      "仅供练习的虚构已核准摘录。A1“我以为必须写完初稿。”A2“那是我自己猜的。”B1“我下班的时候，末班车已经走了。”C1“我已经解决了问题，却找不到在哪里取消。”待核验的 AI 简报为“八次缺席都是因为必须交初稿引起的焦虑。”"
+    ]
+  }
+}

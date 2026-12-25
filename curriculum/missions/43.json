@@ -1,0 +1,649 @@
+{
+  "id": 43,
+  "comparator": {
+    "name": "Learning How to Learn · Coursera",
+    "url": "https://www.coursera.org/learn/learning-how-to-learn/",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The comparator addresses memory and learning across subjects. This narrower workshop uses one family of percentage problems to test what survives after AI hints disappear.",
+      "对标课讨论跨学科记忆与学习。本工作坊用一类两阶段百分比题集中检验撤掉 AI 提示后的表现，所以更短。"
+    ]
+  },
+  "project": [
+    "Save your Fair A tree and three AI hints for Fair B. Mark which hints you opened and any leaked answers. Draw a fresh hiring tree unaided. Of 210 applicants, 60% reach the shortlist. One third of the shortlisted applicants attend an interview. Check the branches and report all help used.",
+    "保存展会 A 的树图和 AI 给展会 B 的三条提示，标注查看和泄题情况。再独立完成一道新题：210 人申请，60% 入围，入围者中三分之一参加面试。画出招聘树图，核对分支并记录实际求助情况。"
+  ],
+  "projectMinutes": 26,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 4,
+      "title": [
+        "The tutor’s first question",
+        "导师的第一问"
+      ],
+      "goal": [
+        "Fair A invites 80. Half register and three quarters of registrants attend. Only registrants can attend. AI may ask diagnostic questions but cannot supply counts or formulas.",
+        "展会 A 邀请 80 人，一半报名，报名者中四分之三出席。只有报名者可以出席。AI 可诊断提问，不可给中间人数或算式。"
+      ],
+      "task": [
+        "Select prompts that make the learner identify a group without revealing a result.",
+        "选择引导判断人群且不泄题的提示。"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Which prompts still leave the first calculation to you?",
+        "哪些提示仍让你自己完成第一步计算？"
+      ],
+      "why": [
+        "Questions about membership preserve the calculation. Supplying 40 leaks a count and a multiplication gives the method.",
+        "询问人群归属保留了计算任务。给出 40 泄露人数，给出乘法泄露方法。"
+      ],
+      "transfer": [
+        "How would you ask this for a two-stage application process?",
+        "换成两阶段申请流程，你怎样提问？"
+      ],
+      "source": {
+        "name": "Bastani et al. · PNAS",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/",
+        "finding": [
+          "In a Turkish high-school mathematics trial, students often asked a basic GPT assistant for solutions. With the guided tutor they more often sought help or attempted answers.",
+          "土耳其高中数学试验中，学生常向普通 GPT 助手索要答案。使用引导型导师时，他们更多地寻求帮助或尝试作答。"
+        ]
+      },
+      "items": [
+        [
+          "Who is eligible to attend?",
+          "谁有资格出席？"
+        ],
+        [
+          "What is three quarters of 40?",
+          "40 的四分之三是多少？"
+        ],
+        [
+          "Which group does “three quarters” refer to?",
+          "“四分之三”指的是哪个群体？"
+        ],
+        [
+          "Try multiplying 80 by one half",
+          "试把 80 乘以一半"
+        ]
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 4,
+      "title": [
+        "Draw before solving",
+        "先画再算"
+      ],
+      "goal": [
+        "Start from all invitations. Label the first split before drawing attendance under registrants. Count-check only after both splits.",
+        "从全部邀请开始。先标记第一层分支，再在报名者下画出席分支。两层完成后才核对人数。"
+      ],
+      "task": [
+        "Arrange the paper reconstruction.",
+        "按顺序还原纸面树图。"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Which node can have an attendance branch?",
+        "哪一节点可以继续分出席分支？"
+      ],
+      "why": [
+        "Start with invitations, split registration, then attendance and check. Splitting attendance at the root uses the wrong base.",
+        "邀请后分报名，再分出席并核查。直接从根节点算出席会用错基数。"
+      ],
+      "transfer": [
+        "When would a third split be useful?",
+        "何时值得再加一层？"
+      ],
+      "source": {
+        "name": "IES · Improving Mathematical Problem Solving",
+        "url": "https://ies.ed.gov/ncee/wwc/Docs/practiceguide/mps_pg_052212.pdf#page=29",
+        "finding": [
+          "The school mathematics guide recommends visually representing quantitative relationships before writing equations.",
+          "这份学校数学指南建议在写算式前用图呈现数量关系。"
+        ]
+      },
+      "items": [
+        [
+          "Split registrants into attended and absent",
+          "报名者分出席与缺席"
+        ],
+        [
+          "Write invitation total",
+          "写出邀请总数"
+        ],
+        [
+          "Check branch sums",
+          "核查分支之和"
+        ],
+        [
+          "Separate registered from unregistered",
+          "区分报名与未报名"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "title": [
+        "Fair A headcount",
+        "展会 A 到场人数"
+      ],
+      "goal": [
+        "Of 80 invitees half register. Exactly three quarters of registrants turn up, and nobody else attends.",
+        "80 名受邀者中一半报名，报名者恰有四分之三到场，无其他出席者。"
+      ],
+      "task": [
+        "Set the expected headcount after drawing both branches.",
+        "画出两层后设置到场人数。"
+      ],
+      "answer": [
+        30
+      ],
+      "hint": [
+        "Which group shrinks before attendance is counted?",
+        "计算出席前，哪一群体先缩小了？"
+      ],
+      "why": [
+        "80 × 0.5 = 40 registered, then 40 × 0.75 = 30. Applying 75% to all invites doubles the count.",
+        "80 × 0.5 = 40 人报名，40 × 0.75 = 30 人出席。对全部邀请算 75% 会让结果翻倍。"
+      ],
+      "transfer": [
+        "How would you explain the base to a venue manager?",
+        "怎样向场地主管解释这个基数？"
+      ],
+      "source": {
+        "name": "OpenStax · Tree and Venn diagrams",
+        "url": "https://openstax.org/books/statistics/pages/3-5-tree-and-venn-diagrams",
+        "finding": [
+          "Tree diagrams represent conditional probabilities by separating later outcomes along earlier branches.",
+          "树图沿前一层分支展开下一层结果，表示条件概率。"
+        ]
+      },
+      "range": [
+        0,
+        80,
+        50
+      ],
+      "unit": [
+        "attendees",
+        "名出席者"
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Write a hint ladder",
+        "编写分层提示"
+      ],
+      "goal": [
+        "For Fair B, 60% of 120 invitees register and half of registrants attend. An AI tutor gives four lines, one of which breaks the no-count rule.",
+        "展会 B 邀请 120 人，60% 报名，报名者中一半到场。AI 给四条话，其中一条违反了禁报人数规则。"
+      ],
+      "task": [
+        "Pair each line with its teaching role.",
+        "为每条匹配教学作用。"
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which line states a number the learner should derive?",
+        "哪条给出了应由学习者算出的数字？"
+      ],
+      "why": [
+        "A sketch, named group and operation add support. Giving 72 prematurely hides whether the learner can compute the first step.",
+        "画图、指名群体、提示运算依次增加支持。过早说 72 会掩盖能否独立完成第一步。"
+      ],
+      "transfer": [
+        "Which hint would you withdraw first after success?",
+        "成功后会先撤掉哪条帮助？"
+      ],
+      "source": {
+        "name": "EEF · Feedback for independent learners",
+        "url": "https://educationendowmentfoundation.org.uk/16-19/developing-independent-learners/feedback",
+        "finding": [
+          "EEF describes feedback that clarifies successful work and specifies a next action the learner can take.",
+          "EEF 描述的反馈明确成功标准，并指明学习者可采取的下一步行动。"
+        ]
+      },
+      "items": [
+        [
+          "Draw two forks",
+          "画两层分支"
+        ],
+        [
+          "Start the second fork with registrants",
+          "第二层从报名者开始"
+        ],
+        [
+          "Apply the fraction to that subgroup",
+          "对该子组应用比例"
+        ],
+        [
+          "You have 72 registrants",
+          "有 72 人报名"
+        ]
+      ],
+      "targets": [
+        [
+          "Name the base",
+          "点明基数"
+        ],
+        [
+          "Leaked count",
+          "泄露人数"
+        ],
+        [
+          "Sketch",
+          "画图"
+        ],
+        [
+          "Operation",
+          "运算"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "title": [
+        "Catch a false base",
+        "识别错误基数"
+      ],
+      "goal": [
+        "Half of Fair B registrants attend. A learner takes 50% of the 120 invitees. Only one contrast question is allowed, without a count or formula.",
+        "展会 B 的报名者有一半出席，学生却对全体 120 名受邀者算 50%。只允许问一个对比问题，不给人数或算式。"
+      ],
+      "task": [
+        "Choose the diagnostic response.",
+        "选择诊断性回应。"
+      ],
+      "answer": [
+        0
+      ],
+      "hint": [
+        "Which question targets the disputed choice?",
+        "哪一问针对有争议的选择？"
+      ],
+      "why": [
+        "The contrast isolates the denominator. A computed count masks the original misunderstanding and a trait question misses it.",
+        "直接比较人群能定位分母。报出中间值掩盖误解，问个人特质则偏离任务。"
+      ],
+      "transfer": [
+        "Write a single question for a sales conversion funnel.",
+        "为销售转化流程写一个类似问题。"
+      ],
+      "source": {
+        "name": "Carnegie Mellon · Learning principles",
+        "url": "https://www.cmu.edu/teaching/principles/learning.html",
+        "finding": [
+          "Carnegie Mellon stresses feedback tied to a target criterion with actionable information for progress.",
+          "卡内基梅隆大学强调反馈应对准目标标准，并提供可供改进的信息。"
+        ]
+      },
+      "items": [
+        [
+          "Who is halved, invitees or registrants?",
+          "减半的是受邀者还是报名者？"
+        ],
+        [
+          "Can you divide 72 by two?",
+          "能把 72 除以 2 吗？"
+        ],
+        [
+          "Are you usually good at maths?",
+          "你平时数学好吗？"
+        ]
+      ],
+      "effects": [
+        [
+          "The learner must identify the relevant set.",
+          "学生必须辨认相关集合。"
+        ],
+        [
+          "The tutor reveals both count and operation.",
+          "导师同时给出了人数和运算。"
+        ],
+        [
+          "The learner’s calculation remains unexplored.",
+          "没有探查学生的计算思路。"
+        ]
+      ]
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "title": [
+        "Verify Fair B",
+        "核验展会 B"
+      ],
+      "goal": [
+        "60% of 120 invitees register and 50% of registrants attend. The organizer wants the final turnout as a share of every invitee.",
+        "120 名受邀者中 60% 报名，报名者中 50% 到场。主办方要算到场者占所有受邀者的比例。"
+      ],
+      "task": [
+        "Set the overall percentage, not the headcount.",
+        "设置总到场率，注意区分百分比与人数。"
+      ],
+      "answer": [
+        30
+      ],
+      "hint": [
+        "What unit should the slider display?",
+        "滑杆用的是什么单位？"
+      ],
+      "why": [
+        "120 × 0.6 × 0.5 = 36 attendees. Dividing 36 by 120 gives 30%. Reporting 36% confuses people with percentages.",
+        "120 × 0.6 × 0.5 = 36 人，36 除以 120 为 30%。写 36% 会把人数当成百分比。"
+      ],
+      "transfer": [
+        "If invitations double, which figure stays fixed at unchanged rates?",
+        "比例不变而邀请翻倍，哪个数字不变？"
+      ],
+      "source": {
+        "name": "OpenStax · Solve proportions",
+        "url": "https://openstax.org/books/prealgebra/pages/6-5-solve-proportions-and-their-applications",
+        "finding": [
+          "The percent proportion represents a part-to-whole ratio as an equivalent fraction over 100.",
+          "百分比比例式把部分与整体之比化成分母为 100 的等值分数。"
+        ]
+      },
+      "range": [
+        0,
+        100,
+        36
+      ],
+      "unit": [
+        "percent",
+        "百分比"
+      ]
+    },
+    {
+      "kind": "select",
+      "minutes": 4,
+      "title": [
+        "What counts as unaided?",
+        "怎样才算独立作答？"
+      ],
+      "goal": [
+        "An independent trial permits a blank sheet and the new question only. Automated feedback may appear after the answer is sealed.",
+        "独立测试只允许空白纸和新题，封存答案后才可看自动反馈。"
+      ],
+      "task": [
+        "Select actions compatible with this trial.",
+        "选出符合测试要求的行动。"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Which actions supply information during the attempt?",
+        "哪些行动在作答时提供外部信息？"
+      ],
+      "why": [
+        "A recalled sketch and delayed comparison leave reasoning independent. A saved hint still supplies outside support.",
+        "凭记忆绘图并延迟比较保留独立推理。已保存的提示仍是外援。"
+      ],
+      "transfer": [
+        "What evidence could distinguish a first attempt from a correction?",
+        "怎样区分首次作答与更正？"
+      ],
+      "source": {
+        "name": "The Learning Scientists · Six strategies",
+        "url": "https://www.learningscientists.org/blog/2020/5/7-1",
+        "finding": [
+          "The authors suggest recalling ideas on blank paper or drawing them, then explaining links between representations.",
+          "作者建议在空白纸上回忆或画出概念，再解释不同表达之间的联系。"
+        ]
+      },
+      "items": [
+        [
+          "Draw a tree from memory",
+          "凭记忆画树图"
+        ],
+        [
+          "Read a saved model hint halfway",
+          "中途读已存提示"
+        ],
+        [
+          "Seal the answer before comparison",
+          "先封存答案再比较"
+        ],
+        [
+          "Ask AI which group to use",
+          "询问 AI 应使用哪个群体"
+        ]
+      ]
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Fade the tutor",
+        "撤掉导师提示"
+      ],
+      "goal": [
+        "A learner must plan first, attempt before seeing any critique, use the critique to revise and finally solve a fresh problem without help.",
+        "学生先制订计划，独立尝试后才接触反馈，按反馈修订，最后无帮助完成新题。"
+      ],
+      "task": [
+        "Build the sequence that preserves the initial attempt.",
+        "排序并保留首次作答。"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      "hint": [
+        "What document must exist before critique?",
+        "反馈前必须已有哪份记录？"
+      ],
+      "why": [
+        "Plan, attempt, critique, revise, transfer. Showing guidance first hides the unaided starting point.",
+        "规划、尝试、反馈、修订、迁移。提前看提示会遮蔽独立起点。"
+      ],
+      "transfer": [
+        "Which step would you ask a peer to observe?",
+        "会请同伴观察哪一步？"
+      ],
+      "source": {
+        "name": "EEF · Mathematical problem solving",
+        "url": "https://educationendowmentfoundation.org.uk/news/eef-blog-how-can-we-improve-childrens-problem-solving-in-maths",
+        "finding": [
+          "EEF describes modeling the metacognitive cycle of planning, monitoring and evaluating mathematical work.",
+          "EEF 介绍在数学教学中示范计划、监控和评价的元认知循环。"
+        ]
+      },
+      "items": [
+        [
+          "Critique the saved attempt",
+          "评议已存答案"
+        ],
+        [
+          "Plan the branch labels",
+          "规划分支标签"
+        ],
+        [
+          "Solve a fresh case unaided",
+          "独立解新题"
+        ],
+        [
+          "Save the initial attempt",
+          "保存首次作答"
+        ],
+        [
+          "Revise using the critique",
+          "按反馈修订"
+        ]
+      ]
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Check the paper tree",
+        "核查纸面树图"
+      ],
+      "goal": [
+        "Seal a paper solution for Fair C first. Of 150 invitees, 40% register and one third of registrants attend. Only registrants may enter.",
+        "先在纸上写好并封存展会 C 的解答。150 名受邀者中，40% 报名，报名者的三分之一出席。仅限报名者入场。"
+      ],
+      "task": [
+        "Match each node to its count as a check after your attempt.",
+        "作答后核对各节点人数。"
+      ],
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "hint": [
+        "Do the final leaves sum to the invitation total?",
+        "末端人数之和等于邀请总数吗？"
+      ],
+      "why": [
+        "150 × 0.4 = 60 and 60 ÷ 3 = 20. The leaves are 20 + 40 + 90 = 150. Counting all 60 again duplicates a parent.",
+        "150 × 0.4 = 60，60 ÷ 3 = 20。末端 20 + 40 + 90 = 150。再次计入 60 会重复统计父节点。"
+      ],
+      "transfer": [
+        "What fresh example would test this skill without the same numbers?",
+        "怎样换数字出一道可测试迁移的新题？"
+      ],
+      "source": {
+        "name": "IES · Organizing instruction and study",
+        "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+        "finding": [
+          "The guide recommends alternating worked solutions with independent problems and combining visual and verbal explanations.",
+          "指南建议交替使用示例和独立练习，并结合视觉与语言说明。"
+        ]
+      },
+      "items": [
+        [
+          "Registered",
+          "报名"
+        ],
+        [
+          "Attended",
+          "出席"
+        ],
+        [
+          "Registered but absent",
+          "报名未到"
+        ],
+        [
+          "Did not register",
+          "未报名"
+        ]
+      ],
+      "targets": [
+        [
+          "40 people",
+          "40 人"
+        ],
+        [
+          "20 people",
+          "20 人"
+        ],
+        [
+          "90 people",
+          "90 人"
+        ],
+        [
+          "60 people",
+          "60 人"
+        ]
+      ]
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "What lasted a week?",
+        "一周后还会吗？"
+      ],
+      "goal": [
+        "The learner solved a fair problem with AI today. The aim is to measure independent transfer one week later using a different context.",
+        "学习者今天借 AI 解了展会题。目标是一周后换情境检验独立迁移。"
+      ],
+      "task": [
+        "Choose the strongest follow-up for that goal.",
+        "选择最符合目标的复测。"
+      ],
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Which design changes the context and removes assistance?",
+        "哪种设计既换情境又撤掉帮助？"
+      ],
+      "why": [
+        "A delayed novel task tests unaided use. A familiar supported task could measure memory for the prompt sequence.",
+        "延迟新题检验独立运用。保留提示的原题可能只测出对提示顺序的记忆。"
+      ],
+      "transfer": [
+        "What would you score besides the final number?",
+        "最终数字之外还应评什么？"
+      ],
+      "source": {
+        "name": "Roediger & Karpicke · Psychological Science, 2006",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "finding": [
+          "In prose-learning experiments, earlier retrieval beat restudy on delayed recall tests. The math application here is a proposed test.",
+          "文章学习实验中，先前的提取练习在延迟回忆上优于重读。应用于数学是这里待检验的方案。"
+        ]
+      },
+      "items": [
+        [
+          "Reread today’s worked solution now",
+          "现在重读今日例解"
+        ],
+        [
+          "Set a new two-stage hiring problem next week without hints",
+          "下周给一道无提示两阶段招聘题"
+        ],
+        [
+          "Repeat the same fair with the same hints next week",
+          "下周保留提示重复原题"
+        ]
+      ],
+      "effects": [
+        [
+          "No delayed attempt occurs.",
+          "没有延迟测试。"
+        ],
+        [
+          "A new context tests independent reasoning.",
+          "新情境检验独立推理。"
+        ],
+        [
+          "Support and wording stay familiar.",
+          "帮助和措辞仍然熟悉。"
+        ]
+      ]
+    }
+  ]
+}

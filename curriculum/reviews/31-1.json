@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6.5,
+    7,
+    7.5,
+    6.5,
+    6
+  ],
+  "problem": "核查两组人次后，项目又要判两组试点，容易将第九项四行日志任意拼接成两组。",
+  "source": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+  "finding": "NIST AI RMF MEASURE 要求记录评估条件与度量。本次虚构日志各自绑定模板、时间和错误结果。",
+  "change": "给出相同模板的人工对照、试点编号和 AI 推销稿。",
+  "check": "可以直接算出两组各周节省，判定哪组超出错误边界。",
+  "next": "学生能否把自动写作的上限与模板效果分开？",
+  "patch": {
+    "resources": [
+      "Harbor simulation. AI pitch: “120 unique visitors and a report in 60 minutes from drafting alone.” Compare two weeks of identical published totals on the new template. Manual: 90 and 90 minutes, no errors. A with AI: 74 and 72, no errors. B with AI: 67 and 69, one wrong total in week 2. All times run through sign-off.",
+      "Harbor 模拟推销稿“120名独立访客，光靠自动起草就能60分钟交付”。同一新模板，每周三组用同一批已公布总数，均计时至签核。两周人工各90分钟，无误。AI 甲组74和72分钟，无误。AI 乙组67和69分钟，第二周错一处总数。"
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 24,
+  "hook": [
+    "Where and when to return it?",
+    "何时归还，还到哪里？"
+  ],
+  "scene": [
+    "A Friday loan is due by noon on the next teaching day. Classes resume Monday after the weekend. Use locker B if the desk is closed. What must a translation preserve?",
+    "周五借用器材，最迟在下个教学日中午归还。周末无课，周一上课。柜台关闭时用 B 柜。译文该怎样处理例外？"
+  ],
+  "claim": [
+    "“Return Monday at noon to any locker” captures the whole rule.",
+    "“周一中午归还至任意柜子”完整传达了规则。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Deadline",
+        "期限"
+      ],
+      "text": [
+        "The latest return time is noon on the following Monday.",
+        "这笔借用最迟要在下周一中午归还。"
+      ],
+      "valid": true,
+      "why": [
+        "Monday is the next teaching day, and “by noon” permits an earlier return.",
+        "周一是下个教学日，中午是最迟归还时间，也允许提前归还。"
+      ]
+    },
+    {
+      "name": [
+        "Locker choice",
+        "柜号"
+      ],
+      "text": [
+        "A closed desk makes every locker an acceptable drop-off point.",
+        "柜台关闭后任何柜子都能用。"
+      ],
+      "valid": false,
+      "why": [
+        "The source names locker B, so broadening the location risks a lost return.",
+        "原文指定 B 柜，扩大投放范围可能让归还物品无法追踪。"
+      ]
+    },
+    {
+      "name": [
+        "Translation",
+        "译文"
+      ],
+      "text": [
+        "An instruction to return exactly at noon preserves the full time window.",
+        "要求正好中午归还保留了完整时间范围。"
+      ],
+      "valid": false,
+      "why": [
+        "An exact appointment removes earlier options allowed by the deadline.",
+        "指定精确时刻会排除原本允许的提前归还。"
+      ]
+    }
+  ],
+  "twist": [
+    "Monday becomes a holiday. Tuesday is a teaching day, the desk is shut, and missing adapters must be reported before deposit. An adapter is missing. What should the card say?",
+    "周一改放假，周二上课，柜台关闭，缺少转接头须先报告再投柜。现在少了一个，卡片应怎么写？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Deposit first on Tuesday and report when the desk opens.",
+        "周二先投柜，柜台开门后再报告。"
+      ],
+      "why": [
+        "The deposit would occur before the mandatory report.",
+        "这样会把投柜放在必须先完成的报告之前。"
+      ]
+    },
+    {
+      "text": [
+        "Assume an email counts and retain Monday noon.",
+        "假设发邮件即可，仍在周一中午截止。"
+      ],
+      "why": [
+        "The schedule changed and no approved email route is specified.",
+        "教学日已经变更，也没有给出获准的邮件渠道。"
+      ]
+    },
+    {
+      "text": [
+        "Report the missing adapter first, then use locker B by Tuesday noon. Reporting channel pending.",
+        "先报告转接头缺失，再投 B 柜，最迟周二中午归还。报告渠道待确认。"
+      ],
+      "why": [
+        "Tuesday is the next teaching day. Locker B is required, and the loss must be reported first through a verified channel.",
+        "周二是下个教学日。柜台关闭时须用 B 柜，投柜前得先通过确认的渠道报告缺失。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How could a fluent reader demonstrate that the translated card preserves the order of actions?",
+    "怎样让熟悉译入语的人通过实际操作证明译文保留了步骤顺序？"
+  ],
+  "zh": {
+    "seed": "虚构的 Lake 工作室周五外借器材。领取时出示校园卡。下个教学日中午前归还。周一是教学日。柜台关闭时用 B 柜。转接头若有缺失，投柜前须向柜台报告。翻译成学习者备注指定的语言，未指定时用中文。",
+    "sessions": [
+      "先自行列出4项借用决策，再与 AI 生成、同伴能审阅的译文比较。",
+      "请熟悉目标语言的共同设计者不看原文演示归还期限，再修改 AI 措辞。",
+      "让两种版本的读者在柜台关闭和转接头缺失的情况下测试修订后的 AI 说明。",
+      "通过第二次走查解决一个用词争议，并回应 AI 对歧义的质疑。"
+    ],
+    "prompts": [
+      "用指定语言把4条规则分别译成通俗和正式两版，指出原文一处操作歧义。",
+      "按读者的术语更正修改通俗版。列出修订带来的时间或行动变化。",
+      "周一改放假，周二是下个教学日，柜台关闭且转接头缺失。更新两种语言的版本，标明规则未解决的步骤。",
+      "质疑修订词语在柜台关闭且部件缺失时是否仍适用。索取走查证据，不要决定最终措辞。"
+    ],
+    "outcome": "与熟悉目标语言的审阅者共同修订 AI 译文，让两种语言的读者能作出4个等效的操作决定。",
+    "artifact": "标注 AI 译文修改的双语借用卡及两份独立操作走查记录",
+    "evidence": "提交 AI 原文、共同设计者的改动和第二位读者复述的行动，用假期变更逐一核验。",
+    "rubric": [
+      "在两种语言中对照4个操作决定。",
+      "用读者独立复述的期限和归还地点核查 AI 译文。",
+      "展示一处共同修改在例外情境中的效果。"
+    ],
+    "cases": []
+  }
+}

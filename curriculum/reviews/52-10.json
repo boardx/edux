@@ -1,0 +1,57 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8.5,
+    9,
+    8.5
+  ],
+  "problem": "作为主持人，我可以记录反对录制，但若当事人后来同意文字纪要，现有练习没迫使我辨认是否同时同意音频。",
+  "source": "https://www.gov.uk/service-manual/user-research/taking-notes-and-recording-user-research-sessions",
+  "finding": "GOV.UK 研究记录指南明确在记录前说明用途并征得同意。迁移到本次小组演练时，文字和录制应分别询问，使用题设规则。",
+  "change": "加入权限范围改变的双选互动、保留不同渠道的修订样例，完善第 9 项理由。",
+  "check": "允许发经核准的文字稿但仍关闭音频，另记未答复事项。",
+  "next": "请未读过材料的同伴凭最终纪要指出仍未获同意的行动。",
+  "patch": {
+    "edits": [
+      {
+        "step": 9,
+        "why": [
+          "Room booking covers space only. Under this team’s rule, recording requires everyone’s assent. Ben objected. Keep it off and separately agree how to share notes.",
+          "订房只确认场地。团队约定录制须全员同意，Ben 已反对。保持关闭，另行商定文字纪要的分享范围。"
+        ]
+      }
+    ],
+    "recall": {
+      "claim": [
+        "Everyone approves the written minutes for the class. Ben has not withdrawn his objection to audio recording. What is authorised by the team?",
+        "所有人同意在班内分享文字纪要。Ben 没有撤回对录音的反对。团队已批准什么？"
+      ],
+      "choices": [
+        [
+          "Share the agreed text in class. Leave recording off.",
+          "班内分享核准的文字稿，录音仍关闭。"
+        ],
+        [
+          "Record audio as long as it stays in class.",
+          "只要音频留在班内就能录制。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "Scope matters. A reply about one medium does not resolve a different request. Keep separate entries for the audience, medium and decision.",
+        "同意有范围。一种媒介的答复不能处理另一项请求。分列受众、媒介和决定。"
+      ]
+    },
+    "exemplar": [
+      [
+        "Everyone agreed to proceed.",
+        "大家一致同意继续。"
+      ],
+      [
+        "Chat · Ben objects to recording. Voice · Noor needs live captions. The chair will test them at 16:50. The fallback is pending.",
+        "聊天 · Ben 反对录制。语音 · Noor 要求实时字幕。主持人 16:50 测试，后备方案待决。"
+      ]
+    ]
+  }
+}

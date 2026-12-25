@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7,
+    7,
+    7,
+    7
+  ],
+  "problem": "演练卡能区分 P1 和 P2，初学者仍可能把 B 室和 B 稿当作同一标签，误将审核人的签字当执行动作。",
+  "source": "https://sre.google/sre-book/managing-incidents/",
+  "finding": "Google SRE 事故管理明确区分指挥、操作与沟通。这里将职责分离迁移到教学公告。",
+  "change": "给出来源、稿件、渠道三层阅读路径，补明第 2 项角色权限。",
+  "check": "学生能指出 B 室在 A 稿，并区分核验人与发布人。",
+  "next": "遇到替补变更时能自行检查独立性吗？",
+  "patch": {
+    "brief": [
+      "You own a university correction. P1 and P2 are signed sources, A and B are drafts. Room B belongs to draft A. Release only when the reviewed version matches both live queues.",
+      "你负责大学公告更正。P1、P2 是签署来源，A、B 是稿件，B 室写在 A 稿。两条待发队列都与核准稿一致后才放行。"
+    ],
+    "edits": [
+      {
+        "step": 2,
+        "transfer": [
+          "If the email and website disagree, who flags the mismatch and who can actually freeze both queues?",
+          "如果邮件与网页不一致，谁能提出异议，谁有权实际冻结两条队列？"
+        ]
+      }
+    ]
+  }
+}

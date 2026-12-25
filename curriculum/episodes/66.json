@@ -1,0 +1,127 @@
+{
+  "id": 66,
+  "hook": [
+    "Lost in translation",
+    "“迷失”在哪儿？"
+  ],
+  "scene": [
+    "A visitor writes ‘I got lost in the exhibition.’ Labels are praise, access problem, mixed or unclear. Does the wording settle the label?",
+    "观众写道“I got lost in the exhibition.”，标签有赞美、通行问题、两者兼有、含义不明。原话足以判断吗？"
+  ],
+  "claim": [
+    "AI translates this as ‘我在展览里迷了路’ and records a navigation complaint.",
+    "AI 译为“我在展览里迷了路”，记录为导览投诉。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Direction",
+        "方向"
+      ],
+      "text": [
+        "The original names an exit the visitor could not find.",
+        "原话明确指出观众找不到出口。"
+      ],
+      "valid": false,
+      "why": [
+        "The comment mentions the exhibition but gives no destination or route.",
+        "留言只提到展览，没有具体目的地或路线。"
+      ]
+    },
+    {
+      "name": [
+        "Interpretation",
+        "语义选择"
+      ],
+      "text": [
+        "The translation favours a physical navigation reading.",
+        "译文倾向于把原话理解为实际迷路。"
+      ],
+      "valid": true,
+      "why": [
+        "The Chinese phrase specifies losing one’s way, while the English could also describe absorption.",
+        "“迷了路”指方向迷失，英语原话也可能表示沉浸其中。"
+      ]
+    },
+    {
+      "name": [
+        "Enjoyment",
+        "观展感受"
+      ],
+      "text": [
+        "The visitor praised the exhibition’s immersive design.",
+        "观众赞扬了展览的沉浸式设计。"
+      ],
+      "valid": false,
+      "why": [
+        "Absorption is possible, but the comment provides no explicit positive judgment about design.",
+        "原话可能表达沉浸感，却没有明确肯定展览设计。"
+      ]
+    }
+  ],
+  "twist": [
+    "The visitor adds ‘The colours were beautiful, but I couldn’t find the exit.’ Which label preserves both observations?",
+    "观众补充说：“色彩很美，可我找不到出口。”哪种标签能保留两方面的信息？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Use mixed and retain both phrases.",
+        "标为两者兼有，并保留两个短语。"
+      ],
+      "why": [
+        "The visitor explicitly praises the colours and reports difficulty finding a way out.",
+        "观众明确称赞色彩，也明确说找不到出口。"
+      ]
+    },
+    {
+      "text": [
+        "Use praise and keep the colour phrase.",
+        "标为赞美，保留描述色彩的部分。"
+      ],
+      "why": [
+        "This removes a concrete navigation issue that the venue could investigate.",
+        "这会删去场馆可进一步核查的具体导览问题。"
+      ]
+    },
+    {
+      "text": [
+        "Use access problem and keep the exit phrase.",
+        "标为通行问题，保留描述出口的部分。"
+      ],
+      "why": [
+        "That records a practical issue while losing the visitor’s explicit appreciation.",
+        "这样记录了实际困难，却丢掉了观众明确表达的欣赏。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What follow-up question could resolve ‘lost’ without suggesting a positive or negative answer?",
+    "你会怎样追问“lost”的含义，同时避免暗示好评或差评？"
+  ],
+  "zh": {
+    "seed": "请用赞美、通行问题、两者兼有、含义不明四类标注十条虚构的展馆留言。保留原文。1 I got lost in the exhibition. 2 The arrow sent us outside. 3 Beautiful but hard to reach. 4 I loved the colours. 5 Fine. 6 我在展览里迷了路。 7 标牌太高了。 8 展品很美，可是入口难找。 9 灯光真棒。 10 还行。",
+    "sessions": [
+      "独立标注十条展览留言，标出 AI 译文改变语气强弱的位置。",
+      "把两名读者独立给出的标签与模型摘引的证据对照，在讨论前统计一致次数。",
+      "用两种更明确的说法检验 AI 对 lost 的标注，与双语同学修订一项类别边界。",
+      "用模型新写的四条留言进行盲测，依据原文解释仍有争议的一项判断。"
+    ],
+    "prompts": [
+      "请把每条观众留言译成另一种语言，标明歧义短语，保留原编号，不要标注类别。",
+      "请用给定的四个标签标注全部十条原文。逐条引用能支持判断的最短短语，标明不确定的解读。",
+      "请对比“I got lost in the colours”和“I got lost looking for the exit”，解释各自为分类增加了什么证据，并指出译成中文时的一项风险。",
+      "请用两种语言各写两条新的虚构展馆留言，选择难以分类的边界情形来挑战学习者修订后的规则。不要标注，留给读者独立判断。"
+    ],
+    "outcome": "衡量 AI 与人工读者的分歧，修订双语博物馆标注手册，同时保留有歧义的解读。",
+    "artifact": "双语标注指南、十组人工与 AI 对照判断，以及一项用原文引句解决的翻译争议。",
+    "evidence": "提交两位读者的初始标签、AI 摘引的证据、修订规则和四次复测判断，附一处译文核查。",
+    "rubric": [
+      "指南为四个类别各提供一个边界案例。",
+      "记录讨论前十条留言中人与人、人与 AI 的一致次数，并引用造成一次分歧的原话。",
+      "保留一项有争议的译法及修订后的解读与理由。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,658 @@
+{
+  "id": 62,
+  "comparator": {
+    "name": "Process Data from Dirty to Clean · Google / Coursera",
+    "url": "https://www.coursera.org/learn/process-data",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Google spans spreadsheets, SQL and cleaning workflows. Here you audit one AI cleanup of seven rows and hand off a reproducible workbook. No SQL setup is required.",
+      "Google 课程涵盖电子表格、SQL 与数据清洗流程。本课只审核一次 AI 对七行数据的清洗，交付可复查的工作簿，省去 SQL 环境搭建。"
+    ]
+  },
+  "project": [
+    "Build a three-sheet workbook from the seven Lime Street rows. Keep the raw import, a per-ticket gram ledger and a change log. Compare an AI cleanup proposal with staff evidence for D. Independently check the subtotal and explain what E prevents you from claiming.",
+    "用青柠街食堂的七行记录制作三页工作簿，分别保存原始导入、逐票克数和变更日志。用员工对 D 的确认核查 AI 清洗建议，独立重算小计，并解释 E 缺失时不能得出什么结论。"
+  ],
+  "projectMinutes": 32,
+  "rounds": [
+    {
+      "title": [
+        "The intake desk",
+        "食堂收票台"
+      ],
+      "minutes": 5,
+      "goal": [
+        "A fictional cafeteria imports A 1.2 kg, B 800 g, B 800 g, C 0 kg, D 450 without a unit, E blank, F 0.5 kg. A measured zero is valid. Staff alone may supply absent units or readings.",
+        "虚构食堂导入 A 1.2 千克、B 800 克、B 800 克、C 0 千克、D 450 无单位、E 空白、F 0.5 千克。实测零有效。缺失读数或单位只能由员工补充。"
+      ],
+      "task": [
+        "Choose the tickets that need staff to supply a value or unit before conversion.",
+        "选出换算前必须请员工补读数或单位的票。"
+      ],
+      "kind": "select",
+      "answer": [
+        2,
+        3
+      ],
+      "hint": [
+        "Which tickets already have both parts of a measurement?",
+        "哪些票已经同时有读数与单位？"
+      ],
+      "why": [
+        "D lacks a unit and E lacks a reading. B raises a duplicate question, but its mass is legible. Suppressing C would lose a measured collection.",
+        "D 缺单位，E 缺读数。B 有重复疑点，重量却明确。删除 C 会漏掉一次实测收集。"
+      ],
+      "transfer": [
+        "What input rule could catch D while accepting C?",
+        "怎样设置录入规则，既拦住 D 又放行 C？"
+      ],
+      "source": {
+        "name": "Data Carpentry · Common spreadsheet mistakes",
+        "url": "https://datacarpentry.github.io/spreadsheet-ecology-lesson/02-common-mistakes.html",
+        "finding": [
+          "Blank cells can hide different reasons for absence. Explicit missing-value conventions preserve that distinction.",
+          "空白单元格可能掩盖不同的缺失原因。约定明确的缺失标记有助于保留区别。"
+        ]
+      },
+      "items": [
+        [
+          "B",
+          "B"
+        ],
+        [
+          "C",
+          "C"
+        ],
+        [
+          "D",
+          "D"
+        ],
+        [
+          "E",
+          "E"
+        ],
+        [
+          "F",
+          "F"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Two copies of B",
+        "两张 B 票"
+      ],
+      "minutes": 5,
+      "goal": [
+        "Each pickup has a unique ticket. The import log confirms the second B is a retry of the first 800 g row. The raw import must survive review.",
+        "每次收集有唯一票号。导入日志证实第二个 B 是首行 800 克的重传。审核时必须保留原始记录。"
+      ],
+      "task": [
+        "Pick the AI deduplication rule that preserves evidence and counts B once.",
+        "选择既保留证据又只计一次 B 的 AI 去重规则。"
+      ],
+      "kind": "branch",
+      "answer": [
+        1
+      ],
+      "hint": [
+        "How many B rows should an auditor see versus the summation step?",
+        "审核人员应看到几行 B，求和时又应使用几行？"
+      ],
+      "why": [
+        "Two raw rows and one counted row preserve both facts. Counting both inflates the subtotal by 800 g.",
+        "原表两行、入账一行，两个事实都保留。两行都入账会多算 800 克。"
+      ],
+      "transfer": [
+        "How would you handle a retry that reports 810 g?",
+        "如果重传行写着 810 克，你会如何处理？"
+      ],
+      "source": {
+        "name": "pandas · DataFrame.duplicated",
+        "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.duplicated.html",
+        "finding": [
+          "The default duplicate mask leaves the first occurrence unmarked and flags subsequent copies. The comparison columns can be chosen explicitly.",
+          "默认重复标记保留首次出现的行，标出后续副本。比较列可以明确指定。"
+        ]
+      },
+      "items": [
+        [
+          "Erase the repeated raw row",
+          "删除重传的原始行"
+        ],
+        [
+          "Flag the retry and exclude it from sums",
+          "标记重传行，小计时排除"
+        ],
+        [
+          "Exclude every row with a repeated ID",
+          "重复票号的行一律排除"
+        ]
+      ],
+      "effects": [
+        [
+          "The ledger balances but loses the retry record.",
+          "小计吻合，但重传证据消失。"
+        ],
+        [
+          "Both copies remain visible and only the first contributes 800 g.",
+          "两行都可追溯，仅首行贡献 800 克。"
+        ],
+        [
+          "B now contributes zero despite a confirmed pickup.",
+          "B 确实收集过，计入量却成了零。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Calibrate the scale",
+        "校准电子秤"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Ticket A reads 1.2 kg. One kilogram equals 1,000 grams. The AI import dropped the decimal separator before conversion.",
+        "A 票是 1.2 千克。1 千克等于 1,000 克。AI 导入时漏掉了小数点。"
+      ],
+      "task": [
+        "Balance A using 50 g weights. Set the number of weights.",
+        "用每枚 50 克的砝码配平 A，调节砝码数量。"
+      ],
+      "kind": "tune",
+      "answer": [
+        24
+      ],
+      "hint": [
+        "Separate the whole kilogram from two tenths of a kilogram.",
+        "把一整千克与十分之二千克分开算。"
+      ],
+      "why": [
+        "1.2 × 1,000 = 1,200 g. Divide by 50 to obtain 24 weights. Reading 12 kg would require ten times as many.",
+        "1.2 × 1,000 = 1,200 克。除以 50 得到 24 枚砝码。若按 12 千克计算，就要用十倍的砝码。"
+      ],
+      "transfer": [
+        "Which second ticket could test the conversion of a value below one kilogram?",
+        "可以用哪张票测试小于一千克的数值换算？"
+      ],
+      "source": {
+        "name": "NIST · Metric prefixes",
+        "url": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+        "finding": [
+          "The SI prefix kilo denotes a factor of one thousand. The prefix attaches to the unit being scaled.",
+          "国际单位制前缀 kilo 表示一千倍，作用于它所修饰的单位。"
+        ]
+      },
+      "range": [
+        0,
+        36,
+        12
+      ],
+      "unit": [
+        "weights",
+        "枚砝码"
+      ]
+    },
+    {
+      "title": [
+        "Four shades of blank",
+        "区分四种状态"
+      ],
+      "minutes": 6,
+      "goal": [
+        "Our importer preserves empty text as text, marks missing numbers as NaN and accepts measured zero. A bare number has no unit metadata.",
+        "导入器把空字符串保留为文本，用 NaN 表示缺失数值，接受实测零。单独的数字不带单位信息。"
+      ],
+      "task": [
+        "Match each raw field to its precise status before asking AI to repair anything.",
+        "在让 AI 修复前，逐项匹配原字段的准确状态。"
+      ],
+      "kind": "pair",
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "hint": [
+        "Which state has a quantity but no unit? Which is still a string?",
+        "哪项有数量但无单位？哪项仍是字符串？"
+      ],
+      "why": [
+        "Only C is a complete measurement. D has a number, E has a missing numeric value, and empty text can bypass a numeric missingness check.",
+        "只有 C 是完整测量。D 有数字，E 是数值缺失，空文本则可能绕过数值缺失检查。"
+      ],
+      "transfer": [
+        "How should a cell containing only spaces enter this workflow?",
+        "只含空格的单元格应在哪一步处理？"
+      ],
+      "source": {
+        "name": "pandas · DataFrame.isna",
+        "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isna.html",
+        "finding": [
+          "The missingness check identifies NaN but ordinarily leaves empty strings unflagged.",
+          "缺失检测能识别 NaN，通常不会把空字符串标为缺失。"
+        ]
+      },
+      "items": [
+        [
+          "C · 0 kg",
+          "C · 0 千克"
+        ],
+        [
+          "D · 450",
+          "D · 450"
+        ],
+        [
+          "E · NaN",
+          "E · NaN 数值标记"
+        ],
+        [
+          "Empty text",
+          "空字符串"
+        ]
+      ],
+      "targets": [
+        [
+          "Numeric value missing",
+          "缺失数值"
+        ],
+        [
+          "Needs unit",
+          "待核单位"
+        ],
+        [
+          "Text requiring a blank check",
+          "须检查是否为空的文本"
+        ],
+        [
+          "Measured zero",
+          "实测为零"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Split before scaling",
+        "拆分与换算"
+      ],
+      "minutes": 6,
+      "goal": [
+        "An AI recipe converts the composite text “0.5 kg”. The source is read-only. A lookup uses the split unit and the final check compares grams to the original.",
+        "AI 方案要转换复合文本“0.5 kg”。原表只读。换算表要用拆出的单位，最终须把克数与原文核对。"
+      ],
+      "task": [
+        "Arrange the dependent steps for ticket F, starting with a working copy.",
+        "从创建工作副本开始，排列处理 F 票的步骤。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which input must the lookup receive?",
+        "查倍率前必须提供哪个输入？"
+      ],
+      "why": [
+        "Split the copy to identify kg, retrieve 1,000 and multiply 0.5 to get 500 g. Overwriting the raw text breaks the final comparison.",
+        "拆出 kg 才能查到 1,000，再乘 0.5 得到 500 克。覆盖原文将使最后的比对失去依据。"
+      ],
+      "transfer": [
+        "What case would you add to test a missing space between number and unit?",
+        "要测试数字与单位间没有空格，你会补哪条样例？"
+      ],
+      "source": {
+        "name": "OpenRefine · Cell editing",
+        "url": "https://openrefine.org/docs/manual/cellediting",
+        "finding": [
+          "Transformation previews let you inspect edits on sample cells. Splitting into columns is distinct from creating additional rows.",
+          "转换预览可以检查样例单元格的改动。拆成多列与拆成多行是不同操作。"
+        ]
+      },
+      "items": [
+        [
+          "Look up the factor from the unit",
+          "根据单位查倍率"
+        ],
+        [
+          "Compare the converted result to the raw ticket",
+          "将换算结果与原票核对"
+        ],
+        [
+          "Copy F into a working field",
+          "把 F 复制到工作字段"
+        ],
+        [
+          "Multiply the number by the factor",
+          "读数乘倍率"
+        ],
+        [
+          "Split the copy into number and unit",
+          "将副本拆成读数与单位"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Letter or digit?",
+        "字母还是数字？"
+      ],
+      "minutes": 5,
+      "goal": [
+        "A separate test scan reads 8OO g with two capital letters O. A numeric parser marks invalid input missing. No staff confirmation has arrived.",
+        "另一张测试扫描件显示 8OO 克，后两位是大写字母 O。数值解析器会将无效输入标为缺失，员工尚未确认。"
+      ],
+      "task": [
+        "Choose a response that keeps the suspicious text recoverable and avoids inventing mass.",
+        "选择能找回可疑原文、又不会虚构重量的处理。"
+      ],
+      "kind": "branch",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Could the next reviewer reconstruct why this number is absent?",
+        "下一位审核员能还原这条数值缺失的原因吗？"
+      ],
+      "why": [
+        "Coercion can conflate a failed read with genuine absence. Retaining both scan and status lets staff adjudicate without guessing 800 g.",
+        "强制转换可能混淆识别失败与真实缺失。保留原件和状态，员工就能核查，无须猜成 800 克。"
+      ],
+      "transfer": [
+        "Which audit count should increase if the scanner repeatedly confuses O with zero?",
+        "如果扫描仪反复混淆 O 和零，应上升的是哪项审核计数？"
+      ],
+      "source": {
+        "name": "pandas · to_numeric",
+        "url": "https://pandas.pydata.org/docs/reference/api/pandas.to_numeric.html",
+        "finding": [
+          "Coercing a nonnumeric token during conversion yields a missing numeric value. That value alone cannot describe the original error.",
+          "转换时强制处理非数字内容会产生缺失值。仅看该值无法判断原始错误。"
+        ]
+      },
+      "items": [
+        [
+          "Let AI substitute zeros for the letters",
+          "让 AI 把字母替换成数字零"
+        ],
+        [
+          "Keep only the missing marker",
+          "仅保留缺失标记"
+        ],
+        [
+          "Retain the scan and flag a failed parse for staff",
+          "留存扫描件并把解析失败交员工核查"
+        ]
+      ],
+      "effects": [
+        [
+          "A guess enters the ledger as an observed weight.",
+          "猜测被当作实测重量入账。"
+        ],
+        [
+          "The parser error becomes indistinguishable from a blank ticket.",
+          "解析错误与空票再也无法区分。"
+        ],
+        [
+          "Staff can inspect the original before any grams enter the sum.",
+          "克数入账前，员工可查验原件。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Inspect the middle band",
+        "检查中间区间"
+      ],
+      "minutes": 4,
+      "goal": [
+        "After deduplication, four readings have known units. The kitchen wants a spot check of every pickup from 500 to 800 g, including both endpoints. One kg is 1,000 g.",
+        "去重后四条读数的单位明确。厨房要抽查 500 至 800 克的每次收集，含两端。1 千克等于 1,000 克。"
+      ],
+      "task": [
+        "Select the tickets that must appear in the filtered view after normalization.",
+        "选择单位统一后应出现在筛选视图中的票。"
+      ],
+      "kind": "select",
+      "answer": [
+        1,
+        3
+      ],
+      "hint": [
+        "Compare the readings in the same unit before checking either boundary.",
+        "先把读数换到同一单位，再检查两个边界。"
+      ],
+      "why": [
+        "F is 500 g and B is 800 g. Both endpoints count. Filtering raw magnitudes would drop F because 0.5 looks small.",
+        "F 是 500 克，B 是 800 克。两个端点都算。在原始数值上筛选会因 0.5 看起来很小而漏掉 F。"
+      ],
+      "transfer": [
+        "How would the result change for a strict lower bound above 500 g?",
+        "若下界要求严格大于 500 克，结果怎样变化？"
+      ],
+      "source": {
+        "name": "OpenRefine · Numeric facets",
+        "url": "https://openrefine.org/docs/manual/facets",
+        "finding": [
+          "Numeric facets let you focus on a range of numeric cells and handle nonnumeric values separately.",
+          "数值分面可以筛选一个数值范围，并单独处理非数值项。"
+        ]
+      },
+      "items": [
+        [
+          "A · 1.2 kg",
+          "A · 1.2 千克"
+        ],
+        [
+          "B · 800 g",
+          "B · 800 克"
+        ],
+        [
+          "C · 0 kg",
+          "C · 0 千克"
+        ],
+        [
+          "F · 0.5 kg",
+          "F · 0.5 千克"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "A defensible subtotal",
+        "能复核的小计"
+      ],
+      "minutes": 5,
+      "goal": [
+        "Staff confirm D used grams. Unique tickets now read A 1,200 g, B 800 g, C 0 g, D 450 g, E missing and F 500 g. Exclude unknowns and count each ticket once.",
+        "员工确认 D 的单位为克。唯一票为 A 1,200 克、B 800 克、C 0 克、D 450 克、E 缺失、F 500 克。排除未知项，每票仅算一次。"
+      ],
+      "task": [
+        "Balance the known subtotal with 50 g weights. Set the number of weights.",
+        "用每枚 50 克的砝码配平已知小计，调节砝码数量。"
+      ],
+      "kind": "tune",
+      "answer": [
+        59
+      ],
+      "hint": [
+        "Start with A and B. What changed since the last staff response?",
+        "先合并 A 与 B，再想员工回覆后哪一项发生了变化。"
+      ],
+      "why": [
+        "1,200 + 800 + 0 + 450 + 500 = 2,950 g. At 50 g each that takes 59 weights. Setting E to zero would falsely imply six measured tickets.",
+        "1,200 + 800 + 0 + 450 + 500 = 2,950 克。每枚 50 克，需 59 枚砝码。把 E 填零会虚报为六次实测。"
+      ],
+      "transfer": [
+        "What should a dashboard show on a day when every reading is missing?",
+        "若某天所有读数都缺失，看板应显示什么？"
+      ],
+      "source": {
+        "name": "pandas · DataFrame.sum",
+        "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sum.html",
+        "finding": [
+          "By default, even an all-missing series can sum to zero. Requiring one valid observation keeps that result missing.",
+          "默认求和时，全缺失序列也可能返回零。要求至少一次有效观测能让这种结果保持缺失。"
+        ]
+      },
+      "range": [
+        0,
+        80,
+        50
+      ],
+      "unit": [
+        "weights",
+        "枚砝码"
+      ]
+    },
+    {
+      "title": [
+        "Pack the handoff",
+        "打包交接"
+      ],
+      "minutes": 6,
+      "goal": [
+        "There are seven raw rows and two unresolved tickets in the original review queue. Filtered tables contain visible rows. An archive retains prior states. Extracted operations can be reused.",
+        "原始表共有七行，初审队列有两张待核票。筛选表只含可见行，项目归档保存历史状态，提取的操作可复用。"
+      ],
+      "task": [
+        "Match each recipient to the smallest artifact serving their stated purpose.",
+        "给每个接收者匹配满足其目的的最小交付物。"
+      ],
+      "kind": "pair",
+      "answer": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "hint": [
+        "Who needs actual records, and who needs only reusable operations?",
+        "谁需要实际记录，谁只需要可复用操作？"
+      ],
+      "why": [
+        "The clerk needs two rows and the registrar seven. A reusable recipe cannot reconstruct every edit. Giving the clerk an archive would expose earlier data.",
+        "文员需要两行，登记员需要七行。复用方案无法重建每次编辑。给文员项目归档会暴露历史数据。"
+      ],
+      "transfer": [
+        "How could an unnoticed active filter change tomorrow’s delivery?",
+        "未察觉的筛选条件会怎样改变明天的交付？"
+      ],
+      "source": {
+        "name": "OpenRefine · Exporting your work",
+        "url": "https://openrefine.org/docs/manual/exporting",
+        "finding": [
+          "Many table exports respect applied filters. A project archive includes the history and may retain earlier confidential data.",
+          "多种表格导出会沿用当前筛选。项目归档包含历史记录，可能留有早期敏感数据。"
+        ]
+      },
+      "items": [
+        [
+          "Clerk checking just D and E",
+          "仅核查 D 和 E 的文员"
+        ],
+        [
+          "Auditor reconstructing edits",
+          "重建改动的审核员"
+        ],
+        [
+          "Analyst reusing bulk steps",
+          "复用批量操作的分析师"
+        ],
+        [
+          "Registrar checking the complete import",
+          "核对完整导入的登记员"
+        ]
+      ],
+      "targets": [
+        [
+          "Unfiltered raw table",
+          "未筛选原表"
+        ],
+        [
+          "Operations file",
+          "操作文件"
+        ],
+        [
+          "Two-row review table",
+          "两行核查表"
+        ],
+        [
+          "Project archive",
+          "项目归档"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Replay the AI recipe",
+        "重放 AI 清洗方案"
+      ],
+      "minutes": 7,
+      "goal": [
+        "A bulk recipe omits a one-cell staff correction to D. Test on a fresh copy, reapply the documented correction after replay, then require a verified five-ticket subtotal of 2,950 g for release.",
+        "批量方案遗漏了员工对 D 的单格修正。在新副本上重放后补回有记录的修正，发布前要求核实五张实测票的小计为 2,950 克。"
+      ],
+      "task": [
+        "Sequence the release rehearsal from untouched import to signed workbook.",
+        "排列从未改动的导入表到签核工作簿的演练步骤。"
+      ],
+      "kind": "order",
+      "answer": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "hint": [
+        "What must be restored before the independent count can reach five tickets?",
+        "独立计数要达到五张，事先必须恢复什么？"
+      ],
+      "why": [
+        "Bulk replay alone produces 2,500 g from four readings. Restoring D adds 450 g. A release based solely on the replay would omit a documented observation.",
+        "只重放批量操作会得到四张票共 2,500 克。恢复 D 后增加 450 克。只凭重放结果发布会漏掉有据可查的观测。"
+      ],
+      "transfer": [
+        "If E is later measured, what version label and evidence should accompany the revision?",
+        "若 E 后来补测，新版本应附什么版本号与证据？"
+      ],
+      "source": {
+        "name": "OpenRefine · History and reusing operations",
+        "url": "https://openrefine.org/docs/manual/running",
+        "finding": [
+          "The history lists edits, but a single-cell change cannot be extracted as a reusable operation. A separate correction record supports replay.",
+          "历史会列出编辑，但单格修改无法提取为可复用操作。另存修正记录能帮助重放。"
+        ]
+      },
+      "items": [
+        [
+          "Attach verified subtotal and sign the workbook",
+          "附核实小计并签核工作簿"
+        ],
+        [
+          "Run bulk operations on the copy",
+          "对副本运行批量操作"
+        ],
+        [
+          "Independently recalculate the corrected ledger",
+          "独立重算修正后的明细表"
+        ],
+        [
+          "Create a fresh copy of the import",
+          "复制一份原始导入表"
+        ],
+        [
+          "Restore D’s confirmed gram unit",
+          "恢复 D 已确认的克单位"
+        ]
+      ]
+    }
+  ]
+}

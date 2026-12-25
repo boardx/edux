@@ -1,0 +1,47 @@
+{
+  "scores": [
+    9,
+    9,
+    9,
+    8.5,
+    8.5
+  ],
+  "problem": "通过重启检查后仍可能把线上公告当作唯一救济渠道，缺乏服务不可达时的迁移验证。",
+  "source": "https://www.gov.uk/service-manual/service-standard/point-5-make-sure-everyone-can-use-the-service",
+  "finding": "英国服务标准要求照顾缺乏网络接入的人，提供合适支持。新情境为模拟。",
+  "change": "通过新关窗时间与无网络学生验证应急路径。",
+  "check": "可判断何时能留出真实处理时间，并明确不包办审批。",
+  "next": "邀请学生一周后复测跨时区案例。",
+  "patch": {
+    "recall": {
+      "claim": [
+        "Another campus closes at 16:00. A student has no internet. A staffed kiosk needs 25 minutes to finish. A callback at 15:45 is offered. Which route has a margin?",
+        "另一校区16:00关窗。学生没有网络，值班终端办完需25分钟，也可约15:45回电。哪条路径有余量？"
+      ],
+      "choices": [
+        [
+          "Start at the kiosk at 15:30.",
+          "15:30在值班终端开始。"
+        ],
+        [
+          "Wait for the callback, then start.",
+          "等回电后再开始。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "15:30 + 25 minutes reaches 15:55. The later route reaches 16:10 at best. A time margin still does not guarantee approval.",
+        "15:30开始可在15:55办完，回电后最快16:10。有时间余量仍不代表获批。"
+      ]
+    },
+    "edits": [
+      {
+        "step": 10,
+        "transfer": [
+          "Which fallback still works without internet, and which timestamps belong in a blameless review?",
+          "没有网络时哪条备用路径仍可用？无责复盘要留哪些时间戳？"
+        ]
+      }
+    ]
+  }
+}

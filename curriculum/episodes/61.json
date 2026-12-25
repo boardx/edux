@@ -1,0 +1,131 @@
+{
+  "id": 61,
+  "hook": [
+    "Who missed the shuttle?",
+    "谁没挤上校车？"
+  ],
+  "scene": [
+    "Over five mornings Hill carried 450 and turned away 50, while Dock carried 270 and turned away 90. Which headline can go to print?",
+    "五个早晨，Hill 线有 450 人次上车、50 人次未上车，Dock 线分别为 270 和 90。该刊登哪个标题？"
+  ],
+  "claim": [
+    "AI reports that one in three Dock passengers missed a class.",
+    "AI 报道，Dock 线三分之一的乘客因此缺课。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Dock denominator",
+        "Dock 线分母"
+      ],
+      "text": [
+        "Dock recorded 360 attempts to board the shuttle.",
+        "Dock 线共有 360 人次尝试上车。"
+      ],
+      "valid": true,
+      "why": [
+        "Both successful and refused attempts belong in the denominator, giving 270 plus 90.",
+        "分母包括成功和未成功的上车尝试，即 270 加 90。"
+      ]
+    },
+    {
+      "name": [
+        "Class attendance",
+        "上课出勤"
+      ],
+      "text": [
+        "Ninety distinct Dock students missed a class.",
+        "Dock 线有 90 名不同的学生缺课。"
+      ],
+      "valid": false,
+      "why": [
+        "The tally records attempts, with no student identities or evidence of classroom attendance.",
+        "这里只统计上车人次，没有人员身份或课堂出勤记录。"
+      ]
+    },
+    {
+      "name": [
+        "Rate comparison",
+        "比例比较"
+      ],
+      "text": [
+        "Dock’s missed boarding rate was 2.5 times Hill’s.",
+        "Dock 线未能上车的比例是 Hill 线的 2.5 倍。"
+      ],
+      "valid": true,
+      "why": [
+        "Dock had 90 misses in 360 attempts and Hill 50 in 500, giving 25% versus 10%.",
+        "Dock 线是 360 次中有 90 次，Hill 线是 500 次中有 50 次，即 25% 对 10%。"
+      ]
+    }
+  ],
+  "twist": [
+    "Dock now carries 342 and leaves 38 after adding a bus during a festival week. Which claim survives?",
+    "节庆周 Dock 线增派车辆，342 人次上车、38 人次未能上车。哪种说法站得住？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Credit the bus with preventing 52 absences.",
+        "把减少的 52 次缺课归功于增派车辆。"
+      ],
+      "why": [
+        "The difference of 52 counts missed boardings, and the festival also changed the context.",
+        "52 是未能上车人次的差值，节庆活动也改变了出行情境。"
+      ]
+    },
+    {
+      "text": [
+        "Report a fall from 25% to 10% and flag the festival.",
+        "报告比例从 25% 降至 10%，并注明节庆因素。"
+      ],
+      "why": [
+        "The new denominator is 380 and the comparison describes an observed change without assigning cause.",
+        "新分母为 380，这样既描述了观察到的变化，也没有武断归因。"
+      ]
+    },
+    {
+      "text": [
+        "Report a 15% relative reduction in missed boardings.",
+        "报告未能上车的比例相对下降了 15%。"
+      ],
+      "why": [
+        "The gap is 15 percentage points, which represents a 60% relative reduction from 25%.",
+        "差值为 15 个百分点，相对原先的 25% 下降了 60%。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What could you record next week to separate repeat attempts from distinct riders?",
+    "下周可以记录什么，才能区分同一人的多次尝试与不同乘客？"
+  ],
+  "zh": {
+    "seed": "Bay College 可在 08:00 给 Hill 线或 Dock 线增派一辆相同的校车。五个早晨，Hill 线有 450 人次上车、50 人次未能上车，Dock 线有 270 人次上车、90 人次未能上车。观察员对每次尝试只计一次。委员会希望减少未能上车的人次，目前没有等候时间或下午班次的数据。",
+    "sessions": [
+      "投票选择 Hill 或 Dock，计算两条线未能上车的比例，质疑 AI 记者依据同一组数据拟出的两个标题。",
+      "将 AI 分析员的分段平均值与合并人次算出的比例比较，画两张图说明优先次序为何不同。",
+      "根据 AI 编辑的质疑修改一个图表标签，比较两位读者阅读 30 秒后记住的内容。",
+      "应用事先确定的试点规则，回应 AI 委员对节庆因素的质疑，独立为决定辩护。"
+    ],
+    "prompts": [
+      "请扮演交通记者，分别为成功上车和未能上车的人次拟一个标题。每个标题旁列出计数和分母，不要推荐线路。",
+      "请并列演示每条线两个时段比率的简单平均值，以及合并上车尝试次数后所得比率的计算过程。标明单位，不要替我选图。",
+      "请质疑两份草稿中关于缺课和优先选择 Hill 线的主张。预测读者可能如何误解图表措辞，供真人测试，不要虚构反馈。",
+      "请扮演节庆周后持怀疑态度的委员，针对如何处理需求量和试点规则提出两个问题，不要投票或改写简报。"
+    ],
+    "outcome": "用上车统计核查 AI 生成的标题，依据读者测试和预先声明的停止规则论证校车试点。",
+    "artifact": "一页交通简报、无障碍图表说明和两条标明分母核查过程的 AI 标题。",
+    "evidence": "提交最初的投票选择、两条 AI 标题和修改后的图表标签，并附手算的一周分母和真实读者的原话。",
+    "rubric": [
+      "用所有上车尝试次数核对 AI 的两个比率，并将一处措辞变更追溯到计算或读者反应。",
+      "图表与替代文字所指的线路、时段和单位一致。",
+      "简报说明试点方案、一项观察局限和改变方案的可量化条件。"
+    ],
+    "cases": [
+      "五个早晨分为两段。前四个早晨合计，Hill 线 360 人次上车、20 人次未上车，Dock 线分别为 200 和 40。周五，Hill 线分别为 90 和 30，Dock 线分别为 70 和 50。委员会只能放两张小图。乘客需要了解五个早晨的整体情况。",
+      "委员会将在小屏幕上阅读简报。主席要求标题不超过 12 个英文单词，图表说明不超过 45 个英文单词。一份草稿写着“Dock 线学生缺课的可能性是另一条线的两倍”，另一份写着“Hill 线服务人次更多，因此应增派校车”。用原始五天数据改写并找一名读者测试。",
+      "先约定 Dock 线最小改善幅度和 Hill 线未上车比例可接受的最大升幅。之后委员会连续五个早晨在 08:00 为 Dock 线加车。写好规则前请遮住以下数字。Hill 线 441 人次上车、49 人次未上车，Dock 线分别为 342 和 38，其中一天有校园节庆活动。"
+    ]
+  }
+}

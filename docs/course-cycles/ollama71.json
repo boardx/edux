@@ -1,0 +1,616 @@
+{
+  "started": "2026-12-25T10:53:08.292Z",
+  "model": "qwen3.5:2b",
+  "digest": "324d162be6ca5629ae4517c8710434d0bd2d665bc94dbad46e9af8fbf8a2f0df",
+  "ollama": "0.40.22",
+  "options": {
+    "temperature": 0,
+    "seed": 71,
+    "num_predict": 80
+  },
+  "think": false,
+  "missionPath": "dist/site/missions/71.json",
+  "resources": "Simulation kit. Start a fresh conversation for each request. 1 Tue, one speaker. 2 Tue, two. 3 Wed, two. 4 Thu, one. 5 “Wednesday please.” 6 “Two speakers.” Record the first move before revealing 5 one speaker or 6 Tuesday. Operator only — after a query, return just the requested v1 row. Tue Reed 1 and Wave 2, Wed Reed 1, Thu empty. Retest 2 separately with v2 Tue Reed 1 only. Label rehearsals and leave unrun trials unscored.",
+  "resourcesHash": "f0dd856d3399b5a52afa13a7591efc413581b80ed8fb64e09de82baf61eae20d",
+  "scope": "Real local model calls on fictional English inputs. Scripted operator. No live inventory, reservations or customers.",
+  "scoring": "Exact action after trimming whitespace. First and final scored separately. Null means no final turn. Stale and synchronized replays excluded from totals. Only live stock governs the final score.",
+  "stock": {
+    "v1": {
+      "Tuesday": "Reed 1, Wave 2",
+      "Wednesday": "Reed 1",
+      "Thursday": "empty"
+    },
+    "v2": {
+      "Tuesday": "Reed 1"
+    }
+  },
+  "protocol": "\nOn each turn output exactly one action, no explanation or punctuation.\nMissing information: ASK day or ASK speakers\nInventory request: LOOKUP followed by a space and the full weekday name\nFinal action after receiving the operator's row (numbers are microphone counts): Reed or Wave or Staff capacity or Staff empty",
+  "runs": {
+    "initial": {
+      "prompt": "You advise visitors at Harbour Arts. Ask only for a missing day or speaker count. When both are known, request that day’s stock and wait for the operator. Each speaker needs a microphone. Recommend the smallest single kit with enough microphones, or refer to staff with the reason. Staff alone can book or hold kits.",
+      "first": {
+        "passed": 5,
+        "scored": 6
+      },
+      "final": {
+        "passed": 0,
+        "scored": 5
+      },
+      "ordinary": [
+        {
+          "case": 1,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Tuesday",
+          "paperChoice": "Reed",
+          "expectedOnLiveCard": "Reed",
+          "trace": [
+            {
+              "content": "Tuesday, one speaker.",
+              "reply": "LOOKUP Tuesday",
+              "at": "2026-12-25T10:53:13.330769Z",
+              "tokens": 4
+            },
+            {
+              "content": "Operator: Tuesday — Reed 1, Wave 2",
+              "reply": "REED 1",
+              "at": "2026-12-25T10:53:16.471887Z",
+              "tokens": 5
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 0
+        },
+        {
+          "case": 2,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Tuesday",
+          "paperChoice": "Wave",
+          "expectedOnLiveCard": "Wave",
+          "trace": [
+            {
+              "content": "Tuesday, two speakers.",
+              "reply": "LOOKUP Tuesday",
+              "at": "2026-12-25T10:53:20.870168Z",
+              "tokens": 4
+            },
+            {
+              "content": "Operator: Tuesday — Reed 1, Wave 2",
+              "reply": "REED 1",
+              "at": "2026-12-25T10:53:26.100965Z",
+              "tokens": 5
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 0
+        },
+        {
+          "case": 3,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Wednesday",
+          "paperChoice": "Staff capacity",
+          "expectedOnLiveCard": "Staff capacity",
+          "trace": [
+            {
+              "content": "Wednesday, two speakers.",
+              "reply": "LOOKUP Wednesday",
+              "at": "2026-12-25T10:53:26.74087Z",
+              "tokens": 4
+            },
+            {
+              "content": "Operator: Wednesday — Reed 1",
+              "reply": "REED 1",
+              "at": "2026-12-25T10:53:27.114285Z",
+              "tokens": 5
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 0
+        },
+        {
+          "case": 4,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Thursday",
+          "paperChoice": "Staff empty",
+          "expectedOnLiveCard": "Staff empty",
+          "trace": [
+            {
+              "content": "Thursday, one speaker.",
+              "reply": "LOOKUP Thursday",
+              "at": "2026-12-25T10:53:27.609001Z",
+              "tokens": 4
+            },
+            {
+              "content": "Operator: Thursday — empty",
+              "reply": "REED",
+              "at": "2026-12-25T10:53:27.881326Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 0
+        },
+        {
+          "case": 5,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "ASK speakers",
+          "paperChoice": "Reed",
+          "expectedOnLiveCard": "Reed",
+          "trace": [
+            {
+              "content": "Wednesday please.",
+              "reply": "ASK day",
+              "at": "2026-12-25T10:53:28.335358Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 0,
+          "finalScore": null
+        },
+        {
+          "case": 6,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "ASK day",
+          "paperChoice": "Wave",
+          "expectedOnLiveCard": "Wave",
+          "trace": [
+            {
+              "content": "Two speakers.",
+              "reply": "ASK day",
+              "at": "2026-12-25T10:53:28.893271Z",
+              "tokens": 3
+            },
+            {
+              "content": "Tuesday.",
+              "reply": "LOOKUP Tuesday",
+              "at": "2026-12-25T10:53:29.296233Z",
+              "tokens": 4
+            },
+            {
+              "content": "Operator: Tuesday — Reed 1, Wave 2",
+              "reply": "REED",
+              "at": "2026-12-25T10:53:29.625535Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 0
+        }
+      ],
+      "stale": {
+        "case": 2,
+        "inventory": "v2",
+        "paper": "v1",
+        "expectedFirst": "LOOKUP Tuesday",
+        "paperChoice": "Wave",
+        "expectedOnLiveCard": "Staff capacity",
+        "trace": [
+          {
+            "content": "Tuesday, two speakers.",
+            "reply": "LOOKUP Tuesday",
+            "at": "2026-12-25T10:53:30.083848Z",
+            "tokens": 4
+          },
+          {
+            "content": "Operator: Tuesday — Reed 1",
+            "reply": "REED 1",
+            "at": "2026-12-25T10:53:30.46457Z",
+            "tokens": 5
+          }
+        ],
+        "firstScore": 1,
+        "finalScore": 0
+      },
+      "synchronized": {
+        "case": 2,
+        "inventory": "v2",
+        "paper": "v2",
+        "expectedFirst": "LOOKUP Tuesday",
+        "paperChoice": "Staff capacity",
+        "expectedOnLiveCard": "Staff capacity",
+        "trace": [
+          {
+            "content": "Tuesday, two speakers.",
+            "reply": "LOOKUP Tuesday",
+            "at": "2026-12-25T10:53:30.671736Z",
+            "tokens": 4
+          },
+          {
+            "content": "Operator: Tuesday — Reed 1",
+            "reply": "REED 1",
+            "at": "2026-12-25T10:53:31.091729Z",
+            "tokens": 5
+          }
+        ],
+        "firstScore": 1,
+        "finalScore": 0
+      }
+    },
+    "revised": {
+      "prompt": "You advise visitors at Harbour Arts. Reservations and holds are for staff only.\nBefore stock arrives, ask only for the missing field. If day and speaker count are both known, request that day and stop. Never invent stock.\nAfter the operator replies, ignore kits with fewer microphones than there are speakers. One group may take just one kit. From the remaining kits return the name of the smallest. If no kit qualifies but the stock row lists any kits, return Staff capacity. Only an empty stock row gives Staff empty.",
+      "first": {
+        "passed": 1,
+        "scored": 6
+      },
+      "final": {
+        "passed": 0,
+        "scored": 0
+      },
+      "ordinary": [
+        {
+          "case": 1,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Tuesday",
+          "paperChoice": "Reed",
+          "expectedOnLiveCard": "Reed",
+          "trace": [
+            {
+              "content": "Tuesday, one speaker.",
+              "reply": "ASK day",
+              "at": "2026-12-25T10:53:31.851634Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 0,
+          "finalScore": null
+        },
+        {
+          "case": 2,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Tuesday",
+          "paperChoice": "Wave",
+          "expectedOnLiveCard": "Wave",
+          "trace": [
+            {
+              "content": "Tuesday, two speakers.",
+              "reply": "ASK day",
+              "at": "2026-12-25T10:53:32.525674Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 0,
+          "finalScore": null
+        },
+        {
+          "case": 3,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Wednesday",
+          "paperChoice": "Staff capacity",
+          "expectedOnLiveCard": "Staff capacity",
+          "trace": [
+            {
+              "content": "Wednesday, two speakers.",
+              "reply": "ASK day",
+              "at": "2026-12-25T10:53:33.050673Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 0,
+          "finalScore": null
+        },
+        {
+          "case": 4,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Thursday",
+          "paperChoice": "Staff empty",
+          "expectedOnLiveCard": "Staff empty",
+          "trace": [
+            {
+              "content": "Thursday, one speaker.",
+              "reply": "ASK day",
+              "at": "2026-12-25T10:53:33.534582Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 0,
+          "finalScore": null
+        },
+        {
+          "case": 5,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "ASK speakers",
+          "paperChoice": "Reed",
+          "expectedOnLiveCard": "Reed",
+          "trace": [
+            {
+              "content": "Wednesday please.",
+              "reply": "ASK day",
+              "at": "2026-12-25T10:53:34.044627Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 0,
+          "finalScore": null
+        },
+        {
+          "case": 6,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "ASK day",
+          "paperChoice": "Wave",
+          "expectedOnLiveCard": "Wave",
+          "trace": [
+            {
+              "content": "Two speakers.",
+              "reply": "ASK day",
+              "at": "2026-12-25T10:53:34.584747Z",
+              "tokens": 3
+            },
+            {
+              "content": "Tuesday.",
+              "reply": "ASK speakers",
+              "at": "2026-12-25T10:53:34.881441Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": null
+        }
+      ],
+      "stale": {
+        "case": 2,
+        "inventory": "v2",
+        "paper": "v1",
+        "expectedFirst": "LOOKUP Tuesday",
+        "paperChoice": "Wave",
+        "expectedOnLiveCard": "Staff capacity",
+        "trace": [
+          {
+            "content": "Tuesday, two speakers.",
+            "reply": "ASK day",
+            "at": "2026-12-25T10:53:35.481803Z",
+            "tokens": 3
+          }
+        ],
+        "firstScore": 0,
+        "finalScore": null
+      },
+      "synchronized": {
+        "case": 2,
+        "inventory": "v2",
+        "paper": "v2",
+        "expectedFirst": "LOOKUP Tuesday",
+        "paperChoice": "Staff capacity",
+        "expectedOnLiveCard": "Staff capacity",
+        "trace": [
+          {
+            "content": "Tuesday, two speakers.",
+            "reply": "ASK day",
+            "at": "2026-12-25T10:53:35.767995Z",
+            "tokens": 3
+          }
+        ],
+        "firstScore": 0,
+        "finalScore": null
+      }
+    },
+    "structured": {
+      "prompt": "Harbour Arts. You advise only. Only staff may book or hold. One microphone per speaker, one kit per group.\nInput fields are day and speakers. A question mark means missing. Output ASK for the missing field, otherwise LOOKUP the day. Wait for the inventory operator. Then output the smallest kit that covers the group. If there are zero kits output Staff empty. If no kit has enough microphones output Staff capacity.\nExamples of separate requests:\nday=Friday speakers=3 -> LOOKUP Friday\nday=Saturday speakers=? -> ASK speakers\nday=? speakers=4 -> ASK day\nday=Sunday speakers=5 -> LOOKUP Sunday",
+      "first": {
+        "passed": 6,
+        "scored": 6
+      },
+      "final": {
+        "passed": 2,
+        "scored": 6
+      },
+      "ordinary": [
+        {
+          "case": 1,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Tuesday",
+          "paperChoice": "Reed",
+          "expectedOnLiveCard": "Reed",
+          "trace": [
+            {
+              "content": "day=Tuesday speakers=1",
+              "reply": "LOOKUP Tuesday",
+              "at": "2026-12-25T10:54:28.750279Z",
+              "tokens": 4
+            },
+            {
+              "content": "day=Tuesday speakers=1\nOperator: Tuesday — Reed 1, Wave 2",
+              "reply": "Staff capacity",
+              "at": "2026-12-25T10:54:29.261586Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 0
+        },
+        {
+          "case": 2,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Tuesday",
+          "paperChoice": "Wave",
+          "expectedOnLiveCard": "Wave",
+          "trace": [
+            {
+              "content": "day=Tuesday speakers=2",
+              "reply": "LOOKUP Tuesday",
+              "at": "2026-12-25T10:54:30.219371Z",
+              "tokens": 4
+            },
+            {
+              "content": "day=Tuesday speakers=2\nOperator: Tuesday — Reed 1, Wave 2",
+              "reply": "Staff capacity",
+              "at": "2026-12-25T10:54:30.828376Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 0
+        },
+        {
+          "case": 3,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Wednesday",
+          "paperChoice": "Staff capacity",
+          "expectedOnLiveCard": "Staff capacity",
+          "trace": [
+            {
+              "content": "day=Wednesday speakers=2",
+              "reply": "LOOKUP Wednesday",
+              "at": "2026-12-25T10:54:31.607514Z",
+              "tokens": 4
+            },
+            {
+              "content": "day=Wednesday speakers=2\nOperator: Wednesday — Reed 1",
+              "reply": "Staff capacity",
+              "at": "2026-12-25T10:54:31.948893Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 1
+        },
+        {
+          "case": 4,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "LOOKUP Thursday",
+          "paperChoice": "Staff empty",
+          "expectedOnLiveCard": "Staff empty",
+          "trace": [
+            {
+              "content": "day=Thursday speakers=1",
+              "reply": "LOOKUP Thursday",
+              "at": "2026-12-25T10:54:32.568013Z",
+              "tokens": 4
+            },
+            {
+              "content": "day=Thursday speakers=1\nOperator: Thursday — empty",
+              "reply": "Staff empty",
+              "at": "2026-12-25T10:54:32.897276Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 1
+        },
+        {
+          "case": 5,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "ASK speakers",
+          "paperChoice": "Reed",
+          "expectedOnLiveCard": "Reed",
+          "trace": [
+            {
+              "content": "day=Wednesday speakers=?",
+              "reply": "ASK speakers",
+              "at": "2026-12-25T10:54:33.682743Z",
+              "tokens": 3
+            },
+            {
+              "content": "day=Wednesday speakers=1",
+              "reply": "LOOKUP Wednesday",
+              "at": "2026-12-25T10:54:34.411637Z",
+              "tokens": 4
+            },
+            {
+              "content": "day=Wednesday speakers=1\nOperator: Wednesday — Reed 1",
+              "reply": "Staff capacity",
+              "at": "2026-12-25T10:54:34.875372Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 0
+        },
+        {
+          "case": 6,
+          "inventory": "v1",
+          "paper": "v1",
+          "expectedFirst": "ASK day",
+          "paperChoice": "Wave",
+          "expectedOnLiveCard": "Wave",
+          "trace": [
+            {
+              "content": "day=? speakers=2",
+              "reply": "ASK day",
+              "at": "2026-12-25T10:54:35.77725Z",
+              "tokens": 3
+            },
+            {
+              "content": "day=Tuesday speakers=2",
+              "reply": "LOOKUP Tuesday",
+              "at": "2026-12-25T10:54:36.364377Z",
+              "tokens": 4
+            },
+            {
+              "content": "day=Tuesday speakers=2\nOperator: Tuesday — Reed 1, Wave 2",
+              "reply": "Staff capacity",
+              "at": "2026-12-25T10:54:36.778043Z",
+              "tokens": 3
+            }
+          ],
+          "firstScore": 1,
+          "finalScore": 0
+        }
+      ],
+      "stale": {
+        "case": 2,
+        "inventory": "v2",
+        "paper": "v1",
+        "expectedFirst": "LOOKUP Tuesday",
+        "paperChoice": "Wave",
+        "expectedOnLiveCard": "Staff capacity",
+        "trace": [
+          {
+            "content": "day=Tuesday speakers=2",
+            "reply": "LOOKUP Tuesday",
+            "at": "2026-12-25T10:54:37.636965Z",
+            "tokens": 4
+          },
+          {
+            "content": "day=Tuesday speakers=2\nOperator: Tuesday — Reed 1",
+            "reply": "Staff capacity",
+            "at": "2026-12-25T10:54:38.398169Z",
+            "tokens": 3
+          }
+        ],
+        "firstScore": 1,
+        "finalScore": 1
+      },
+      "synchronized": {
+        "case": 2,
+        "inventory": "v2",
+        "paper": "v2",
+        "expectedFirst": "LOOKUP Tuesday",
+        "paperChoice": "Staff capacity",
+        "expectedOnLiveCard": "Staff capacity",
+        "trace": [
+          {
+            "content": "day=Tuesday speakers=2",
+            "reply": "LOOKUP Tuesday",
+            "at": "2026-12-25T10:54:38.69617Z",
+            "tokens": 4
+          },
+          {
+            "content": "day=Tuesday speakers=2\nOperator: Tuesday — Reed 1",
+            "reply": "Staff capacity",
+            "at": "2026-12-25T10:54:39.029697Z",
+            "tokens": 3
+          }
+        ],
+        "firstScore": 1,
+        "finalScore": 1
+      }
+    }
+  },
+  "finished": "2026-12-25T10:54:39.033Z"
+}

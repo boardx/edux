@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8,
+    7.5,
+    8,
+    7.5
+  ],
+  "problem": "第三项桌位点和第八项走查行都在动，底栏另有十格，容易把十格当人数或把交叉走查当八人。",
+  "source": "https://www.w3.org/WAI/tutorials/images/complex/",
+  "finding": "W3C 复杂图像指南建议用文字标示图意和关键关系，辅助理解图表。",
+  "change": "分别解释座位分母和人次顺序。",
+  "check": "两张图下均出现专属说明，明确每行一人。",
+  "next": "如何让学生主动挑战 AI 的因果断言？",
+  "patch": {
+    "lens": [
+      [
+        "Both tables have eight seats. The right count follows your slider. Compare occupied fractions, ignoring the control strip.",
+        "每桌八席。右侧人数随滑块改变。比较两桌已占比例，底部进度条不计人数。"
+      ],
+      [
+        "One row is one visitor on two tries. Change how many see the sign first. Count rows, not visits.",
+        "每行一人、每人两次。改变先看标牌的人数。数行数，不数到访次数。"
+      ]
+    ]
+  }
+}

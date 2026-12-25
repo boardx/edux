@@ -1,0 +1,127 @@
+{
+  "id": 54,
+  "hook": [
+    "The missing twenty minutes",
+    "消失的二十分钟"
+  ],
+  "scene": [
+    "The studio opens 13:00–17:00. Film needs 90 continuous minutes and podcast needs 60. Equipment takes 20 minutes to reset between users.",
+    "工作室 13:00 至 17:00 开放，拍摄须连续 90 分钟，播客须 60 分钟，换组时设备重置需 20 分钟。"
+  ],
+  "claim": [
+    "AI books filming from 13:00 to 14:30 and recording from 14:30 to 15:30.",
+    "AI 排定 13:00 至 14:30 拍摄，14:30 至 15:30 录音。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Recording length",
+        "录音时长"
+      ],
+      "text": [
+        "The podcast receives a full hour.",
+        "播客分到完整一小时。"
+      ],
+      "valid": true,
+      "why": [
+        "From 14:30 until 15:30 gives exactly 60 minutes.",
+        "14:30 至 15:30 正好是 60 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Changeover",
+        "设备交接"
+      ],
+      "text": [
+        "The proposal includes enough reset time.",
+        "方案留足了重置时间。"
+      ],
+      "valid": false,
+      "why": [
+        "Filming ends at the very instant recording starts, leaving no time to reset equipment.",
+        "拍摄结束时录音立刻开始，没有设备重置时间。"
+      ]
+    },
+    {
+      "name": [
+        "Total time",
+        "总用时"
+      ],
+      "text": [
+        "Both sessions plus reset require 170 minutes.",
+        "两场活动加上重置共需 170 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The required blocks add up to 90 plus 60 plus 20 minutes.",
+        "把 90、60 和 20 分钟相加即可得到总时长。"
+      ]
+    }
+  ],
+  "twist": [
+    "Equipment is unavailable until 13:30. Film goes first and both sessions keep their full durations. Which booking works?",
+    "设备 13:30 才可用，拍摄先行，两场均需足时，哪项排期可行？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Film 13:30–15:00, podcast 15:10–16:10.",
+        "拍摄 13:30 至 15:00，播客 15:10 至 16:10。"
+      ],
+      "why": [
+        "The ten-minute gap falls ten minutes short of the reset requirement.",
+        "只留了 10 分钟，比设备重置要求少 10 分钟。"
+      ]
+    },
+    {
+      "text": [
+        "Film 13:30–14:50, podcast 15:10–16:10.",
+        "拍摄 13:30 至 14:50，播客 15:10 至 16:10。"
+      ],
+      "why": [
+        "The reset fits, but the film crew gets only 80 minutes.",
+        "设备重置时间够了，但拍摄组只有 80 分钟。"
+      ]
+    },
+    {
+      "text": [
+        "Film 13:30–15:00, podcast 15:20–16:20.",
+        "拍摄 13:30 至 15:00，播客 15:20 至 16:20。"
+      ],
+      "why": [
+        "This preserves the 90-minute shoot, 20-minute reset and 60-minute recording before close.",
+        "关门前能完整安排 90 分钟拍摄、20 分钟重置和 60 分钟录音。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How would you renegotiate if the crew needed a second setup during filming?",
+    "如果拍摄中途还需要再布置一次设备，你会怎样重新协商？"
+  ],
+  "zh": {
+    "seed": "一间工作室 13:00 至 17:00 开放。拍摄需要连续 90 分钟，播客需要 60 分钟，两组之间须间隔 20 分钟。拍摄组希望 16:00 前结束，可以在别处排练。播客组希望 14:00 后开始，可以第二天录音。双方在谈判前私下给各自的优先事项排序。",
+    "sessions": [
+      "先写下最低可接受条件，再让 AI 为另一组生成问题。",
+      "在纸上画出 AI 提议的两份排期，与双方的替代方案比较。",
+      "AI 加入设备延迟 30 分钟的情况，重新协商并手工核实完整的交接时长。",
+      "回应 AI 对执行环节的质疑，独立商定排期负责人和备用方案。"
+    ],
+    "prompts": [
+      "扮演调解人，向每个团队各提一个有关可调整事项的开放问题和一个有关备用方案的问题。暂不提供排期。",
+      "提出两套先后顺序不同的暂定时间表，标明重置时长和空闲时段。保留硬性时长，由双方评定优先顺序。",
+      "设备从 13:00 到 13:30 不可用。推迟两份方案的开始时间，指出可能冲突的偏好，不要替双方选择。",
+      "扮演负责准备房间的工程师，追问谁负责延误的交接，以及双方将在何时启用备用方案，不要代拟最终预订。"
+    ],
+    "outcome": "对照各方私下的优先事项及延迟开场条件检验 AI 方案，协商可行的工作室交接。",
+    "artifact": "两份带批注的 AI 排期、手写时间核查和双方批准的备用时间表。",
+    "evidence": "提交双方初始优先顺序、标注过的 AI 提议和重新协商的时间表，逐段对照 17:00 关门时刻核查。",
+    "rubric": [
+      "用手绘时间轴检查两份 AI 方案的先后差异、活动时长和完整的 20 分钟交接。",
+      "各方指出替代方案并给出接受或拒绝的理由。",
+      "修改后的计划计入延误，并指明更新日历的负责人。"
+    ],
+    "cases": []
+  }
+}

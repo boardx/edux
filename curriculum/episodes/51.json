@@ -1,0 +1,131 @@
+{
+  "id": 51,
+  "hook": [
+    "Publish at ten?",
+    "十点能发布吗？"
+  ],
+  "scene": [
+    "Friday’s signed program lists Room B at 14:00 with 40 seats. Room D with 70 seats is pending. The publisher needs an independent signature.",
+    "签署的周五日程列明 14:00 在 B 室集合，共 40 座。70 座的 D 室申请待批，发布人须取得独立审核签字。"
+  ],
+  "claim": [
+    "AI drafts “Join us Friday in Room D at 14:00. All 70 seats include lunch.”",
+    "AI 拟稿“周五 14:00 来 D 室参加活动，70 个席位都含午餐。”"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Venue change",
+        "场地变更"
+      ],
+      "text": [
+        "The 70-seat room is confirmed for Friday.",
+        "周五使用 70 座房间已获确认。"
+      ],
+      "valid": false,
+      "why": [
+        "A pending request does not replace the signed program for Room B.",
+        "待批申请尚未取代 B 室已签署的日程。"
+      ]
+    },
+    {
+      "name": [
+        "Catering",
+        "餐饮安排"
+      ],
+      "text": [
+        "The conference provides lunch for all attendees.",
+        "会议为所有参加者提供午餐。"
+      ],
+      "valid": false,
+      "why": [
+        "The program lists time, room and capacity without any catering commitment.",
+        "日程只列时间、房间和容量，没有餐饮承诺。"
+      ]
+    },
+    {
+      "name": [
+        "Start time",
+        "开始时间"
+      ],
+      "text": [
+        "The draft correctly gives a 14:00 start.",
+        "草稿正确写出了 14:00 开始。"
+      ],
+      "valid": true,
+      "why": [
+        "The signed program confirms this time even though other draft details need correction.",
+        "尽管其他细节有待修改，签署的日程确实确认了该时间。"
+      ]
+    }
+  ],
+  "twist": [
+    "At 10:00 the reviewer is absent. Inez can independently verify at 10:15. What should the publisher do?",
+    "10:00 审核人缺席，Inez 可在 10:15 独立核验，发布人应该怎么做？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Publish the corrected text now and sign later.",
+        "先发布更正稿，稍后补签。"
+      ],
+      "why": [
+        "Correcting the text leaves the required independent check unfinished at release.",
+        "即使更正了文字，发布时仍未完成要求的独立核验。"
+      ]
+    },
+    {
+      "text": [
+        "Have the drafter approve the correction immediately.",
+        "让起草人马上批准更正。"
+      ],
+      "why": [
+        "The same person cannot perform the required independent review of their own draft.",
+        "起草人不能独立审核自己的稿件。"
+      ]
+    },
+    {
+      "text": [
+        "Hold, correct against the program and await Inez’s signature.",
+        "暂停发布，依据日程修正，等 Inez 签字。"
+      ],
+      "why": [
+        "A separate reviewer can verify the corrected version against the signed source before publication.",
+        "由另一位审核人先对照签署来源核验修订版，再发布。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How would you catch a stale message still waiting in the email queue after sign-off?",
+    "签字后怎样发现邮件队列中仍待发送的旧稿？"
+  ],
+  "zh": {
+    "seed": "学生会议团队计划 10:00 发布通知。签署的日程列出周五、B 室、14:00、40 座。09:15 的便条申请使用 70 座的 D 室，尚待批准。模拟 AI 草稿写着“周五 14:00 来 D 室参加活动，70 个席位都含午餐。”Sam 起草，Lou 核验，Ren 发布。Lou 到 11:00 才回来。指定替补 Inez 可在 10:15 核查记录。团队规定，发布前必须由起草人以外的核验人签字。没有餐饮记录。",
+    "sessions": [
+      "先决定是否暂停，再将 AI 会议通知与签署的日程和审核人缺勤安排作比较。",
+      "用四种单人缺席情况核查 AI 分工方案，编写关于公开输入和独立审核的团队章程。",
+      "时间改变后由 AI 修订签署过的通知，轮换角色并在发布前核验新版本。",
+      "通过 AI 对队列的质疑查出过期邮件，用两次演练日志独立说明恢复发布的顺序。"
+    ],
+    "prompts": [
+      "扮演只能接触签署过的公开日程信息的起草人。用两句话写模拟通知，把未知细节标为待定，不得声称已获授权。",
+      "只根据虚构的角色权限，为每个发布步骤提出主要负责人和替补人。指出一种需要交接的缺席情况，不要把报名数据或内部申请写进草稿。",
+      "在 11:07 使用最新签署的修订 P2 起草 B 版，列出与 A 版的差异。由发布人决定是否发布，不要沿用旧签字。",
+      "审核队列检查方案，追问网站显示 70 座时如何发现邮件仍显示 40 座。要求指明版本和负责核查的人，不要授权发布。"
+    ],
+    "outcome": "建立并测试一套发布流程，在人员缺席时识别 AI 无依据的说法与过期版本。",
+    "artifact": "发布章程、带批注的 AI 草稿和两个渠道按版本记录的暂停与发布日志。",
+    "evidence": "附上最初的暂停决定、标注过的 AI 草稿和修正后的发布日志，逐渠道核对签署记录中的时间、房间和座位数。",
+    "rubric": [
+      "章程为每个发布步骤指明负责人和替补人。",
+      "逐项对照签署版本核验 AI 说法，并将两个渠道的预览分别与当前日程比较。",
+      "日志记录中断事件、决定时间、负责人以及恢复发布的路径。"
+    ],
+    "cases": [
+      "会议团队有四份资料。P1 是已签署的公开日程，周五、B 室、14:00、40 座。N1 是待批的内部 D 室申请。R1 是私人报名名单。T1 是批准公开的用语“学生会议”。团队只允许将签署过的公开事实和获批公开措辞输入 AI 起草工具。Sam、Lou、Ren、Inez 均可起草和发布，只有 Lou 和 Inez 能核验。起草人不能核验自己的作品。为任何一人缺席做好计划。",
+      "第二次演练由 Ren 起草，Inez 核验，Sam 发布，Lou 观察并担任替补核验人。11:05，Inez 依据 P1 签署 A 稿“学生会议，周五 14:00 在 B 室，40 座。”计划 11:10 发布。11:07，签署的公开修订 P2 取代 P1，改为周五 15:00 在 D 室，70 座。Inez 11:08 离线，Lou 11:12 可以检查新稿。无获批餐饮信息。",
+      "比较 10:00 因审核人缺席和 11:07 因日程改变而暂停的两次记录。第三次演练 12:00 开始。网页队列有已核验的 B 稿，周五 15:00、D 室、70 座。邮件队列仍是 A 稿，周五 14:00、B 室、40 座。P2 仍有效。两队列计划 12:05 发布。Sam 现在能暂停两者，Ren 12:03 可把 B 稿复制到邮件，Lou 12:04 可把两份预览与签署的 B 稿比对。"
+    ]
+  }
+}

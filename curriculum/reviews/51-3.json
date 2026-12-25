@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    7.5,
+    7,
+    7,
+    7.5
+  ],
+  "problem": "第 6 项收分钟数却显示钟点，第 9 项调场次却显示人头。上方四位角色容易被当成实际人数限额。",
+  "source": "https://www.w3.org/TR/2015/WD-wai-aria-practices-1.1-20151119/",
+  "finding": "WAI 指出单一滑块数值可能无法直接表达含义。这里用文字解释时间与人次转换，不据此声称符合无障碍规范。",
+  "change": "把窗口和总人数公式写成读图操作。",
+  "check": "可从开始钟点算出结束时间，并指出第 9 项用六人预算。",
+  "next": "学员怎样知道达标的时间与人手不代表获得授权？",
+  "patch": {
+    "lens": [
+      [
+        "Change drafting minutes. Read the finish time next to 11:07 + minutes. Finishing exactly at the 11:12 handover is allowed.",
+        "调起草分钟数，读出 11:07 加时长后的结束钟点。恰在 11:12 完成交接仍合格。"
+      ],
+      [
+        "Change simultaneous drills. Read three people per drill against the six available. The four named colleagues above illustrate roles only.",
+        "调同时演练场次。每场三人，与六名可用人员比较。上方四位同事仅示意角色。"
+      ]
+    ]
+  }
+}

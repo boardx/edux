@@ -1,0 +1,47 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8,
+    9,
+    8
+  ],
+  "problem": "以主持人身份复核时，第 1 项的 Ben 有实验课并未出现在项目语音卡。第 10 项一长段顺序指令也掩盖了谁尚未同意。",
+  "source": "https://www.w3.org/TR/remote-meetings/",
+  "finding": "W3C 把语音、聊天和共享材料都列为会议参与渠道。这里将会前便条与会中语音、聊天分开，避免错误串接。",
+  "change": "标明会前便条，并压缩分歧处理流程。自检要求异议、条件与未回复状态可追溯。",
+  "check": "实验课不再被误认为语音稿内容，延期与书面排练保持两条待决记录。",
+  "next": "同意一个行动会不会被误推为同意另一项？",
+  "patch": {
+    "edits": [
+      {
+        "step": 1,
+        "goal": [
+          "Pre-meeting notes · Noor needs captions. Ben has a lab. Mei can request a room. The chair suggests 17:00.",
+          "会前便条 · Noor 需要字幕，Ben 有实验课，Mei 可申请房间，主持人提议 17:00。"
+        ]
+      },
+      {
+        "step": 10,
+        "goal": [
+          "If captions fail, Noor wants to postpone and Ben wants writing. Preserve both proposals. Collect replies before publishing any outcome.",
+          "若字幕失败，Noor 想延期，Ben 想改为书面排练。两项均须保留。公布结果前应先收集答复。"
+        ]
+      }
+    ],
+    "criteria": [
+      [
+        "I linked each corrected line to its source and speaker.",
+        "每条更正都连回来源和发言人。"
+      ],
+      [
+        "I kept caption access, room confirmation and consent to record separate.",
+        "我分开记录了字幕可用性、订房确认和录制同意。"
+      ],
+      [
+        "I marked simulated replies, unresolved proposals, owners and next review times.",
+        "我标出了模拟回复、未决提议、负责人和下次复核时间。"
+      ]
+    ]
+  }
+}

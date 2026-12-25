@@ -1,0 +1,127 @@
+{
+  "id": 78,
+  "hook": [
+    "Who changed the exhibit label?",
+    "谁改错了展品说明？"
+  ],
+  "scene": [
+    "The source lists 18 sculptures, 12 touchable, closed Tuesdays, ending 14 June. A draft preserves everything. An editor changes 12 to 18 and drops Tuesdays. What happened?",
+    "资料写着共 18 件雕塑、12 件可触摸、周二闭馆、6 月 14 日结束。初稿全对，编辑把 12 改为 18 并删去周二。应如何计错？"
+  ],
+  "claim": [
+    "AI counts just one omission because the number 18 appears in the source.",
+    "AI 认为 18 在原文出现过，因此只有一处遗漏。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Quantity",
+        "数量"
+      ],
+      "text": [
+        "All eighteen sculptures may be touched.",
+        "18 件雕塑都可触摸。"
+      ],
+      "valid": false,
+      "why": [
+        "Eighteen describes the collection size, while the permission applies to twelve objects.",
+        "18 是藏品总数，允许触摸的只有 12 件。"
+      ]
+    },
+    {
+      "name": [
+        "Closing day",
+        "闭馆日"
+      ],
+      "text": [
+        "The revision omits a Tuesday closure.",
+        "修订稿遗漏了周二闭馆的信息。"
+      ],
+      "valid": true,
+      "why": [
+        "The source includes that weekly restriction and the edited text removes it.",
+        "来源列出了这项每周限制，编辑后这条信息消失了。"
+      ]
+    },
+    {
+      "name": [
+        "Edit history",
+        "修改记录"
+      ],
+      "text": [
+        "The writer introduced the wrong touch limit.",
+        "写初稿的人引入了错误的触摸数量。"
+      ],
+      "valid": false,
+      "why": [
+        "The draft preserved the source and the number changed during editing.",
+        "初稿保留了来源信息，数量是在编辑阶段发生变化的。"
+      ]
+    }
+  ],
+  "twist": [
+    "A new source card reduces touch access to nine. Which retest fairly compares self-editing with an independent editor?",
+    "新资料卡将可触摸数量减至九件。怎样复测才能公平比较自审和独立编辑？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Give the update only to the independent editor.",
+        "只把更新交给独立编辑。"
+      ],
+      "why": [
+        "Different evidence would make an apparent editing advantage impossible to separate from better information.",
+        "证据不同，就无法区分优势来自编辑能力还是信息更充分。"
+      ]
+    },
+    {
+      "text": [
+        "Give both workflows the new card and two calls each.",
+        "两种流程都拿到新卡片，各调用两次。"
+      ],
+      "why": [
+        "Shared facts and equal budgets allow a blinded reader to compare the changed restriction.",
+        "相同事实和调用额度让盲评者可以比较两种流程如何处理更新后的限制。"
+      ]
+    },
+    {
+      "text": [
+        "Give self-editing a third call to repair any mistakes.",
+        "给自审流程第三次调用来纠错。"
+      ],
+      "why": [
+        "An extra correction opportunity changes the resources available to just one workflow.",
+        "额外的纠错机会只改变了一种流程可用的资源。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you distinguish a writer’s omission from an editor’s failure to restore it?",
+    "你会怎样区分写手遗漏信息和编辑未能补回信息？"
+  ],
+  "zh": {
+    "seed": "四张虚构展馆资料卡。A 有 18 件雕塑、12 件可触摸、周二闭馆，最后一天为 6 月 14 日。B 有 8 幅版画、3 幅出售、周五闭馆，5 月 2 日结束。C 有 10 套服装、2 套借展、周一闭馆，7 月 7 日结束。D 有 6 部影片、4 部带字幕、周日闭馆，3 月 9 日结束。保留全部事实，不要添加信息。",
+    "sessions": [
+      "锁定事实清单，请 AI 写手拟四则通知，标出写作后仍保留的事实。",
+      "请求 AI 自审，与另一组新写手和独立编辑的流程比较，记录每个故事每种流程各两次调用。",
+      "用改动后的触摸限制测试两种 AI 流程，请不知版本的读者区分遗漏与编造。",
+      "回应模型关于上下文不对等的质疑，追踪四则通知中的变化，为一种流程辩护。"
+    ],
+    "prompts": [
+      "请一次性为四张展馆资料卡各写一则少于 45 个英文单词的访客通知，标注各自字母，不要添加评论。",
+      "请依据资料卡自行审校此前四则通知，保留数量、例外、闭馆日及截止日期。只返回修订通知，每则少于 45 个英文单词。",
+      "请提供一张改动后的 A 测试卡，将 12 件可触摸雕塑改为 9 件。起草一条中立指令，供没看过自审稿的独立编辑核查四张卡，不要编辑通知。",
+      "请质疑学习者的实验设计是否存在编辑额度不等或提前泄露答复。追问哪项变化能归因给编辑，不要表明偏好的流程。"
+    ],
+    "outcome": "在调用次数相同的条件下比较自审与独立 AI 编辑，追踪各次交接对事实准确性的影响。",
+    "artifact": "四组成对通知，含 AI 初稿、修订稿、盲评事实台账及有依据的流程选择。",
+    "evidence": "提交配对的 AI 初稿和编辑稿、独立统计的遗漏及编造数，以及用九件可触摸雕塑卡片单独复测的结果和调用总数。",
+    "rubric": [
+      "两种流程收到相同来源事实，每则通知均恰好调用模型两次。",
+      "盲评读者对照四张来源卡检查 AI 原稿和修订稿，分开统计遗漏和编造。",
+      "建议将一处具体变化追溯到写手或审校者，且只在试验范围内下结论。"
+    ],
+    "cases": []
+  }
+}

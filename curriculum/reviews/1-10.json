@@ -1,0 +1,36 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    9,
+    9
+  ],
+  "problem": "交班指南能填写，但第 5 项电话容量与第 8 项入学数据容易成为两个脱节的算术题。",
+  "source": "https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate",
+  "finding": "GOV.UK 的完成率定义强调分清开始与完成服务的人次。这里类比为电话求助的本地评估，不能把入学实验直接当成服务台效果。",
+  "change": "连接排班、核实和回访，改第八题迁移问法。",
+  "check": "中途追踪未解决请求，结尾用同一服务边界检查交班稿。",
+  "next": "在另一批没有固定答案的咨询里，学生是否仍能拒绝超权请求？",
+  "patch": {
+    "bridge": [
+      [
+        "Suppose all 14 calls were answered but two need approval. What counts as resolved? Tag those two for a callback before changing the rota.",
+        "14 通电话都接了，其中两通仍待审批。什么才算解决？先为两通标注回访，再考虑调整排班。"
+      ],
+      [
+        "Use your pending-call notes to rehearse Q8. Ask a colleague to identify the decision owner and the next action from your handoff alone.",
+        "把待回访记录用于 Q8 演练。请同伴只看交班稿，指出谁能决定以及下一步做什么。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 8,
+        "transfer": [
+          "Choose a desk metric. Define its numerator, denominator and time window. Why can the enrolment result not supply your baseline?",
+          "为服务台选一项指标，定义分子、分母和时段。为何不能用入学结果作本地基线？"
+        ]
+      }
+    ]
+  }
+}

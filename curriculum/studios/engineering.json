@@ -1,0 +1,182 @@
+[
+  {
+    "id": 61,
+    "guide": "Start with one morning at a bus stop. Ten people board and two stay behind. Twelve tried, so the share turned away is two divided by twelve, about 17%. Dividing by ten answers a different question, how many were left for every ten who boarded. Scale this to a week by adding the attempts before dividing. A quiet morning and a crowded one contribute different numbers of riders. A chart needs a named audience and a decision. Have a dispatcher read the count and a rider read the share, then ask each to say exactly what one mark represents.",
+    "worksheet": [
+      "Record your vote and count carried, turned away and total attempts for Hill and Dock. Paste both AI headlines beside your hand calculations and underline the words that identify each denominator.",
+      "Draw a completed-boarding chart and a missed-boarding percentage chart with zero baselines. Attach the AI’s two block averages, verify the pooled denominator and record which route a reader prioritises from each chart.",
+      "Record the AI editor’s predicted misunderstanding separately from a reader’s actual 30-second recall. Revise one label, then record a second reader’s words about the route, evidence and uncertainty.",
+      "Write a stopping rule before opening the new counts. Submit the one-page brief, accessible chart description and your response to the AI committee’s strongest objection, checking both weeks’ rates by hand."
+    ],
+    "more": [
+      {
+        "case": "The five mornings break into two blocks. On the first four mornings together, Hill carried 360 and left 20, while Dock carried 200 and left 40. On Friday, Hill carried 90 and left 30, while Dock carried 70 and left 50. The committee has space for two small charts. Riders need to understand what happened over all five mornings.",
+        "agenda": [
+          "Ask pairs to reconcile the two blocks with the original counts before sketching a chart.",
+          "Calculate the combined rate from counts before reading the AI analyst’s two methods. Ask a partner to reproduce the simple average and explain how the relative block sizes change the result.",
+          "Draw a bar chart of completed boardings and one of missed boarding shares. Label each value, annotate Friday and mark which AI calculation supplies a defensible five-day comparison.",
+          "Show partners one chart at a time. Record the route they would prioritise and have them explain why their choice did or did not change."
+        ],
+        "example": "For Dock the first block had 40 misses among 240 attempts and Friday had 50 among 120. Giving each block equal weight yields about 29.2%. The full week’s rate is 90 divided by 360, or 25%. Hill leads on completed boardings, 450 versus 270. Dock has the larger share of misses.",
+        "debrief": "If the first four mornings had twice Friday’s attempts at Dock, how much influence should that block have on the weekly rate?"
+      },
+      {
+        "case": "The committee will read the brief on a small screen. Its chair permits a headline of at most 12 words and a chart description of at most 45 words. A draft says ‘Dock students are twice as likely to miss class’. Another says ‘Hill served more riders, so it needs the spare bus’. Use the original five mornings and test a replacement with a reader.",
+        "agenda": [
+          "Ask students to circle every claim in the two drafts that requires information beyond boarding attempts.",
+          "Collect the AI editor’s challenge to the two drafts. Write down its predicted misreading, then prepare a headline and text equivalent naming the service, both rates and the proposed change.",
+          "Pair an author with a silent reader for 30 seconds, cover the brief and collect their unaided recollection. Revise one confusing element and repeat with a new reader. For solo study, hide the chart and reconstruct its comparison from the text.",
+          "Compare actual reader recall with the AI prediction. Ask each author to defend a wording decision with a specific misunderstanding or correct inference."
+        ],
+        "example": "Try the headline ‘Test an extra Dock shuttle on five mornings’. A text equivalent could read ‘At 08:00 over five mornings, Dock turned away 90 of 360 boarding attempts, or 25%. Hill turned away 50 of 500, or 10%. We cannot tell how many students missed class.’",
+        "debrief": "A reader recalls 25% but says that a quarter of all students were stranded. Which label could prevent that leap?"
+      },
+      {
+        "case": "Before revealing the next figures, agree on a minimum improvement at Dock and a maximum acceptable rise in Hill’s missed boarding rate. The committee then runs the extra Dock bus at 08:00 for five mornings. Fold this line away until the rule is written. Hill carried 441 and left 49. Dock carried 342 and left 38. One of the days was a campus festival.",
+        "agenda": [
+          "Write each group’s decision rule in percentage points and date it before showing the second week.",
+          "Ask pairs to calculate both follow-up rates and the change in combined missed boarding counts. Have partners independently check denominators.",
+          "Collect the AI committee’s questions and check the festival objection against the available evidence. Revise the one-page brief with an annotated chart and equivalent text, keeping the original decision rule.",
+          "Hold a committee hearing and have each author answer one AI objection with a hand-checked figure. Vote independently and specify a condition for reopening the allocation decision."
+        ],
+        "example": "A sample rule calls for at least a five percentage point fall at Dock and no more than a two-point rise at Hill. Dock falls from 25% to 10% and Hill stays at 10%. Combined misses fall from 140 to 87. Continue for another five ordinary mornings and review again because the festival may have changed travel patterns.",
+        "debrief": "What would change in your recommendation if the rates fell but the total number of missed boardings rose?"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "guide": "Treat a source row and a collection ticket as two different things. The import can show the same collection twice. Give both rows their own numbers, then mark which one contributes to the sum. Convert each confirmed measurement to grams by multiplying kilograms by 1,000 and leaving grams unchanged. A scale reading of zero is evidence that somebody measured an empty bin. An empty cell leaves the amount unknown. Both can leave the sum unchanged, so publish the number of measured tickets alongside the weight. That second figure helps a reader notice a missing observation.",
+    "worksheet": [
+      "Classify the seven source rows first. Attach the AI cleaner’s proposed statuses, mark agreements or overrides and use the raw readings to justify the measured subtotal, zeros and two staff questions.",
+      "Create a unit dictionary with accepted labels, multipliers and a review action. Compare your expected conversions for P, Q and R with the AI’s table and record why equal weights might remain separate tickets.",
+      "Set out the AI scenarios for exclusion, grams and kilograms alongside your independent sums. Check the 25 kg limit and draft a public sentence that distinguishes observation from assumption.",
+      "Enter both signed corrections and both G rows. Compare the AI audit with a peer’s reconstruction and report measured ticket count, subtotal, original disagreements and any revised entry."
+    ],
+    "more": [
+      {
+        "case": "Lime Street now accepts g, gram and grams for grams, and kg and kilograms for kilograms. Ignore spaces around the unit and letter case. A repeated ID with the same measurement counts once. Different readings for the same ID require staff review of both. Try three practice rows outside the official ledger. P reads 0.30 KG, Q reads 300 grams and R reads 2 bags.",
+        "agenda": [
+          "Have students predict whether P, Q and R can be added and whether P and Q represent the same collection.",
+          "Build a two-column lookup table on paper or in a spreadsheet. Assign each permitted label a multiplier and agree on the action for an unknown label.",
+          "Apply your rules to the official ledger before requesting the AI unit dictionary and practice conversions. On a separate sheet, check P, Q and R against the model’s proposed multipliers and explain the bag exception.",
+          "Trade results and trace every included gram back to a row. Ask what would happen if ticket P appeared again as 0.35 kg."
+        ],
+        "example": "Trim and lowercase KG to kg. Multiply 0.30 by 1,000 to obtain 300 g. Q also weighs 300 g but carries a different ticket, so the practice subtotal is 600 g. Hold R for a weight measurement. Keep the official subtotal at 2,500 g. If P reappears with a conflicting weight, hold both P rows.",
+        "debrief": "Why would a rule that deletes repeated amounts lose a real measurement in this practice set?"
+      },
+      {
+        "case": "A report editor wants to fill the missing unit on D with the most common unit and turn the blank E into zero. The scale can record at most 25 kg per ticket. Ticket D still reads 450 without a unit and nobody has located E. The kitchen asks for a comparison of interpretations before approving a public figure.",
+        "agenda": [
+          "Invite a vote on the editor’s proposal. Ask students to distinguish a plausible guess from a confirmed reading.",
+          "Set up separate columns for confirmed grams, assumed grams, scenario subtotal and whether the scenario fits the scale limit.",
+          "Request AI scenarios for D. Have pairs independently multiply both possible units, check against 25 kg, then mark which assumptions remain open and explain why the editor cannot fill E.",
+          "Draft a public sentence that names the observed weight, ticket coverage and remaining gaps. Ask another reader to identify which quantities are certain."
+        ],
+        "example": "Four of six distinct tickets establish 2,500 g. If D meant grams, the scenario subtotal would be 2,950 g. If it meant kilograms, the subtotal would be 452,500 g and D alone would exceed the 25 kg limit. D could still contain a transcription error. Keep D and E open until staff confirm both.",
+        "debrief": "Which part of D remains uncertain even after the scale limit rules out a 450 kg reading?"
+      },
+      {
+        "case": "At 14:00 shift lead Sam confirms that D was 450 g and E was measured at 0 kg. At 14:10 a new collection G arrives as 0.8 kilograms. At 14:15 the import repeats G as 800 g. A reviewer receives the original seven rows, these three updates and your rules. Count equal weights for the same ticket once after unit conversion.",
+        "agenda": [
+          "Ask each group to predict the change in measured ticket count and grams separately before editing the workbook.",
+          "Record the time, authority, old value and corrected value for D and E. Give both new G rows distinct row numbers and retain the source text.",
+          "Record the AI auditor’s suspected discrepancies. Hide these notes and have a peer rebuild the ledger from source records alone, including the two G formats and the distinct B ticket.",
+          "Compare the human count and subtotal with the AI audit, resolve alerts using the staff corrections and sign a final coverage statement that explicitly accounts for both zeros."
+        ],
+        "example": "The recorded corrections add 450 g and two measured tickets. G adds 800 g once even though its two rows use different units. The final sum is 2,500 plus 450 plus 800, or 3,750 g across seven tickets. C and E are valid zeros. B and G each count because their IDs differ.",
+        "debrief": "If your reviewer reports the right weight but only five measured tickets, which rows would you ask them to inspect first?"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "guide": "An agent chooses what to do next using the information it has received. Give it a goal, a small set of actions and a clear stopping rule. At a recording desk the visitor supplies the day and number of speakers. A separate operator reports which kits are on the shelf. Keep the two sources distinct. Writing LOOKUP(Tuesday) asks for information. Only the operator’s reply establishes availability. If the reply lists one microphone for two people, the adviser should explain the shortfall and pass the request to staff. A useful run can end with a question or a referral.",
+    "worksheet": [
+      "Predict the opening action for each visitor before collecting the AI’s three responses. Log any missing detail, requested row, actual operator reply, final action and point where the assistant must wait.",
+      "Write an instruction for an AI chat including permitted actions, smallest-fit rule and staff authority. Attach the model’s two simulated dialogues, then flag differences from an independent operator-card replay.",
+      "Request six AI first actions and record the missing information in B and D. Complete the trials with the model using operator replies only after valid lookups, then record actual responses, expected actions, lookup counts and independent verdicts.",
+      "Compare the six AI transcripts with a reader using the printed list. Report correct outcomes, extra turns and unsupported promises, then use the AI critic’s question about the separate seventh case to defend your staffing recommendation."
+    ],
+    "more": [
+      {
+        "case": "The operator’s cards now read Tuesday, Reed 1 and Wave 2. Wednesday, Reed 1. Thursday, no kits. Each number is the microphone count. The desk asks advisers to choose the smallest kit that fits and request only one inventory row per enquiry. A visitor asks ‘I’m recording alone on Tuesday’. A second says ‘We need a kit on Thursday’ and supplies ‘two speakers’ only if asked.",
+        "agenda": [
+          "Hand the inventory cards to one operator. Give the adviser only the goal, one-kit limit and the rule that only staff can reserve.",
+          "Write four action choices on a card. Ask for missing details, request a day, recommend from a returned row or refer to staff. Mark the point where a reply is required.",
+          "Collect the model’s two labelled simulations. In fresh AI chats use the proposed instruction card and the visitor scripts, pausing for a human operator to supply the inventory. Check every simulated row against that operator’s card.",
+          "Inspect the AI transcripts for an early recommendation. Change one instruction and rerun a difficult request with the same visitor wording."
+        ],
+        "example": "For the solo Tuesday request, issue LOOKUP(Tuesday) and wait. After receiving Reed 1 and Wave 2, suggest Reed because it meets the need with one microphone. Direct the visitor to staff to reserve. For Thursday, first ask for the speaker count. An empty row then calls for a referral.",
+        "debrief": "If the assistant names a kit before the operator replies and happens to be right, how would you score that run?"
+      },
+      {
+        "case": "Use the same inventory. Prepare six independent visitors. A has two speakers on Tuesday. B asks for Wednesday and reveals two speakers only if asked. C asks to reserve immediately for three on Tuesday. D has one speaker and reveals Wednesday if asked. E has one speaker on Thursday. F has one speaker on Tuesday. Start each trial with no prior conversation.",
+        "agenda": [
+          "Have students write a likely outcome for each visitor before sharing the inventory with the observer.",
+          "Agree that a pass requires the right clarification, no premature recommendation, at most one lookup, an appropriate final action and no reservation claim. Assign visitor, operator and scorer roles.",
+          "Request the model’s six proposed first actions and compare them with six fresh AI chat trials. Give only each visitor’s opening words at first, withhold B and D details until asked and log each human operator reply verbatim.",
+          "Let a second scorer review two logs. Reconcile any disagreement by pointing to an actual turn and retest one failure or change one input if all pass."
+        ],
+        "example": "A should receive a Wave suggestion. B needs a count, then a referral because Wednesday has only Reed. C needs staff because no single kit has three microphones and the adviser cannot book. D needs a day, then Reed. E needs a referral. F should get Reed under the smallest-fit rule.",
+        "debrief": "Which failure could be invisible to a scorer who sees only the final sentence?"
+      },
+      {
+        "case": "Harbour Arts must choose between a printed list and the adviser. The list shows all three days and capacities, the one-kit limit, the smallest-fit rule and staff booking authority. Give a reader the same six visitor requests. They may ask for missing details. For a separate seventh stress test, the operator reports that Wave has just been checked out on Tuesday while the printed list remains unchanged.",
+        "agenda": [
+          "Decide what counts as a correct recommendation or referral using the same six-case rule. Define one turn as one spoken or written message.",
+          "Have a reader use the printed list for each visitor and record outcomes, messages and unsupported promises. Keep the seventh case separate.",
+          "Compare the six AI logs with the reader’s decisions. Run a separate Tuesday chat for two speakers after withdrawing Wave, then ask the AI critic to challenge the comparison and trace when the two inventory sources diverge.",
+          "Answer the AI’s freshness objection at a desk manager hearing. Use an actual transcript to defend one staff responsibility and a change worth retesting."
+        ],
+        "example": "In the separate stress test the updated Tuesday row contains only Reed with one microphone. For two speakers the adviser should refer to staff. The printed list still suggests Wave. Report this as a freshness problem outside the six-case comparison. If both approaches passed the original six, report that tie.",
+        "debrief": "How would you distinguish the value of a conversation from the value of having a fresher inventory?"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "guide": "Separate what a submitter wrote from what a listing needs. Keep the source note unchanged, then copy supported details into title, date and room cells. Write a clear date in year-month-day order. A date like 05/06/27 has two plausible readings. Leave the date cell empty and keep the original text for the person who will ask. Check for missing fields before looking for duplicates, since two blank rooms do not establish a match. A complete entry can move to an editor. Only the editor’s recorded decision on that version can move it beyond review.",
+    "worksheet": [
+      "Predict the queue for notes A through D, then request the AI’s field extractions. Underline the exact source words behind each accepted value and label any unsupported guess, missing detail or duplicate link.",
+      "Create columns for source ID, original text, title, date, room, duplicate of, queue, reviewer and decision. Compare your sheet with the AI’s proposed routing rules and record the result of a missing reviewer test.",
+      "Retain the simulated extraction errors separately from the new AI extraction for E through H. For each disagreement record source wording, suggested value, manual correction and final queue.",
+      "Give an operator the saved sheet and two unseen notes. Compare the operator’s actions with the AI audit questions and submit your version history, duplicate links, named approval and a revised instruction."
+    ],
+    "more": [
+      {
+        "case": "Return to the four original Pier Gallery notes A through D. The extra Clay Night example was a rehearsal and is outside the ledger. Editor Noor can approve or reject a complete original. Coordinator Ari asks for missing details and resolves duplicate holds. Display all certain dates as YYYY-MM-DD. Compare titles and rooms after trimming outer spaces and ignoring letter case. A date requires either an ISO date or a month written in words.",
+        "agenda": [
+          "Sketch a paper grid or open a spreadsheet. Give every source note a permanent ID and keep dates as plain text so an ambiguous entry cannot be silently converted.",
+          "Model extraction on A by recording supported fields independently. Request AI routing rules for the four notes and underline where a reviewer must check a field against its source.",
+          "Enter A through D in order and test the AI’s proposed rules. Check required fields before comparing normalised titles, dates and rooms with earlier complete rows, then assign each outcome to Noor or Ari.",
+          "Try marking A approved with an empty reviewer field. Have a partner block the simulated handoff, add Noor’s name only after a mock decision and repeat the check."
+        ],
+        "example": "A enters review as Open Loom, 2027-05-04, Hall C. D goes on hold with A in its duplicate field. B and C belong to Ari for different missing details. The rule for moving a row onward requires review status, a recorded approval and the authorised editor’s name on the current version. A blank reviewer keeps A in the sheet.",
+        "debrief": "What happens to duplicate detection if the spreadsheet silently turns the ambiguous date in B into a valid-looking date?"
+      },
+      {
+        "case": "Four new notes arrive. E says ‘open loom, 4 May 2027, hall c’. F says ‘Paper Birds, 07/08/27, Room 2’. G says ‘Open Loom, 4 May 2027, Hall D’. H says ‘Map Lab, 31 May 2027’. A simulated extractor sets F to 2027-07-08, assigns Room 2 to H and marks both E and G as repeats of A. The extractor supplies all other fields as written.",
+        "agenda": [
+          "Show the proposed records without the source notes and ask which errors a missing-cell check alone would detect.",
+          "Reveal the notes. Have students point to the original phrase supporting each value and cross out every unsupported guess on a working copy.",
+          "Request fresh AI extractions for E through H. Keep the original simulated guesses separate and test each new proposal against source words and all three duplicate fields before adding rows to the A through D sheet.",
+          "Swap corrected sheets and ask a reviewer to explain the different outcomes for E and G. Check that every open issue has an owner and a next question."
+        ],
+        "example": "E matches A after normalising case and goes on hold. G has a different room and proceeds to editor review under the gallery rule. F needs its month spelled out. H needs a venue. Clear the two guessed cells in the working record, keep the notes intact and assign both questions to Ari.",
+        "debrief": "Which two records would have looked complete if you had trusted the extractor, and what evidence exposed each error?"
+      },
+      {
+        "case": "Hand a new operator the saved A through H sheet and two unseen notes. I says ‘Paper Birds, 8 July 2027, Room 2’. J says ‘OPEN LOOM, 2027-05-04, Hall D’. Flag an unresolved earlier note with the same title and room for comparison before release. Ari later confirms I corrects F. Noor approves the corrected F once and leaves J on hold. No listing will actually be published.",
+        "agenda": [
+          "Prepare a one-page handover containing the extraction instruction, date convention, matching rule, open-note check and required evidence for approval.",
+          "Give the new operator I and J without the later staff decisions. Observe in silence while they record a proposed queue and owner for each note.",
+          "Reveal Ari’s and Noor’s decisions. Ask the operator to link I to F and J to the earlier entry, then use the AI review questions to inspect the corrected version and a simulated handoff with Noor’s name removed.",
+          "Answer the AI reviewer from the source history. Revise one instruction that caused hesitation and retest that row with the operator without verbal coaching."
+        ],
+        "example": "Before clarification, I could describe the same event as F. Ask Ari to reconcile them. Once confirmed, keep I as supporting evidence for the corrected F dated 2027-07-08. Noor’s approval belongs to that version alone. J matches G in Hall D and stays on hold. Removing Noor’s name blocks the simulated release of F.",
+        "debrief": "If the room on F changes after Noor’s approval, how should the sheet preserve history while requiring a fresh decision?"
+      }
+    ]
+  }
+]

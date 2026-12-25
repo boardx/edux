@@ -1,0 +1,314 @@
+[
+  {
+    "id": 3,
+    "name": "Google · Machine Learning Crash Course — Introduction to Large Language Models",
+    "url": "https://developers.google.com/machine-learning/crash-course/llm",
+    "duration": [
+      "Estimated module length of 45 minutes",
+      "该模块预计 45 分钟"
+    ],
+    "scope": [
+      "Google explains token probabilities in context. Education X changes the evidence behind a toy predictor and checks its proposed opening times against a notice.",
+      "Google 讲解上下文如何影响词元概率。Education X 改变简化模型的输入证据，再对照公告核实模型续写的开放时间。"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "DeepLearning.AI & Stanford Online · Advanced Learning Algorithms",
+    "url": "https://www.coursera.org/learn/advanced-learning-algorithms",
+    "duration": [
+      "3 weeks at 10 hours a week",
+      "3 周，每周 10 小时"
+    ],
+    "scope": [
+      "The course teaches multiclass neural networks in TensorFlow. Education X compares AI ticket routing with a keyword rule when students rephrase the same request.",
+      "参考课用 TensorFlow 训练多分类神经网络。Education X 让学生改写同一项服务请求，比较 AI 与关键词规则的工单分派结果。"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Google · Machine Learning Crash Course — Classification",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification",
+    "duration": [
+      "Estimated module length of 70 minutes",
+      "该模块预计 70 分钟"
+    ],
+    "scope": [
+      "Google covers classification thresholds and error metrics. Education X calculates when the costs of wrong and missed reminders justify switching rules.",
+      "Google 讲解分类阈值与误差指标。Education X 根据误发和漏发预约提醒的代价，算出应切换规则的临界点。"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "HarvardX · CS50's Introduction to Artificial Intelligence with Python",
+    "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+    "duration": [
+      "7 weeks, 10–30 hours per week",
+      "7 周，每周 10–30 小时"
+    ],
+    "scope": [
+      "CS50 teaches graph search through Python projects. Education X traces route weights after timetable changes to catch infeasible AI directions.",
+      "CS50 通过 Python 项目讲解图搜索。Education X 在时刻表变更后逐段核算路径权重，找出 AI 提议中走不通的路线。"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "DeepLearning.AI · Retrieval Augmented Generation (RAG)",
+    "url": "https://www.coursera.org/learn/retrieval-augmented-generation-rag",
+    "duration": [
+      "3 weeks at 10 hours a week",
+      "3 周，每周 10 小时"
+    ],
+    "scope": [
+      "The course builds retrieval systems with vector databases. Education X checks which library rule a generated citation supports and when conflicting rules require staff review.",
+      "参考课用向量数据库搭建检索系统。Education X 检查 AI 引文支持哪条图书馆借阅规定，并判断规则冲突时何时应转交馆员。"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "University of Colorado Boulder · Basics of Inclusive Design for Online Education",
+    "url": "https://www.coursera.org/learn/inclusive-design",
+    "duration": [
+      "9 hours to complete",
+      "全课预计 9 小时"
+    ],
+    "scope": [
+      "The course covers text alternatives for complex images alongside accessible documents and video. Education X asks readers to reconstruct chart values and flag causes invented by AI.",
+      "参考课涵盖复杂图像的替代文本、无障碍文档和视频。Education X 请读者根据 AI 描述还原图表数值，识别其中虚构的因果解释。"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Karlsruhe Institute of Technology · Machine Translation",
+    "url": "https://www.coursera.org/learn/machinetranslation",
+    "duration": [
+      "3 weeks at 10 hours a week",
+      "3 周，每周 10 小时"
+    ],
+    "scope": [
+      "The course compares translation methods and examines translation errors. Education X asks independent readers to check whether four assignment requirements survive AI translation.",
+      "参考课比较机器翻译方法并分析译文错误。Education X 请读者独立核验 AI 译文是否保留了四项作业要求。"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Coursera · Evaluating Large Language Model Outputs: A Practical Guide",
+    "url": "https://www.coursera.org/learn/evaluating-large-language-model-outputs-a-practical-guide",
+    "duration": [
+      "2 hours to complete",
+      "全课预计 2 小时"
+    ],
+    "scope": [
+      "The guide combines human judgment with automated evaluation in Vertex AI. Education X uses blind ratings and measured editing time to choose between two sets of instructions.",
+      "参考课结合人工判断和 Vertex AI 自动评测。Education X 通过盲评与实测修改时间，在两组 AI 指令中做出选择。"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Sage Publications · Experimental Designs",
+    "url": "https://www.coursera.org/learn/sage-experimental-designs",
+    "duration": [
+      "7 hours to complete",
+      "全课预计 7 小时"
+    ],
+    "scope": [
+      "Sage covers randomization, validity and experimental planning. Education X asks students to answer AI objections and commit to scoring and absence rules before viewing a study-buddy experiment’s results.",
+      "Sage 涵盖随机分配、效度与实验规划。Education X 要求学生回应 AI 质疑，在查看结伴学习实验结果前定下评分和缺考处理规则。"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Cochrane Interactive Learning · Module 4: Selecting studies and collecting data",
+    "url": "https://www.cochrane.org/learn/courses-and-resources/interactive-learning/module-4-selecting-studies-and-collecting-data",
+    "duration": [
+      "Module 4 takes 75–90 minutes",
+      "第 4 模块为 75–90 分钟"
+    ],
+    "scope": [
+      "Cochrane teaches study selection and data extraction. Education X uses corrections and campus identifiers to catch AI grouping errors before counting independent cohorts.",
+      "Cochrane 教授研究筛选和数据提取。Education X 用勘误记录和校区标识检查 AI 分组错误，再统计独立受试群体的数量。"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "University of Pennsylvania · A Crash Course in Causality: Inferring Causal Effects from Observational Data",
+    "url": "https://www.coursera.org/learn/crash-course-in-causality",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Penn covers confounding, matching and weighting in observational studies. Education X checks AI claims about voluntary app use and distinguishes the effect of an invitation from that of using the app.",
+      "宾大讲解观察性研究中的混杂、匹配和加权。Education X 审核 AI 对自愿使用复习软件的解释，区分收到邀请与实际使用的效果。"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "University of Michigan · Data Collection: Online, Telephone and Face-to-face",
+    "url": "https://www.coursera.org/learn/data-collection-methods",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "Michigan compares survey modes and sources of nonresponse error. Education X calculates bounds on support for longer library hours and corrects an AI headline under three missing-vote assumptions.",
+      "密歇根大学比较调查方式与无应答误差来源。Education X 设定三种未投票情形，估算延长图书馆开放时间的支持率范围并修正 AI 标题。"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "The University of Hong Kong · University Teaching",
+    "url": "https://www.coursera.org/learn/university-teaching",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "HKU explores university teaching methods, including large classes. Education X checks whether an AI schedule can preserve speaking time when a 12-person seminar grows to a multilingual class of 180.",
+      "港大介绍包括大班教学在内的高校教学方法。Education X 核算 12 人研讨课扩至 180 人多语课堂后，AI 排程能否保障个人发言时间。"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Johns Hopkins University · Reproducible Research",
+    "url": "https://www.coursera.org/learn/reproducible-research",
+    "duration": [
+      "8 hours to complete",
+      "全课预计 8 小时"
+    ],
+    "scope": [
+      "Johns Hopkins teaches reproducible analysis using knitr and Markdown. Education X has a peer rerun a duration estimate from dated AI responses and isolate the effect of a missing-value rule.",
+      "约翰斯·霍普金斯大学用 knitr 和 Markdown 教授可复现分析。Education X 请同伴根据标有日期的 AI 记录重算时长，单独检验缺失值规则的影响。"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Johns Hopkins University · Introduction to Systematic Review and Meta-Analysis",
+    "url": "https://www.coursera.org/learn/systematic-review",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The course teaches clinical trial synthesis and effect measures. Education X audits an AI summary of three education studies and decides whether satisfaction and recall results can be pooled.",
+      "参考课讲解临床试验的证据综合与效应量。Education X 审核 AI 对三项教育研究的摘要，判断满意度和回忆表现能否合并分析。"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "University of Illinois Urbana-Champaign · Implementing & Evaluating Programs: Risks, Data, & Impact",
+    "url": "https://www.coursera.org/learn/implementing-evaluating-programs-risks-data-impact",
+    "duration": [
+      "5 hours to complete",
+      "全课预计 5 小时"
+    ],
+    "scope": [
+      "Illinois connects program evaluation with budgeting and risk. Education X asks faculty to defend a writing pilot decision against AI questions about staff time, completion and selection bias.",
+      "伊利诺伊大学把项目评估与预算及风险管理结合。Education X 请教师针对 AI 提出的工时、完成率与选择偏差问题，答辩是否扩大写作试点。"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "University of Glasgow · Generative AI for Students: Ethics & Academic Integrity",
+    "url": "https://www.coursera.org/learn/generative-ai-for-students-ethics-and-academic-integrity",
+    "duration": [
+      "9 hours to complete",
+      "全课预计 9 小时"
+    ],
+    "scope": [
+      "Glasgow teaches students to use AI responsibly in academic work. Education X asks faculty to revise ambiguous syllabus rules and measure whether two readers agree on five uses.",
+      "格拉斯哥大学引导学生在学术活动中负责任地使用 AI。Education X 请教师修订教学大纲中含糊的规则，测量两名读者对五种用法的判断是否一致。"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Erasmus University Rotterdam · Assessment in Higher Education: Professional Development for Teachers",
+    "url": "https://www.coursera.org/learn/assessment-higher-education/",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The course includes designing a feedback plan for a class. Education X tests which AI comments help a student revise a claim from a club survey while retaining authorship.",
+      "参考课涵盖课堂反馈方案的设计。Education X 逐条检查 AI 评语，看哪些能帮助学生亲自修正由社团调查得出的结论。"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "University of Colorado Boulder · Basics of Inclusive Design for Online Education",
+    "url": "https://www.coursera.org/learn/inclusive-design",
+    "duration": [
+      "9 hours to complete",
+      "全课预计 9 小时"
+    ],
+    "scope": [
+      "The course teaches accessible documents and alternatives for complex graphics. Education X compares an AI text table with a spoken version to test whether learners can interpret the data independently.",
+      "参考课讲解无障碍文档和复杂图形的替代文本。Education X 对比 AI 生成的文字表格和口述版本，测试学习者能否独立解读数据。"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Universitat Autònoma de Barcelona · English for Teaching Purposes",
+    "url": "https://www.coursera.org/learn/teaching-english",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The course integrates subject teaching and language skills for lecturers switching to English. Education X checks whether an AI translation preserves units, constraints and reasoning in a water-use debate.",
+      "参考课帮助改用英语授课的大学教师结合学科与语言教学。Education X 检查用水辩题的 AI 译文是否保留单位、限制条件和推理要求。"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Università di Napoli Federico II · Teaching with AI: tools",
+    "url": "https://www.coursera.org/learn/teaching-with-ai-tools",
+    "duration": [
+      "3 hours to complete",
+      "全课预计 3 小时"
+    ],
+    "scope": [
+      "The course surveys AI tools for research, personalized study and tutoring. Education X tests six tutor exchanges for hints that give away answers and sets a referral rule.",
+      "参考课介绍研究、个性化学习和辅导所用的 AI 工具。Education X 检查六轮辅导对话中的提示是否泄露答案，并规定何时转交教师。"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Erasmus University Rotterdam · Assessment in Higher Education: Professional Development for Teachers",
+    "url": "https://www.coursera.org/learn/assessment-higher-education/",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The course compares holistic, analytic and single-point rubrics. Education X measures agreement between two markers before and after refining descriptors with matched AI writing samples.",
+      "参考课比较整体式、分析式与单点式评分量规。Education X 用配对的 AI 写作样例修订评分描述，比较修订前后两名评分者的一致性。"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "MITx / J-PAL · Evaluating Social Programs",
+    "url": "https://learn.mit.edu/courses/course-v1%3AMITxT%2BJPAL101x",
+    "duration": [
+      "Estimated 6 weeks, 3–5 hours per week",
+      "预计 6 周，每周 3–5 小时"
+    ],
+    "scope": [
+      "MIT teaches randomized evaluation of social programs. Education X compares AI hints with paper prompts using practice time, delayed scores and a preplanned test of missing data assumptions.",
+      "MIT 教授社会项目的随机评估。Education X 对比 AI 提示和纸质提示，分析练习耗时、延后测验成绩，并按预案检验缺失数据假设的影响。"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Politecnico di Milano · Designing Learning Innovation",
+    "url": "https://www.coursera.org/learn/designing-learning-innovation",
+    "duration": [
+      "2 weeks at 10 hours a week",
+      "2 周，每周 10 小时"
+    ],
+    "scope": [
+      "The course aligns learning outcomes, teaching and assessment through course design. Education X checks an AI curriculum map across three courses and sequences independent judgment tasks under a staffing limit.",
+      "米兰理工大学讲解如何在课程设计中对齐学习成果、教学活动与评价。Education X 核查 AI 绘制的三门课衔接图，在师资工时上限内安排循序渐进的独立判断任务。"
+    ]
+  }
+]

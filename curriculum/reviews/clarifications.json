@@ -1,0 +1,151 @@
+{
+  "2": [
+    {
+      "step": 8,
+      "item": 2,
+      "wording": [
+        "Rotate the same briefs through the same set of slots",
+        "保留同组简报和槽位数，只轮换简报所处的槽位"
+      ]
+    },
+    {
+      "step": 10,
+      "goal": [
+        "Rehearse with the familiar F, G and H examples. Freeze the prompts, generate notices, anonymize outputs for two raters, then reveal authorship. A real held-out test requires unseen briefs.",
+        "用已见的 F、G、H 演练。锁定提示后生成通知，匿名后交两人评分，最后揭示作者。正式留出测试须另取未见过的简报。"
+      ],
+      "project": [
+        "Save the outputs of two prompts. Rehearse blind scoring on F, G and H for facts, action, unknowns and length. Explain two revisions. Label it practice. For a held-out test, substitute three unseen briefs after freezing both prompts.",
+        "保存两版提示的输出，用 F、G、H 演练匿名评分。按事实、行动、未知项和长度评分，解释两处修改，并标为演练。正式留出测试须先锁定两版提示，再换用三份未见过的简报。"
+      ]
+    }
+  ],
+  "11": [
+    {
+      "step": 1,
+      "goal": [
+        "Read A and B before correction C. A records 40 volunteers attending. Of the 20 raw responses in B, 12 report increased confidence. AI cites an unavailable page 8 for a doubling of passes.",
+        "仅按更正 C 之前的 A、B 作答。A 记录 40 名志愿者到场，B 的 20 份原始回复中有 12 份报告信心增强。AI 引用无法取得的第 8 页，声称通过率翻倍。"
+      ],
+      "item": 1,
+      "wording": [
+        "12 replies report higher confidence",
+        "12 份回复报告信心增强"
+      ]
+    },
+    {
+      "step": 4,
+      "goal": [
+        "Before checking duplicates, B contains 20 response records from a group of 40 attendees. Of those records, 12 report increased confidence. Count records, not unique people.",
+        "尚未去重。40 名参加者对应 20 份原始回复，其中 12 份报告信心增强。此步只数记录，独立人数稍后核对。"
+      ],
+      "task": [
+        "Set the percentage of positive records among all raw responses.",
+        "设置原始回复中积极记录的百分比。"
+      ],
+      "hint": [
+        "Which records belong in the raw denominator?",
+        "计算原始比例时，哪些记录应进入分母？"
+      ]
+    }
+  ],
+  "12": [
+    {
+      "step": 1,
+      "item": 2,
+      "wording": [
+        "First-year university students receive feedback on their writing from classmates",
+        "大一学生收到同学对其文章的反馈"
+      ]
+    }
+  ],
+  "41": [
+    {
+      "step": 9,
+      "goal": [
+        "The preview preserves the room, exact start, and both the object and its required format (a paper sketch). It omits the deadline. The four fields are equally weighted.",
+        "提示保留房间、准确开始时间，以及完整的物品与形式（纸质草图）。它漏掉了报名期限。四个字段权重相同。"
+      ]
+    }
+  ],
+  "42": [
+    {
+      "step": 7,
+      "goal": [
+        "A different fund paid a nonrefundable Cedar deposit. Now 68 people need one room. Cedar seats 60. Sky seats 70, costs $178 all-in under a fresh $180 limit, and has a confirmed step-free route both ways during the event.",
+        "另一笔经费已付不可退的 Cedar 订金。现在 68 人须同室，Cedar 仅 60 座。Sky 有 70 座，含费共 178 美元，新上限 180 美元。已核实活动时段来回全程无台阶。"
+      ]
+    }
+  ],
+  "51": [
+    {
+      "step": 10,
+      "task": [
+        "Order the incident review. The second team can only test the revised queue once the owner and proposed change are documented.",
+        "排列复盘和复测步骤。另一组拿到负责人和改法的书面记录后，才能重演修订流程。"
+      ]
+    }
+  ],
+  "52": [
+    {
+      "step": 10,
+      "goal": [
+        "If captions fail, Noor wants to postpone and Ben wants writing. The request for a shared fallback must quote both original proposals. Publish only after recording replies and dissent.",
+        "若字幕失败，Noor 想延期，Ben 想改为书面排练。征求共同方案时须引用已记录的两项原始提议。公布结果前先记录回复与异议。"
+      ]
+    }
+  ],
+  "61": [
+    {
+      "step": 4,
+      "task": [
+        "Match each job on the left to a display. For a lookup the reader needs exact cell values without estimating lengths.",
+        "将左侧的用途逐一与图表配对。精确查数时，读者应能直接读出单元格里的数值，无需估算长度。"
+      ]
+    }
+  ],
+  "62": [
+    {
+      "step": 1,
+      "task": [
+        "At first import, before staff send S5, which tickets need a value or unit from staff before conversion?",
+        "首次导入时，员工还没有发来 S5。哪些票必须先请员工补读数或单位，才能换算？"
+      ]
+    },
+    {
+      "step": 2,
+      "goal": [
+        "Each pickup has a unique ticket. The log confirms that B in row 3 repeats B in row 2. Keep the original import for review.",
+        "每次收集有唯一票号。日志证实第 3 行 B 是第 2 行 B 的重传。审核时必须保留原始记录。"
+      ]
+    }
+  ],
+  "71": [
+    {
+      "step": 2,
+      "task": [
+        "Match each request to its first action. “Two of us” counts as two speakers. If both facts are known, look up the specified day.",
+        "逐条配对首个动作。“两人”即两位说话者。日期和人数齐全时，按指定日期查库存。"
+      ]
+    }
+  ],
+  "91": [
+    {
+      "step": 1,
+      "item": 0,
+      "wording": [
+        "Show the AI claim and collect each private reaction",
+        "展示 AI 论断并收集每人的独立反应"
+      ]
+    }
+  ],
+  "92": [
+    {
+      "step": 7,
+      "goal": [
+        "A now costs $240 for 24 trips and B $210 for 30. Give one math point for both correct divisions. Give one reasoning point for explicitly comparing the per-trip costs and identifying B as cheaper. No separate statement of choice is needed.",
+        "A 改为 24 趟花 240 美元，B 为 30 趟花 210 美元。两道除法都对得 1 分计算分。明确比较单趟费用、指出 B 更便宜就得 1 分论证分，无须另写“我选 B”。"
+      ]
+    }
+  ]
+}

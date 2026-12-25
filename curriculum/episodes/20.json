@@ -1,0 +1,127 @@
+{
+  "id": 20,
+  "hook": [
+    "Can the department afford to expand?",
+    "院系有余力扩大试点吗？"
+  ],
+  "scene": [
+    "The AI pilot finished 36 of 40 drafts in 18 staff hours. The previous cohort finished 30 of 40 in 12 hours. What changed?",
+    "AI 试点用 18 个员工工时完成 40 份中的 36 份草稿。上届用 12 个工时完成 40 份中的 30 份。发生了什么变化？"
+  ],
+  "claim": [
+    "AI recommends expansion because completion rose and each finished draft took less staff time.",
+    "AI 建议扩大试点，理由是完成率上升且每份完成稿占用的员工时间更少。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Completion",
+        "完成率"
+      ],
+      "text": [
+        "The completion rate rose by 15 percentage points.",
+        "完成率上升了 15 个百分点。"
+      ],
+      "valid": true,
+      "why": [
+        "Thirty-six of forty is 90%, compared with 75% for the previous cohort.",
+        "36 除以 40 是 90%，上届为 75%。"
+      ]
+    },
+    {
+      "name": [
+        "Staff workload",
+        "员工工作量"
+      ],
+      "text": [
+        "Each finished draft saved six staff minutes.",
+        "每份完成稿节省六分钟人工时间。"
+      ],
+      "valid": false,
+      "why": [
+        "The pilot used 30 minutes per draft against 24 previously, an increase of six minutes.",
+        "试点每稿用 30 分钟，上届为 24 分钟，反而增加六分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Writing quality",
+        "写作质量"
+      ],
+      "text": [
+        "Students submitted stronger writing in the pilot.",
+        "试点学生提交的文章质量更高。"
+      ],
+      "valid": false,
+      "why": [
+        "Draft counts and staff hours contain no evaluation of the writing itself.",
+        "完成稿数量和工时未评价文章本身的质量。"
+      ]
+    }
+  ],
+  "twist": [
+    "The department caps staff time at 16 hours for 36 finished drafts. What maximum time per draft should the next trial test?",
+    "院系要求 36 份完成稿的员工总投入不超过 16 小时。下一轮应测试每份最多用时多少？"
+  ],
+  "options": [
+    {
+      "text": [
+        "30 minutes per draft.",
+        "每稿 30 分钟。"
+      ],
+      "why": [
+        "At this pace 36 drafts still consume 18 hours, two over budget.",
+        "按这个速度，36 稿仍要 18 小时，超出两小时。"
+      ]
+    },
+    {
+      "text": [
+        "26 minutes and 40 seconds per draft.",
+        "每稿 26 分 40 秒。"
+      ],
+      "why": [
+        "Dividing 960 minutes by 36 gives 26 minutes and two-thirds of a minute.",
+        "960 分钟除以 36，得到 26 又三分之二分钟。"
+      ]
+    },
+    {
+      "text": [
+        "27 minutes per draft.",
+        "每稿 27 分钟。"
+      ],
+      "why": [
+        "Rounding upward produces 972 minutes overall, exceeding the limit by twelve minutes.",
+        "向上取整后共需 972 分钟，超出限制十二分钟。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What quality check would you add before recommending expansion under the staffing cap?",
+    "在工时限制下建议扩项之前，你会增加哪项质量核验？"
+  ],
+  "zh": {
+    "seed": "一个虚构院系正在考虑 AI 写作试点。各届学生未随机分组。试点用 18 个员工工时完成 40 份草稿中的 36 份。上届用 12 个工时完成 40 份中的 30 份。未测写作质量，也未记录未完成的原因。",
+    "sessions": [
+      "先写下院系的成功标准，再与 AI 拟给委员会的写作试点提议比较。",
+      "复算 AI 估计的完成率和每份完成稿的员工用时，列出两届均未测量的结果。",
+      "在 16 工时上限下重审 AI 的扩项理由，核算所需的效率变化。",
+      "回应模型交叉质询，独立作出决定并指出哪种后续结果会改变投票。"
+    ],
+    "prompts": [
+      "讨论已观察到的差异前，为评估完成情况、员工负担和写作质量提出标准，指出标准间一处潜在冲突。",
+      "初步比较完成率和每份完成稿占用的员工分钟数，列出分母并指出无依据的写作质量断言。",
+      "完成同样 36 份草稿的员工工时新上限为 16 小时。质疑该限制下的扩项理由，估算每份稿件可用的分钟数。",
+      "扮演持怀疑态度的教师，就选择效应、缺少的质量证据和会逆转投票的结果追问拟议决定，不代为决策。"
+    ],
+    "outcome": "核验完成率、员工承载能力和选择效应，回应 AI 的质疑并为是否扩大试点答辩。",
+    "artifact": "两页决策简报，附 AI 交叉质询、更正后的计算和三分钟口头答辩。",
+    "evidence": "将 AI 最初的比较和工时受限后的比较附在自己的计算旁，说明哪项质疑改变或强化了你的投票。",
+    "rubric": [
+      "独立核验 AI 所列的 15 个百分点完成率差距、每稿 30 对 24 分钟及新的 16 小时上限。",
+      "答辩涉及一项选择效应疑虑和一项缺失的写作质量测量。",
+      "后续方案列出比较对象、决策阈值和复审日期。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    8,
+    7.5
+  ],
+  "problem": "第八项知道7减5，回到访谈仍可能接受 AI 所称逐句准确率。",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11179012/",
+  "finding": "Harnessing ChatGPT for Thematic Analysis 建议人工核对生成主题与研究问题及材料的吻合。下述4段为模拟。",
+  "change": "增加主题匹配与逐句核查的反例。",
+  "check": "正确反馈要求检查主题下的原始片段。",
+  "next": "出现误码时，学生知道怎样从标签回到原话吗？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "AI matches both human theme names and says all four excerpts must be correct. What is the next check?",
+        "AI 匹配两个主题名称，称四条摘录必然都编码正确。你会怎么核验？"
+      ],
+      "choices": [
+        [
+          "Compare labels against each excerpt.",
+          "逐条对照摘录和标签。"
+        ],
+        [
+          "Accept all four based on the names.",
+          "用名称吻合核准四条。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "A model could keep both names but swap two quotes. Only a quote-level audit detects that swap.",
+        "模型可能保留两个名称却对调两条引文，逐条比对才能发现。"
+      ]
+    }
+  }
+}

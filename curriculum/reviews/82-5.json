@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    7,
+    7
+  ],
+  "problem": "第3题下方线条可能被当作北校比例，第9题两个圆点组容易被误认为两个校区。",
+  "source": "https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm",
+  "finding": "加拿大统计局的分层抽样在互斥层内独立抽取。这里先分配复核容量，再决定如何按校区取样。",
+  "change": "分别说明条件率、百分点与审阅名额。",
+  "check": "能解释第9题剩余与初审合计24次且不对应两校。",
+  "next": "合并方向后结论反转时怎样纠偏？",
+  "patch": {
+    "lens": [
+      [
+        "Read qualified admits over qualified applicants for each campus. The lower marker is your proposed absolute gap in percentage points, not a third admission rate.",
+        "两校各看“合格录取人数÷合格申请人数”。下方标记是你设定的绝对差，单位百分点，不是第三个录取率。"
+      ],
+      [
+        "These panels have changed meaning. Left counts first reads, right counts unused slots. Each slot takes five person-minutes. Reserve repeat reads before splitting the rest between campuses.",
+        "图义已变。左边数初审，右边数余量，每格5人分钟。先留复审，再按校区分初审名额。"
+      ]
+    ]
+  }
+}

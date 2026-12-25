@@ -1,0 +1,30 @@
+{
+  "scores": [
+    6.5,
+    7.5,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "虽能复核四份待审草稿，开班时我仍不知道为何判断‘满员’与末尾 Q8 有关。",
+  "source": "https://design.education.gov.uk/content-design/plain-language",
+  "finding": "英国教育部建议在专业术语首次出现时用读者能懂的话解释。服务台演练先说明补录的含义。",
+  "change": "将补录、核查责任与产物放到开场，改首题追问。",
+  "check": "第一屏能说明谁有权同意晚报名。",
+  "next": "为何第八题突然换成其他学校？",
+  "patch": {
+    "brief": [
+      "You run the repair desk. A late entry means permission to join after registration closes. Only the coordinator can grant it. Build a shift guide separating facts you can repeat, claims to check and decisions to hand over.",
+      "你接手维修工作坊服务台。补录是指报名截止后获准加入，只有协调员可以批准。请写一页交班指南，分清哪些事实能转述、哪些说法要核验、哪些决定须转交。"
+    ],
+    "edits": [
+      {
+        "step": 1,
+        "transfer": [
+          "What would you say to someone who assumes registration closed because the room is full?",
+          "读者说报名截止证明已经满员，你会怎么答复？"
+        ]
+      }
+    ]
+  }
+}

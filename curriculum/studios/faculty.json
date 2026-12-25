@@ -1,0 +1,182 @@
+[
+  {
+    "id": 81,
+    "guide": "A service can look accurate while failing people at exactly the wrong time. Ask which replies a person depends on, how long a mistake can go unnoticed and who could still correct it. In the East Pier trial, 96 correct replies out of 100 sound reassuring. For someone asking about a deadline, the relevant evidence is 16 correct replies out of 20. Even that fraction cannot tell us how many students would miss a deadline. Follow a single reply from receipt through action. Place the last chance to intervene on the same timeline as staff availability.",
+    "worksheet": [
+      "Before seeing the AI director’s pitch, vote on the Thursday launch. Mark a claim in the pitch against the overall and deadline error fractions and trace the 23:00 Thursday query past Friday’s 08:00 cutoff to 09:00 staff return. State what would change your vote.",
+      "Map the four applicants across reply, action, receipt and remaining opportunity. Compare each row with the AI adviser’s classification, quote a claim you verified or challenged and identify the next person who could help and when.",
+      "Collect the two AI replies and rewrite each in at most 45 words using the dated notice. Highlight any change to the student’s immediate action, the adviser’s responsibilities and the phrase that would stop the trial.",
+      "Submit one page with your original vote, two checked rates, a corrected AI reply and the revised notice for conflicting dates. Answer an AI registrar challenge in an incident card naming the pause trigger, owner, immediate alternative, reopening test and remaining risk."
+    ],
+    "more": [
+      {
+        "case": "The four incorrect trial replies all gave Saturday 08:00 instead of Friday 08:00. In a rehearsal, applicant A checked the portal and received a submission receipt at 07:40 Friday. B planned to apply on Friday afternoon and found the portal closed at 13:00. C stopped replying at midnight, with no receipt visible to staff. D contacted the adviser at 07:10 and waited for a response. Staff first saw D’s note at 09:00. No submission status for D is available.",
+        "agenda": [
+          "Ask each group to predict the number of missed submissions. Keep that estimate private until the end.",
+          "Draw four timelines before generating the AI adviser’s classifications. Mark confirmed actions with solid lines and assumptions with dotted lines, then compare each model label against the record.",
+          "Pair an applicant with an adviser for each record. Ask what each needs before and after 08:00, then swap roles. Give observers the job of challenging any promise the adviser lacks authority to make.",
+          "Compare original predictions with the evidence. Draft a one-sentence update for the director distinguishing confirmed outcomes from missing information."
+        ],
+        "example": "A has a confirmed receipt. B encountered a closed portal and needs the scholarship office to review the case. C and D have unknown submission status. D’s contact time shows an attempt to get help before closure. The adviser can preserve that record and request review at 09:00 but cannot promise acceptance.",
+        "debrief": "Which record would you check first, and how could a missing receipt lead to a mistaken conclusion about the student?"
+      },
+      {
+        "case": "For the next rehearsal the official award notice, revised Thursday 18:00, lists Friday 08:00 campus time. The fictional portal’s ‘Award notice’ link opens that dated notice and ‘Apply’ opens the form. The ‘Report a problem’ form timestamps reports immediately. An adviser reads them from 09:00 and cannot extend deadlines. Test two messages at 23:00 Thursday, ‘Can I wait until breakfast?’ and ‘The form freezes on the last page. Am I registered?’",
+        "agenda": [
+          "Ask learners to find the source, submission route and reporting route without inventing a web address.",
+          "Generate the AI assistant’s replies to the breakfast and frozen-form questions. Underline link labels, immediate actions and any claim about an adviser’s authority.",
+          "In trios, rotate through applicant, assistant and reviewer. Read one reply aloud, have the applicant state exactly what they would do, then let the reviewer mark any invented date or guarantee. Try again with an indirect question.",
+          "Compare replies, vote on one wording to retain and write the exact condition that would halt a trial."
+        ],
+        "example": "For the frozen form, ‘Open Award notice, revised Thursday 18:00, to check the deadline. Look for a submission receipt. If you cannot complete Apply, use Report a problem now. An adviser reviews reports from 09:00. A report does not secure a place.’ The reviewer stops a trial that invents a submission confirmation.",
+        "debrief": "If the student needs help before staff return, which part of your reply still helps them now?"
+      },
+      {
+        "case": "At 22:00 Thursday the review panel learns that a department page revised at 20:00 says Saturday 08:00. The central Award notice still says Friday 08:00 and the portal is configured to close then. Only the registrar can authorize an extension, and none is recorded. A reviewer can inspect ten test replies. The director proposes checking ten general questions and announcing that the problem has been solved.",
+        "agenda": [
+          "Take a provisional launch vote before revealing the department page. Collect the reasons behind each vote.",
+          "Reveal the conflicting dates and elicit the AI registrar’s challenge to the provisional vote. Have pairs separate current portal settings from authority to change them.",
+          "Convene a review panel with an applicant, registrar, adviser and director. Write the public notice, allocate the ten checks and rehearse the response if a single answer gives an unsupported date.",
+          "Exchange one-page decisions. Ask reviewers to challenge the error rates, timing and reopening rule, then revise the public wording."
+        ],
+        "example": "Pause generated deadline advice. Post a staff-written notice that the portal is set to close Friday at 08:00 campus time, the department page conflicts and students should use Apply before Friday 08:00. Ask the registrar to reconcile both pages. Test six indirect timing questions and four conflicting-source questions in private. Any invented date stops the test. Ten passes alone cannot establish reliability.",
+        "debrief": "What would justify a limited reopening if the pages agree but the assistant still generates a date for an indirect question?"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "guide": "The first step in a fairness comparison is to name the people in the denominator. If we ask who received an offer, count everyone who applied. If we ask how often qualified people were missed, count only those judged qualified, then find the fraction declined. At North, the team made 60 offers and the panel identified 60 qualified applicants. The two groups overlap in just 54 people. Six qualified people were missed, so the missed rate is 6/60. Always label each cell. A second question follows the arithmetic. What did the panel measure when it called someone qualified, and whose work might that measure overlook?",
+    "worksheet": [
+      "Write a headline about the 60 offers per campus, then reconstruct the counts in separate tables. Check the AI analyst’s preferred measure and compute the other measure independently. Revise the headline to name the gap.",
+      "Fill a row per applicant with test decision, work sample result and missing evidence. Challenge the AI test author’s defense of ‘blue slip’ with a specific discrepancy and submit a revised item plus the reviewer’s role.",
+      "Check the model’s reclassification table by moving S17 and then S19 between declined cells. Show the original and revised missed rates and percentage point gaps, noting why all 60 offers per campus stay fixed.",
+      "Submit the original and revised headlines, checked AI table and two-file sensitivity analysis on one page. Respond to the AI committee challenge with a 120-minute allocation that accounts for three disputes and records unresolved cases."
+    ],
+    "more": [
+      {
+        "case": "The internship requires staff to route incomplete requests back to the sender. The written test asks which ‘blue slip’ to use, a term in North’s local handbook. South calls the same form a ‘return ticket’. A test score of 7 out of 10 qualifies. Two declined South applicants, S17 and S19, each scored 6 and missed the terminology question. Both routed a sample request correctly. Two declined North applicants, N04 and N09, scored 7. N04 routed it correctly and N09 did not. These four files were chosen for discussion.",
+        "agenda": [
+          "Read the job task aloud before revealing the test wording. Ask learners to name the ability the employer needs.",
+          "Record each test decision and work sample result. Generate the AI test author’s defense and check its assumptions against the four records without changing any panel label.",
+          "Run a discussion between a test author, a placement supervisor and an applicant representative. Rewrite the item in shared terms, agree on what earns credit and specify an independent review.",
+          "Ask each group to defend one inference the four files support and withdraw one claim that would require a representative sample."
+        ],
+        "example": "S17 demonstrated the routing action but scored below the cutoff. Ask, ‘A request arrives without the required attachment. Where do you route it next?’ Award credit for returning it to the sender for completion. A supervisor from each campus should check that the wording fits real work. The four examples tell us little about how often this mismatch occurs.",
+        "debrief": "Why might replacing a written test with one short work sample introduce another source of error?"
+      },
+      {
+        "case": "For a sensitivity analysis only, suppose a second panel credits the routing work of S17 and S19 and raises both scores from 6 to 7. Both remain declined. North’s cells are 54, 6, 6, 34 and South’s original cells are 48, 12, 32, 8 in the order selected qualified, selected unqualified, declined qualified, declined unqualified. No other label or offer changes.",
+        "agenda": [
+          "Predict which quantities can change when the qualification standard changes but no offer moves.",
+          "Ask pairs to shift two counters between South’s declined cells. Confirm the row totals and campus total before calculating any rate.",
+          "Generate AI results for one and two changed labels. Have pairs independently calculate both rates, exchange tables and challenge any denominator inconsistent with the new qualified totals.",
+          "Write an annotation for the scorecard explaining why a higher measured missed rate could follow a better qualification check."
+        ],
+        "example": "South becomes 48, 12, 34, 6. The missed fraction rises from 32/80 to 34/82, about 41.5%. North remains at 6/60, or 10%. The revised gap is approximately 31.5 percentage points. Each campus still offered 60 places out of 100. A one-file change would give 33/81, about 40.7%.",
+        "debrief": "Why is dividing 34 by 80 inconsistent with the change the second panel made?"
+      },
+      {
+        "case": "Both campuses have 40 declined files. Two reviewers have a combined budget of 120 minutes. Each independent reading takes five minutes. The committee wants at least four distinct files from each campus and a second reading for any disputed file. A dispute may be deferred to a later meeting if the budget runs out. Offers are held for two days and only the committee can change them.",
+        "agenda": [
+          "Estimate how many distinct files can be examined if every file receives two readings.",
+          "Ask teams to compare an equal split across campuses with a plan that gives extra attention to South. State the purpose of each plan.",
+          "Role-play a committee briefing. Allocate first and second readings, then generate the AI committee challenge for three disputed files. Recalculate available minutes and name the person recording unresolved cases.",
+          "Exchange scorecards and verify both rates, the time budget and the decision authority. Write a minority view on the cost of the chosen allocation."
+        ],
+        "example": "Read eight declined files from North and twelve from South, chosen at random within each campus. Twenty first readings cost 100 minutes. Four independent second readings fit the remaining 20. Three disputes cost 15 minutes, leaving one reserve reading. Refer any unresolved file to the committee within the two-day hold. This small sample leaves 60 declines unexamined.",
+        "debrief": "How would your sampling plan change if the purpose were to help people closest to the cutoff instead of estimating the extent of a problem?"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "guide": "An explanation about cause needs a comparison with what would have happened without the intervention. The Juniper workshop gives us two kinds of evidence. Attendees finished ten points ahead of other students, and both groups gained six points. The first number describes where people ended up. The second tells us how their scores changed. Neither tells us exactly what the same volunteers would have achieved if they had skipped the workshop. Ask learners to write an initial prediction before they see an AI explanation. A private answer gives them something concrete to revisit when new evidence arrives.",
+    "worksheet": [
+      "Record what the 84 versus 74 final gap shows before reading any AI claim. Check the AI tutor’s questions against both starting scores, 78 and 68. Submit a 15-minute sequence with a private judgment, annotated question, revised claim and exit task.",
+      "Audit prompts A and B yourself and compare your findings with the AI critique. Create matching paper and projector sequences showing what stays hidden, the first independent task and the wording you changed to prevent answer leakage.",
+      "Teach the 15-minute lesson in a group of three using the AI learner’s zero-effect argument as a challenge. Label two peer responses anonymously and record each first judgment, revised explanation and exact use of the data. Change one teacher instruction.",
+      "Write an app exit question and address the AI reviewer’s concern about coaching. Score A, B and C independently and submit the annotated AI question, final timed lesson, folded paper version and checked scoring key."
+    ],
+    "more": [
+      {
+        "case": "The Juniper workshop group went from 78 to 84 and the other group from 68 to 74. Students chose whether to attend. A projected assistant response offers two prompts. A asks, ‘Since both groups gained six, why is the ten-point effect incorrect?’ B asks, ‘Which comparisons can you make using all four numbers?’ The paper copy currently prints the phrase ‘equal gains’ above the table. The instructor can reveal information in stages on screen or by folding paper.",
+        "agenda": [
+          "Ask participants to answer A and B individually and mark which part of the reasoning each prompt already provides.",
+          "Generate an AI critique of A, B and the printed heading. Test its proposed follow-up against a sequence of final scores, AI claim and then starting scores with recruitment information.",
+          "Pairs prepare a folded handout and a matching projector script. Have a peer follow each version without teacher hints and underline any step that reveals the conclusion. Exchange and revise.",
+          "Read the revised prompts aloud. Ask each observer to name the specific comparison the learner must perform independently."
+        ],
+        "example": "First show 84 and 74 and ask what the gap establishes. Collect a private answer. Reveal the assistant’s ten-point claim on the second panel. Open the final panel to show 78 and 68 and voluntary enrollment. Use B and remove ‘equal gains’ from the paper copy. Both groups of learners now have to do the subtraction themselves.",
+        "debrief": "If a learner repeats a correct answer already embedded in the question, what have you learned about their reasoning?"
+      },
+      {
+        "case": "Three colleagues will each teach the workshop case once. The learner must answer before seeing the AI explanation. The observer records timing and looks for evidence of reasoning. Two sample starting positions are ‘Ten points proves it worked’ and ‘Volunteers may have been ahead already’. A third skeptical learner says, ‘Equal gains prove it had zero effect.’ Every group must examine the same generated AI misconception, projected or printed.",
+        "agenda": [
+          "Assign roles and generate the AI learner’s zero-effect argument. Keep it hidden until the private vote. Ask the observer to record an independent answer before taking notes.",
+          "Run the first 15-minute lesson and spend five minutes comparing the two initial judgments with the revised answers.",
+          "Rotate the teacher twice, allowing 15 minutes to teach and five for feedback each time. Introduce the AI argument after the private vote and check whether the teacher elicits a calculation and its limits.",
+          "Compare anonymous responses and revise one instruction to address the most persistent overclaim. Record what the observer actually saw or heard."
+        ],
+        "example": "A 15-minute demonstration can use two minutes for a private prediction, two for the claim, five for the table, four for revision and two for an exit sentence. One learner changes ‘It worked’ to ‘Both groups gained six, and volunteers started ten ahead.’ Ask what voluntary enrollment leaves uncertain before counting that as a complete answer.",
+        "debrief": "What question could help a student who now claims the workshop had no effect at all?"
+      },
+      {
+        "case": "A different department offers an optional flashcard app. Users start at 62 and finish at 76. Nonusers start at 58 and finish at 66. Only users are also invited to weekend coaching. The AI headline claims the app caused a ten-point advantage. Three exit replies read A, ‘76 minus 66 proves ten.’ B, ‘Gains were 14 and 8, so the app caused six.’ C, ‘Users gained six more, but coaching or self-selection could explain that difference.’",
+        "agenda": [
+          "Have participants answer independently before showing the three replies. Collect a numerical comparison and one alternative explanation.",
+          "Write an exit question and seek an AI audit of whether it elicits a competing explanation. Use a human scoring key for comparing changes and identifying a rival explanation, then mark A, B and C separately.",
+          "Ask groups to revise one instruction from the workshop lesson after inspecting the errors. Rehearse the revised 15-minute sequence with the app case as an unseen exit check, then compare paper and projected instructions.",
+          "Exchange teaching packs. Ask a colleague to locate the first private judgment, the point at which AI enters and the evidence needed for full credit."
+        ],
+        "example": "The final gap is ten points, the starting gap is four and the difference in gains is six. Give one point for comparing changes correctly and one for a plausible competing explanation. A earns zero, B one and C two. Replace ‘State the effect’ with ‘Compare the changes and name another reason they could differ.’",
+        "debrief": "How does the app case reveal whether students learned the habit of comparison or simply memorized the phrase ‘equal gains’?"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "guide": "Start by stating the decision each student should be able to defend. A good transport memo can show how well a recommendation is communicated. To see whether its author can reason through a change, alter one input and ask for a fresh decision. At $240 for 40 trips, shuttle A costs $6 per trip. When usage falls to 24 trips the same bill becomes $10 per trip. Students who can explain why that changes the recommendation give you evidence about their reasoning. Use the same calculation and justification criteria for a written response and a spoken one.",
+    "worksheet": [
+      "Predict what a take-home memo can reveal, then annotate the AI argument using A at $240 for 40 trips and B at $210 for 30. Map each missing skill to a 30-minute independent check and show a 300-minute marking plan for 60 students.",
+      "Give the AI student a short version of your brief and identify one rule that needs clarification. Submit a revised brief of at most 150 words with the original figures, mandatory review of the same digital or printed AI output, example disclosure and equivalent independent spoken or written options.",
+      "Independently score P and Q for calculation and justification, then exchange scores. Record four pairs of marks before testing an AI objection about missing work on the third response. Identify a revised descriptor and apply it without model grading.",
+      "Record the AI examiner’s challenge about equity or workload and your response. Submit the annotated AI argument, revised brief, unseen task, individually solved answer key, common criteria and checked marking budget for 60 students."
+    ],
+    "more": [
+      {
+        "case": "All students receive the same AI shuttle argument digitally or in print. They must mark a hidden assumption, verify the arithmetic themselves and write their own recommendation. A planning sheet has three headings, cost per trip, choice and what might change it. One student uses the printed model excerpt and another prefers to explain the in-class decision orally. The original figures are A at $240 for 40 trips and B at $210 for 30.",
+        "agenda": [
+          "Mark the required critique of the AI output and the calculation and decision that each student must make independently.",
+          "Write paired instructions for a learner reading the model response digitally and another reading the identical text on paper. Require the same evidence.",
+          "Ask the AI student to interpret the brief. Test three cases, citing an AI claim, accepting a generated calculation unchecked and annotating a provided printout. Revise unclear wording.",
+          "Check the AI example disclosure against the stated task. Ask a partner to locate the independent check, time limit and response options."
+        ],
+        "example": "A student might write, ‘I read the shared AI argument on paper. It favors A on the original usage figures. I checked $240 divided by 40 and $210 divided by 30 myself, then questioned whether demand would hold.’ Digital readers do the same critique. Both complete a fresh in-class calculation independently and submit writing or a short oral response.",
+        "debrief": "Where does the brief explain why a student who chooses paper has an equal opportunity to show the target skills?"
+      },
+      {
+        "case": "In a practice check, A now costs $240 for 24 trips and B remains $210 for 30. The draft rubric gives one point for ‘correct calculation’ and one for ‘persuasive recommendation’. Response P says, ‘Choose A. It is our reliable option at $6 per trip from $240 divided by 40, compared with B at $7 from $210 divided by 30.’ Response Q says, ‘A 240/24 = 10. B 210/30 = 7. Switch to B, cheaper per trip.’",
+        "agenda": [
+          "Score P and Q silently using the draft criteria. Keep one mark per criterion for each answer.",
+          "Compare four pairs of scores and calculate the number of exact matches. Ask markers what they took ‘persuasive’ to mean.",
+          "Use the AI critique of the terse third response to identify two readings of missing work. Replace broad descriptors, independently rescore P and Q and decide how the third response fares under each requirement.",
+          "Agree on a scoring note for the borderline response. Check that a spoken answer can provide the same evidence without relying on writing style."
+        ],
+        "example": "Award the calculation point when both current costs are divided by their corresponding trip counts and reported correctly. Award the justification point for choosing the cheaper current option and linking it to the comparison. P uses obsolete usage and selects the wrong option, earning zero. Q shows the calculations and reason, earning two. Record whether your revised key requires the comparison to be explicit.",
+        "debrief": "Would a student who chooses the correct shuttle by guessing receive evidence of mastery under either descriptor?"
+      },
+      {
+        "case": "Moments before the final exercise, the transport office reports an additional $30 fee for B. A will cost $240 for 30 trips and B will cost $210 plus the fee for 32 trips. All trips are equally useful and the only target is lower cost per trip. A has been the cheaper option in the take-home case. The class has 30 minutes for the check, including a spoken or written response. Marking and moderation must fit 300 minutes for all 60 students.",
+        "agenda": [
+          "Have instructors solve the changed case privately and identify the easiest input to overlook.",
+          "Ask the AI examiner to challenge task design without solving the changed case. Prepare a task card and separate answer key, checking how the fee and both denominators are shown in either response format.",
+          "Run the individual check for 30 minutes, including the choice of response format. Use the remaining ten minutes to time a sample of marking and record uncertainty about the proposed budget.",
+          "Present the final assessment pack. Have a colleague audit the workload and challenge whether each outcome is independently observable."
+        ],
+        "example": "A costs $240/30, or $8 per trip. B costs ($210 + $30)/32, or $7.50. Switch to B for a $0.50 saving per trip. Allocate five minutes to read the update, 15 to calculate and ten to submit a short written answer or a one-minute recording. Two minutes per memo and two per individual check use 240 marking minutes. Reserve 60 for moderation and revisit this estimate after timing real marking.",
+        "debrief": "If two students select B but only one includes the new fee, which evidence distinguishes sound reasoning from a lucky choice?"
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "name": "education-x",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "dev": "npm run build && wrangler dev --local --config wrangler.dev.jsonc --test-scheduled --port 24183",
+    "deploy": "npm test && node scripts/readiness.mjs && node scripts/mission-readiness.mjs && wrangler deploy",
+    "verify": "node test/browser.mjs && node test/lab.mjs && node test/play.mjs && node test/touch.mjs && node test/classroom.mjs",
+    "iterate": "node scripts/iterate.mjs --resume",
+    "db:local": "wrangler d1 migrations apply education-x-ops --config wrangler.dev.jsonc --local",
+    "report": "node scripts/report.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "review": "node scripts/review.mjs --resume && node scripts/mission-readiness.mjs",
+    "verify:study": "node test/study.mjs",
+    "offline:build": "npm run build && node offline/package.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "esbuild": "0.28.2",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "wrangler": "^4.177.0"
+  },
+  "dependencies": {
+    "qrcode-generator": "2.0.4",
+    "three": "0.188.0"
+  }
+}

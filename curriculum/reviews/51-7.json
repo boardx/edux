@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "第 5 项排序之后，学生没把审核说明当成后续交接凭据。邮件页面两版接力时容易丢失经手人。",
+  "source": "https://www.w3.org/TR/prov-primer/",
+  "finding": "W3C PROV 入门区分实体、活动和经手者，便于追溯修订来源。这里以来源、修订和签核为简化练习。",
+  "change": "在审核与故障复盘后各生成一条台账写作提示。",
+  "check": "提取来源字段、审核人、修订动作和两条队列的可见结果。",
+  "next": "如何避免把草稿版本号当成已获签核？",
+  "patch": {
+    "bridge": [
+      [
+        "Turn one P1 fact into a ledger entry. Which draft uses it, who wrote that draft and who could independently verify it?",
+        "把一条 P1 事实写成台账。它进入哪份稿件，由谁起草，谁能独立核查？"
+      ],
+      [
+        "Follow that field through P2 into the actual email and web previews. Add the replacement checker and the test that would catch a stale copy.",
+        "沿同一字段追到 P2，再到邮件和网页的实际预览。补上替补审核人和识别旧版的测试。"
+      ]
+    ]
+  }
+}

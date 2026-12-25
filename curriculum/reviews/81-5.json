@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7.5,
+    7,
+    7.5
+  ],
+  "problem": "手机上操作第3题只看到起始时间变化，第8题圆点没有说明各颜色代表什么。",
+  "source": "https://www.w3.org/WAI/tutorials/images/complex/",
+  "finding": "W3C 建议给复杂图形配文字解释，交代数量和关系。增加可用数字复核的图例。",
+  "change": "说明起点偏移、固定30分钟和两类名额守恒。",
+  "check": "不辨色也能用等式复核两幅图。",
+  "next": "转人工和时间承诺能否在新情境里分开？",
+  "patch": {
+    "lens": [
+      [
+        "Move the start, not the duration. The first block is 20 minutes of review and the next 10 are submission. Read the end time against the 08:00 line.",
+        "拖动的是起点，时长固定。前段是20分钟核查，后段是10分钟提交。对照08:00竖线读结束时刻。"
+      ],
+      [
+        "Each dot is one test. In the sum below, the first count is indirect questions and the second is conflicts. Increase the first until the second reaches its minimum.",
+        "一点一次测试。下方等式前项是间接询问，后项是来源冲突。逐步增加前项，观察后项是否仍达最低要求。"
+      ]
+    ]
+  }
+}

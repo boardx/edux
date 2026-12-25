@@ -1,0 +1,127 @@
+{
+  "id": 88,
+  "hook": [
+    "Three posts, how many sources?",
+    "三条帖子，几个来源？"
+  ],
+  "scene": [
+    "One screenshot says all exams moved online. A reposts it and B quotes A. At 08:15 officials assign History room 4 and Design room 8. What can run?",
+    "截图称考试全改线上，A 转发，B 引用 A。08:15 官方通知历史在 4 室，设计在 8 室。能发什么？"
+  ],
+  "claim": [
+    "Three independent sources confirm the online switch.",
+    "三个独立来源证实考试改为线上。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Source chain",
+        "来源链"
+      ],
+      "text": [
+        "Both reposts trace to the same screenshot.",
+        "两条转发都源自同一张截图。"
+      ],
+      "valid": true,
+      "why": [
+        "B quotes A, which reposts the screenshot. Neither adds an independent observation.",
+        "B 引用 A，A 转发截图，谁都没有提供独立观察。"
+      ]
+    },
+    {
+      "name": [
+        "Image origin",
+        "图片来源"
+      ],
+      "text": [
+        "The conflicting notice proves the screenshot was AI-generated.",
+        "通知与截图冲突，足以证明截图由 AI 生成。"
+      ],
+      "valid": false,
+      "why": [
+        "Conflicting content cannot establish how the image was produced.",
+        "内容冲突无法确定图片的制作方式。"
+      ]
+    },
+    {
+      "name": [
+        "Room notice",
+        "教室通知"
+      ],
+      "text": [
+        "The 08:15 notice assigns two rooms.",
+        "08:15 的通知安排了两间教室。"
+      ],
+      "valid": true,
+      "why": [
+        "The notice names History in room 4 and Design in room 8.",
+        "通知明确列出历史在 4 室、设计在 8 室。"
+      ]
+    }
+  ],
+  "twist": [
+    "At 09:00 an official update moves Design online and retains History in room 4. Which correction should lead?",
+    "09:00 官方更新，设计改线上，历史仍在 4 室。更正应突出什么？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Design moves online at last update, History stays in room 4.",
+        "最新通知将设计改为线上，历史仍在 4 室。"
+      ],
+      "why": [
+        "This changes only the affected exam and preserves the still-valid room assignment.",
+        "只更正受影响的考试，保留仍有效的教室安排。"
+      ]
+    },
+    {
+      "text": [
+        "All exams move online as predicted.",
+        "如之前预测，所有考试移至线上。"
+      ],
+      "why": [
+        "The new notice changes one exam and keeps another in person.",
+        "新通知只调整一门考试，另一门仍在线下。"
+      ]
+    },
+    {
+      "text": [
+        "Both room assignments stand pending another notice.",
+        "等待下次通知，两间教室安排照旧。"
+      ],
+      "why": [
+        "The 09:00 update already replaces the Design room assignment.",
+        "09:00 的更新已经取代了设计考试原有的教室安排。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What evidence would you seek before reporting who made the screenshot?",
+    "在报道截图制作者之前，你会寻找哪些证据？"
+  ],
+  "zh": {
+    "seed": "模拟校园中，08:00 一张无署名截图写着“所有考试改为线上”。08:05 社团 A 转发，08:08 社团 B 引用 A。08:15 考务处通知历史考试改到 4 室，设计考试改到 8 室，未提及其他考试。截图来源未知。",
+    "sessions": [
+      "先拟临时标题，再对照 08:15 的通知比较两个 AI 版本。",
+      "独立绘出转发链，检查 AI 来源图有没有重复计数或无依据的合成判断。",
+      "根据 09:00 的更新修改模型标注的标题，指出究竟哪场考试改了形式。",
+      "回应 AI 编辑提问，独立发布 90 词简讯，注明更正范围与时间。"
+    ],
+    "prompts": [
+      "根据最早的报道分别拟一个审慎标题和一个夸张标题。标注各自的主张及可支持它的文件。",
+      "追踪截图与两条转发的来源链。列出待核实事项，包括图片是否有人为合成。",
+      "09:00 官方新通知把设计考试改为线上，历史仍在 4 室。标出“两场考试均更换教室”这个标题中需要更正的词，以及先前仍缺乏依据的说法。",
+      "对编辑部的更正提出质疑，涉及时间、受影响的读者以及截图制作方式的判断。只提问题。"
+    ],
+    "outcome": "对照带时间的来源核查 AI 新闻稿，确定更正内容，不对未经证实的伪造行为归因。",
+    "artifact": "AI 标题对比、来源记录、修订后的 90 词简讯及更正说明。",
+    "evidence": "提交首版标题、AI 备选标题和更正简讯，附手绘转发链及带时间的信源核查。",
+    "rubric": [
+      "在来源记录中区分转发与独立证据。",
+      "独立对照两份正式通知核查 AI 标题，分清转发与独立佐证。",
+      "说明更改内容、更正时间和受影响的读者。"
+    ],
+    "cases": []
+  }
+}

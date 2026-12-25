@@ -1,0 +1,40 @@
+{
+  "scores": [
+    7.5,
+    8,
+    7.5,
+    6.5,
+    7.5
+  ],
+  "problem": "我能看出模拟稿遗漏玩具，却没有亲手写提示的明确时机。",
+  "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+  "finding": "OpenAI 的提示指南建议明确任务背景，并结合回答迭代提示。",
+  "change": "将首版提示和单因素修订纳入真实反思。",
+  "check": "第 1、3、7 项留下连续的提示修订历程。",
+  "next": "预算图的六个方块与六组重复是否容易混淆？",
+  "patch": {
+    "edits": [
+      {
+        "step": 1,
+        "transfer": [
+          "Draft version 1 for a first-year reader. Include an action, the word cap and a rule for missing fields.",
+          "给新生写第一版提示，包含行动、词数和字段缺失规则。"
+        ]
+      },
+      {
+        "step": 3,
+        "transfer": [
+          "Test your first prompt on B. If it invents a venue, replace only the missing-field rule. Save both lines.",
+          "用 B 检验首版提示。若编造地点，只替换缺失字段规则，保留改前和改后两行。"
+        ]
+      },
+      {
+        "step": 7,
+        "transfer": [
+          "Which single rule did you change, and which model settings did you keep fixed?",
+          "你只改了哪条规则，固定了哪些模型设置？"
+        ]
+      }
+    ]
+  }
+}

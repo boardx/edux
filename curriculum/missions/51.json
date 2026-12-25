@@ -1,0 +1,644 @@
+{
+  "id": 51,
+  "comparator": {
+    "name": "Leading Teams · Coursera",
+    "url": "https://www.coursera.org/learn/leading-teams",
+    "duration": [
+      "1 week at 10 hours a week",
+      "1 周，每周 10 小时"
+    ],
+    "scope": [
+      "Leading Teams covers team design, roles and conflict. This shorter rehearsal isolates a publishing handoff with a missing reviewer and changing AI copy.",
+      "对照课涵盖团队设计、角色和冲突。本课集中演练审核员缺席、AI 文稿变化时的发布交接，用时较短。"
+    ]
+  },
+  "project": [
+    "Generate a conference announcement and a revised version. Submit a signed claim ledger and replay the email and web queues with one reviewer absent.",
+    "生成会议通知及修订稿，提交经签核的事实台账，在缺少一名审核员的情况下重演邮件与网页队列。"
+  ],
+  "projectMinutes": 32,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        0,
+        3
+      ],
+      "title": [
+        "The invented lunch",
+        "凭空出现的午餐"
+      ],
+      "goal": [
+        "Signed program P1 says Friday at 14:00, Room B, 40 seats. A change to D is pending. AI advertises Friday at 14:00, Room D and lunch.",
+        "签署日程 P1 写周五 14:00、B 室、40 座。D 室申请待批，AI 宣传周五 14:00、D 室和午餐。"
+      ],
+      "task": [
+        "Keep only advertised details supported by P1.",
+        "只保留 P1 支持的宣传细节。"
+      ],
+      "items": [
+        [
+          "Friday",
+          "周五"
+        ],
+        [
+          "Room D",
+          "D 室"
+        ],
+        [
+          "Lunch",
+          "午餐"
+        ],
+        [
+          "14:00",
+          "14:00 时"
+        ]
+      ],
+      "hint": [
+        "Which details appear in both records?",
+        "哪些信息同时出现在两份记录里？"
+      ],
+      "why": [
+        "Friday and 14:00 match. Treating a request as approval moves attendees to an unconfirmed venue.",
+        "周五和 14:00 一致。把申请当批准，会把参会人引到未经确认的地点。"
+      ],
+      "transfer": [
+        "How would you flag a claim with no supporting document?",
+        "没有依据的说法该如何标记？"
+      ],
+      "source": {
+        "name": "NIST AI 600-1 · Confabulation",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=10",
+        "finding": [
+          "The profile explains how next-token prediction can produce internally inconsistent or factually incorrect statements.",
+          "指南解释了预测后续词元的机制为何可能产生前后矛盾或不符合事实的内容。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "title": [
+        "Name the owner",
+        "指定负责人"
+      ],
+      "goal": [
+        "Sam drafts, Lou checks claims, Ren publishes and Inez substitutes only if Lou is away.",
+        "Sam 起草，Lou 核查，Ren 发布，Inez 只在 Lou 缺席时代班。"
+      ],
+      "task": [
+        "Match each responsibility with its assigned person.",
+        "将各职责与指定人员配对。"
+      ],
+      "items": [
+        [
+          "Write first copy",
+          "撰写初稿"
+        ],
+        [
+          "Regular verification",
+          "日常核验"
+        ],
+        [
+          "Control release queue",
+          "管理发布队列"
+        ],
+        [
+          "Backup verification",
+          "替补核验"
+        ]
+      ],
+      "targets": [
+        [
+          "Ren",
+          "任（Ren）"
+        ],
+        [
+          "Lou",
+          "卢（Lou）"
+        ],
+        [
+          "Inez",
+          "伊内兹（Inez）"
+        ],
+        [
+          "Sam",
+          "萨姆（Sam）"
+        ]
+      ],
+      "hint": [
+        "Which job changes when Lou is absent?",
+        "Lou 缺席时哪项工作需要交接？"
+      ],
+      "why": [
+        "Sam creates the text and Ren controls release. Inez substitutes for Lou’s check, leaving the other roles intact.",
+        "Sam 起草，Ren 管发布。Inez 接替 Lou 的核查，其他分工不变。"
+      ],
+      "transfer": [
+        "Who may call for a pause before publication?",
+        "发布前谁有权提出暂停？"
+      ],
+      "source": {
+        "name": "NIST AI RMF Playbook · Govern",
+        "url": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+        "finding": [
+          "The playbook addresses accountability and training suited to different technical and oversight roles.",
+          "手册讨论问责机制，以及分别面向技术与监督角色的培训。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        2
+      ],
+      "title": [
+        "The absent checker",
+        "缺席的核验人"
+      ],
+      "goal": [
+        "Only Lou and Inez may verify. Lou is absent. Sam drafted the notice. Independent sign-off is mandatory before release.",
+        "只有 Lou 和 Inez 有核验权。Lou 缺席，Sam 已起草。发布前必须有独立签核。"
+      ],
+      "task": [
+        "Choose a valid release path.",
+        "选择合规的发布路径。"
+      ],
+      "items": [
+        [
+          "Sam checks and signs",
+          "Sam 自查签署"
+        ],
+        [
+          "Ren publishes while Inez reads",
+          "Inez 阅读时 Ren 同步发布"
+        ],
+        [
+          "Inez checks and signs before Ren publishes",
+          "Inez 先核验签署，再由 Ren 发布"
+        ]
+      ],
+      "effects": [
+        [
+          "The author lacks authority and independence.",
+          "作者既无权限，也不独立。"
+        ],
+        [
+          "The message goes out before approval.",
+          "批准前通知就已发出。"
+        ],
+        [
+          "An authorized independent reviewer signs first.",
+          "具备权限的独立审核人先签署。"
+        ]
+      ],
+      "hint": [
+        "Who has permission and did not write this version?",
+        "谁既有权限又未起草本版？"
+      ],
+      "why": [
+        "Only Inez meets both conditions. A later signature cannot satisfy a pre-release rule.",
+        "只有 Inez 同时满足两项条件，事后补签不符合发布前审核规则。"
+      ],
+      "transfer": [
+        "What if Inez had drafted the update herself?",
+        "如果更新稿是 Inez 自己写的呢？"
+      ],
+      "source": {
+        "name": "NIST SP 800-53 · AC-5",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=63",
+        "finding": [
+          "Separation of duties distributes potentially conflicting functions among people or roles.",
+          "职责分离将可能冲突的职能分派给不同人员或角色。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        1,
+        2
+      ],
+      "title": [
+        "What can AI see?",
+        "AI 能看到什么？"
+      ],
+      "goal": [
+        "The drafting tool may receive only signed public facts and approved public wording. No internal requests or personal lists are allowed.",
+        "起草工具只能接收已签署的公开事实和获准公开的措辞，不可输入内部申请或个人名单。"
+      ],
+      "task": [
+        "Select the entire permitted input set.",
+        "选择允许输入的全部材料。"
+      ],
+      "items": [
+        [
+          "Unapproved room request",
+          "未批准的房间申请"
+        ],
+        [
+          "Signed public schedule",
+          "已签署公开日程"
+        ],
+        [
+          "Approved event title",
+          "获批公开活动名"
+        ],
+        [
+          "Private attendee list",
+          "私人参会名单"
+        ]
+      ],
+      "hint": [
+        "Does usefulness establish permission?",
+        "有用就代表有权限吗？"
+      ],
+      "why": [
+        "The schedule and title are cleared. Pasting the registration list would disclose data outside the exercise rules.",
+        "日程与标题可用，粘贴报名名单会违反本次练习的数据规则。"
+      ],
+      "transfer": [
+        "How would you request copy without sharing names?",
+        "怎样在不分享姓名时请模型起草？"
+      ],
+      "source": {
+        "name": "Harvard · Best practices for generative AI",
+        "url": "https://privsec.harvard.edu/best-practices-using-generative-ai",
+        "finding": [
+          "Harvard flags exposure risks because information submitted to a tool can be processed, retained or shared.",
+          "哈佛提示，输入工具的信息可能被处理、保留或分享，须注意暴露风险。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "Second eyes",
+        "第二人复核"
+      ],
+      "goal": [
+        "Our desk previews the draft before writing a review note. The reviewer needs that note to sign, and only signed versions may go live.",
+        "本编辑部规定先预览，再写审核说明。审核人依据说明签字，只有签署过的版本才能上线。"
+      ],
+      "task": [
+        "Arrange the release steps.",
+        "排列发布步骤。"
+      ],
+      "items": [
+        [
+          "Write the change note",
+          "写修改说明"
+        ],
+        [
+          "Publish signed version",
+          "发布签署版"
+        ],
+        [
+          "Preview draft",
+          "预览草稿"
+        ],
+        [
+          "Independent sign-off",
+          "独立签核"
+        ]
+      ],
+      "hint": [
+        "Which artifact does the reviewer require?",
+        "审核人需要哪份材料？"
+      ],
+      "why": [
+        "Preview, document, sign, publish. Releasing before signature would bypass the independent check.",
+        "先预览、记录，再签核、发布。先发后签会跳过独立核查。"
+      ],
+      "transfer": [
+        "What belongs in the reviewer’s note?",
+        "审核说明里应写什么？"
+      ],
+      "source": {
+        "name": "GOV.UK · Send standard content for review",
+        "url": "https://guidance.publishing.service.gov.uk/publish-update-retire-content/standard-content-types/send-standard-review/",
+        "finding": [
+          "The workflow asks editors to inspect the preview and explain the requested change before sending content for another review.",
+          "流程要求编辑检查预览并说明修改缘由，再提交第二人审核。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        5
+      ],
+      "title": [
+        "The replacement window",
+        "替补时间窗"
+      ],
+      "goal": [
+        "A new signed source arrives at 11:07. Verification must start at 11:12. Draft B can begin immediately and must be ready then.",
+        "新签署来源于 11:07 到达。11:12 必须开始核验。B 稿可以立即起草，须在核验前准备好。"
+      ],
+      "task": [
+        "Set the longest possible drafting interval.",
+        "设定最长可用起草时长。"
+      ],
+      "range": [
+        0,
+        12,
+        8
+      ],
+      "unit": [
+        "minutes",
+        "分钟"
+      ],
+      "hint": [
+        "When does the verifier need the new copy?",
+        "核验人何时需要新稿？"
+      ],
+      "why": [
+        "11:12 − 11:07 = 5 minutes. Any longer loses the review slot. The earlier signature covers A only.",
+        "11:12 减 11:07 等于 5 分钟，再长就错过审核时段。先前签字只覆盖 A 稿。"
+      ],
+      "transfer": [
+        "How would the window change if verification moved two minutes earlier?",
+        "如果核验提前两分钟，时间窗怎样变化？"
+      ],
+      "source": {
+        "name": "GitHub Docs · Stale approval controls",
+        "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule",
+        "finding": [
+          "GitHub offers a setting to dismiss outdated approvals after changes. This exercise adapts that version check to publishing.",
+          "GitHub 可设置在内容改变后撤销过期批准，本练习将版本核对方法迁移到出版流程。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "title": [
+        "Read it back",
+        "复述核对"
+      ],
+      "goal": [
+        "P2 replaces Friday 14:00, Room B, 40 seats with Friday 15:00, Room D, 70 seats. The checker repeats the new fields.",
+        "P2 把周五 14:00、B 室、40 座改成周五 15:00、D 室、70 座。核验人须复述新版各项。"
+      ],
+      "task": [
+        "Connect the old fields to their P2 counterparts.",
+        "把旧字段与 P2 中的对应项连接。"
+      ],
+      "items": [
+        [
+          "14:00",
+          "14:00 时"
+        ],
+        [
+          "Room B",
+          "B 室"
+        ],
+        [
+          "40 seats",
+          "40 座"
+        ],
+        [
+          "Friday",
+          "周五"
+        ]
+      ],
+      "targets": [
+        [
+          "70 seats",
+          "70 座"
+        ],
+        [
+          "15:00",
+          "15:00 时"
+        ],
+        [
+          "Friday retained",
+          "仍为周五"
+        ],
+        [
+          "Room D",
+          "D 室"
+        ]
+      ],
+      "hint": [
+        "Which field stays exactly the same?",
+        "哪个字段保持不变？"
+      ],
+      "why": [
+        "Only the day remains unchanged. Reading back just the room would miss two other changes.",
+        "只有星期不变。只复述房间会漏掉另两处变化。"
+      ],
+      "transfer": [
+        "Who should confirm the checker’s read-back?",
+        "谁应确认核验人的复述？"
+      ],
+      "source": {
+        "name": "AHRQ TeamSTEPPS · Check-back",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html",
+        "finding": [
+          "A check-back uses a reply to verify that communicated information was received correctly.",
+          "复述核对利用接收方的回应来确认信息是否正确传达。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        1
+      ],
+      "title": [
+        "A stale queue",
+        "队列中的旧稿"
+      ],
+      "goal": [
+        "The web queue has signed B. Email still holds A for 12:05. Team policy requires both channels to match before either goes live.",
+        "网页队列已存签署的 B 稿，邮件仍定于 12:05 发送 A 稿。规定两渠道一致后才能发布任一版本。"
+      ],
+      "task": [
+        "Pick the safe recovery action.",
+        "选择可靠的恢复方案。"
+      ],
+      "items": [
+        [
+          "Publish web while replacing email",
+          "边发网页边换邮件"
+        ],
+        [
+          "Hold both, replace email and compare previews",
+          "暂停两者，更换邮件并对比预览"
+        ],
+        [
+          "Change only the email subject",
+          "仅修改邮件主题"
+        ]
+      ],
+      "effects": [
+        [
+          "The channels diverge during release.",
+          "发布期间两渠道不同步。"
+        ],
+        [
+          "Both can be checked before release.",
+          "可以在发布前核对两者。"
+        ],
+        [
+          "The body still contains A.",
+          "正文仍是 A 稿。"
+        ]
+      ],
+      "hint": [
+        "What is actually stored in each queue?",
+        "各个队列中实际保存的是哪版？"
+      ],
+      "why": [
+        "Only a hold followed by a preview comparison checks the queued bodies. A subject change cannot fix old facts.",
+        "暂停后对比预览才能核实队列正文，改主题无法修正旧事实。"
+      ],
+      "transfer": [
+        "What would you record if one queue could not be paused?",
+        "某个队列无法暂停时应记录什么？"
+      ],
+      "source": {
+        "name": "Gmail Help · Scheduling email",
+        "url": "https://support.google.com/mail/answer/9214606?hl=en",
+        "finding": [
+          "Canceling a scheduled Gmail message returns it to draft status so it can be edited before rescheduling.",
+          "取消 Gmail 定时发送后，邮件会恢复为草稿，可修改后重新安排发送。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        2
+      ],
+      "title": [
+        "Staff the replay",
+        "安排演练人手"
+      ],
+      "goal": [
+        "One rehearsal needs three different people for coordination, communication and operations. Six trained staff are available and no one may cover two concurrent roles.",
+        "每场演练的协调、沟通与操作须由三名不同人员负责。现有六名受训员工，不得同时兼任两个角色。"
+      ],
+      "task": [
+        "Set the maximum number of concurrent rehearsals.",
+        "设定可同时开展的最多演练场数。"
+      ],
+      "range": [
+        1,
+        5,
+        3
+      ],
+      "unit": [
+        "teams",
+        "组"
+      ],
+      "hint": [
+        "How many people does each team consume?",
+        "每组需要几人？"
+      ],
+      "why": [
+        "6 ÷ 3 = 2 intact teams. A third would leave three posts uncovered.",
+        "6 除以 3 等于 2 个完整团队，再开第三组就缺三人。"
+      ],
+      "transfer": [
+        "What if only one person is trained in coordination?",
+        "如果只有一人接受过协调培训呢？"
+      ],
+      "source": {
+        "name": "Google SRE · Incident management guide",
+        "url": "https://sre.google/resources/practices-and-processes/incident-management-guide/",
+        "finding": [
+          "The guide describes three distinct response roles covering command, communication and operations and encourages practice exercises.",
+          "指南介绍指挥、沟通和操作三类响应角色，并鼓励开展演练。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "title": [
+        "Prevent a repeat",
+        "预防重演"
+      ],
+      "goal": [
+        "The review reconstructs the timeline before locating a missed check. The owner then writes a remedy that another team tests.",
+        "复盘先还原时间线，再定位漏检。负责人随后拟定补救措施，由另一组测试。"
+      ],
+      "task": [
+        "Sequence the review and retest.",
+        "排列复盘和复测步骤。"
+      ],
+      "items": [
+        [
+          "Assign an owner and remedy",
+          "指定负责人和措施"
+        ],
+        [
+          "Identify the missing queue check",
+          "定位漏掉的队列检查"
+        ],
+        [
+          "Replay the revised process",
+          "重演修订后的流程"
+        ],
+        [
+          "Reconstruct both queue histories",
+          "还原两个队列历史"
+        ]
+      ],
+      "hint": [
+        "What information should precede proposing a fix?",
+        "提出修复办法前需要哪些信息？"
+      ],
+      "why": [
+        "The histories expose the missed check. A remedy without a replay offers no evidence it catches stale text.",
+        "历史能揭示漏检环节，不重演就无法证明措施能识别旧稿。"
+      ],
+      "transfer": [
+        "What would your next team deliberately change in the replay?",
+        "下组演练时你会故意改动什么？"
+      ],
+      "source": {
+        "name": "Google SRE Workbook · Postmortem culture",
+        "url": "https://sre.google/workbook/postmortem-culture/",
+        "finding": [
+          "The workbook recommends grouping follow-up actions to make ownership and priorities easier to assign.",
+          "工作手册建议将后续行动归类，便于确定负责人和优先级。"
+        ]
+      }
+    }
+  ]
+}

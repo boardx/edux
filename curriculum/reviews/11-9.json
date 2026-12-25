@@ -1,0 +1,31 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "我的复算记录分列了分子和分母，但写两句幻灯片时漏掉原始计数，读者难以辨别两种百分比。",
+  "source": "https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html",
+  "finding": "ICMJE 写作指南建议同时给出派生比例和据以计算的绝对数。这里只借鉴数字表达方式。",
+  "change": "加入双分母模板与对照句式，保留原文、版本与行号。",
+  "check": "模板分别留出人数、分母、百分比和两句修订文案位置。",
+  "next": "能否将来源问题、因果边界一并纳入最终检查？",
+  "patch": {
+    "template": [
+      "Original headline ___\nAudit · identity ___ / population ___ / measure ___ / cause ___\nB before correction ___ / C changes ___\nSlide title ___\n___ of ___ attendees replied (___%).\n___ of ___ respondents reported ___ (___%), with ___ still unknown.\nSource rows ___\nDefense if asked about exams ___",
+      "原题存档 ___\n核验来源 ___ / 人群 ___ / 指标 ___ / 因果 ___\n原 B ___ / C 更正 ___\n幻灯片标题 ___\n到场 ___ 人中 ___ 人回复（___%）。\n回复者 ___ 人中 ___ 人自报 ___（___%），尚无法确认 ___。\n出处及行号 ___\n若被问到考试结果，我会 ___"
+    ],
+    "exemplar": [
+      [
+        "‘Most students improved.’",
+        "“大多数学生有进步。”"
+      ],
+      [
+        "‘10 of 18 respondents reported greater confidence (55.6%).’ Both the denominator and the self-report are explicit.",
+        "“18 名回复者中有 10 人自报信心增强（55.6%）。”分母和自报性质都能看见。"
+      ]
+    ]
+  }
+}

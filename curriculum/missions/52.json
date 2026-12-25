@@ -1,0 +1,644 @@
+{
+  "id": 52,
+  "comparator": {
+    "name": "Active Listening: Enhancing Communication Skills · Coursera",
+    "url": "https://www.coursera.org/learn/active-listening-enhancing-communication-skills",
+    "duration": [
+      "5 hours to complete",
+      "共 5 小时"
+    ],
+    "scope": [
+      "The comparator develops listening across cultures and interpersonal settings. Here one short rehearsal meeting anchors a narrower audit of AI notes and speaker corrections.",
+      "对照课程练习跨文化及人际沟通中的倾听。本课用一次简短的排练会议集中审查 AI 纪要和发言人更正。"
+    ]
+  },
+  "project": [
+    "Compare an AI transcript summary with an AI summary including chat. Return three lines to role-players, log their corrections and publish a decision register for the class.",
+    "对照 AI 生成的语音摘要与含聊天信息的摘要，把三句话交发言人复核，记录修改并在课堂公布决策表。"
+  ],
+  "projectMinutes": 26,
+  "rounds": [
+    {
+      "kind": "pair",
+      "minutes": 4,
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "title": [
+        "Whose words?",
+        "谁说的？"
+      ],
+      "goal": [
+        "Noor needs captions. Ben has a lab. Mei can request a room. The facilitator suggests 17:00.",
+        "Noor 需要字幕，Ben 有实验课，Mei 能申请房间，主持人建议 17:00。"
+      ],
+      "task": [
+        "Attach each note to its source before inviting AI to summarize.",
+        "请 AI 汇总前，先把每条记录连到发言人。"
+      ],
+      "items": [
+        [
+          "Caption requirement",
+          "字幕要求"
+        ],
+        [
+          "Lab conflict",
+          "实验课冲突"
+        ],
+        [
+          "Room request",
+          "申请房间"
+        ],
+        [
+          "Proposed time",
+          "建议时间"
+        ]
+      ],
+      "targets": [
+        [
+          "Mei",
+          "梅（Mei）"
+        ],
+        [
+          "Noor",
+          "努尔（Noor）"
+        ],
+        [
+          "Facilitator",
+          "主持人"
+        ],
+        [
+          "Ben",
+          "本（Ben）"
+        ]
+      ],
+      "hint": [
+        "Who made the offer to request a room?",
+        "是谁主动提出申请房间？"
+      ],
+      "why": [
+        "Mei offered to request a room. Attributing the time proposal to Mei would combine two different speakers.",
+        "Mei 提出申请房间，把时间建议也归给 Mei 就混淆了两个人。"
+      ],
+      "transfer": [
+        "What evidence would you keep if the speaker names were removed?",
+        "去掉发言人姓名后应该保留什么证据？"
+      ],
+      "source": {
+        "name": "University of Edinburgh · AMI Corpus annotation",
+        "url": "https://groups.inf.ed.ac.uk/ami/corpus/annotation.shtml",
+        "finding": [
+          "AMI annotators linked sentences in meeting summaries to selected dialogue acts in the underlying conversation.",
+          "AMI 标注者把会议摘要中的句子链接到原对话中的相关发言行为。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        0,
+        2
+      ],
+      "title": [
+        "Keep the if",
+        "留住条件"
+      ],
+      "goal": [
+        "Noor says “I can attend at 17:00 if live captions work.” Ben says “I am free until 17:30.” No test has happened.",
+        "Noor 说“实时字幕能用的话，我可以 17:00 来。”Ben 说“我有空到 17:30。”字幕尚未测试。"
+      ],
+      "task": [
+        "Keep only claims justified by these statements.",
+        "只保留发言支持的判断。"
+      ],
+      "items": [
+        [
+          "Noor’s attendance is conditional",
+          "Noor 有条件出席"
+        ],
+        [
+          "Captions passed the test",
+          "字幕已经通过测试"
+        ],
+        [
+          "Ben gives an end time",
+          "Ben 给出了结束时间"
+        ],
+        [
+          "Both agreed to stay until 18:00",
+          "两人均同意留到 18:00"
+        ]
+      ],
+      "hint": [
+        "Does naming a condition show it has been met?",
+        "提出条件就意味着条件已满足吗？"
+      ],
+      "why": [
+        "The condition and end time are explicit. Removing “if” incorrectly turns availability into a firm commitment.",
+        "条件和结束时刻都很明确。删去“如果”会把有条件出席误写成承诺。"
+      ],
+      "transfer": [
+        "Which word in your language can be lost in automatic notes?",
+        "你使用的语言中，哪个词容易被自动纪要漏掉？"
+      ],
+      "source": {
+        "name": "Cambridge English Grammar Today · Conditionals",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals",
+        "finding": [
+          "Conditional sentences relate possible outcomes to situations that may still be uncertain.",
+          "条件句将可能的结果与仍未确定的情境联系起来。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "title": [
+        "Repair a paraphrase",
+        "修正转述"
+      ],
+      "goal": [
+        "A facilitator first listens, then sends a paraphrase for correction. Only after the speaker responds can the revised line enter the record.",
+        "主持人先倾听，再发送转述供纠正，只有收到发言人回复后才能把修订句写入记录。"
+      ],
+      "task": [
+        "Arrange the feedback exchange.",
+        "排列反馈步骤。"
+      ],
+      "items": [
+        [
+          "Receive Noor’s correction",
+          "收到 Noor 的纠正"
+        ],
+        [
+          "Hear Noor’s condition",
+          "听取 Noor 的条件"
+        ],
+        [
+          "Enter corrected line",
+          "记录更正句"
+        ],
+        [
+          "Send a paraphrase",
+          "发送转述"
+        ]
+      ],
+      "hint": [
+        "What can a speaker correct only after seeing it?",
+        "发言人要先看到什么才能纠正？"
+      ],
+      "why": [
+        "Hearing precedes paraphrasing, and the speaker’s reply precedes the corrected record. An early entry can freeze a misunderstanding.",
+        "先听后转述，收到回复后再修正记录。提前写定可能固化误解。"
+      ],
+      "transfer": [
+        "How would you handle a speaker who cannot respond aloud?",
+        "如果发言人无法口头回应怎么办？"
+      ],
+      "source": {
+        "name": "Harvard Program on Negotiation · Listening skills",
+        "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/listening-skills-for-maximum-success/",
+        "finding": [
+          "The guidance uses paraphrasing to check understanding and let a counterpart clarify a misunderstanding.",
+          "指南通过转述核验理解，并让对方有机会澄清误解。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "answer": [
+        0
+      ],
+      "title": [
+        "The missing chat",
+        "消失的聊天"
+      ],
+      "goal": [
+        "In chat Ben writes “Please do not record me.” The room audio contains no mention of recording. The AI has only audio.",
+        "Ben 在聊天中写“请不要录我”。现场语音没有提到录制，AI 只有语音。"
+      ],
+      "task": [
+        "Choose an accurate update for the combined minutes.",
+        "选择合并纪要的准确更新。"
+      ],
+      "items": [
+        [
+          "Attribute the written objection to Ben",
+          "标明 Ben 的书面异议"
+        ],
+        [
+          "Treat silence in audio as permission",
+          "把语音中的沉默视为同意"
+        ],
+        [
+          "Replace the objection with a technical fault",
+          "把异议改写成技术故障"
+        ]
+      ],
+      "effects": [
+        [
+          "The written channel restores the missing constraint.",
+          "书面渠道补回遗漏的条件。"
+        ],
+        [
+          "The record now contradicts Ben’s message.",
+          "此记录与 Ben 的消息矛盾。"
+        ],
+        [
+          "No one reported a fault.",
+          "没有人报告故障。"
+        ]
+      ],
+      "hint": [
+        "Which channel actually carries the request?",
+        "请求实际来自哪个渠道？"
+      ],
+      "why": [
+        "The chat supplies direct evidence. An audio-only summary cannot establish agreement on recording.",
+        "聊天提供直接依据，纯语音摘要不能证明大家同意录制。"
+      ],
+      "transfer": [
+        "Who should reconcile written and spoken contributions?",
+        "应由谁核对书面与口头发言？"
+      ],
+      "source": {
+        "name": "Microsoft Research · Parallel chat in video meetings",
+        "url": "https://www.microsoft.com/en-us/research/publication/the-promise-and-peril-of-parallel-chat-in-video-meetings-for-work/",
+        "finding": [
+          "The study of remote meetings found that chat enabled contributions without interrupting the main conversation.",
+          "远程会议研究发现，聊天让参与者可以不打断主对话就补充意见。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        15
+      ],
+      "title": [
+        "Before the hold expires",
+        "保留期结束之前"
+      ],
+      "goal": [
+        "Mei needs the group’s decision by 11:45. The office releases the room at noon. She must use the entire interval to process the request.",
+        "Mei 需要小组 11:45 前作决定。办公室中午解除场地保留，她须用完整间隔处理申请。"
+      ],
+      "task": [
+        "Set the processing window between the two deadlines.",
+        "设置两个期限之间的处理时长。"
+      ],
+      "range": [
+        0,
+        30,
+        10
+      ],
+      "unit": [
+        "minutes",
+        "分钟"
+      ],
+      "hint": [
+        "Whose deadline occurs first?",
+        "谁的期限更早？"
+      ],
+      "why": [
+        "12:00 − 11:45 = 15 minutes. Reporting only noon removes the time Mei needs to act.",
+        "12:00 减 11:45 等于 15 分钟，只写中午就挤掉了 Mei 的办理时间。"
+      ],
+      "transfer": [
+        "How should minutes show both the decision and its owner?",
+        "纪要该怎样同时记录决定及负责人？"
+      ],
+      "source": {
+        "name": "University of Kansas · Conducting effective meetings",
+        "url": "https://ctb.ku.edu/en/table-of-contents/leadership/group-facilitation/main",
+        "finding": [
+          "The facilitation guidance recommends summarizing decisions and follow-up actions before closing a meeting.",
+          "会议主持指南建议散会前汇总决定和跟进行动。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        1,
+        3
+      ],
+      "title": [
+        "Access during the session",
+        "会中实时获取信息"
+      ],
+      "goal": [
+        "Noor requires working live captions during the rehearsal. A transcript after the event arrives too late. The facilitator must test access before starting.",
+        "Noor 要求排练时有可用的实时字幕，会后文字稿太晚。主持人须在开始前测试。"
+      ],
+      "task": [
+        "Select checks that directly test live caption access.",
+        "选出直接测试实时字幕可用性的步骤。"
+      ],
+      "items": [
+        [
+          "Download yesterday’s transcript",
+          "下载昨天的文字稿"
+        ],
+        [
+          "Speak a test phrase and compare live text",
+          "说一句测试话并对照实时文字"
+        ],
+        [
+          "Inspect the room booking",
+          "查看订房记录"
+        ],
+        [
+          "Have Noor confirm the captions are visible now",
+          "请 Noor 确认此刻看得见字幕"
+        ]
+      ],
+      "hint": [
+        "Can a later file show what is visible now?",
+        "之后的文件能证明现在看得见什么吗？"
+      ],
+      "why": [
+        "A live phrase checks the feed and Noor checks visibility. A saved transcript tests neither in real time.",
+        "测试语句检查实时输出，Noor 检查可见性，保存的文字稿无法实时核验两者。"
+      ],
+      "transfer": [
+        "What if text appears but trails speech by a minute?",
+        "如果字幕出现却比发言晚一分钟呢？"
+      ],
+      "source": {
+        "name": "W3C WAI · Understanding live captions",
+        "url": "https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html",
+        "finding": [
+          "The guidance describes captions for live synchronized audio. This rehearsal’s requirement comes from Noor’s stated need.",
+          "指南说明了实时同步音频的字幕。本排练的具体要求来自 Noor 明确提出的需要。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "Diagnose four slips",
+        "识别四种偏差"
+      ],
+      "goal": [
+        "The office confirms Room 3. Noor needs a test. Ben objects to recording. AI adds lunch, omits the test and assigns Ben’s objection to Mei.",
+        "办公室确认 3 号房间，Noor 需要测试，Ben 反对录制。AI 添了午餐、漏掉测试，还把 Ben 的异议归给 Mei。"
+      ],
+      "task": [
+        "Classify each fragment using the supplied evidence.",
+        "依据已知事实给各片段分类。"
+      ],
+      "items": [
+        [
+          "Lunch included",
+          "含午餐"
+        ],
+        [
+          "Missing test",
+          "测试消失"
+        ],
+        [
+          "Mei objects",
+          "Mei 反对"
+        ],
+        [
+          "Room 3 confirmed",
+          "3 号房间已确认"
+        ]
+      ],
+      "targets": [
+        [
+          "Omission",
+          "遗漏"
+        ],
+        [
+          "Supported claim",
+          "有据陈述"
+        ],
+        [
+          "Unsupported addition",
+          "无据新增"
+        ],
+        [
+          "Wrong speaker",
+          "发言人错误"
+        ]
+      ],
+      "hint": [
+        "Was the fact lost, invented or reassigned?",
+        "信息是被删除、虚构，还是换了归属？"
+      ],
+      "why": [
+        "Lunch lacks a source, the test disappears and the objection changes owner. The room confirmation survives.",
+        "午餐无来源，测试被漏掉，异议换了主人。订房确认得到保留。"
+      ],
+      "transfer": [
+        "Which error changes participation most in this case?",
+        "哪项错误对本次参与的影响最大？"
+      ],
+      "source": {
+        "name": "COLING 2025 · What’s Wrong?",
+        "url": "https://aclanthology.org/2025.coling-main.143/",
+        "finding": [
+          "Researchers released 200 automatically generated meeting summaries with human annotation of nine mistake types, including omissions.",
+          "研究发布 200 份自动生成的会议摘要，由人工按九类错误标注，其中包括遗漏。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        10
+      ],
+      "title": [
+        "Caption rehearsal",
+        "字幕彩排"
+      ],
+      "goal": [
+        "Noor can test from 16:50. The rehearsal starts at 17:00 and cannot move. The test must finish by the start.",
+        "Noor 从 16:50 起能测试。排练 17:00 准时开始，测试须在开始前完成。"
+      ],
+      "task": [
+        "Set the longest available test slot.",
+        "设置可用的最长测试时段。"
+      ],
+      "range": [
+        1,
+        20,
+        15
+      ],
+      "unit": [
+        "minutes",
+        "分钟"
+      ],
+      "hint": [
+        "How many minutes remain until the hour?",
+        "离整点还剩多少分钟？"
+      ],
+      "why": [
+        "17:00 − 16:50 = 10 minutes. Fifteen minutes would leave the first five minutes of rehearsal untested.",
+        "17:00 减 16:50 等于 10 分钟。若测试 15 分钟，排练开始五分钟后才能完成。"
+      ],
+      "transfer": [
+        "Who should prepare the connection before Noor arrives?",
+        "Noor 到场前由谁准备连接？"
+      ],
+      "source": {
+        "name": "W3C WAI · Making events accessible",
+        "url": "https://www.w3.org/WAI/teach-advocate/accessible-presentations/",
+        "finding": [
+          "The checklist addresses clear audio for remote captioners, suitable connections and a screen on which participants can read captions.",
+          "清单涉及远程字幕员的清晰音频、适当连接和便于参会者阅读字幕的屏幕。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        1
+      ],
+      "title": [
+        "Room or recording?",
+        "订房还是录制？"
+      ],
+      "goal": [
+        "Mei confirmed the room. Ben declined recording. Team policy requires everyone’s consent before any recording starts.",
+        "Mei 已确认房间。Ben 拒绝录制。团队规定录制前须全员同意。"
+      ],
+      "task": [
+        "Choose the action consistent with both records.",
+        "选择同时符合两份记录的做法。"
+      ],
+      "items": [
+        [
+          "Start recording with microphones muted",
+          "静音后开始录制"
+        ],
+        [
+          "Keep the room and leave recording off",
+          "保留订房并关闭录制"
+        ],
+        [
+          "Treat the booking as blanket consent",
+          "把预订当作全员授权"
+        ]
+      ],
+      "effects": [
+        [
+          "Muting does not supply consent.",
+          "静音不能替代同意。"
+        ],
+        [
+          "The reservation stands and the objection is honored.",
+          "保留了预订，也尊重了异议。"
+        ],
+        [
+          "Room approval concerns space alone.",
+          "订房确认只针对场地。"
+        ]
+      ],
+      "hint": [
+        "Which permission did Mei actually obtain?",
+        "Mei 究竟获得了哪项许可？"
+      ],
+      "why": [
+        "The booking and consent are independent. Turning on recording would violate this team’s agreement.",
+        "订房与录制许可彼此独立，开启录制会违反团队约定。"
+      ],
+      "transfer": [
+        "How could absent colleagues catch up without a recording?",
+        "没有录像，缺席同事怎样补上进度？"
+      ],
+      "source": {
+        "name": "Zoom Support · Recording consent",
+        "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059819",
+        "finding": [
+          "Zoom documents a distinct participant consent prompt when recording begins or someone joins an ongoing recording.",
+          "Zoom 说明了开始录制或加入正在录制的会议时，单独向参与者征求同意的提示。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "Preserve dissent",
+        "保留未决异议"
+      ],
+      "goal": [
+        "Noor favors postponement if captions fail. Ben wants a written rehearsal. Log both views before requesting a joint decision. Record replies before publishing the status.",
+        "若字幕失败，Noor 希望延期，Ben 希望改为书面排练。先记录两种意见，再请求共同决定，记下答复后才公布状态。"
+      ],
+      "task": [
+        "Arrange the fallback review so dissent stays visible.",
+        "安排备选方案复核流程，保留不同意见。"
+      ],
+      "items": [
+        [
+          "Ask for a shared fallback",
+          "征求共同备选方案"
+        ],
+        [
+          "Publish confirmed or unresolved status",
+          "公布已确认或未决状态"
+        ],
+        [
+          "Record both competing proposals",
+          "记录两种不同提议"
+        ],
+        [
+          "Log the replies and objections",
+          "记录回复与异议"
+        ]
+      ],
+      "hint": [
+        "When can the facilitator report whether a decision exists?",
+        "主持人何时能报告是否达成决定？"
+      ],
+      "why": [
+        "The proposals precede consultation, then evidence precedes publication. Skipping objections would manufacture consensus.",
+        "先记录方案再征询，先有证据再发布。跳过异议会制造虚假共识。"
+      ],
+      "transfer": [
+        "What should the record say if one person never responds?",
+        "如果始终有人没回复，记录应怎样写？"
+      ],
+      "source": {
+        "name": "IETF RFC 7282 · On Consensus and Humming",
+        "url": "https://www.rfc-editor.org/rfc/rfc7282.html",
+        "finding": [
+          "The IETF discussion distinguishes rough consensus from simple majority rule and emphasizes addressing substantive objections.",
+          "IETF 的讨论区分粗略共识和简单多数表决，强调处理实质异议。"
+        ]
+      }
+    }
+  ]
+}

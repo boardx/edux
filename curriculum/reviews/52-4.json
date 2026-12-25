@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    7.5,
+    8,
+    7,
+    7
+  ],
+  "problem": "第 3 项能给反馈步骤排序，作品却得自己写转述。封闭式追问容易诱导认可原摘要。",
+  "source": "https://studentwellbeing.berkeley.edu/article/9195",
+  "finding": "伯克利的倾听建议包括开放式追问。将带条件的陈述复述给发言人，再给修改空间。",
+  "change": "增加平行对话示例，并把第 3 项追问改为真正要写的话。",
+  "check": "学生可写出保留条件和允许纠错的问句。",
+  "next": "如何判断摘要新增了未经授权的承诺？",
+  "patch": {
+    "worked": [
+      [
+        "Tao says, “I can present if a ramp is open.” The minutes say “Tao will present.” What could you send back?",
+        "Tao 说“坡道开放我就能发言。”纪要写成“Tao 会发言。”你能怎样回问？"
+      ],
+      [
+        "Try “I heard that presenting depends on the ramp being open. What should I correct or add?” This leaves the condition open to correction.",
+        "试试“我理解发言的前提是坡道开放。哪些地方需要修改或补充？”这样保留了条件，也留下纠错空间。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 3,
+        "transfer": [
+          "Write a chat message to Noor that keeps the caption condition and invites a correction without presuming attendance.",
+          "给 Noor 写一条聊天消息，保留字幕条件并邀请纠正，不预设对方会参加。"
+        ]
+      }
+    ]
+  }
+}

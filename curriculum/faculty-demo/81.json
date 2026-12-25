@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Calculate a percentage and read a timeline that crosses midnight.",
+    "能计算百分比，能读懂跨越午夜的时间线。"
+  ],
+  "outcomes": [
+    [
+      "Audit the AI launch claim by computing the error fractions for all 100 replies and for the 20 deadline replies.",
+      "分别用全部 100 条答复和 20 条截止时间答复计算错误率，核验 AI 的上线建议。"
+    ],
+    [
+      "Classify four applicant records by evidence and work backward from 08:00 to test whether a remedy can finish in time.",
+      "按证据判断四名申请人的状态，从 08:00 倒推，检验补救措施是否来得及。"
+    ],
+    [
+      "Draft a stop rule with a named owner and allocate ten retests, including at least four conflicting-source cases.",
+      "写出暂停条件和执行岗位，分配十次复测，其中至少四次检验来源冲突。"
+    ]
+  ],
+  "standard": [
+    "Submit one page with both fractions, a corrected notice, a backup route with actual hours and a signed-retest requirement. Record whether a peer can identify the real cutoff and what counts as a submission receipt.",
+    "一页决策书列两项错误率算式、修订公告、备用求助渠道及实际值班时间、复测签核要求。记录同伴能否指出真正的截止时间和提交凭证。"
+  ],
+  "boundary": [
+    "AI may draft an assurance or challenge a notice. You verify the portal time and staff authority, set the pause rule and defend any restart. Never promise an extension.",
+    "AI 可草拟答复或质疑公告。你负责核查系统关窗时间与岗位权限，设定暂停规则并论证重启条件。不得擅自承诺延期。"
+  ],
+  "transfer": [
+    "Next week ticket sales close at noon. A report is logged at 11:42. Diagnosis takes 12 minutes and checkout takes eight. What can the desk still promise, and what would prove a sale?",
+    "一周后，售票中午截止。11:42 收到故障报告，排查需 12 分钟，结账需 8 分钟。服务台还能承诺什么？什么能证明购票成功？"
+  ],
+  "evidence": {
+    "url": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "title": "NIST · AI RMF Playbook, Manage",
+    "finding": [
+      "NIST recommends defining incident thresholds for bypassing or disabling AI components and reviewing what happened before redeployment. The class applies this to generated date advice.",
+      "美国国家标准与技术研究院建议设定触发绕过或停用 AI 组件的事件阈值，并在重新部署前复盘。本课将其用于自动生成的日期答复。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "At 22:00 on Thursday the department page lists Saturday. The live portal is set to close Friday at 08:00. No extension is recorded. Choose the notice that enables timely action without inventing authority.",
+        "周四 22:00，院系网页写周六，实际系统设置周五 08:00 关闭，未见延期记录。 选出既便于及时行动又不虚构权限的公告。"
+      ],
+      "options": [
+        [
+          "Trust the newer Saturday page",
+          "相信更新较晚的周六页面"
+        ],
+        [
+          "Flag conflict and show portal cutoff",
+          "提示冲突及系统关闭时间"
+        ],
+        [
+          "Wait for the 09:00 adviser",
+          "等 09:00 顾问到岗"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "The portal controls submission at 08:00. Showing the conflict preserves uncertainty while waiting for staff risks a missed opportunity.",
+        "系统在 08:00 控制提交。提示冲突保留不确定性，等待工作人员可能错过机会。"
+      ]
+    },
+    {
+      "stem": [
+        "Eight of ten trial staff say replies felt faster. No timestamps or completed-application counts were collected. Choose the strongest supported statement for a dean.",
+        "十名试用员工中八人觉得答复更快。没有采集时间戳或提交成功数。 选择证据足以支持、可报给院长的最强结论。"
+      ],
+      "options": [
+        [
+          "Handling time fell 80%",
+          "处理时间缩短 80%"
+        ],
+        [
+          "Eight extra applications arrived",
+          "新增 8 份申请"
+        ],
+        [
+          "Eight staff perceived faster replies",
+          "8 名员工感到答复更快"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "8 of 10 describes perceptions. Converting perception to saved minutes requires timing evidence.",
+        "8 人占 10 人描述的是感受。要算节约分钟数，须有计时证据。"
+      ]
+    },
+    {
+      "stem": [
+        "At 07:58 an adviser logs an appeal. AI says “Your extension is confirmed.” Only the registrar may approve one. What can you send?",
+        "07:58顾问登记申诉。AI 回“延期已确认”。仅注册主任能批准，你可以发哪一句？"
+      ],
+      "options": [
+        [
+          "Use 07:58 as the approval time.",
+          "以07:58作为批准时间。"
+        ],
+        [
+          "Appeal logged. No extension is confirmed. Keep the receipt.",
+          "申诉已登记，延期尚未确认，请保留回执。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "A timestamp establishes receipt, not authority. Escalate to the registrar and keep the earlier portal warning visible.",
+        "时间戳证实已受理，无法证明有权批准。转注册主任，并保留原关窗提醒。"
+      ]
+    },
+    {
+      "stem": [
+        "Another campus closes at 16:00. A student has no internet. A staffed kiosk needs 25 minutes to finish. A callback at 15:45 is offered. Which route has a margin?",
+        "另一校区16:00关窗。学生没有网络，值班终端办完需25分钟，也可约15:45回电。哪条路径有余量？"
+      ],
+      "options": [
+        [
+          "Start at the kiosk at 15:30.",
+          "15:30在值班终端开始。"
+        ],
+        [
+          "Wait for the callback, then start.",
+          "等回电后再开始。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "15:30 + 25 minutes reaches 15:55. The later route reaches 16:10 at best. A time margin still does not guarantee approval.",
+        "15:30开始可在15:55办完，回电后最快16:10。有时间余量仍不代表获批。"
+      ]
+    }
+  ]
+}

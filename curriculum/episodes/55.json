@@ -1,0 +1,127 @@
+{
+  "id": 55,
+  "hook": [
+    "Two hundred lunches?",
+    "要订两百份午餐吗？"
+  ],
+  "scene": [
+    "Two hundred people registered. A prior event drew 120 of 180 registrants. Unused boxes cannot be returned. The chair needs a meal estimate.",
+    "已有 200 人报名，上次活动 180 名报名者中有 120 人到场。多订的餐盒不能退，主席需要估算订餐量。"
+  ],
+  "claim": [
+    "AI expects all 200 registrants to attend and the chair endorses the forecast.",
+    "AI 预计 200 名报名者都会到场，主席认可了这个预测。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Current turnout",
+        "本次到场率"
+      ],
+      "text": [
+        "Everyone registered this time will attend.",
+        "本次报名者将全部到场。"
+      ],
+      "valid": false,
+      "why": [
+        "The registration total supplies no evidence that every person will turn up.",
+        "报名总数无法证明每个人都会到场。"
+      ]
+    },
+    {
+      "name": [
+        "Earlier rate",
+        "历史比率"
+      ],
+      "text": [
+        "Two thirds of previous registrants attended.",
+        "上一次报名者中有三分之二到场。"
+      ],
+      "valid": true,
+      "why": [
+        "The earlier attendance fraction is 120 divided by 180, which simplifies to two thirds.",
+        "上次到场率为 120 除以 180，约分得三分之二。"
+      ]
+    },
+    {
+      "name": [
+        "Guaranteed waste",
+        "必然浪费"
+      ],
+      "text": [
+        "Ordering 200 guarantees at least 66 unused lunches.",
+        "订购 200 份必然剩下至少 66 份。"
+      ],
+      "valid": false,
+      "why": [
+        "A historical rate cannot set a guaranteed maximum for attendance at this event.",
+        "历史到场率无法为这次活动设定确定的到场人数上限。"
+      ]
+    }
+  ],
+  "twist": [
+    "A junior member worries about shortages. Which next step tests both risks before a new vote?",
+    "一名新成员担心餐盒不够，重新投票前怎样同时检验两种风险？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Compare 133 and 200 attendees against two proposed orders.",
+        "按 133 人和 200 人到场分别检验两种订餐量。"
+      ],
+      "why": [
+        "The two scenarios expose shortages and leftovers without treating either turnout as certain.",
+        "两种情景能检验短缺和剩余风险，又没有把任何一种到场人数当成定局。"
+      ]
+    },
+    {
+      "text": [
+        "Order 133 because last time sets the ceiling.",
+        "订 133 份，因为上次到场率决定了上限。"
+      ],
+      "why": [
+        "A rounded projection from one event gives no ceiling on the next.",
+        "一次活动数据推算的近似值不能作为下次的上限。"
+      ]
+    },
+    {
+      "text": [
+        "Vote on the chair’s number without alternatives.",
+        "只对主席提出的数量进行投票。"
+      ],
+      "why": [
+        "A single proposal leaves the competing shortage and waste concerns unexamined.",
+        "只给一项提议无法比较短缺和浪费这两个相互冲突的顾虑。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How would you collect objections privately before the chair announces a preference?",
+    "在主席宣布偏好前，你会怎样私下收集异议？"
+  ],
+  "zh": {
+    "seed": "现在有 200 人报名，主席提议订 200 份餐盒。未用餐盒不能退。团队希望避免短缺和浪费。听取各方理由前先私下投票，第三轮再公布以往到场数据。",
+    "sessions": [
+      "听主席陈述 AI 支持订 200 份餐盒的理由前，先封存自己的到场人数估算。",
+      "针对模型生成的反驳收集新的书面异议，追踪哪些顾虑进入讨论。",
+      "引入上次 180 人报名、120 人到场的数据，重新审视 AI 预测并独立计算计划范围。",
+      "回应模型对少数意见的追问，说明每项异议如何处理，并为最终订餐量辩护。"
+    ],
+    "prompts": [
+      "为主席写三句话的开场陈述，有说服力地主张订购 200 份餐盒。标明这是立场陈述，不要虚构以往到场数据。",
+      "从主席角度回应餐盒剩余的顾虑，给出一条反驳和一个新成员可以提出的中立问题。",
+      "上次活动 180 人报名，120 人到场。提出两种竞争解释，说明本次到场率为何可能不同，请团队检验估算，不要给出人数。",
+      "对决策记录提出两个问题，一问未改变投票的异议，二问什么情况会触发重新预测。不要选择订餐量。"
+    ],
+    "outcome": "利用私下估算和公开异议，检验 AI 的立场陈述如何影响集体订餐预测。",
+    "artifact": "主持脚本、听取陈述前后的投票结果，以及对 AI 预测的异议记录。",
+    "evidence": "附上 AI 陈述前后的私下估算、手算的历史对比和一份对少数意见的书面回应。",
+    "rubric": [
+      "脚本允许在主席表态前书面发言。",
+      "团队将 AI 预测与手算的到场估计作对比，指出此前活动可能不同的一项原因。",
+      "每项不同的异议都得到回应或有明确的跟进人。"
+    ],
+    "cases": []
+  }
+}

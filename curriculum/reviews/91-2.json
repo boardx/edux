@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7.5,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "第4题学生必须知道两组涨幅却没有起始分，回头翻第2题破坏了讲义揭示顺序。",
+  "source": "https://online.stat.psu.edu/stat100/Lesson02",
+  "finding": "宾州州立强调随机分配对因果推断的意义。保留自愿分组信息，隐藏计算结果。",
+  "change": "在教师追问中恢复四个原始分数。",
+  "check": "提问时可重算，仍未把两组差额写进题干。",
+  "next": "如何把教师的15分钟转成当天可用的学习任务？",
+  "patch": {
+    "edits": [
+      {
+        "step": 4,
+        "goal": [
+          "Volunteers went from 78 to 84, others from 68 to 74. The AI opening gives both gains away. Preserve one question that leaves the arithmetic to your class.",
+          "自愿参加组78到84，另一组68到74。AI 导语提前给出了涨幅。只留一句让学生亲自计算的开场问题。"
+        ],
+        "hint": [
+          "Would students need all four marks to respond? Check also whether a question assumes a causal result in advance.",
+          "学生是否需要用到四个分数？还要检查提问是否预设了因果结论。"
+        ]
+      }
+    ]
+  }
+}

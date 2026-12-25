@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read a two-by-two count table and identify the population behind a percentage.",
+    "能读懂二乘二计数表，指出百分比对应的统计人群。"
+  ],
+  "outcomes": [
+    [
+      "Reconcile 100 applications per campus and compare selection among all applicants and among those labelled qualified.",
+      "核对各校区的 100 份申请，分别比较全体与标为合格者的录取率。"
+    ],
+    [
+      "Reclassify S17 and S19 without changing offers. Recalculate each campus’s missed-qualified rate and revise the AI headline.",
+      "在录取结果不变的前提下改判 S17 和 S19，重算两校合格者漏选率，修订 AI 标题。"
+    ],
+    [
+      "Design a routing task independent of local jargon and fit first and repeat readings into 120 person-minutes.",
+      "设计一项不依赖当地术语的转交任务，将初审与复审控制在 120 人分钟内。"
+    ]
+  ],
+  "standard": [
+    "Submit both tables with original and revised fractions, a scorable routing action and a sampling limit. Budget five minutes per read, at least four distinct files per campus and three reserved second reads.",
+    "提交两张比较表，列出改判前后分数算式、可评分的转交动作及抽样局限。每次审阅按五分钟计，每校至少初审四份不同档案，另预留三次复审。"
+  ],
+  "boundary": [
+    "AI can propose a headline or relabelled table. You reconcile the counts, examine the qualification rule and justify the sample. Only the committee can change offers.",
+    "AI 可拟标题或改判表。你负责核对人数、审查资格判据并解释抽样依据。只有委员会能更改录取决定。"
+  ],
+  "transfer": [
+    "Next week a music program replaces a terminology quiz with an audition. What counts must you reconstruct to tell whether a change in missed talent reflects labels or offers?",
+    "一周后，音乐项目把术语测验换成试演。要判断漏选率变化来自资格标签还是录取决定，需重建哪些计数？"
+  ],
+  "evidence": {
+    "url": "https://fairlearn.org/main/user_guide/assessment/common_fairness_metrics.html",
+    "title": "Fairlearn · Common fairness metrics",
+    "finding": [
+      "Fairlearn distinguishes parity in overall selection from equal opportunity measured by true positive rates. The latter comparison depends on how the positive label was assigned.",
+      "Fairlearn 区分总体选择率相等与按真正率衡量的机会均等。后者取决于正类标签怎样判定，在本例中就是如何认定合格者。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "In a fictional internship, North and South each offer 60 of 100 applicants a place. AI declares equal opportunity. Qualification labels are still sealed. Choose the strongest warranted headline.",
+        "模拟实习中南北校区各录取 100 人中的 60 人。AI 宣称机会均等，资格标签仍未公开。 选择证据足以支持的最强标题。"
+      ],
+      "options": [
+        [
+          "Equal chances for qualified applicants",
+          "合格者机会相同"
+        ],
+        [
+          "Identical selection decisions",
+          "录取决策完全相同"
+        ],
+        [
+          "Zero selection-rate gap",
+          "总体录取率差为零"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "60% − 60% = 0 percentage points. A claim about qualified people uses a different denominator.",
+        "60% 减 60% 等于零个百分点。合格者机会需要另一种分母。"
+      ]
+    },
+    {
+      "stem": [
+        "A missing attachment must go back to the sender. North says blue slip and South says return ticket. The role needs correct routing, not a specific label. Pick the item that most directly tests the job requirement.",
+        "缺附件的请求必须退回发件人。北校区叫蓝单，南校区叫退回单。岗位要求正确转交，不限定叫法。 选择最直接检验岗位能力的题目。"
+      ],
+      "options": [
+        [
+          "Route a request missing its attachment",
+          "处理一份缺附件的请求"
+        ],
+        [
+          "Define both campus terms",
+          "解释两个校区的术语"
+        ],
+        [
+          "Name North’s official form",
+          "说出北校区正式表名"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Returning the incomplete request demonstrates the required action. Naming both forms tests vocabulary without showing routing.",
+        "退回不完整请求展示所需操作，说出表名只展示词汇知识。"
+      ]
+    },
+    {
+      "stem": [
+        "AI treats the pooled ranking as permanent. Give both tracks equal weight at each campus. North rates are 90% and 25%, South 80% and 20%. Which campus leads now?",
+        "AI 认为合并排名不会改变。把两地的两个方向各按一半计。北校90%和25%，南校80%和20%。此时谁领先？"
+      ],
+      "options": [
+        [
+          "North by 7.5 percentage points.",
+          "北校领先7.5个百分点。"
+        ],
+        [
+          "South because it admitted more people.",
+          "南校，因其录取人数更多。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "(90+25)/2 = 57.5 and (80+20)/2 = 50. Standardising weights changes the comparison, not the actual admissions.",
+        "(90+25)/2=57.5，(80+20)/2=50。统一权重改变比较口径，不改实际录取。"
+      ]
+    },
+    {
+      "stem": [
+        "New cohort. Of 12 qualified applicants, nine were admitted. One admitted applicant previously labelled unqualified is now qualified. No admission changes. Which qualified admission rate is correct?",
+        "新队列12名合格者录取9人。一名原判不合格但已录取者改判合格，录取决定不动。新合格者录取率是多少？"
+      ],
+      "options": [
+        [
+          "9 of 13",
+          "13人中9人"
+        ],
+        [
+          "10 of 13",
+          "13人中10人"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "The person enters both the qualified group and its admitted subset. One label changed, no new offer was made.",
+        "此人同时进入合格者总数和合格录取子集。改了一个标签，没有发新录取。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": 69,
+  "hook": [
+    "Minutes for whom?",
+    "为谁节省时间？"
+  ],
+  "scene": [
+    "A centre cuts local travel to five minutes. North-west has 100 residents travelling 40 minutes and north-east 300 travelling 20. If everyone goes once, which area saves more?",
+    "新中心可把本区出行缩短到五分钟。西北区 100 人各需 40 分钟，东北区 300 人各需 20 分钟。若每人去一次，哪里总节省时间更多？"
+  ],
+  "claim": [
+    "AI chooses north-west because the longest journey also implies the largest collective saving.",
+    "AI 选择西北区，认为路程最久的地方总节省时间也最多。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Individual saving",
+        "个人节省"
+      ],
+      "text": [
+        "Each north-west participant saves 35 minutes per trip.",
+        "西北区每位参与者每次节省 35 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The centre reduces a 40-minute trip to five, a difference of 35 minutes.",
+        "行程从 40 分钟减到 5 分钟，相差 35 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Full attendance",
+        "全员参与"
+      ],
+      "text": [
+        "One trip per resident saves 4,500 minutes in the north-east.",
+        "每人出行一次，东北区合计节省 4,500 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "Three hundred residents each save 15 minutes, exceeding the north-west total of 3,500.",
+        "300 人各节省 15 分钟，超过西北区的 3,500 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Population",
+        "人口数量"
+      ],
+      "text": [
+        "Three times as many residents means three times the total saving.",
+        "人口是三倍，总节省时间就是三倍。"
+      ],
+      "valid": false,
+      "why": [
+        "Per-person savings differ between neighbourhoods, so population alone cannot determine the ratio.",
+        "两区人均节省时间不同，仅凭人口无法推断总收益之比。"
+      ]
+    }
+  ],
+  "twist": [
+    "Only half the north-east residents participate while everyone in the north-west makes one trip. Which site now saves more time?",
+    "东北区只有一半居民参加，西北区全体居民各去一次。现在选哪里更省时？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Choose north-west for a 1,250-minute advantage.",
+        "选西北区，领先 1,250 分钟。"
+      ],
+      "why": [
+        "North-east now saves 150 times 15 minutes, or 2,250, against 3,500 in the north-west.",
+        "东北区节省 150 乘 15 即 2,250 分钟，西北区为 3,500 分钟。"
+      ]
+    },
+    {
+      "text": [
+        "Choose north-east for its 150 participants.",
+        "选东北区，因为有 150 人参加。"
+      ],
+      "why": [
+        "Those extra participants still save fewer minutes in total because each trip is shorter.",
+        "参与人数虽多，但每人节省的行程更短，合计收益仍较低。"
+      ]
+    },
+    {
+      "text": [
+        "Split the decision equally because participation offsets distance.",
+        "人数和距离相抵，两个地点并列。"
+      ],
+      "why": [
+        "Equal savings would require more than 150 north-east participants at 15 minutes each.",
+        "东北区每人节省 15 分钟，要达到平局还需要更多人。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How could you estimate participation before committing a building to either site?",
+    "在确定用哪栋楼之前，你会怎样估算居民参与率？"
+  ],
+  "zh": {
+    "seed": "四个社区组成方形网格。西北区 100 人到自习场所需 40 分钟，东北区 300 人需 20 分钟，西南区 80 人需 35 分钟，东南区 200 人需 15 分钟。新中心只将所在社区的单程时间缩短到 5 分钟。起初假定每位居民出行一次。",
+    "sessions": [
+      "自行按路程时间为地点排序，用 AI 的人口加权地图图例对照草图。",
+      "根据模型计算的乘积绘制两项指标，并手算核对各社区节省的时间。",
+      "把人口最多社区的参与率减半，检查 AI 排名变化的原因是否正确。",
+      "回应 AI 委员关于通勤者的质疑，用两张地图为选址辩护。"
+    ],
+    "prompts": [
+      "请拟两套图例，分别表示当前单程时间和每个社区合计节省的分钟数。指出各自对参与情况的假设。",
+      "请计算每个网格中每人和所有参与者合计节省的分钟数。列出两种排序并保留原来的方位标记。",
+      "请将东北区参与率降至 50%，其余地区不变。展示改变后的乘积，重排总收益，不要推荐地点。",
+      "请扮演代表未计入居民人数的通勤者的委员。追问什么证据能改变学习者的首选地点，以及如何不依赖颜色解释地图。"
+    ],
+    "outcome": "绘制出行负担地图并用两种不同指标重新检验参与假设，审查 AI 的选址排序。",
+    "artifact": "两张网格地图、无障碍说明及手算核验参与率调整前后的 AI 排名。",
+    "evidence": "提交最初的 AI 排名和修订地图，附东北区手算过程及保留或改变选址的理由。",
+    "rubric": [
+      "两张地图中四个社区位置一致，单位明确。",
+      "说明区分最长路程与最大的总节省时间。",
+      "用实际参与人数乘以每人节省的时间核验 AI 情境，并报告排名变化。"
+    ],
+    "cases": []
+  }
+}

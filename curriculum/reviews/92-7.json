@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    7.5,
+    8
+  ],
+  "problem": "只算单价与只做比较容易混淆，预算题又叠加工作量。",
+  "source": "https://www.cmu.edu/teaching/assessment/assesslearning/rubrics.html",
+  "finding": "卡内基梅隆区分评分维度、描述与等级。按证据单独检查。",
+  "change": "区分两类证据并引入工作量反查。",
+  "check": "能定位计算、论证或预算遗漏。",
+  "next": "怎样开展量规校准？",
+  "patch": {
+    "rescue": [
+      [
+        "Separate the given memo from the learner’s work. Find the bill and trip count behind each price.",
+        "分开所发建议书和个人作答。指出每个单价背后的账单和趟数。"
+      ],
+      [
+        "Tick divisions and decision separately. Multiply individual workload by 60 before adding review once.",
+        "判分时分别勾算式与决策。核时间时把个人工作量乘60，复核只加一次。"
+      ]
+    ]
+  }
+}

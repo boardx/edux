@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    7.5,
+    8
+  ],
+  "problem": "第 7 项分类错误后只列删除、虚构、归属，却实际存在第四类有据陈述。初学者容易假定每句都错。",
+  "source": "https://aclanthology.org/2021.naacl-main.472/",
+  "finding": "QMSum 将查找相关会议片段与摘要生成联系起来。先定位原话能把正确保留的信息也辨认出来。",
+  "change": "增加来源定位法，重写四类偏差的提示与反馈。",
+  "check": "每种错误都能回到原句，并保留确认 3 号房这一正确事实。",
+  "next": "如何从零散修改变成一张不制造共识的表？",
+  "patch": {
+    "rescue": [
+      [
+        "Find the line first. Underline the speaker, channel and any “if” or “until”. Then check the paraphrase.",
+        "先找原句。划出发言人、渠道以及“如果”“截至”等词，再核对转述。"
+      ],
+      [
+        "Make one row per claim. Mark it supported, missing, invented or misattributed. Leave unanswered proposals open.",
+        "每个判断占一行，标成有据、遗漏、虚构或归属错误。未获回应的提议留作未决。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 7,
+        "hint": [
+          "Find the statement the office actually confirmed. Then check what vanished, appeared from nowhere or changed speakers.",
+          "先找办公室确实确认的陈述，再查哪些消失、凭空出现或换了发言人。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    8,
+    7.5
+  ],
+  "problem": "第六项默认 AI 建议数，学生易从错误提示猜加一而不能复算临界点。",
+  "source": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+  "finding": "OpenStax 的保本定义要求收入能覆盖全部固定与变动成本，用相邻整数核查。",
+  "change": "增加反向舍入并要求同时检查低一档的反例。",
+  "check": "输入变成相整除时仍能解释为何不必上调。",
+  "next": "能否给超时复核的错误提供可操作提示？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "A trial has $300 overhead and $3 contribution per clip. AI always adds one after division and recommends 101.",
+        "试点固定费300美元，每段贡献3美元。AI 说除完总要加一，建议101段。"
+      ],
+      "choices": [
+        [
+          "100 covers the full amount.",
+          "100段已足额覆盖。"
+        ],
+        [
+          "101 is the minimum.",
+          "最少101段。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "99 covers $297, 100 covers $300. Round up only when a fractional clip remains.",
+        "99段仅297，100段正好300。只有出现不足一段的余数才需要进位。"
+      ]
+    }
+  }
+}

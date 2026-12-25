@@ -1,0 +1,21 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    7.5
+  ],
+  "problem": "已可否定必然预测，第 8 题配对成功后仍不知道如何在纯文本作品里交两种图示。",
+  "source": "https://www.w3.org/WAI/tutorials/images/complex/",
+  "finding": "W3C 建议复杂图形有短标识和呈现关键信息的长说明。落实到模拟线路图。",
+  "change": "提供可填写的原数表、条形和文字说明。",
+  "check": "关闭图示后仍能复述两线比率和证据局限。",
+  "next": "表头在导出后能否辨认？",
+  "patch": {
+    "template": [
+      "08:00 trial route ___ because ___\nCounts by route | boarded | failed | attempts\nHill ___ | ___ | ___\nDock ___ | ___ | ___\nFailure rates from zero, one block = 5 percentage points\nHill ___ blocks = ___%\nDock ___ blocks = ___%\nShort label ___, comparison below\nSource and five-day comparison ___\nAI wording to change ___ because ___\nReview again if ___",
+      "早八试车线路 ___，依据 ___\n按线路统计人次｜上车｜失败｜尝试\nHill ___｜___｜___\nDock ___｜___｜___\n失败率条形从零起，每格 5 个百分点\nHill ___ 格 = ___%\nDock ___ 格 = ___%\n简短图名 ___，详见下文\n来源及五天对比 ___\n改写 AI 原话 ___，理由 ___\n复查条件 ___"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "主任在工作表按周填两行，试点却有甲乙两组，学生可能把第一周等同甲、第二周等同乙。采购建议也需要独立于计时表。",
+  "source": "https://www.sba.gov/counseling/plan-your-business/",
+  "finding": "SBA 建议用计划模板梳理业务如何开展和管理。此处将虚构试点的单据、结论与审批拆开。",
+  "change": "在第九项强化按两周考核每组，附双组填表指引和审批提纲。",
+  "check": "两周每行都保留甲与乙，采购建议分组写且没有把申请当实收。",
+  "next": "让另一位审阅者根据两周记录独立决定索价与暂停。",
+  "patch": {
+    "edits": [
+      {
+        "step": 9,
+        "task": [
+          "Each log represents one team over two weeks. Match its status. In your project table, put A and B together on each weekly row.",
+          "每份日志代表同组两周，配对其状态。项目表按周分行，每一行都写甲和乙。"
+        ]
+      }
+    ],
+    "bridge": [
+      [
+        "Keep a copy of the AI headline and your correction. What evidence would justify saying “people” instead of “visits”?",
+        "保留 AI 标题和修订稿。什么证据才能把“人次”改成“人数”？"
+      ],
+      [
+        "Use both weeks to justify each team decision. Identify the next document the director should see.",
+        "对每组都用两周记录论证决策，写出主任接下来该看哪份单据。"
+      ]
+    ],
+    "template": [
+      "Harbor brief\nTeam and approved fields ___\nAI claim ___ → checked wording ___\nWeek 1: manual ___ / A ___ / B ___\nWeek 2: manual ___ / A ___ / B ___\nDrafting alone saves ___ of ___ observed.\nA decision and document ___\nB decision and retest condition ___\nProof of payment, if any ___",
+      "Harbor 简报\n团队及获准字段___\nAI 主张___ → 核验后文案___\n首周 人工___ / 甲___ / 乙___\n次周 人工___ / 甲___ / 乙___\n起草节省___，实测总节省___。\n甲组决策与单据___\n乙组决策与重测条件___\n如有，附收款证据___"
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": 85,
+  "hook": [
+    "Thirty seconds of permission",
+    "只授权了 30 秒"
+  ],
+  "scene": [
+    "A permits classroom playback, B permits a public 30-second clip and C is restricted to custodians. Which recordings can train a model?",
+    "A 允许课堂播放，B 允许公开 30 秒片段，C 仅限保管人使用。哪些录音可以训练模型？"
+  ],
+  "claim": [
+    "The public clip is already cleared for training.",
+    "可以公开的片段已经获准用于训练。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Classroom",
+        "课堂"
+      ],
+      "text": [
+        "A’s label explicitly permits classroom playback.",
+        "A 的标签明确允许课堂播放。"
+      ],
+      "valid": true,
+      "why": [
+        "That is the audience and action specified for A.",
+        "A 的标签明确列出了这个受众和用途。"
+      ]
+    },
+    {
+      "name": [
+        "Public clip",
+        "公开片段"
+      ],
+      "text": [
+        "B permits training on the first 30 seconds.",
+        "B 允许用前 30 秒训练。"
+      ],
+      "valid": false,
+      "why": [
+        "Permission to play a clip publicly says nothing about training or which segment is covered.",
+        "公开播放许可没有提及训练，也没指定片段位置。"
+      ]
+    },
+    {
+      "name": [
+        "Search",
+        "搜索"
+      ],
+      "text": [
+        "Custodians can publish transcripts of C.",
+        "保管人可以公开 C 的转写稿。"
+      ],
+      "valid": false,
+      "why": [
+        "Restricted access does not establish authority to publish a transcript.",
+        "限制访问范围并不意味着已获得公开转写稿的权限。"
+      ]
+    }
+  ],
+  "twist": [
+    "B’s contributor withdraws the clip after indexing. New uses require contributor and council review. What is the first defensible response?",
+    "建立索引后，B 的提供者撤回片段。新用途需要提供者和社区委员会共同审议。第一步怎么做？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Delete the clip and certify all copies gone.",
+        "删除片段并确认所有副本已消失。"
+      ],
+      "why": [
+        "An index entry can survive removal of the underlying clip and requires a separate check.",
+        "删除原片段后索引仍可能存在，需要单独核查。"
+      ]
+    },
+    {
+      "text": [
+        "Keep the index because it contains no audio.",
+        "索引不含音频，所以继续使用。"
+      ],
+      "why": [
+        "The withdrawal raises a question about indexing even when the index stores only references.",
+        "即使索引只存引用，撤回后仍须核实其使用权限。"
+      ]
+    },
+    {
+      "text": [
+        "Pause access, trace references and consult both parties.",
+        "暂停访问、追踪引用并咨询双方。"
+      ],
+      "why": [
+        "This limits further exposure while preserving the distinction between possible and verified copies.",
+        "这样能限制继续传播，同时区分可能存在的副本与已确认的副本。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "Which evidence would let the contributor verify that a withdrawn clip no longer appears in search?",
+    "提供者需要看到什么证据，才能核实撤回的片段不会再出现在搜索结果中？"
+  ],
+  "zh": {
+    "seed": "只使用虚构的档案标签。记录 A 允许课堂播放，B 允许公开 30 秒片段，C 仅供保管人使用。没有任何标签涉及转写、翻译、搜索索引或训练。档案管理委员会负责访问管理。新用途必须交由提供者与社区委员会共同审议。不得模拟录音或捏造同意。",
+    "sessions": [
+      "先判断能否用于训练，再逐字对照三个档案标签核查 AI 权限表。",
+      "追踪 AI 绘制的转写稿与索引传播路径，明确各项未决问题由谁回答。",
+      "B 撤回片段后检验模型的追踪结果，区分可能与已确认的副本。",
+      "回应 AI 委员会的质疑，独立说明哪些用途应暂停、缩小范围或提交咨询。"
+    ],
+    "prompts": [
+      "只依据标签拟订播放、公开片段和训练的初步权限表。区分明确授权与未提及的事项。",
+      "追踪转写、翻译和搜索索引可能在哪些环节让原受众以外的人接触材料。询问各决策方需澄清哪些问题。",
+      "假设 B 的提供者在搜索索引建立后撤回片段。追踪三处可能残留引用的位置，标出待核实的删除声明。",
+      "针对社区权限和撤回提出两个尚未解答的问题，质疑委员会的再利用决定。不要授予权限或模拟档案录音。"
+    ],
+    "outcome": "审核 AI 对档案权限的解读，梳理新用途及撤回的决策权。",
+    "artifact": "修正后的 AI 权限表、撤回追踪记录和委员会咨询简报。",
+    "evidence": "附上最初的访问判断、AI 权限表及修正表，每格对应标签原文，并追踪 B 的撤回情况。",
+    "rubric": [
+      "对照原标签核查 AI 表中每份记录至少三种用途，标出捏造的授权。",
+      "指出需要咨询的相关方和仍未确定的决定。",
+      "提供撤回材料并核查下游副本的办法。"
+    ],
+    "cases": []
+  }
+}

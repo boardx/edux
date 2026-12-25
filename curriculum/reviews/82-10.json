@@ -1,0 +1,47 @@
+{
+  "scores": [
+    9,
+    9,
+    9,
+    8.5,
+    8.5
+  ],
+  "problem": "第7题只改判落选者，可能形成资格变化只会改变分母的错误规则。",
+  "source": "https://developers.google.com/machine-learning/crash-course/classification/thresholding",
+  "finding": "Google 混淆矩阵区分预测结果与真实标签。移动标签时是否同时改变分子取决于决策列。",
+  "change": "增加已录取者重分类反例和表格自查。",
+  "check": "能由9/12推得10/13并保留录取总数。",
+  "next": "请同伴提供另一种改判方向复测。",
+  "patch": {
+    "recall": {
+      "claim": [
+        "New cohort. Of 12 qualified applicants, nine were admitted. One admitted applicant previously labelled unqualified is now qualified. No admission changes. Which qualified admission rate is correct?",
+        "新队列12名合格者录取9人。一名原判不合格但已录取者改判合格，录取决定不动。新合格者录取率是多少？"
+      ],
+      "choices": [
+        [
+          "9 of 13",
+          "13人中9人"
+        ],
+        [
+          "10 of 13",
+          "13人中10人"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "The person enters both the qualified group and its admitted subset. One label changed, no new offer was made.",
+        "此人同时进入合格者总数和合格录取子集。改了一个标签，没有发新录取。"
+      ]
+    },
+    "edits": [
+      {
+        "step": 7,
+        "hint": [
+          "Circle the decision column holding both files. Move them between its two qualification rows. Which column total must stay fixed?",
+          "圈出两份档案所在的决策列，在该列的资格两行间移动。哪一列合计必须不变？"
+        ]
+      }
+    ]
+  }
+}

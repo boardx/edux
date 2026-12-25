@@ -1,0 +1,47 @@
+{
+  "scores": [
+    8,
+    8.5,
+    7.5,
+    7,
+    7.5
+  ],
+  "problem": "第六题借用真实论文，和海湾学院问卷混在一起，我一度以为均分就是本校考试成绩。",
+  "source": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362263",
+  "finding": "原 PLOS ONE 研究场景是中国高校英语协作写作中的同伴辅导，不能替代虚拟学校的 AI 辅导考试数据。",
+  "change": "在跨域题标明来源边界并引入新稿审查。",
+  "check": "学生能指出同伴辅导和 AI 的证据错位。",
+  "next": "滑块倍率和非零基轴是否明白？",
+  "patch": {
+    "edits": [
+      {
+        "step": 6,
+        "goal": [
+          "Separate source. Table 9 of an EFL peer tutoring study reports posttest means of 75.160 versus 71.920. An editor calls the difference a gain in Bay College pass rates.",
+          "独立材料。英语写作同伴辅导研究表 9 报告干预组后测均分 75.160，对照组 71.920。编辑把两者之差说成海湾学院通过率的提升。"
+        ]
+      }
+    ],
+    "challenge": {
+      "claim": [
+        "An AI editor finds the writing paper’s DOI and says the Bay College headline can now run.",
+        "AI 编辑找到了写作论文的 DOI，认为海湾学院的原题可以发布。"
+      ],
+      "choices": [
+        [
+          "Accept the source as independent confirmation.",
+          "视为独立证实，批准。"
+        ],
+        [
+          "Check the intervention and outcome first.",
+          "先核对干预措施和测量指标。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "A peer writing score cannot establish an AI tutoring pass rate. Authenticity does not fix the mismatch.",
+        "同伴写作成绩无法证明 AI 辅导通过率。文献真实也无法消除指标错位。"
+      ]
+    }
+  }
+}

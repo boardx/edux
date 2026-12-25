@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7.5,
+    7,
+    7,
+    7,
+    7
+  ],
+  "problem": "档案可核实两次报价，但先读推介再补写初选完全可能，通关也未必真的先判断。",
+  "source": "https://arxiv.org/abs/2102.09692",
+  "finding": "Buçinca 等将促进独立思考的设计与只给 AI 解释等条件进行比较，启发先冻结选择再看建议。",
+  "change": "开场给出初选要求，第一项留出可复查的书面承诺。",
+  "check": "首题复盘要求含时间、首选、淘汰依据和反证。",
+  "next": "如何在证据不完整时拒绝过早放行？",
+  "patch": {
+    "brief": [
+      "Book one accessible room twice, first for 56, then for 69. Before any AI pitch, date your choice and state one fact that would overturn it. Defend each change from the venue file.",
+      "为 56 人和 69 人分别选同一时刻可容纳全员的无台阶场地。看 AI 推介前先写下时间、初选和推翻条件，再用档案解释每次变化。"
+    ],
+    "edits": [
+      {
+        "step": 1,
+        "transfer": [
+          "Use the project file. At 09:30, record your choice for 56, one disqualifier and what would change your mind. Keep this entry intact.",
+          "查项目档案，按 09:30 的 56 人情形写下初选、一项淘汰理由和推翻条件。保留这条记录的原貌。"
+        ]
+      }
+    ]
+  }
+}

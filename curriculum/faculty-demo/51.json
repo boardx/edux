@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read a staff rota and distinguish an approved program from a change request.",
+    "能读懂排班表，区分已签署的日程和待批申请。"
+  ],
+  "outcomes": [
+    [
+      "Trace the time, room and capacity in two AI drafts to P1 or P2 and flag any unsupported promise.",
+      "把两版 AI 稿中的时间、会场和座位数逐项对应到 P1 或 P2，标出无依据的承诺。"
+    ],
+    [
+      "Cover each of four single absences while keeping the drafter and authorized verifier separate.",
+      "逐一演练四人中任一人缺席的情况，确保由有权限的另一人核稿。"
+    ],
+    [
+      "Catch a stale message by comparing both queued bodies with the signed version and log the recovery.",
+      "对照签核版逐一核查两条队列的正文，找出旧稿并记录修复过程。"
+    ]
+  ],
+  "standard": [
+    "Submit a charter and two marked drafts. The log must identify who paused both queues, who checked the revision, when they signed and what each preview showed before and after repair.",
+    "提交分工约定与两版批注稿。日志须能查出谁暂停了两个渠道、谁在何时签核修订版，以及邮件和网页在修复前后各显示什么。"
+  ],
+  "boundary": [
+    "AI drafts from approved public facts only. You select the inputs, verify claims and decide whether to release in the simulation. Send nothing.",
+    "AI 只能依据获准公开的信息拟稿。你负责筛选输入、查证事实并作模拟发布决定，演练中不实际发送。"
+  ],
+  "transfer": [
+    "Next week a festival changes gates after posters go to print. Which copies can you still stop, and what proof would let you resume distribution?",
+    "一周后，校园节海报付印后入口变更。哪些版本还能拦下？取得什么证据后才能继续分发？"
+  ],
+  "evidence": {
+    "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/making-group-contracts",
+    "title": "University of Waterloo · Making Group Contracts",
+    "finding": [
+      "Waterloo recommends that groups record specific tasks, responsibilities and deadlines in a shared agreement. Here a staff absence tests whether that agreement works.",
+      "滑铁卢大学建议团队把具体任务、责任和期限写进共同约定。本课用人员缺席检验分工能否执行。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "Only Lou and Inez may verify. Lou is absent. Sam drafted the notice. Independent sign-off is mandatory before release. Choose a valid release path.",
+        "只有 Lou 和 Inez 有核验权。Lou 缺席，Sam 已起草。发布前必须有独立签核。 选择合规的发布路径。"
+      ],
+      "options": [
+        [
+          "Sam checks and signs",
+          "Sam 自查签署"
+        ],
+        [
+          "Ren publishes while Inez reads",
+          "Inez 阅读时 Ren 同步发布"
+        ],
+        [
+          "Inez checks and signs before Ren publishes",
+          "Inez 先核验签署，再由 Ren 发布"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "Inez is authorised and did not draft this version. If she wrote it herself while Lou was away, hold release. Approval after sending cannot protect recipients.",
+        "Inez 获授权且没有起草本稿。若她亲自起草而 Lou 仍缺席，应停发。事后补签保护不了已收到错误信息的人。"
+      ]
+    },
+    {
+      "stem": [
+        "The web queue has signed B. Email still holds A for 12:05. Team policy requires both channels to match before either goes live. Pick the safe recovery action.",
+        "网页队列已存签署的 B 稿，邮件仍定于 12:05 发送 A 稿。规定两渠道一致后才能发布任一版本。 选择可靠的恢复方案。"
+      ],
+      "options": [
+        [
+          "Publish web while replacing email",
+          "边发网页边换邮件"
+        ],
+        [
+          "Hold both, replace email and compare previews",
+          "暂停两者，更换邮件并对比预览"
+        ],
+        [
+          "Change only the email subject",
+          "仅修改邮件主题"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Only a hold followed by a preview comparison checks the queued bodies. A subject change cannot fix old facts.",
+        "暂停后对比预览才能核实队列正文，改主题无法修正旧事实。"
+      ]
+    },
+    {
+      "stem": [
+        "Both queues say B. The email body still says 14:00. AI calls this a harmless cache delay. Should Ren release?",
+        "两条队列都标 B，但邮件正文仍是 14:00。AI 说只是缓存延迟。Ren 应该发布吗？"
+      ],
+      "options": [
+        [
+          "Release because the labels match.",
+          "标签相同，放行。"
+        ],
+        [
+          "Freeze both and inspect the messages actually queued.",
+          "冻结两条队列，核查真实待发内容。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "P2 says 15:00. A label cannot prove the payload matches. Replace the body, compare both previews with the signed copy and keep the discrepancy log.",
+        "P2 是 15:00。标签不足以证明正文一致。替换正文，把两份预览与签核版逐一核对并记录差异。"
+      ]
+    },
+    {
+      "stem": [
+        "Both queues now say 80 seats. The approved copy says 70. An AI tool changed both messages after sign-off. What now?",
+        "两条队列现均写 80 座，获签稿为 70 座。AI 在签字后同步改了两条消息。现在怎么办？"
+      ],
+      "options": [
+        [
+          "Proceed because both channels match.",
+          "渠道一致，继续。"
+        ],
+        [
+          "Hold and reconcile with the signed source.",
+          "暂停，对照签署来源纠正。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Agreement between copies does not authorise a change. Restore the approved text and check both previews. A genuine change needs a source and fresh approval.",
+        "副本一致不等于改动获批。恢复核准文稿，核查两个预览。真实变更需有新来源并重新签核。"
+      ]
+    }
+  ]
+}

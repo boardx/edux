@@ -1,0 +1,644 @@
+{
+  "id": 91,
+  "comparator": {
+    "name": "Generative AI for Kids, Parents, and Teachers · Vanderbilt University on Coursera",
+    "url": "https://www.coursera.org/learn/generative-ai-for-kids",
+    "duration": [
+      "6 hours to complete",
+      "完成需 6 小时"
+    ],
+    "scope": [
+      "Vanderbilt explores generative AI across learning activities and family contexts. This shorter faculty exercise rehearses one causal reasoning lesson and tests its transfer.",
+      "范德堡大学覆盖多种学习活动及家庭情境。本课聚焦高校教师的一次因果推理课及迁移测验，范围更小。"
+    ]
+  },
+  "project": [
+    "Deliver a 15-minute mini-lesson with one flawed AI claim, a folded paper alternative, two anonymized peer revisions and a scored fresh exit question. Record where your prompt changed.",
+    "完成一次 15 分钟微课，含有漏洞的 AI 论断、折叠式纸质材料、两份匿名同伴修订及评分后的新离堂题。记录提问改动。"
+  ],
+  "projectMinutes": 35,
+  "rounds": [
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Catch the first thought",
+        "捕捉第一反应"
+      ],
+      "goal": [
+        "The teacher needs an uncontaminated first judgment, a reaction to the AI claim, peer discussion of that reaction and a private revote.",
+        "教师要先获得未受影响的判断，再收集对 AI 论断的反应，结对讨论反应后独立重投。"
+      ],
+      "task": [
+        "Sequence the four teaching moves.",
+        "排序四个教学动作。"
+      ],
+      "items": [
+        [
+          "Reveal AI claim",
+          "展示 AI 论断"
+        ],
+        [
+          "Revote alone",
+          "独立重投"
+        ],
+        [
+          "Write a private prediction",
+          "独立写预测"
+        ],
+        [
+          "Discuss the claim in pairs",
+          "结对讨论论断"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which record loses its meaning if peers speak first?",
+        "同伴先说话会使哪条记录失去意义？"
+      ],
+      "why": [
+        "Predict, reveal, discuss, revote. Early exposure makes the original independent judgment impossible to recover.",
+        "先预测、展示，再讨论、重投。提前展示就无法还原独立初判。"
+      ],
+      "transfer": [
+        "How would you collect a private vote without student accounts?",
+        "没有学生账号时如何独立投票？"
+      ],
+      "source": {
+        "name": "Cornell · Short peer discussion",
+        "url": "https://teaching.cornell.edu/teaching-resources/active-collaborative-learning/collaborative-learning/incorporating-short-peer",
+        "finding": [
+          "Cornell describes individual thinking followed by paired discussion and opportunities to share reasoning.",
+          "康奈尔介绍先独立思考，再结对讨论、分享推理的课堂活动。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 6,
+      "title": [
+        "The workshop headline",
+        "工作坊标题"
+      ],
+      "goal": [
+        "At fictional Juniper, volunteers rose from 78 to 84 and nonparticipants from 68 to 74. AI credits the workshop for the final ten-point lead.",
+        "模拟的杜松大学中，自愿参加者从 78 升至 84，未参加者从 68 升至 74。AI 把最后的 10 分优势归给工作坊。"
+      ],
+      "task": [
+        "Select both claims established by the data alone.",
+        "选择数据本身支持的两项论断。"
+      ],
+      "items": [
+        [
+          "Workshop caused ten points",
+          "工作坊贡献 10 分"
+        ],
+        [
+          "Both gained six",
+          "两组都升 6 分"
+        ],
+        [
+          "Initial gap was ten",
+          "起初相差 10 分"
+        ],
+        [
+          "Workshop had zero effect",
+          "工作坊效果为零"
+        ]
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "hint": [
+        "Which statements require the volunteers’ unobserved outcome without attendance?",
+        "哪些说法需要知道参加者若没去会怎样？"
+      ],
+      "why": [
+        "84 − 78 and 74 − 68 both equal six. The original gap was ten. Self-selection leaves both causal claims unproven.",
+        "两组涨幅均为 6，起始差距为 10。学生自主选择，两个因果断言都未证实。"
+      ],
+      "transfer": [
+        "What would random assignment change about your interpretation?",
+        "随机分组会怎样改变解读？"
+      ],
+      "source": {
+        "name": "Penn State STAT 100 · Comparative studies",
+        "url": "https://online.stat.psu.edu/stat100/Lesson02",
+        "finding": [
+          "Penn State distinguishes observational comparisons vulnerable to confounding from randomized experiments that strengthen causal interpretation.",
+          "宾州州立大学区分易受混杂影响的观察性比较与加强因果解读的随机实验。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 6,
+      "title": [
+        "Two changes, one contrast",
+        "两次变化，一个对比"
+      ],
+      "goal": [
+        "App users improve from 62 to 76. Nonusers improve from 58 to 66. Only users receive coaching invitations.",
+        "应用使用者从 62 升至 76，其他人从 58 升至 66。仅使用者获辅导邀请。"
+      ],
+      "task": [
+        "Set the users’ gain minus the nonusers’ gain, without assigning cause.",
+        "调出使用者涨幅减去其他人涨幅的数值，不判断原因。"
+      ],
+      "range": [
+        0,
+        16,
+        10
+      ],
+      "unit": [
+        "score points",
+        "分"
+      ],
+      "answer": [
+        6
+      ],
+      "hint": [
+        "Have you subtracted each group’s own starting score?",
+        "是否分别减去了各组的起始成绩？"
+      ],
+      "why": [
+        "(76 − 62) − (66 − 58) = 6. The final gap of ten includes four points already present at baseline.",
+        "(76 − 62) − (66 − 58) = 6。最终分差 10 包含原有的 4 分。"
+      ],
+      "transfer": [
+        "Could separate coaching invitations explain part of this contrast?",
+        "辅导邀请的差异可能解释其中一部分吗？"
+      ],
+      "source": {
+        "name": "World Bank DIME · Difference-in-differences",
+        "url": "https://dimewiki.worldbank.org/Difference-in-Differences",
+        "finding": [
+          "The method compares changes across groups. A causal reading requires assumptions about how outcomes would otherwise have evolved.",
+          "该方法比较两组的变化。要作因果解释，还需对没有干预时的变化趋势作出假设。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 6,
+      "title": [
+        "A tutor that waits",
+        "会等待的导师"
+      ],
+      "goal": [
+        "Learners should compute two gains independently. One AI draft begins by giving both answers. You can keep only one opening prompt.",
+        "学习者应自行算出两组涨幅。AI 初稿开场就给了两个答案。只能保留一句开场问题。"
+      ],
+      "task": [
+        "Choose the prompt preserving the calculation and judgment.",
+        "选择保留计算和判断机会的提问。"
+      ],
+      "items": [
+        [
+          "Why do equal gains prove zero effect?",
+          "相同涨幅为何证明零效果？"
+        ],
+        [
+          "Both gained six, so what next?",
+          "两组都涨 6 分，接下来呢？"
+        ],
+        [
+          "How did each group change from its start?",
+          "各组相对自身起点有何变化？"
+        ]
+      ],
+      "effects": [
+        [
+          "It supplies a disputed causal conclusion.",
+          "提前给出有争议的因果结论。"
+        ],
+        [
+          "It reveals both calculations.",
+          "提前给出了两道计算结果。"
+        ],
+        [
+          "Learners must perform the comparison themselves.",
+          "学习者必须亲自比较。"
+        ]
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Could a learner answer without using the four numbers?",
+        "学生能否不用四个数字就作答？"
+      ],
+      "why": [
+        "The open comparison preserves subtraction and interpretation. Giving the gains first masks whether the learner could calculate them.",
+        "开放的比较题保留计算与解读。先给涨幅会掩盖学生能否自己算出结果。"
+      ],
+      "transfer": [
+        "What would you ask after a student insists on zero effect?",
+        "学生坚持效果为零时如何追问？"
+      ],
+      "source": {
+        "name": "Bastani et al. · PNAS, 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40560616/",
+        "finding": [
+          "In a high-school mathematics trial, students with a basic AI assistant scored 17% lower after removal than controls. Guarded tutoring reduced the harm.",
+          "一项高中数学试验中，基础 AI 助手撤去后，使用者成绩比对照组低 17%。设有引导限制的导师减轻了负面影响。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Fold the handout",
+        "折叠讲义"
+      ],
+      "goal": [
+        "The projector shows final scores, then the AI sentence, then starting scores and finally an independent response. Paper readers must receive the same sequence.",
+        "投影依次展示最终分数、AI 语句、起始分数，最后独立作答。纸面材料须保持相同顺序。"
+      ],
+      "task": [
+        "Match each paper panel to its content.",
+        "匹配折页与内容。"
+      ],
+      "items": [
+        [
+          "First panel",
+          "第一栏"
+        ],
+        [
+          "Second panel",
+          "第二栏"
+        ],
+        [
+          "Third panel",
+          "第三栏"
+        ],
+        [
+          "Fourth panel",
+          "第四栏"
+        ]
+      ],
+      "targets": [
+        [
+          "AI credits workshop",
+          "AI 归因于工作坊"
+        ],
+        [
+          "Blank revision box",
+          "修订空格"
+        ],
+        [
+          "84 and 74",
+          "84 与 74"
+        ],
+        [
+          "78 and 68",
+          "78 与 68"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which values must stay hidden until the claim has been heard?",
+        "听到论断前哪些数值应保持隐藏？"
+      ],
+      "why": [
+        "Match the reveal order exactly. Printing the starting scores first changes what the initial judgment measures.",
+        "严格保持揭示顺序。先印起始分数会改变初判所衡量的内容。"
+      ],
+      "transfer": [
+        "How would you make an audio version preserve the same pauses?",
+        "音频版如何保留相同的停顿？"
+      ],
+      "source": {
+        "name": "CAST · UDL representation guidelines",
+        "url": "https://udlguidelines.cast.org/static/udlg_graphicorganizer_v1-0.pdf#page=1",
+        "finding": [
+          "CAST recommends alternatives for information presented only through vision or hearing.",
+          "CAST 建议为只通过视觉或听觉呈现的信息提供替代形式。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Save time for thinking",
+        "把时间留给思考"
+      ],
+      "goal": [
+        "A 15-minute demonstration reserves two minutes for prediction, two for the AI claim, four for revision and two for an exit answer.",
+        "15 分钟示范中，预测占 2 分钟，AI 论断占 2 分钟，修订占 4 分钟，离堂回答占 2 分钟。"
+      ],
+      "task": [
+        "Give the comparison table all remaining minutes.",
+        "将剩余时间全部分给比较表。"
+      ],
+      "range": [
+        1,
+        12,
+        8
+      ],
+      "unit": [
+        "minutes",
+        "分钟"
+      ],
+      "answer": [
+        5
+      ],
+      "hint": [
+        "Which activities already have protected time?",
+        "哪些活动的时间已经固定？"
+      ],
+      "why": [
+        "15 − 2 − 2 − 4 − 2 = 5 minutes. Eight minutes would displace three minutes of another activity.",
+        "15 − 2 − 2 − 4 − 2 = 5 分钟。分配 8 分钟会挤占其他活动 3 分钟。"
+      ],
+      "transfer": [
+        "How would you use these minutes to involve quiet learners?",
+        "怎样让较安静的学生也参与这几分钟？"
+      ],
+      "source": {
+        "name": "Freeman et al. · PNAS, 2014",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24821756/",
+        "finding": [
+          "A meta-analysis of 225 undergraduate STEM studies found higher examination performance on average under active learning. It does not prescribe this timetable.",
+          "一项涵盖 225 项本科理工科研究的荟萃分析发现主动学习的考试表现平均较好，未规定本题时间表。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "title": [
+        "Beyond a borrowed answer",
+        "避免照搬答案"
+      ],
+      "goal": [
+        "To distinguish learning from copying, record an initial answer, discuss it, revote on that item and only then ask a parallel item privately.",
+        "为区分理解与照搬，先记录初答，讨论后重答原题，最后独立答一道平行题。"
+      ],
+      "task": [
+        "Order the evidence collection steps.",
+        "排列证据收集顺序。"
+      ],
+      "items": [
+        [
+          "Revote on workshop",
+          "重答工作坊题"
+        ],
+        [
+          "Answer workshop alone",
+          "独立回答工作坊题"
+        ],
+        [
+          "Answer fresh app case",
+          "回答新的应用题"
+        ],
+        [
+          "Discuss first responses",
+          "讨论初答"
+        ]
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Which response must be about a different case?",
+        "哪份回答必须针对不同案例？"
+      ],
+      "why": [
+        "First and second votes reveal a shift. Only the fresh item tests use beyond the repeated question. Putting it first loses that comparison.",
+        "两次投票反映变化，新题检验原题之外的应用。若先出新题，就无法进行这一比较。"
+      ],
+      "transfer": [
+        "How would you prevent one peer from supplying the exit answer?",
+        "怎样防止同伴直接提供离堂答案？"
+      ],
+      "source": {
+        "name": "Smith et al. · Science, 2009",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19119232/",
+        "finding": [
+          "A genetics study followed peer discussion with an individually answered, structurally similar question to investigate understanding.",
+          "遗传学课程研究在同伴讨论后安排独立完成的同构题，以考察理解。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "Confidence versus work",
+        "信心与表现"
+      ],
+      "goal": [
+        "Eight students report confidence but only three correctly compare both gains. The instructor must report what the exit check demonstrated.",
+        "8 位学生自称有信心，仅 3 位正确比较两组涨幅。教师须报告离堂测验实际显示的结果。"
+      ],
+      "task": [
+        "Choose the statement that keeps the measures distinct.",
+        "选择区分两项指标的表述。"
+      ],
+      "items": [
+        [
+          "Three demonstrated the comparison",
+          "3 人展示了正确比较"
+        ],
+        [
+          "Eight mastered the skill",
+          "8 人已掌握技能"
+        ],
+        [
+          "Confidence caused five errors",
+          "信心导致 5 个错误"
+        ]
+      ],
+      "effects": [
+        [
+          "This reports observed performance.",
+          "报告可观察的实际表现。"
+        ],
+        [
+          "Confidence becomes a substitute for evidence.",
+          "把信心当作能力证据。"
+        ],
+        [
+          "No causal comparison tested that explanation.",
+          "没有因果对照检验此解释。"
+        ]
+      ],
+      "answer": [
+        0
+      ],
+      "hint": [
+        "Which count came from scored work?",
+        "哪一个数字来自评分作品？"
+      ],
+      "why": [
+        "Three answers met the criterion. Treating confidence as achievement would report five additional unverified successes.",
+        "3 份回答达标。把信心当作成就会多报 5 个未经核实的成功案例。"
+      ],
+      "transfer": [
+        "What would you measure after a delayed retest?",
+        "延迟复测后要测量什么？"
+      ],
+      "source": {
+        "name": "Deslauriers et al. · PNAS, 2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31484770/",
+        "finding": [
+          "In a randomized physics classroom comparison, students in active classes learned more but reported a lower feeling of learning.",
+          "一项物理课堂随机比较发现主动课堂学生实际学得更多，主观学习感受却较低。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 6,
+      "title": [
+        "Choose the next cue",
+        "选择下一条提示"
+      ],
+      "goal": [
+        "Only app users were invited to coaching. A tutor wants to probe four gaps in students’ reasoning about the app without revealing a score.",
+        "只有应用使用者获邀接受辅导。导师要在不透露得分的前提下，追问学生分析该应用时的四种推理缺口。"
+      ],
+      "task": [
+        "Pair each explanation with its missing check.",
+        "将解释与缺失的核查配对。"
+      ],
+      "items": [
+        [
+          "Only final scores used",
+          "只用最终分数"
+        ],
+        [
+          "Both gains stated, no contrast",
+          "列出涨幅但未比较"
+        ],
+        [
+          "App alone caused it",
+          "完全归功应用"
+        ],
+        [
+          "No new attempt",
+          "未独立尝试"
+        ]
+      ],
+      "targets": [
+        [
+          "Who was offered coaching?",
+          "谁获邀接受辅导？"
+        ],
+        [
+          "Where did groups start?",
+          "各组起点如何？"
+        ],
+        [
+          "Try a new example alone",
+          "独立试做新例"
+        ],
+        [
+          "How far apart were gains?",
+          "涨幅相差多少？"
+        ]
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "What has this learner already established?",
+        "学生已经证明了什么？"
+      ],
+      "why": [
+        "Ask for baselines, then differences, then alternative causes where needed. A complete worked answer would bypass the learner’s own attempt.",
+        "按缺口追问起点、差距或其他原因。直接给完整答案会跳过学生自己的尝试。"
+      ],
+      "transfer": [
+        "Which cue can you remove on the next example?",
+        "下一例可撤去哪一条提示？"
+      ],
+      "source": {
+        "name": "IES · Organizing Instruction and Study",
+        "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+        "finding": [
+          "The practice guide recommends alternating worked examples with problem solving and using active retrieval.",
+          "该实践指南建议在示范例与自主解题间交替并主动提取信息。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 6,
+      "title": [
+        "An exit ticket that travels",
+        "能检验迁移的离堂题"
+      ],
+      "goal": [
+        "A new tutoring cohort gains nine points while others gain five. Only the tutoring cohort gets a revision booklet. Award credit for the gain contrast and a plausible rival explanation.",
+        "新辅导组涨 9 分，其他人涨 5 分，只有辅导组拿到复习册。按涨幅比较与合理的其他解释给分。"
+      ],
+      "task": [
+        "Select the two independent statements that together earn full credit.",
+        "选出合起来可得满分的两条独立表述。"
+      ],
+      "items": [
+        [
+          "Gains differ by four",
+          "涨幅相差 4 分"
+        ],
+        [
+          "Tutoring caused nine",
+          "辅导贡献 9 分"
+        ],
+        [
+          "Booklets could contribute",
+          "复习册可能有贡献"
+        ],
+        [
+          "Same effect as before",
+          "效果与之前相同"
+        ]
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "What transfers from the first lesson when the numbers change?",
+        "数字改变后，第一课的哪些思路仍适用？"
+      ],
+      "why": [
+        "9 − 5 = 4 and booklet access differs. Treating the full nine as causal ignores both the comparison and the rival explanation.",
+        "9 − 5 = 4，且复习册获取情况不同。把 9 分都归因于辅导，既忽略比较也忽略其他解释。"
+      ],
+      "transfer": [
+        "What would be a credible transfer case in your discipline?",
+        "你所在学科中怎样的案例能检验迁移？"
+      ],
+      "source": {
+        "name": "National Academies · Learning and Transfer",
+        "url": "https://www.nationalacademies.org/read/9853/chapter/6",
+        "finding": [
+          "Transfer concerns extending learning from one context into another, which motivates a new exit case.",
+          "学习迁移考察已学内容如何用于另一情境，因此离堂题改用新案例。"
+        ]
+      }
+    }
+  ]
+}

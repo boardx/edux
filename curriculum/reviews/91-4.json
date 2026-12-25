@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "第3题只说不要判断原因，到第10题学生可能把涨幅之差直接当作效果。",
+  "source": "https://dimewiki.worldbank.org/Difference-in-Differences",
+  "finding": "世界银行 DIME 区分两组前后变化的比较与后续因果识别，因果解释需要额外假设。",
+  "change": "提供非原题平行计算并让学生找出第三因素。",
+  "check": "可分别算出变化、变化差，并提出竞争解释。",
+  "next": "如何把微课分钟数映射到独立思考？",
+  "patch": {
+    "worked": [
+      [
+        "Seminar A rises 50 → 60, B rises 45 → 53. Only A gets extra practice time. AI says the new slides caused ten extra points. What can you defend?",
+        "A班50到60，B班45到53，只有A班有额外练习时间。AI 说新课件多带来10分。你能支持哪部分？"
+      ],
+      [
+        "A gained 10, B gained 8. Their gains differ by 2. To credit the slides, ask whether gains would have followed the same trend without them. Extra practice is another explanation.",
+        "A涨10分，B涨8分，涨幅差2分。要归功课件，先问没有课件两组是否会有相同变化趋势。额外练习也是一种解释。"
+      ]
+    ]
+  }
+}

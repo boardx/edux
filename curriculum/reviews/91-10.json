@@ -1,0 +1,47 @@
+{
+  "scores": [
+    9,
+    9,
+    9,
+    8.5,
+    8.5
+  ],
+  "problem": "第7题解释把先发新题写成完全不能比较，实际是会引入额外练习。还需换领域再测。",
+  "source": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+  "finding": "IES 建议主动提取关键知识。以馆藏借阅数据重测变化比较与替代解释。",
+  "change": "纠正顺序解释，加入迁移判断。",
+  "check": "学生能分辨额外练习干扰与推理步骤。",
+  "next": "真实课堂记录新旧题完成时间。",
+  "patch": {
+    "edits": [
+      {
+        "step": 7,
+        "why": [
+          "Collect the first answer, discuss, revote, then try a fresh case. Introducing that case before the revote adds another practice opportunity and makes the change harder to interpret.",
+          "先初答、讨论、重投，再做新题。若重投前先发新题，就多了一次练习，让重投变化更难解释。"
+        ]
+      }
+    ],
+    "recall": {
+      "claim": [
+        "A library with an AI display went from 40 to 55 loans. Another went from 50 to 60. Only the first extended its hours. Which exit response earns both marks?",
+        "有AI展台的图书馆借阅从40增至55，另一馆从50增至60。只有第一馆延时开放。哪份离堂答案能得两分？"
+      ],
+      "choices": [
+        [
+          "The display caused 15 extra loans.",
+          "展台造成新增15次借阅。"
+        ],
+        [
+          "Growth differed by five. Hours could also matter.",
+          "增量相差5次，开放时间也可能有影响。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "15 − 10 = 5. The changed hours supply a competing explanation. Give one mark for each point.",
+        "15−10=5。开放时间变动提供另一解释。各给一分。"
+      ]
+    }
+  }
+}

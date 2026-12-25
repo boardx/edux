@@ -1,0 +1,127 @@
+{
+  "id": 35,
+  "hook": [
+    "Thirty names, how many buyers?",
+    "三十条联系人记录，有多少买家？"
+  ],
+  "scene": [
+    "Thirty contacts represent 18 departments. Twelve are reachable, each can buy one contract, and the team can onboard two monthly for three months. What is deliverable?",
+    "30条联系人记录对应18个院系，可触达12个，每个能签1份合同，团队每月可接入2个院系，持续3个月。能交付多少？"
+  ],
+  "claim": [
+    "At 50% uptake, the team can serve fifteen departments.",
+    "采用率50%时，团队能服务15个院系。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Buyer unit",
+        "购买单位"
+      ],
+      "text": [
+        "The 30 contacts represent 30 independent contracts.",
+        "30条联系人记录对应30份独立合同。"
+      ],
+      "valid": false,
+      "why": [
+        "Multiple contacts can represent one department, which can sign only one contract.",
+        "多个联系人可能属于同一院系，每个院系只能签1份合同。"
+      ]
+    },
+    {
+      "name": [
+        "Reach",
+        "触达范围"
+      ],
+      "text": [
+        "At half uptake, six reachable departments would buy.",
+        "按一半采用率，能触达的院系中有6个会购买。"
+      ],
+      "valid": true,
+      "why": [
+        "The relevant pool is twelve reachable departments, and half of twelve is six.",
+        "相关基数为12个可触达院系，一半是6个。"
+      ]
+    },
+    {
+      "name": [
+        "Capacity",
+        "交付能力"
+      ],
+      "text": [
+        "The original schedule has six onboarding slots.",
+        "原排期有6个接入名额。"
+      ],
+      "valid": true,
+      "why": [
+        "Two departments per month over three months makes six available slots.",
+        "每月2个院系，3个月合计6个名额。"
+      ]
+    }
+  ],
+  "twist": [
+    "The second month is canceled and its slots expire. At 75% uptake and USD 2,000 per contract, what annual value can the team deliver?",
+    "第二个月取消且名额作废。采用率75%，每份合同2000美元，团队能交付的年度合同额是多少？"
+  ],
+  "options": [
+    {
+      "text": [
+        "USD 8,000 across four contracts.",
+        "4份合同，共8000美元。"
+      ],
+      "why": [
+        "Nine potential buyers exceed the four slots left, so only four contracts can be delivered.",
+        "潜在买方9个，剩下4个名额，只能交付4份合同。"
+      ]
+    },
+    {
+      "text": [
+        "USD 18,000 across nine contracts.",
+        "9份合同，共18000美元。"
+      ],
+      "why": [
+        "This values potential demand without applying the remaining onboarding limit.",
+        "这是潜在需求金额，未扣除接入能力的限制。"
+      ]
+    },
+    {
+      "text": [
+        "USD 12,000 across six contracts.",
+        "6份合同，共12000美元。"
+      ],
+      "why": [
+        "Six slots were available before the second month was canceled.",
+        "6个名额是取消第二个月之前的容量。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "Which observation would help you decide whether to invest in outreach or onboarding staff?",
+    "要决定是投入客户拓展还是增配接入人员，你会先观察什么？"
+  ],
+  "zh": {
+    "seed": "虚构的 Atlas Learning 有30条联系人记录，对应18个不同院系，可触达其中12个。每个院系可购买1份价值2000美元的年度合同。假设可触达院系采用率为四分之一、二分之一或四分之三。团队每月可接入2个院系，共3个月。",
+    "sessions": [
+      "先选购买单位，再让 AI 核对30条联系人记录和18个院系。",
+      "手算3种采用率情境，与 AI 对可触达院系的预测比较。",
+      "排期受阻后移动实体接入名额筹码，检查 AI 合同估算如何改变。",
+      "回应 AI 对最薄弱假设的质疑，论证年度合同额的一个区间。"
+    ],
+    "prompts": [
+      "简要梳理联系人、不同买方和可触达院系的关系。指出签约单位及采用率方面缺少的证据。",
+      "按各采用率预测潜在合同和可交付合同。标出容量上限何时生效，单独列出合同金额。",
+      "第二个接入月取消，名额作废。保持可触达院系和价格不变，重算各情境。",
+      "质疑备注中关于触达或交付的一项假设，审视估算区间。询问如何检验，不要混淆年度合同额和已收现金。"
+    ],
+    "outcome": "修正 AI 市场估算中的买方重复和交付限制，论证首年合同量区间。",
+    "artifact": "修订的 AI 预测、6名额容量图和假设清单",
+    "evidence": "提交 AI 原始预测与取消排期后的修订，附筹码图核实各上限和对应合同金额。",
+    "rubric": [
+      "区分原始联系人、院系与可触达买家。",
+      "用实体名额上限核查变动前后3种 AI 采用预测。",
+      "为影响合同额最大的假设设计具体测试。"
+    ],
+    "cases": []
+  }
+}

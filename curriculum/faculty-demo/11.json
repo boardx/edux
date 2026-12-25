@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read a two-group results table and calculate a percentage from a count and a total.",
+    "能读懂两组结果表，并用人数和总数计算百分比。"
+  ],
+  "outcomes": [
+    [
+      "Trace each of four claims to a record and line or mark the source unavailable.",
+      "将四项主张分别定位到记录和行号，找不到原文时标明未核验。"
+    ],
+    [
+      "Subtract the two Table 9 means and explain what the score difference measures.",
+      "计算表 9 两组均分之差，说明差值的单位和含义。"
+    ],
+    [
+      "After correction C, recompute participation in the poll and the positive share among respondents to one decimal place.",
+      "依据更正 C 重算问卷回复率和回复者中的积极比例，均保留一位小数。"
+    ]
+  ],
+  "standard": [
+    "Archive the original four checks and show the 3.240-point difference separately. The two-sentence October slide cites A and C, reports 18/40 and 10/18, and limits the claim to self-reported confidence.",
+    "保存四项原始核验记录，另列 3.240 分的均分差。十月幻灯片用两句话标出 A、C 出处，报告 18/40 和 10/18，结论限定为自报信心。"
+  ],
+  "boundary": [
+    "AI may split a headline into claims. You inspect the available sources, recompute the numbers and decide which wording the evidence supports.",
+    "AI 可拆分标题主张。你须查阅现有出处、独立复算，并决定证据支持何种表述。"
+  ],
+  "transfer": [
+    "In a week, a career survey removes three duplicate positive replies. Which counts change, and what would you need to claim improved employment?",
+    "一周后，就业调查删除三份重复的积极回复。哪些数字会变？要声称就业改善，还缺什么证据？"
+  ],
+  "evidence": {
+    "url": "https://ori.hhs.gov/28-guidelines-glance-avoiding-plagiarism",
+    "title": "US Office of Research Integrity · 28 Guidelines at a Glance, 18–19",
+    "finding": [
+      "The guidelines ask authors to disclose the source actually consulted when relying on a secondary account. Label the publication card accordingly.",
+      "指南要求使用二手材料时说明实际查阅的来源。引用摘要卡时应写明取材方式。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "A metadata search returns two candidates with the same title but different authors. The AI citation omits the author. Choose a defensible matching action.",
+        "元数据检索返回两个同名不同作者的候选项，AI 引文漏了作者。 选择可靠的匹配办法。"
+      ],
+      "options": [
+        [
+          "Keep the first hit",
+          "用第一条结果"
+        ],
+        [
+          "Combine author lists",
+          "合并作者名单"
+        ],
+        [
+          "Check original publisher records and leave unresolved if needed",
+          "核对出版方原记录，必要时保留未定"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "Compare independent metadata before choosing. A forced match can send readers to a different work.",
+        "选择前核对独立元数据。强行匹配可能将读者引向另一篇文章。"
+      ]
+    },
+    {
+      "stem": [
+        "Bay’s demo has a single volunteer group and an exit poll. The chair asks whether AI caused improvement. Choose the defensible answer.",
+        "海湾学院演示仅有一组志愿者和离场问卷。系主任问 AI 是否带来了改善。 选择能自圆其说的回答。"
+      ],
+      "options": [
+        [
+          "Describe reported confidence and request a credible comparison",
+          "描述自报信心并要求可信对照"
+        ],
+        [
+          "Use silent attendees as controls",
+          "把未回复者当对照"
+        ],
+        [
+          "Use the unrelated writing class as controls",
+          "用无关写作班作对照"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "The poll describes feelings after attendance. Neither silence nor a different course supplies the missing counterfactual.",
+        "问卷描述参与后的感受。沉默和另一门课程都无法补足反事实。"
+      ]
+    },
+    {
+      "stem": [
+        "An AI editor finds the writing paper’s DOI and says the Bay College headline can now run.",
+        "AI 编辑找到了写作论文的 DOI，认为海湾学院的原题可以发布。"
+      ],
+      "options": [
+        [
+          "Accept the source as independent confirmation.",
+          "视为独立证实，批准。"
+        ],
+        [
+          "Check the intervention and outcome first.",
+          "先核对干预措施和测量指标。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "A peer writing score cannot establish an AI tutoring pass rate. Authenticity does not fix the mismatch.",
+        "同伴写作成绩无法证明 AI 辅导通过率。文献真实也无法消除指标错位。"
+      ]
+    },
+    {
+      "stem": [
+        "A different demo has 15 replies, 9 positive. One nonpositive reply is a duplicate. Which claim survives?",
+        "另一场演示有 15 份回复，9 份积极。重复的是一份非积极回复。哪句成立？"
+      ],
+      "options": [
+        [
+          "Eight of 14 were positive, so bias is proven.",
+          "14 份中 8 份积极，已证明存在偏差。"
+        ],
+        [
+          "Nine of 14 were positive. Nonresponse bias remains unknown.",
+          "14 份中 9 份积极，未回复偏差仍未知。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Only the denominator drops. Nine divided by 14 is 64.3%. The replies do not reveal nonrespondents’ answers.",
+        "只有分母减少。9 除以 14 约为 64.3%。现有回复无法揭示未回复者的答案。"
+      ]
+    }
+  ]
+}

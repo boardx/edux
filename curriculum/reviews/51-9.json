@@ -1,0 +1,47 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    8,
+    8.5
+  ],
+  "problem": "公告编辑发现第 9 项说六人受训，却没说明六人都能承担任意角色。若只有一名协调员，两组并发的解答就不唯一。",
+  "source": "https://insidegovuk.blog.gov.uk/2014/03/18/mainstream-workflow-from-content-request-to-live/",
+  "finding": "GOV.UK 介绍的二次审读和事实核验分属不同工作。模拟公告也需要把稿件审核、事实来源和队列检查分别验证。",
+  "change": "明示六人都可承担任一演练角色，缩短首屏通知并补充签核自检。",
+  "check": "标准情境可开两组，只有一人能协调的反事实情境只能开一组。",
+  "next": "如何证明签核后又被改动的一个字段足以拦截发布？",
+  "patch": {
+    "edits": [
+      {
+        "step": 1,
+        "goal": [
+          "P1 · Fri 14:00, B, 40 seats. Room D is pending. AI · Fri 14:00, D, lunch included.",
+          "签署来源 P1 · 周五 14:00、B 室、40 座。D 室待批。AI · 周五 14:00、D 室、含午餐。"
+        ]
+      },
+      {
+        "step": 9,
+        "goal": [
+          "All six staff can perform any role. Each drill needs three distinct people for coordination, communication and operations. No double duty.",
+          "六人均可承担任一角色。每场需三人分别负责协调、沟通和操作，同一时间不得兼任。"
+        ]
+      }
+    ],
+    "criteria": [
+      [
+        "Each changed field links to the correct signed source.",
+        "每个改动字段都对应正确签署来源。"
+      ],
+      [
+        "My simulated checker had authority, was independent and signed the exact version.",
+        "模拟审核人有权且独立，签核指向具体版本。"
+      ],
+      [
+        "I inspected both queued bodies and recorded how the stale copy was caught.",
+        "我查看了两条队列的实际正文，记录如何发现旧稿。"
+      ]
+    ]
+  }
+}

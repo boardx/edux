@@ -1,0 +1,57 @@
+{
+  "scores": [
+    9,
+    9.5,
+    8.5,
+    8.5,
+    9
+  ],
+  "problem": "公告更正的课程练到了旧邮件，但如果邮件和网页同步变成相同的错误内容，学生可能以为一致即可发布。",
+  "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets",
+  "finding": "GitHub 的可选审查规则可让内容变更使旧批准失效。模拟公告借用这一机制，要求签核与实际释放的版本对应。",
+  "change": "重写第 5 项放行解释，增加双渠道一致但签核失效的迁移决策和差异台账示例。",
+  "check": "可以拒绝两条相同却已过签核范围的正文，并指出正确恢复路线。",
+  "next": "让另一组在发送前秘密替换一个字段，测试独立复核能否截住。",
+  "patch": {
+    "edits": [
+      {
+        "step": 5,
+        "why": [
+          "Preview, document changes, obtain independent approval and release that exact text. If a fact changes after approval, repeat review before release.",
+          "预览、写变更说明、独立签核，再发布该份准确正文。签核后若事实改变，发布前须重新核验。"
+        ]
+      }
+    ],
+    "recall": {
+      "claim": [
+        "Both queues now say 80 seats. The approved copy says 70. An AI tool changed both messages after sign-off. What now?",
+        "两条队列现均写 80 座，获签稿为 70 座。AI 在签字后同步改了两条消息。现在怎么办？"
+      ],
+      "choices": [
+        [
+          "Proceed because both channels match.",
+          "渠道一致，继续。"
+        ],
+        [
+          "Hold and reconcile with the signed source.",
+          "暂停，对照签署来源纠正。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "Agreement between copies does not authorise a change. Restore the approved text and check both previews. A genuine change needs a source and fresh approval.",
+        "副本一致不等于改动获批。恢复核准文稿，核查两个预览。真实变更需有新来源并重新签核。"
+      ]
+    },
+    "exemplar": [
+      [
+        "Checked B. Ready.",
+        "B 稿已核，可以发。"
+      ],
+      [
+        "Simulation · P2 shows 70 seats. Inez verified B. Ren found 40 in the email body and froze both channels pending repair.",
+        "演练 · P2 核定 70 座。Inez 签核 B 稿。Ren 查出邮件正文仍为 40 座，冻结两渠道待修。"
+      ]
+    ]
+  }
+}

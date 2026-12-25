@@ -1,0 +1,30 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    6.5
+  ],
+  "problem": "第 9 题预留两人，项目第⑤条却预留一人。试卷和演练易被混用，且缺评分规则。",
+  "source": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+  "finding": "Anthropic 区分过程记录和最终状态。模拟中分开评分，脚本不得冒充实际运行。",
+  "change": "注明独立练习，加入可填写的对照试验说明。",
+  "check": "首末评分各有分母，未跑项和复测独列。",
+  "next": "两边库存不一致怎样重试？",
+  "patch": {
+    "edits": [
+      {
+        "step": 9,
+        "goal": [
+          "Separate practice trial, with two speakers hidden. Save the opening and first action before revealing the count. Check the final reply against the returned stock row.",
+          "本题为独立练习，预留答案为两位发言者。先保存开场和首步，再透露人数。最终回复与返回的库存行核对。"
+        ]
+      }
+    ],
+    "template": [
+      "Mode ___, model or rehearsal ___, time ___\nAdviser instructions ___\nOperator stock card v1 ___, v2 ___\nFor each worksheet row record paper expectation ___, actual first action ___, returned row ___, final action and reason ___\nScore 1 for asking only the missing detail or querying a complete request. Score the final choice independently against stock and permissions.\nFirst ___/___, final ___/___, unrun ___\nSeparate stale retest ___, synchronized comparison ___\nStaff handoff ___",
+      "模式 ___，模型或演练 ___，时间 ___\n顾问指令 ___\n操作员库存卡 v1 ___，v2 ___\n每行记录纸单预期 ___、实际首步 ___、返回行 ___、终步与原因 ___\n只追问缺项或在信息齐全时先查询得首步 1 分。终步按库存与权限独立评分。\n首步 ___/___，终步 ___/___，未运行 ___\n过期复测单列 ___，两边同步后对比 ___\n人工接手 ___"
+    ]
+  }
+}

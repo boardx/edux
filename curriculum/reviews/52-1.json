@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6,
+    6.5,
+    7,
+    6,
+    4.5
+  ],
+  "problem": "结课要求比较两份 AI 摘要，还要请三人回复。前面没有原始汇总或两份草稿，独学者只能边出题边评分。",
+  "source": "https://open.lib.umn.edu/businesscommunication/open/download?type=pdf#page=259",
+  "finding": "沟通教材建议对不确定的理解先转述，请发言人确认。两个可对照的模拟草稿能暴露语义与渠道遗漏，避免让学生自行假设已获确认。",
+  "change": "增加三条原话、两个 AI 草稿和可核对的离线模拟回复。",
+  "check": "仅靠本机能还原 Noor 的条件、Ben 的聊天异议、Mei 的申请边界，并能区分真实与模拟回复。",
+  "next": "怎样让学生一开始就分清发言来源与授权？",
+  "patch": {
+    "resources": [
+      "Fictional record. Voice · Noor “I can come at 17:00 if live captions work.” Ben “I can stay until 17:30.” Mei “I can apply if we decide by 11:45.” Chat · Ben “Do not record me.” Draft V, voice only · “All attend at 17:00. Room booked.” Draft VC, with chat · “Ben objects. Noor will come. Mei booked.” Solo replay · Noor repeats “if”, Ben confirms the objection, Mei corrects “booked” to “can apply”. Label replies simulated.",
+      "模拟原话。语音 · Noor“实时字幕可用，我才能 17:00 来。”Ben“我能待到 17:30。”Mei“11:45 前决定，我就能申请。”聊天 · Ben“请不要录我。”纯语音草稿 V“全员 17:00 出席，房间已订。”含聊天稿 VC“Ben 反对录制，Noor 会来，Mei 订好房了。”独学模拟回复 · Noor 强调条件，Ben 确认反对，Mei 将“已订”纠正为“可申请”。请标明模拟回复。"
+    ]
+  }
+}

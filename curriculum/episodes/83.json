@@ -1,0 +1,127 @@
+{
+  "id": 83,
+  "hook": [
+    "A form that asks too much",
+    "表格问得太多了吗？"
+  ],
+  "scene": [
+    "At 10:00 both projector rooms are free. A seats 12 with stairs, B seats 20 with step-free access. What must ten people disclose?",
+    "10:00 两间带投影仪的教室都空着。A 有楼梯，可坐 12 人；B 无台阶，可坐 20 人。10 人小组必须提供哪些信息？"
+  ],
+  "claim": [
+    "Collect every student’s ID and reason for attending before searching.",
+    "查询前先收集每名学生的学号和参加原因。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Capacity",
+        "容量"
+      ],
+      "text": [
+        "Both rooms have enough seats for ten.",
+        "两个教室都能坐下 10 人。"
+      ],
+      "valid": true,
+      "why": [
+        "Both 12 and 20 exceed the requested group size of ten.",
+        "12 和 20 都大于 10 人的需求。"
+      ]
+    },
+    {
+      "name": [
+        "Identity",
+        "身份"
+      ],
+      "text": [
+        "An ID is needed to compare room capacity.",
+        "比较教室容量需要学号。"
+      ],
+      "valid": false,
+      "why": [
+        "The size comparison uses the group count and seats, with no identity input.",
+        "只要对照小组人数和座位数即可，无需知道成员身份。"
+      ]
+    },
+    {
+      "name": [
+        "Attendance",
+        "出席原因"
+      ],
+      "text": [
+        "The group’s purpose determines which projector works.",
+        "小组的活动目的决定哪台投影仪可用。"
+      ],
+      "valid": false,
+      "why": [
+        "Both rooms have projectors and the inventory gives no compatibility limits tied to purpose.",
+        "两间都有投影仪，清单没有说明任何与活动目的有关的兼容限制。"
+      ]
+    }
+  ],
+  "twist": [
+    "A second group needs step-free entry and a booking code alone confirms the room. Which field should the AI add?",
+    "另一组需要无台阶入口，确认预约只用预约码。AI 应增加哪个字段？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Ask whether a step-free route is required.",
+        "询问是否需要无台阶通道。"
+      ],
+      "why": [
+        "This specifies the feature that changes the match and leaves personal history out of the form.",
+        "这项需求会改变匹配结果，无需采集个人经历。"
+      ]
+    },
+    {
+      "text": [
+        "Ask for each attendee’s mobility diagnosis.",
+        "询问每位成员的行动能力诊断。"
+      ],
+      "why": [
+        "A diagnosis collects extra personal details and is unnecessary for finding a step-free route.",
+        "查找无台阶通道用不到诊断信息，询问会额外收集个人资料。"
+      ]
+    },
+    {
+      "text": [
+        "Ask for the instructor’s ID instead.",
+        "改问教师工号。"
+      ],
+      "why": [
+        "An instructor’s identity does not indicate the access features the group requires.",
+        "教师身份无法说明小组需要哪种通行条件。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How would you check that cancellation removes the reminder and support copies as well as the booking?",
+    "如何确认取消预约时，提醒和客服副本也一并清除了？"
+  ],
+  "zh": {
+    "seed": "模拟场馆东馆拟收集姓名、学号、时间、人数、设备和自由填写的用途。只凭预约码即可确认场地。A 室可坐 12 人，有楼梯和投影仪。B 室可坐 20 人，有无台阶入口和投影仪。10:00 两室都空闲。10 人小组需要投影仪。预约将生成一条日程、一条提醒和一份客服副本。",
+    "sessions": [
+      "先选出必需的查询字段，再请 AI 为 10 人小组制作最简预约表。",
+      "对照教室条件检查 AI 数据图，删除不会改变匹配结果的字段。",
+      "用第二组无台阶通行需求测试修订后的 AI 表格，手工核对两次匹配，全程不询问病史。",
+      "根据模型对取消流程的质疑追踪三份记录，独立指定各自的删除条件和负责人。"
+    ],
+    "prompts": [
+      "只用字段名称为 10 人小组拟一张最简查询表。标出你会推迟到确认阶段再收集的字段。",
+      "把每个拟议字段对应到一次选房决定或三份存储记录之一。标出没有明确用途的字段。",
+      "第二组 12 人需要另一天 10:00 的无台阶通道，教室空闲情况相同。修改表格并测试匹配逻辑，不询问医疗详情。",
+      "审核凭预约码预订后的取消流程。询问哪里可能残留孤立副本、谁能检查，暂不拟订政策。"
+    ],
+    "outcome": "精简 AI 预约表，只保留有依据的字段，并演示合理的取消路径。",
+    "artifact": "修改前后的 AI 预约表、两次人工测试及副本删除图。",
+    "evidence": "提交最初字段表、标注后的 AI 表及修订字段表，附两次人工匹配和三份副本的删除轨迹。",
+    "rubric": [
+      "将每个保留字段与具体预约决定关联。",
+      "对照教室清单测试 AI 表格的两次请求，不收集个人经历。",
+      "为每个留存副本指定负责人和删除触发条件。"
+    ],
+    "cases": []
+  }
+}

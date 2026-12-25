@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Extract an event name, place, time and action from a brief. Count words in an English notice.",
+    "能提取活动、地点、时间和行动要求，并统计英文通知词数。"
+  ],
+  "outcomes": [
+    [
+      "Separate reader instructions from event fields and produce distinct arrival instructions for visitors and guides.",
+      "把读者指令和活动字段分开，分别写出访客和向导的到场要求。"
+    ],
+    [
+      "Remove one instruction at a time and count invented deadlines in six outputs for D and E.",
+      "每次删去一条指令，统计 D、E 六份输出中虚构截止时间的次数。"
+    ],
+    [
+      "Blind-score both versions on three briefs for accuracy, action, unknowns and the 35-word limit.",
+      "对三份简报的两版输出盲评，逐项检查事实、行动、未知项及 35 词上限。"
+    ]
+  ],
+  "standard": [
+    "Keep three pairs of notices with four scores per notice. Tie two edits to reader checks and note one remaining risk. Label F–H as practice. Test both locked prompts on three unseen briefs.",
+    "保留三对通知及每份四项评分。结合读者核查解释两处修改和一个遗留风险。F 至 H 仅作演练。正式测试须锁定两版提示后换用三份未见简报。"
+  ],
+  "boundary": [
+    "AI may draft notices from each brief. You lock the prompts, remove version labels and reconcile independent readers’ scores.",
+    "AI 可按简报起草通知。你须锁定提示、隐藏版本标签，并核对独立读者的评分差异。"
+  ],
+  "transfer": [
+    "In a week, test a scholarship notice for applicants and referees. Which field might leak across roles, and how would you detect it blind?",
+    "一周后，为申请人和推荐人测试奖学金通知。哪个字段容易串用？盲评时怎样发现？"
+  ],
+  "evidence": {
+    "url": "https://aclanthology.org/2022.acl-long.556/",
+    "title": "Lu et al. · Fantastically Ordered Prompts and Where to Find Them, ACL 2022",
+    "finding": [
+      "Example order changed performance on the authors’ classification tasks. Keep it fixed when testing a wording change.",
+      "该研究中，样例顺序影响了分类任务表现。测试措辞改动时可固定样例顺序。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "B says portfolio clinic, Thursday 16:00, bring a draft, venue pending. Every field is required and guessing is prohibited. Choose the location line.",
+        "B 是作品集辅导，周四 16:00，带一份草稿，地点待定。字段必填且不可猜测。 选择地点表述。"
+      ],
+      "options": [
+        [
+          "East gate again",
+          "还是东门"
+        ],
+        [
+          "Venue unconfirmed",
+          "场地待确认"
+        ],
+        [
+          "Skip the field",
+          "省略该项"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Mark the unknown. Omitting hides uncertainty and copying East gate borrows a different event’s location.",
+        "标明待定。省略会隐藏未知，照抄东门会串用另一活动地点。"
+      ]
+    },
+    {
+      "stem": [
+        "G leaves the room unknown. Neighboring H assigns Room 4. AI places G there too. Isolate the effect of brief position.",
+        "G 地点未知。相邻 H 指定 4 号室，AI 把 G 也放在那里。 只检验位置的影响。"
+      ],
+      "options": [
+        [
+          "Change G and the model",
+          "改 G 并换模型"
+        ],
+        [
+          "Delete H",
+          "删掉 H"
+        ],
+        [
+          "Rotate identical briefs through fixed slots",
+          "相同简报轮换固定位置"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "Rotating holds the material constant. Removing H also changes what evidence is present.",
+        "轮换保持材料集合不变。删 H 也改变了现有证据。"
+      ]
+    },
+    {
+      "stem": [
+        "AI reports that moving G to the front fixed the venue. The editor also changed models. What would isolate position?",
+        "AI 报告把 G 放在首位就修复了场地错误。但编辑还换了模型。怎样单独检验位置？"
+      ],
+      "options": [
+        [
+          "Repeat with one model and rotate the same three briefs.",
+          "固定一个模型，轮换相同三份简报。"
+        ],
+        [
+          "Keep both models and delete a different brief each time.",
+          "保留两个模型，每次另删一份简报。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Only the first design keeps both model and evidence set fixed. It tests an order effect in these runs, not a universal rule.",
+        "只有前一种同时固定了模型与证据集合。该实验只检验这些试次的顺序效应。"
+      ]
+    },
+    {
+      "stem": [
+        "The brief says Friday 18:00. One notice uses ‘Friday 6 pm’, another ‘Friday 18:00’. Judge only time accuracy.",
+        "简报写周五 18:00。两稿分别写周五下午六点和周五 18:00。只评时间准确性。"
+      ],
+      "options": [
+        [
+          "Tie on this field. Compare the rest separately.",
+          "本项并列，其余另评。"
+        ],
+        [
+          "Fail the first because its wording differs.",
+          "第一份措辞不同，扣分。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Both encode the same time. Require a specific format only when it was part of your rubric.",
+        "两者是同一时刻。只有预先规定格式时才按格式另评。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "完整记录能恢复排序，但我还没遇到保存字符串时丢掉括号造成的额外命中。",
+  "source": "https://libguides.mit.edu/c.php?g=175963&p=1158594",
+  "finding": "MIT 图书馆说明 OR 扩展同类检索词，AND 联合概念。模拟式明确列括号，避免依赖平台默认优先级。",
+  "change": "增加独立检索式迁移题和对照检索式。",
+  "check": "可识别第二个 OR 分支缺少写作约束。",
+  "next": "能否在移交前解释未命中与被排除？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "New index. Which query excludes a title containing only ‘mentors’ when writing is mandatory?",
+        "新的索引要求标题须含 writing。哪条检索式会排除仅含 mentors 的标题？"
+      ],
+      "choices": [
+        [
+          "(peers OR mentors) AND writing",
+          "(peers OR mentors) AND writing，两组相交"
+        ],
+        [
+          "(peers AND writing) OR mentors",
+          "(peers AND writing) OR mentors，末项单列"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "The second query lets mentors alone qualify. Test a distractor before accepting an AI rewrite.",
+        "第二式允许 mentors 单独命中。接受 AI 改写前先试一个干扰标题。"
+      ]
+    },
+    "exemplar": [
+      [
+        "‘Two records vanished.’",
+        "“消失了两条记录。”"
+      ],
+      [
+        "‘01 and 02 moved to page two after reversing the sort. All 12 IDs remain.’ Name the setting and compare complete sets.",
+        "“倒序后 01、02 移到第二页，12 个编号仍在。”指出设置变化，核对完整集合。"
+      ]
+    ]
+  }
+}

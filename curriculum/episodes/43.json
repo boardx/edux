@@ -1,0 +1,127 @@
+{
+  "id": 43,
+  "hook": [
+    "Half of which group?",
+    "到底是哪群人的一半？"
+  ],
+  "scene": [
+    "An event sends 120 invitations. Of those invited, 60% register and 50% of registrants attend. Is the AI tutor helping you choose the right base?",
+    "活动发出 120 份邀请，受邀者中 60% 报名，报名者中 50% 到场。AI 助教选对计算基数了吗？"
+  ],
+  "claim": [
+    "The AI starts with half of all invitations and predicts 60 attendees.",
+    "AI 先把全部邀请数减半，预计 60 人到场。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Attendance base",
+        "到场率基数"
+      ],
+      "text": [
+        "The 50% rate applies to all 120 invitees.",
+        "50% 的到场率适用于全部 120 名受邀者。"
+      ],
+      "valid": false,
+      "why": [
+        "The second percentage refers specifically to people who registered.",
+        "第二个百分比明确以报名者为基数。"
+      ]
+    },
+    {
+      "name": [
+        "Registration count",
+        "报名人数"
+      ],
+      "text": [
+        "The first stage leaves 72 registrants.",
+        "第一步得到 72 名报名者。"
+      ],
+      "valid": true,
+      "why": [
+        "Multiplying 120 by 0.60 gives the number who entered the second stage.",
+        "120 乘 0.60，得到进入第二阶段的人数。"
+      ]
+    },
+    {
+      "name": [
+        "Full pathway",
+        "完整路径"
+      ],
+      "text": [
+        "Thirty percent of all invitees attend.",
+        "所有受邀者中有 30% 到场。"
+      ],
+      "valid": true,
+      "why": [
+        "Half of the 60% who register attend, leaving 30% of the original group.",
+        "报名者占 60%，其中一半到场，合计占受邀者的 30%。"
+      ]
+    }
+  ],
+  "twist": [
+    "A new fair has 150 invitations, 40% registration and one third attendance among registrants. Which hint preserves independent work?",
+    "新活动发出 150 份邀请，40% 报名，报名者中三分之一到场。哪条提示能让学生继续独立求解？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Ask which group supplies the denominator for one third.",
+        "问三分之一以哪群人为基数。"
+      ],
+      "why": [
+        "The question identifies the choice the learner must make while leaving both calculations open.",
+        "问题点出了需要判断的地方，两步计算仍留给学生。"
+      ]
+    },
+    {
+      "text": [
+        "Tell the learner to divide all 150 by three.",
+        "让学生把全部 150 人除以三。"
+      ],
+      "why": [
+        "That skips registration and applies attendance to everyone invited.",
+        "这跳过了报名环节，把到场率用于所有受邀者。"
+      ]
+    },
+    {
+      "text": [
+        "Hand over the counts of 60 and 20.",
+        "直接给出 60 和 20 两个数。"
+      ],
+      "why": [
+        "Both counts are correct, but supplying them removes the chance to test transfer.",
+        "两个数都对，直接提供却无法检验学生能否独立迁移。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How could a diagram show which hint the learner can now do without?",
+    "怎样用图示看出学习者已经不需要哪条提示？"
+  ],
+  "zh": {
+    "seed": "活动 A 发出 80 份邀请，一半人报名，报名者的四分之三到场。活动 B 发出 120 份邀请，60% 报名，报名者的 50% 到场。辅导者可以提问或建议画图，但不能透露人数和乘法结果。",
+    "sessions": [
+      "先独立预测 80 份邀请带来的到场人数，再请 AI 助教追问每个分数描述哪个群体。",
+      "将针对 120 份邀请的三条 AI 提示与手绘概率树比较，标出最早泄露过多信息的提示。",
+      "用错误的百分比基数挑战模型，修订提示，再脱离模型尝试新题。",
+      "回应 AI 关于独立性的追问，独自画出最后的分支，并指出所需的最少帮助。"
+    ],
+    "prompts": [
+      "针对活动 A 提一个诊断性问题，追问四分之三指的是谁。不要给人数或公式。",
+      "为活动 B 依次写三条提示，从画草图、说出群体到选择运算，不要提供数值答案或完整算式。",
+      "新手误取全部 120 份邀请的 50%。用一个对比问题回应，再出一道发出 150 份邀请、40% 报名且报名者中三分之一到场的新题，两题都不要解答。",
+      "检查解释是否依赖了某条提示，请学习者说明每一步的基数，并提出一种核验方法，不给出结果。"
+    ],
+    "outcome": "检验逐步撤去的 AI 提示是否教会学习者在两步百分比题中选择分母。",
+    "artifact": "三步提示序列，附 AI 泄露答案的记录和两次独立评分的作答。",
+    "evidence": "提交活动 A 的初始树图、标注使用情况的三条 AI 提示，以及独立画出的 150 份邀请树图，用乘法复核中间人数。",
+    "rubric": [
+      "三条 AI 提示各提供不同帮助，并用手绘树图核实其对基数选择的影响。",
+      "两次作答都指出每个百分比的正确基数。",
+      "最终独立作答包含中间人数和核验步骤。"
+    ],
+    "cases": []
+  }
+}

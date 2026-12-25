@@ -1,0 +1,57 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8.5,
+    9,
+    8.5
+  ],
+  "problem": "第 10 项只要求比较漏记次数。如果两个顺序组人数不同，学业辅导员可能把大组的更多错误解读为差表现。",
+  "source": "https://openstax.org/books/introductory-statistics/pages/1-3-frequency-frequency-tables-and-levels-of-measurement",
+  "finding": "OpenStax 用频数除以观察总数得到相对频率。不同组比较应列出各组分母，比例不能单独证明时机引起差异。",
+  "change": "修订末题解释，补入不同组大小的互动迁移题和有边界的结论示例。",
+  "check": "能辨认 2/10 比 3/30 更高，不据模拟小样本宣称顺序已被证明有效。",
+  "next": "下一次用等难度新通告做七天无提示复测，按实际人数报告漏记率。",
+  "patch": {
+    "edits": [
+      {
+        "step": 10,
+        "why": [
+          "Compare orders on matched materials. Log misses and attempts for each order and divide. Survey examples cannot establish an effect of cue timing.",
+          "用匹配材料比较两种顺序。分别记录漏记数和尝试数，再计算比例。调查事例不能确定提示时机的影响。"
+        ]
+      }
+    ],
+    "recall": {
+      "claim": [
+        "Simulation · reading first gives 2 deadline misses in 10 attempts, cue first 3 in 30. Which had the higher observed miss rate?",
+        "模拟结果 · 先读原文 10 次漏记 2 次，先看提示 30 次漏记 3 次。哪种实测比例更高？"
+      ],
+      "choices": [
+        [
+          "Cue first, with three misses.",
+          "先看提示，漏了三次。"
+        ],
+        [
+          "Reading first, with two misses in ten.",
+          "先读原文，十次漏两次。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "2/10 = 20%, while 3/30 = 10%. Compare rates. Unequal groups and possible reader differences limit the inference.",
+        "2/10 为 20%，3/30 为 10%。要比较比例。组大小不同，读者也可能不同，结论应有限定。"
+      ]
+    },
+    "exemplar": [
+      [
+        "Both recalls scored 3/4, so the order never matters.",
+        "两次都得三分，所以顺序永远无关。"
+      ],
+      [
+        "Both scored 3/4. A missed registration while B missed the format. Keep a deadline check pending a balanced follow-up.",
+        "两次均为 3/4。A 漏报名期限，B 漏形式。先保留期限复核，安排平衡顺序的后测。"
+      ]
+    ]
+  }
+}

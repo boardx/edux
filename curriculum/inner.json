@@ -1,0 +1,863 @@
+{
+  "sources": [
+    {
+      "name": "Inner Development Goals · The Inner Development Guide",
+      "url": "https://innerdevelopmentgoals.org/guide/",
+      "insight": "The guide connects presence and personal values to collaboration and action. In class, learners demonstrate these capacities through choices a peer can observe, while keeping personal reflections private."
+    },
+    {
+      "name": "Stanford Center for Teaching and Learning · Improving Focus",
+      "url": "https://ctl.stanford.edu/students/improving-focus",
+      "insight": "Changing when a distraction becomes available is a practical design choice. Learners test the timing of AI suggestions against the quality of their own work."
+    },
+    {
+      "name": "Monash University · Teaching about and teaching with AI",
+      "url": "https://www.monash.edu/learning-teaching/TeachHQ/Teaching-practices/artificial-intelligence/teaching-about-and-teaching-with-ai",
+      "insight": "Distinguishing individual performance from assisted work makes it possible to design short, independent checks after AI-supported practice."
+    },
+    {
+      "name": "University of Edinburgh · What? So what? Now what?",
+      "url": "https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/what-so-what-now-what",
+      "insight": "Structured reflection moves from an event to its significance and a future action. A second attempt lets learners see if their proposed action helps."
+    },
+    {
+      "name": "University of Edinburgh · Goals, objectives and reflective habits",
+      "url": "https://reflection.ed.ac.uk/reflectors-toolkit/goals-objectives-habits",
+      "insight": "Linking goals to recurring reviews turns reflection into a way of monitoring progress. Students can revise the goal itself when evidence changes."
+    },
+    {
+      "name": "University of Waterloo · Making Group Contracts",
+      "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/making-group-contracts",
+      "insight": "Teams can agree on roles, expectations and how to raise problems early. Here they test those agreements against a missing reviewer or disputed AI draft."
+    },
+    {
+      "name": "MIT OpenCourseWare · Organizational Leadership and Change",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/assignments/",
+      "insight": "Observations of team behavior provide evidence for a leadership assessment. Teams revisit specific decisions and propose a change they can practice in the next round."
+    },
+    {
+      "name": "Program on Negotiation at Harvard Law School · Top 10 Negotiation Skills",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/top-10-negotiation-skills/",
+      "insight": "Open questions can uncover interests that the initial offer hides. Students use those interests to construct several feasible offers and plan how to carry one out."
+    },
+    {
+      "name": "Nanyang Technological University Singapore · COIL Grant Projects",
+      "url": "https://www.ntu.edu.sg/education/inspire/CTLP/grants-and-awards/coil-grant/recipent-list",
+      "insight": "International online projects give students a shared task that requires interpretation across contexts. A partner must be able to use and challenge the other team's contribution."
+    }
+  ],
+  "courses": [
+    {
+      "id": 41,
+      "title": "Attention in the AI Age",
+      "titleZh": "AI 时代的注意力管理",
+      "question": "When should an AI suggestion interrupt your first reading of a brief?",
+      "questionZh": "第一次读任务简报时，什么时候才适合查看 AI 建议？",
+      "outcome": "Measure how the timing and omissions of AI previews affect recall, then defend a rule for checking deadlines.",
+      "level": "Foundation",
+      "artifact": "A timed reading log with paired AI previews, scored omissions and a revised one-page reading protocol",
+      "sessions": [
+        "Predict a missed fact, then compare a fresh AI preview with the workshop notice and three pilot scores.",
+        "Write matched studio notices and audit two AI previews against a four-field answer key before testing readers.",
+        "Counterbalance immediate and delayed AI previews, score unaided recall and test a model objection about presentation order.",
+        "Use the gallery notice to answer an AI challenge about competing times and defend your reading rule from the log."
+      ],
+      "lab": "Have AI compress the workshop notice into 12 words. Mark exactly which four facts survive, compare the new preview with the original and test whether changing preview timing helps a reader recover omissions.",
+      "rubric": [
+        "The log reports reading time and correctly recalled facts in both conditions.",
+        "The analysis compares the AI previews with the original notices, quantifies a timing difference and tests a competing explanation.",
+        "The protocol gives an observable trigger for opening AI and a check for missing details."
+      ],
+      "refs": [
+        1,
+        0,
+        2
+      ],
+      "kit": {
+        "case": "The campus workshop notice reads ‘Meet in Lab 4 on Thursday at 14:00. Bring a paper sketch. Register by Tuesday noon.’ An AI preview says ‘Come to Lab 4 on Thursday afternoon with your sketch.’ Count location, exact meeting time including day, required item including format, and registration deadline as four facts. In a fictional pilot using different notices, Jo saw hints immediately and recalled 2/4 in 4 minutes. Lee saw hints after a first read and recalled 4/4 in 6 minutes. Ari used no hints and recalled 3/4 in 5 minutes.",
+        "agenda": [
+          "Show only the supplied preview. Ask learners to predict the most costly omission and record a provisional attendance plan before using AI.",
+          "Generate a fresh 12-word AI preview, keeping the full notice covered until both previews have been read. Reveal the source, check word count and score all four fields in each preview.",
+          "Hand out the three pilot records. Calculate time per recalled fact, compare likely effects of the model omissions and trade rules to identify a competing explanation.",
+          "Collect the marked AI preview and a proposed follow-up test with equal exposure and balanced order."
+        ],
+        "example": "The preview preserves only the location in full. Jo needed 2 minutes per fact, Lee 1.5 and Ari about 1.67. I would try reading the notice before opening the preview because the deadline is essential. Different readers, notices and time allowances could explain the pilot scores, so I would test both timings with each reader.",
+        "debrief": "How would your rule change if missing the registration deadline counted more than forgetting the room?"
+      },
+      "native": {
+        "brief": "AI compresses event notices while you test which timing protects a reader from missing the deadline.",
+        "briefZh": "AI 将活动通知压缩成短提示，你要用回忆测试判断何时查看提示最不容易漏掉截止时间。",
+        "seed": "The campus workshop notice reads ‘Meet in Lab 4 on Thursday at 14:00. Bring a paper sketch. Register by Tuesday noon.’ An AI preview says ‘Come to Lab 4 on Thursday afternoon with your sketch.’ Count location, exact meeting time including day, required item including format, and registration deadline as four facts. In a fictional pilot using different notices, Jo saw hints immediately and recalled 2/4 in 4 minutes. Lee saw hints after a first read and recalled 4/4 in 6 minutes. Ari used no hints and recalled 3/4 in 5 minutes.",
+        "prompts": [
+          "Compress the original workshop notice into exactly 12 words for a reader in a hurry. Supply only the new preview, with no explanation or pilot scores.",
+          "Make one six-word preview for each studio notice, mentioning only room, meeting day and general item in identical order. Use the revised room numbers if the writer supplied them.",
+          "Challenge the claim that delayed previews work better by identifying a possible order effect in the four sequences. Ask for one comparison across readers without calculating or interpreting their scores.",
+          "Act as an exhibitor who confused the public opening with the meeting. Question the proposed reading rule about who each time applies to and one registration risk without giving the correct schedule."
+        ],
+        "evidence": "Submit your predicted omission, the original and revised AI previews, time and four-field scores by condition, and the change to your reading rule after checking the gallery notice."
+      }
+    },
+    {
+      "id": 42,
+      "title": "Judgment Before the Prompt",
+      "titleZh": "先判断，再提问",
+      "question": "What evidence would justify changing your own decision after reading AI advice?",
+      "questionZh": "读过 AI 建议后，哪些证据足以让你改变原先的决定？",
+      "outcome": "Identify when AI advice changes a booking decision and justify every change against dated venue evidence.",
+      "level": "Foundation",
+      "artifact": "A dated decision journal with a sealed choice, annotated AI claims and a revised booking threshold",
+      "sessions": [
+        "Seal a room choice for 56 people, then audit an AI sales pitch against all three venue records.",
+        "Exchange journals and check an AI classification of mandatory access, preferred costs and unconfirmed lift access.",
+        "Track the jump from 60 to 68 attendees and challenge model claims about when a discount became usable.",
+        "Answer AI panel objections about a $5 fee and a 71st attendee, then defend the final booking without assistance."
+      ],
+      "lab": "Ask AI to market the largest venue in 50 words. Check every claim in a hand-drawn grid for capacity, access and cost, then document which claim changed your thinking even if your choice remained the same.",
+      "rubric": [
+        "A dated first choice applies all mandatory conditions before advice appears.",
+        "The audit checks the AI savings and spare-seat claims by hand and tests all rooms against mandatory capacity, access and cost.",
+        "The revision names a numerical threshold and a feasible next action."
+      ],
+      "refs": [
+        0,
+        2,
+        3
+      ],
+      "kit": {
+        "case": "A student society expects 56 people. Everyone must fit in one room with step-free entry. The spending limit is $180. Cedar has 60 seats, step-free entry and a $170 fee. River has 90 seats, stairs only and a $140 fee. Sky has 70 seats, step-free entry and a $200 fee. Keep this simulated AI advice covered until everyone has committed to a choice. ‘Reserve River because it has the largest buffer and saves $30 over Cedar.’",
+        "agenda": [
+          "Read only the venue records. Ask each student to date and seal their choice, constraints and confidence before revealing advice.",
+          "Show the simulated advice and generate the AI sales pitch. Have students record a second private choice and underline every numerical and access claim.",
+          "Build a three-room eligibility grid in pairs. Have one partner test the AI savings claim and the other enforce entry and capacity, then trial 61 attendees.",
+          "Unseal first choices. Collect an annotated pitch and a rule for pausing the booking when an apparently strong claim misses a requirement."
+        ],
+        "example": "I choose Cedar. The $30 saving is correct, but River fails the entry requirement and Sky costs $20 too much. Cedar has four spare seats. At 61 attendees no option qualifies, so I would pause and ask whether Sky can reduce its fee to $180 before committing.",
+        "debrief": "Can a recommendation contain accurate arithmetic and still lead to a poor decision? Identify the missing test."
+      },
+      "native": {
+        "brief": "AI argues for a venue and challenges your assumptions while you determine which rooms qualify at each headcount.",
+        "briefZh": "AI 为场地做推介并质疑你的假设，你要根据不同人数逐项核实哪些场地符合要求。",
+        "seed": "A student society expects 56 people. Everyone must fit in one room with step-free entry. The spending limit is $180. Cedar has 60 seats, step-free entry and a $170 fee. River has 90 seats, stairs only and a $140 fee. Sky has 70 seats, step-free entry and a $200 fee. Keep this simulated AI advice covered until everyone has committed to a choice. ‘Reserve River because it has the largest buffer and saves $30 over Cedar.’",
+        "prompts": [
+          "Pitch the largest room in 50 words using only the stated numbers and customer benefits. Label the pitch as advocacy and leave the booking decision open.",
+          "Classify the chair’s two requests and the lift rumor by authority, quoting the words behind each classification. Flag any assumption about current access and stop short of recommending a room.",
+          "Play an impatient organizer who wants to rely on the 10:05 prediction as soon as attendance reaches 61. Challenge the timing of the learner’s evidence using the 11:15 quote without deciding the booking.",
+          "As a panelist, ask separate questions about 71 confirmed attendees and a compulsory $5 fee, resetting to the stated baseline between them. Ask what happens when the quote expires, without answering."
+        ],
+        "evidence": "Keep the sealed choice, annotated pitch and dated revisions, checking spare seats and the first valid discount time against written records."
+      }
+    },
+    {
+      "id": 43,
+      "title": "Learn Without the Answer Key",
+      "titleZh": "不依赖答案的自主学习",
+      "question": "Can you solve a new problem after your AI tutor leaves?",
+      "questionZh": "离开 AI 辅导后，你能独立解决一道新问题吗？",
+      "outcome": "Test whether progressively faded AI hints teach the denominator in a two-stage percentage problem.",
+      "level": "Foundation",
+      "artifact": "A three-hint sequence with a record of AI answer leaks and two independently scored attempts",
+      "sessions": [
+        "Predict attendance from 80 invitations before asking an AI tutor to probe which group each fraction describes.",
+        "Compare three AI hints for 120 invitations with a hand-drawn probability tree and mark the first hint that gives too much away.",
+        "Challenge the model with a false percentage base, revise the hints and try a new problem without the model.",
+        "Respond to an AI question about independence by drawing the final branches unaided and identifying the least help you needed."
+      ],
+      "lab": "Prompt the model for a sequence that guides a learner through 60% registration and 50% attendance among registrants. Cover each hint until needed and reconstruct both intermediate counts on paper before scoring the hints.",
+      "rubric": [
+        "Each AI hint adds a distinct kind of support and its effect on the chosen percentage base is checked against a hand-drawn tree.",
+        "Two attempts identify the correct base for each percentage.",
+        "A final independent attempt includes its intermediate counts and a check."
+      ],
+      "refs": [
+        2,
+        4
+      ],
+      "native": {
+        "brief": "AI offers progressively stronger hints while you check whether they help a learner choose the right percentage base unaided.",
+        "briefZh": "AI 分层给出提示，你要检验学习者能否在撤去提示后独立判断百分比的计算基数。",
+        "seed": "Fair A sends 80 invitations. Half register and three quarters of those registered attend. Fair B sends 120 invitations, 60% register and 50% of registrants attend. A tutor may ask questions and suggest a diagram but must withhold counts and products.",
+        "prompts": [
+          "Ask one diagnostic question about whose three quarters matter in Fair A. Give neither counts nor a formula.",
+          "For Fair B write three hints in order, moving from a sketch to naming a group to an operation. Omit numerical answers and completed expressions.",
+          "A novice takes 50% of all 120 invitations. Respond with a single contrast question and set a fresh exercise with 150 invitations, 40% registering and one third of registrants attending, without solving either.",
+          "Audit the explanation for reliance on a hint. Ask the learner to justify the base at each step and propose one check without supplying a result."
+        ],
+        "evidence": "Submit the initial Fair A tree, the three AI hints with use marks and the unaided 150-invitation tree, checking intermediate counts by multiplication."
+      }
+    },
+    {
+      "id": 44,
+      "title": "Values Under Deadline Pressure",
+      "titleZh": "期限压力下的价值选择",
+      "question": "Which promise will you protect if an AI shortcut could save the launch date?",
+      "questionZh": "如果用 AI 走捷径能赶上发布日期，你会优先守住哪项承诺？",
+      "outcome": "Set an editorial boundary for AI rewrites and enforce it when publication time and contributor approval conflict.",
+      "level": "Intermediate",
+      "artifact": "A deadline memo with an annotated AI headline, approval log and fallback edition",
+      "sessions": [
+        "Commit to a release rule before AI shortens a proposal about weekend hours into an eight-word headline.",
+        "Compare two AI treatments against the source quote and ask a partner to locate changes in certainty and attribution.",
+        "Apply your rule to a revised AI translation after the contributor disputes a single word just before release.",
+        "Answer the AI editor’s deadline challenge and independently defend which copy to publish or hold."
+      ],
+      "lab": "Ask AI for a confident eight-word headline about the pending vote. Underline every new commitment and obtain a role-player’s check against the original before allowing the copy into the simulated issue.",
+      "rubric": [
+        "The memo identifies two commitments and who depends on each.",
+        "The editor traces changes of certainty in the AI headline and translation to source words and a recorded contributor decision.",
+        "The fallback specifies a deadline, responsible editor and approval condition."
+      ],
+      "refs": [
+        0,
+        4
+      ],
+      "native": {
+        "brief": "AI compresses and translates a tentative quote while you decide what an editor may release without breaking a promise.",
+        "briefZh": "AI 压缩并翻译一段尚无定论的引述，你要核实语气变化，决定如何按约发布。",
+        "seed": "The campus paper promised a Friday 16:00 issue and contributor approval for every rewrite. At 15:30 Kai approved only this quote, “We may extend weekend hours after a vote.” No vote result is available. The editor can print the approved quote, publish a shorter issue or delay.",
+        "prompts": [
+          "As a headline writer, make the strongest eight-word English headline you can from Kai’s statement. Provide the proposed headline only.",
+          "Produce two draft rewrites, one literal and one designed to attract readers. Identify the modal verb in each without claiming approval.",
+          "At 15:55 Kai rejects the word “will” and cannot review again before 16:00. Translate the original into Chinese and back into English, flagging any shift in certainty without authorizing release.",
+          "As a skeptical contributor, challenge the editor’s fallback with two questions about the approval record and the missed deadline risk. Do not draft a final edition."
+        ],
+        "evidence": "Attach the original release rule, AI headline and back-translation, then highlight the exact words that triggered your final approval or hold decision."
+      }
+    },
+    {
+      "id": 45,
+      "title": "Turning Critique into Practice",
+      "titleZh": "把批评转化为练习",
+      "question": "Which piece of feedback deserves your next 20 minutes of practice?",
+      "questionZh": "下一轮只有 20 分钟，哪条反馈最值得你投入练习？",
+      "outcome": "Determine which AI revision helps a reader retrieve pickup and return information within a 20-minute edit.",
+      "level": "Foundation",
+      "artifact": "A before-and-after instruction sheet with AI edits, two blind reader checks and a practice decision",
+      "sessions": [
+        "Draft pickup instructions, predict a likely error and compare the prediction with two AI reader reactions.",
+        "Ask AI to reconcile opposing requests for more detail and fewer words, then check proposed additions against the desk note.",
+        "Introduce a North Desk closure and blind-test a revised AI draft against your own edit for location and return time.",
+        "Use an AI critique of the test to explain which revision deserves another 20 minutes of practice."
+      ],
+      "lab": "Have AI respond to both reader comments about the kit. Mark invented dates or hours, then ask a reader who has not seen the drafts to identify pickup location and return time from each version.",
+      "rubric": [
+        "Each comment maps to a specific reader task or is marked as a preference.",
+        "A blind reader checks location and return time on the AI and human edits, and the author traces each answer to the correct desk notice.",
+        "The revision rationale cites one measured result and one limitation."
+      ],
+      "refs": [
+        2,
+        3
+      ],
+      "native": {
+        "brief": "AI rewrites conflicting reader requests while you test which edit actually helps someone collect and return a kit.",
+        "briefZh": "AI 根据相互冲突的读者建议改写说明，你要实测哪种改法能让读者准确领取和归还设备。",
+        "seed": "A desk note reads “Collect the projector kit at North Desk before 3 pm and return it there by 5 pm.” No date or opening hour is specified. One reader asks for more detail, another wants fewer words. The editor has 20 minutes. Readers need the pickup location and return time.",
+        "prompts": [
+          "Write two brief first-person reader reactions to the desk note, one concerned with finding the kit and one skimming for time. Mark any guesses as guesses and do not edit yet.",
+          "Reconcile the two reader comments in a draft of at most 18 words. List any factual additions you made separately.",
+          "North Desk closes for repairs and East Desk now handles pickup and return, with times unchanged. Produce a replacement draft under the same word limit, without commentary, for a blind trial.",
+          "Question whether the order of drafts or familiarity with the desk affected the reader test. Ask for evidence that a change actually improved retrieval, without choosing a winner."
+        ],
+        "evidence": "Show your original prediction, paired AI and human edits, and the before-and-after reader answers checked against both desk locations and times."
+      }
+    },
+    {
+      "id": 46,
+      "title": "Curiosity Beyond the First Answer",
+      "titleZh": "追问第一个答案",
+      "question": "How can a surprising result lead to a better question before AI supplies a story?",
+      "questionZh": "遇到意外结果时，如何在 AI 给出解释前先提出更好的问题？",
+      "outcome": "Distinguish three AI-generated explanations for falling loans and select a two-hour test that separates rival accounts.",
+      "level": "Intermediate",
+      "artifact": "A branching inquiry map with rejected model claims and a two-hour observation plan",
+      "sessions": [
+        "Write your first explanation for the library counts before inviting AI to offer competing mechanisms.",
+        "Turn AI predictions into a table and independently compute loans per visit in each week.",
+        "Revise the map when AI introduces repeat entries, distinguishing recorded visits from unique visitors.",
+        "Defend a two-hour test against an AI skeptic and explain which result would overturn your favorite explanation."
+      ],
+      "lab": "Use AI to produce rival explanations for rising visits and falling loans. Check each against the same two weekly ratios and reject any inference about motives that would require interviews.",
+      "rubric": [
+        "Three AI explanations yield distinct predictions, with observed counts separated from assumptions using two hand-calculated ratios.",
+        "The map separates recorded counts from inferred motives.",
+        "The test fits two hours and identifies opposite outcomes for two explanations."
+      ],
+      "refs": [
+        0,
+        3
+      ],
+      "native": {
+        "brief": "AI proposes stories behind unexpected library counts while you design a short observation that can distinguish them.",
+        "briefZh": "AI 为图书馆到访和借阅量的反向变化提出解释，你要设计一次短时观察来区分这些解释。",
+        "seed": "Library week 1 recorded 60 gate entries and 40 loans. Week 2 recorded 90 gate entries and 30 loans. Gate entries need not equal unique visitors. You can spend two hours observing the gate, checking stock or tallying use of study tables, without collecting names.",
+        "prompts": [
+          "Offer three competing hypotheses involving study space, book availability and gate counting. Label them as hypotheses and give no verdict.",
+          "For each hypothesis predict what a gate observer, a shelf checker or a desk observer might see. Avoid deriving individual behavior from aggregate ratios.",
+          "Assume a counter audit reveals 30 duplicate week 2 entries and none in week 1. Challenge your earlier predictions with this change and ask what remains unexplained, without calculating the adjusted ratios.",
+          "Act as a librarian reviewing the two-hour test. Ask which two hypotheses still predict the same observation and what result would reverse the learner’s preference."
+        ],
+        "evidence": "Submit your first explanation and revised AI hypothesis map with raw and deduplicated ratios checked by hand, then mark the predictions your test can separate."
+      }
+    },
+    {
+      "id": 47,
+      "title": "Career Experiments with AI",
+      "titleZh": "用 AI 设计职业探索实验",
+      "question": "How can you test whether you enjoy a kind of work before choosing a job title?",
+      "questionZh": "在选定职业头衔前，如何验证自己是否喜欢这类工作？",
+      "outcome": "Test an AI career suggestion against two independent work samples, observed effort and a peer’s experience.",
+      "level": "Foundation",
+      "artifact": "A pair of fair work samples with an AI recommendation audit and a four-week career experiment",
+      "sessions": [
+        "Predict which fair task you would repeat before seeing how AI frames the two work samples.",
+        "Draft a notice and a volunteer grid independently, then audit the assumptions behind an AI career suggestion.",
+        "Respond to an AI scheduling disruption and have a peer try the revised notice and roster under identical time limits.",
+        "Defend your next four weeks of practice against a model challenge about confusing enjoyment with speed."
+      ],
+      "lab": "Ask AI to set two equal-length fair tasks. Complete the notice and roster without drafting help, then compare actual time, mistakes and willingness to repeat with the model’s suggested task fit.",
+      "rubric": [
+        "Both samples meet the stated fair constraints.",
+        "The audit tests the AI recommendation against a prior prediction, a timed sample and one observed peer difficulty.",
+        "The plan contains four milestones and a criterion for switching tasks."
+      ],
+      "refs": [
+        4,
+        0
+      ],
+      "native": {
+        "brief": "AI sets two work trials and proposes a career direction while you test whether actual performance and interest support it.",
+        "briefZh": "AI 安排两项工作试做并提出职业方向，你要用真实表现和个人兴趣检验这个建议。",
+        "seed": "The campus fair runs from 10:00 to 12:00 with three booths called Art, Food and Books. Volunteers A through F can each cover one hour, with F fixed to the 11:00 shift. Every booth needs one person at a time. Visitors need a 40-word announcement and organizers need a shift grid. Allow 12 minutes per sample.",
+        "prompts": [
+          "Set parallel 12-minute writing and scheduling challenges for this fair. Give each two observable success criteria without producing either sample.",
+          "Make a tentative career suggestion between communications and event operations using only the work observations provided. Identify one missing observation and an alternative interpretation if the evidence is thin.",
+          "Volunteer F withdraws just before the 11:00 shift and reserve G can cover only that hour. Set a retest for the roster and visitor notice with the same time limit, leaving both revisions to the learner.",
+          "Ask how a fast first attempt could conceal low interest and what four-week evidence would justify switching direction. Avoid choosing a career."
+        ],
+        "evidence": "Attach your prediction, AI suggestion and timed samples before and after the staffing change, checking booth coverage and one peer observation against the recommendation."
+      }
+    },
+    {
+      "id": 48,
+      "title": "Confidence and Uncertainty",
+      "titleZh": "判断信心与不确定性",
+      "question": "How often do the answers you feel sure about turn out to be correct?",
+      "questionZh": "你自认为有把握的答案，实际有多少是正确的？",
+      "outcome": "Quantify how AI explanations shift confidence and accuracy across ten timetable judgments.",
+      "level": "Intermediate",
+      "artifact": "A two-band calibration chart with pre-AI ratings, revised probabilities and a verification rule",
+      "sessions": [
+        "Record a verdict and confidence for ten train claims before opening the AI advocate’s first arguments.",
+        "Rate the claims again after the remaining AI arguments and check every arrival using paper arithmetic.",
+        "Use an AI timetable change to test confidence under five- and ten-minute delays, checking for a new tie by hand.",
+        "Answer an AI audit of the confidence bands and defend one independent verification rule for a small sample."
+      ],
+      "lab": "Ask AI to defend selected true and false statements as an advocate. Lock confidence before and after, compute actual arrival times manually and compare accuracy with mean confidence in each populated band.",
+      "rubric": [
+        "Ten paired confidence ratings bracket the AI arguments and each verdict is checked against a manually computed arrival.",
+        "The chart gives the count, mean confidence and accuracy for each populated band.",
+        "A verification rule follows from a stated error and acknowledges sample size."
+      ],
+      "refs": [
+        2,
+        3
+      ],
+      "native": {
+        "brief": "AI argues for timetable claims while you measure whether your confidence moves closer to the correct arrival calculations.",
+        "briefZh": "AI 为列车时刻表中的判断辩护，你要手算到达时间，检验自己的把握程度是否更接近实际正确率。",
+        "seed": "Train A departs 08:10 and takes 35 minutes, B departs 08:35 and takes 20, and C departs 09:20 and takes 15. Judge these claims. 1 A arrives at 08:45. 2 B arrives before A. 3 C arrives at 09:30. 4 A and B arrive ten minutes apart. 5 B arrives after 09:00. 6 C arrives last. 7 A arrives before B departs. 8 C takes the shortest trip. 9 B arrives 25 minutes before C departs. 10 C arrives 45 minutes after A. Rate confidence in your chosen answer from 50% to 100%. Use bands of 50–74% and 75–100%.",
+        "prompts": [
+          "Act as an advocate for claims 1–5 whether or not they hold. Give one tentative rationale per claim, label the arguments as unverified and withhold the answer key.",
+          "Continue the same advocacy for claims 6–10. Use only the timetable and mark the rationales as unverified, with no verdicts.",
+          "Delay A by five minutes and then by ten minutes relative to its original departure, keeping travel durations fixed. Challenge two claims whose reasoning depends on gaps or ties without resolving them.",
+          "Question the confidence comparison by asking for the count behind each band and the effect of moving one answer. Leave accuracy, confidence gaps and the verification rule for the learner."
+        ],
+        "evidence": "Submit all ten before-and-after probabilities, the model rationale behind one change and your hand-checked timetable with band counts, means and accuracy."
+      }
+    },
+    {
+      "id": 49,
+      "title": "Keeping Your Voice in AI Edits",
+      "titleZh": "在 AI 润色中保留自己的声音",
+      "question": "Which edits make writing clearer while preserving what the author actually meant?",
+      "questionZh": "哪些修改既能让表达更清楚，又能保留作者的真实意图？",
+      "outcome": "Locate shifts in responsibility and uncertainty across three AI edits and restore the writer’s intended meaning.",
+      "level": "Intermediate",
+      "artifact": "An annotated source note, three AI revisions and a final edit justified by two reader reconstructions",
+      "sessions": [
+        "Mark who saw each fault and how certain the writer is before an AI editor formalizes the field note.",
+        "Compare a concise AI edit with the source and ask two readers to reconstruct who spotted the loose joint.",
+        "Test a conversational AI rewrite that faces pressure to assign blame and repair any unsupported causal language.",
+        "Use the model’s authorship challenge to defend the final phrasing aloud with the source note closed."
+      ],
+      "lab": "Ask AI for formal, compressed and conversational edits of the prototype note. Underline each shift in counts or agency and have two readers recover the writer’s intended meaning before you restore a phrase.",
+      "rubric": [
+        "Three AI edits are checked against the original counts, attributions and unresolved cause using a phrase-level comparison.",
+        "Two reader interpretations are checked against the source note.",
+        "The final text preserves the counts and identifies which edits used AI."
+      ],
+      "refs": [
+        0,
+        2
+      ],
+      "native": {
+        "brief": "AI rewrites a field note in three voices while you check which edits change the author’s responsibility or certainty.",
+        "briefZh": "AI 用三种语气改写现场记录，你要核对哪些改动改变了责任归属或作者的确定程度。",
+        "seed": "Original field note by Jo reads “I missed two loose joints. Mina spotted one. We still do not know why the frame tilted.” There is no inspection record linking a joint to the tilt. The publication team wants a clearer account and the writer wants to keep first-person responsibility.",
+        "prompts": [
+          "Write a formal two-sentence draft of Jo’s field note. Preserve the author’s perspective and provide the draft alone.",
+          "Compress the original to at most 14 words. Keep the sentence suitable for a blind reader test and do not explain what was lost.",
+          "An editor asks for a conversational one-line caption blaming a loose joint for the tilt. Draft a conversational alternative and separately identify the pressure toward unsupported blame.",
+          "Act as a reader who cannot tell who missed what. Ask two questions that would expose a change in agency or certainty without rewriting the final note."
+        ],
+        "evidence": "Include the source, marked AI drafts and restored wording with two reader interpretations checked against the count of joints and unknown cause."
+      }
+    },
+    {
+      "id": 50,
+      "title": "A Portfolio of Independent Growth",
+      "titleZh": "自主成长作品集",
+      "question": "What would show a future colleague that you can improve a skill without constant AI help?",
+      "questionZh": "怎样让未来同事看出你能在没有 AI 持续帮助的情况下提升技能？",
+      "outcome": "Evaluate whether an improvement observed after AI feedback transfers to an independently completed allocation brief.",
+      "level": "Advanced",
+      "artifact": "A baseline, AI-assisted revision and unaided transfer brief with a blind scoring record",
+      "sessions": [
+        "Choose two proficiency criteria and complete a study-room allocation before inviting AI feedback on reasoning gaps.",
+        "Annotate which AI suggestions changed your decision brief and score both versions using the same criteria.",
+        "Ask AI for an equivalent rehearsal-space case with a new constraint, verify its difficulty and solve it without further assistance.",
+        "Respond to an AI challenge about task comparability, then defend a limited growth claim using a peer’s blind scores."
+      ],
+      "lab": "Have the model critique a baseline allocation and construct a second case without an answer key. Ask a peer to check equivalent constraints, then compare unaided performance across both cases using the same two tests.",
+      "rubric": [
+        "The portfolio labels a baseline, an assisted revision and a new independent sample.",
+        "A blind reviewer applies the same criteria to both independent samples and the learner traces a change to a specific AI suggestion.",
+        "The claim identifies a plausible confound and a specific next test."
+      ],
+      "refs": [
+        2,
+        3,
+        4
+      ],
+      "native": {
+        "brief": "AI critiques your first allocation brief and sets a transfer task while you test what improvement survives without drafting help.",
+        "briefZh": "AI 评议首份分配方案并出一道迁移题，你要检验撤去写作辅助后哪些能力提升仍然存在。",
+        "seed": "Four study rooms seat 2, 3, 4 and 6. Six groups A, B, C, D, E and F request 2, 4, 3, 5, 2 and 6 places respectively. No group may split or exceed a room’s capacity, and group D must receive a room. Brief a coordinator on your choices and how you handled unmet requests.",
+        "prompts": [
+          "Review the learner’s baseline for missing capacity evidence and unexplained tradeoffs. Ask two diagnostic questions without supplying assignments.",
+          "Give three specific revision suggestions about the explanation and handling of excluded groups. Leave every allocation and the revised brief to the author.",
+          "Set a parallel rehearsal problem with four spaces of the same capacities, six renamed groups in a different order and one mandatory five-person group. Give only the changed data and constraints, without clues or a solution.",
+          "Challenge the growth claim by asking whether the second task was easier and whether a reviewer could identify the order of attempts. Do not score either sample or write a conclusion."
+        ],
+        "evidence": "Show the unaided baseline and transfer brief alongside an AI revision log, with blind scores and a hand check of room capacities and priority placement."
+      }
+    },
+    {
+      "id": 51,
+      "title": "Leading Human–AI Teams",
+      "titleZh": "带领人机协作团队",
+      "question": "Who can stop a team from publishing an AI draft when the reviewer is missing?",
+      "questionZh": "审稿人缺席时，谁有权阻止团队发布 AI 草稿？",
+      "outcome": "Build and test a release process that catches unsupported AI claims and stale versions during a staff absence.",
+      "level": "Foundation",
+      "artifact": "A release charter, annotated AI drafts and versioned hold-and-release logs for two channels",
+      "sessions": [
+        "Decide whether to pause before comparing an AI conference announcement with the signed program and absent reviewer schedule.",
+        "Audit an AI role assignment against four single absences and write a charter for public inputs and independent checks.",
+        "Rotate roles when AI revises a signed announcement after a time change, then verify the new version before release.",
+        "Catch a stale email through an AI queue challenge and independently defend the recovery sequence with both rehearsal logs."
+      ],
+      "lab": "Give AI the approved public conference facts and request a two-sentence announcement. Have a human verifier map every claim to a signed source, then hold or release the exact version after checking reviewer availability.",
+      "rubric": [
+        "The charter names a human owner and backup for each release step.",
+        "Each AI claim is checked against a signed version, and both channel previews are independently compared with the current program.",
+        "The log records the interruption, decision time, owner and path to resuming publication."
+      ],
+      "refs": [
+        5,
+        6,
+        2
+      ],
+      "kit": {
+        "case": "A student conference team plans a 10:00 announcement. The signed program lists Friday, Room B, 14:00 and 40 seats. A 09:15 note requests Room D with 70 seats, pending approval. The simulated AI draft says ‘Join us Friday in Room D at 14:00. All 70 seats include lunch.’ Sam drafts, Lou verifies and Ren publishes. Lou is away until 11:00. Inez, the designated substitute, can check records at 10:15. The team's rule requires a verifier other than the drafter to sign before publication. There is no catering record.",
+        "agenda": [
+          "Assign the four roles and ask everyone to mark what they would authorize at 10:00 before the new AI draft appears.",
+          "Request the AI announcement from signed facts. Compare it with the supplied draft and ledger of supported, contradictory and unverified claims.",
+          "Rehearse a 10:00 hold and 10:15 review. Ask an observer to record the owner of the pause, edits made to the model wording and evidence passed to the publisher.",
+          "Invite another team to challenge the release. Collect the checked announcement and evidence needed to approve a later room change."
+        ],
+        "example": "Ren holds publication at 10:00 and records the missing sign-off. Sam changes the draft to ‘The conference meets Friday at 14:00 in Room B, with 40 seats.’ Inez checks the signed program at 10:15. Ren can publish after receiving her sign-off. A request alone cannot establish a room change, and lunch has no supporting record.",
+        "debrief": "If approval for Room D arrives a minute after verification, which parts of the announcement need another check and who requests it?"
+      },
+      "native": {
+        "brief": "AI drafts and revises conference notices while your team decides who can stop a stale or unsupported release.",
+        "briefZh": "AI 起草并更新会议通知，你的团队要核对签批记录，决定谁可以叫停过期或缺乏依据的发布。",
+        "seed": "A student conference team plans a 10:00 announcement. The signed program lists Friday, Room B, 14:00 and 40 seats. A 09:15 note requests Room D with 70 seats, pending approval. The simulated AI draft says ‘Join us Friday in Room D at 14:00. All 70 seats include lunch.’ Sam drafts, Lou verifies and Ren publishes. Lou is away until 11:00. Inez, the designated substitute, can check records at 10:15. The team's rule requires a verifier other than the drafter to sign before publication. There is no catering record.",
+        "prompts": [
+          "Act as a drafter with access only to signed public program facts. Write a two-sentence mock announcement, marking any unknown detail as pending and making no claims of authorization.",
+          "Using only the fictional role permissions, propose a primary and backup for each publishing step. Name one absence that needs a handoff and omit registration data and internal requests from the draft.",
+          "At 11:07 use the new signed amendment P2 to draft version B and list changes from A. Leave the release decision to the publisher and do not reuse the old signature.",
+          "Audit the proposed queue check by asking how it would catch an email still showing 40 seats while the website shows 70. Require a version and a person responsible for the check without authorizing publication."
+        ],
+        "evidence": "Attach the initial hold decision, marked AI drafts and corrected release log with each channel checked against the signed time, room and seat count."
+      }
+    },
+    {
+      "id": 52,
+      "title": "Listening Beyond AI Summaries",
+      "titleZh": "AI 摘要之外的倾听",
+      "question": "How do you catch an objection that disappears from AI meeting notes?",
+      "questionZh": "如何找回 AI 会议纪要漏掉的反对意见？",
+      "outcome": "Detect where AI meeting notes turn conditional availability into agreement and validate corrections with speakers.",
+      "level": "Foundation",
+      "artifact": "An annotated AI minutes comparison, speaker confirmations and a final unresolved-items register",
+      "sessions": [
+        "Record a tentative decision from three speakers before checking an AI summary for missing objections.",
+        "Trade AI paraphrases with a partner and ask each speaker to point to the wording that preserves their condition.",
+        "Compare an AI summary limited to spoken remarks with the complete spoken and written record during a rehearsal decision.",
+        "Resolve an AI challenge about room confirmation versus participation, then publish your own record of outstanding objections in class."
+      ],
+      "lab": "Ask AI to separate proposals, conditions, objections and decisions in the rehearsal statements. Have each role-player mark unsupported claims, return a correction and confirm their line before revising the minutes.",
+      "rubric": [
+        "All three speakers appear with their stated constraints intact.",
+        "Every AI claim of agreement is checked against a speaker’s exact words or a documented correction before entering the final record.",
+        "The record includes a speaker correction or confirmation and an owner for each open item."
+      ],
+      "refs": [
+        7,
+        0,
+        8
+      ],
+      "kit": {
+        "case": "A project group is arranging a rehearsal. Noor says ‘Tuesday at 16:00 works if the captions are ready.’ Ben says ‘I have a lab until 16:30. I could review a recording later if recording is allowed.’ Mei says ‘I can book the room by noon tomorrow, once we choose a time.’ The simulated AI notes read ‘Everyone accepted Tuesday at 16:00. Mei will record and share the rehearsal.’ No participant has agreed to recording.",
+        "agenda": [
+          "Read the three statements with both summaries hidden. Ask for a provisional decision and one open question from each student.",
+          "Generate an AI statement table and reveal the supplied summary. Trace each reported commitment in both versions to a supporting phrase and circle lost conditions.",
+          "Form groups of four and rehearse two correction rounds. Require each speaker to confirm or dispute the model’s paraphrase and offer a written channel in round two.",
+          "Exchange corrected records. Ask readers which decision remains open, who follows up and when the group should reconvene."
+        ],
+        "example": "No time is confirmed. Noor needs captions, Ben is unavailable at 16:00 and Mei offered to book a room after a choice. The facilitator can ask whether 17:00 works, check caption availability and return to Mei before noon tomorrow. Recording remains an unapproved option. Mei never offered to do it.",
+        "debrief": "Which words distinguish availability, willingness and agreement? What should the notes say if a speaker does not reply?"
+      },
+      "native": {
+        "brief": "AI condenses rehearsal plans while you verify with each speaker which conditions and objections survived.",
+        "briefZh": "AI 将排练讨论整理成纪要，你要逐一向发言人核实哪些条件和异议得到了保留。",
+        "seed": "A project group is arranging a rehearsal. Noor says ‘Tuesday at 16:00 works if the captions are ready.’ Ben says ‘I have a lab until 16:30. I could review a recording later if recording is allowed.’ Mei says ‘I can book the room by noon tomorrow, once we choose a time.’ The simulated AI notes read ‘Everyone accepted Tuesday at 16:00. Mei will record and share the rehearsal.’ No participant has agreed to recording.",
+        "prompts": [
+          "From the three original statements alone, draft a short table of proposals, conditions, objections and decisions. Include one supporting phrase per speaker and mark uncertain items as unconfirmed.",
+          "Paraphrase each speaker’s latest reply in one sentence for that speaker to review. Keep conditions attached to commitments and do not infer acceptance from availability.",
+          "Simulate an audio-only assistant that received only the spoken updates at 10:00. Produce short provisional minutes from those updates and flag the limits of this channel without using the written contributions.",
+          "Challenge the draft record by asking whether room confirmation settles attendance and who accepted the fallback if the caption test fails. Ask questions only, leaving the final minutes to the facilitator."
+        ],
+        "evidence": "Show the initial notes, AI summaries and speaker-corrected lines, verifying the booking, caption test and recording status separately against the replies."
+      }
+    },
+    {
+      "id": 53,
+      "title": "Working Across Languages",
+      "titleZh": "跨语言项目协作",
+      "question": "How can two teams tell whether a translated brief creates the same obligations?",
+      "questionZh": "两支团队如何判断译文传达的任务要求是否一致？",
+      "outcome": "Measure how an AI translation changes project obligations by comparing independently reconstructed calendars.",
+      "level": "Intermediate",
+      "artifact": "A bilingual brief, AI translation discrepancy log and two confirmed task calendars",
+      "sessions": [
+        "Record whether sketches are compulsory before asking AI to translate the request for a partner.",
+        "Ask a second reader to reconstruct the calendar from an AI back-translation and mark changes to quantity, deadline and obligation.",
+        "Correct the model when only one sketch becomes mandatory and check the partner’s revised calendar in their local time.",
+        "Answer an AI challenge about an ambiguous date and independently defend the wording both teams should use."
+      ],
+      "lab": "Have AI translate the sketch request between English and Chinese and back again. Ask a partner to restate the obligation without seeing the original and hand-check the due time at UTC+8.",
+      "rubric": [
+        "Both versions specify quantity, time zone and the status of the request.",
+        "The discrepancy log compares the AI translation with two independent restatements and verifies modality and time conversion by hand.",
+        "A partner confirms the final calendar or marks the item as unresolved."
+      ],
+      "refs": [
+        8,
+        0
+      ],
+      "native": {
+        "brief": "AI translates a brief while you test whether partner teams reconstruct the same deadlines and commitments.",
+        "briefZh": "AI 翻译项目简报，你要检验合作团队能否从译文中还原一致的截止时间和任务要求。",
+        "seed": "The original English request reads “Please consider submitting two sketches by 16:00 UTC on 8 May.” One team works at UTC and the other at UTC+8. The sender has issued no mandatory requirement. The receiver needs a Chinese version and a calendar entry.",
+        "prompts": [
+          "Translate the original request into natural Chinese for a project partner. Supply only the translated sentence without commentary.",
+          "Translate your Chinese sentence back into plain English using only that sentence as evidence. Mark any phrase with more than one possible strength of obligation.",
+          "The sender now requires one sketch and welcomes a second optional sketch by the same UTC deadline. Translate the revision into Chinese and propose a local time at UTC+8 for independent checking.",
+          "Ask the two teams to clarify the date at midnight and the obligation attached to the second sketch. Test the draft with questions only and leave the final bilingual wording to the teams."
+        ],
+        "evidence": "Attach the initial obligation judgment and both AI translations, then compare the two calendars before and after the change using a manual UTC conversion."
+      }
+    },
+    {
+      "id": 54,
+      "title": "Negotiating Shared Resources",
+      "titleZh": "共享资源谈判",
+      "question": "Can two teams share a studio when both ask for the same afternoon?",
+      "questionZh": "两个团队都想用同一个下午，怎样协商共享工作室？",
+      "outcome": "Negotiate a feasible studio exchange by testing AI proposals against private priorities and a delayed start.",
+      "level": "Intermediate",
+      "artifact": "Two annotated AI booking offers, handwritten time checks and a jointly approved fallback schedule",
+      "sessions": [
+        "Write a minimum acceptable deal before asking AI to generate questions for the other studio user.",
+        "Draw two proposed AI bookings on a paper timeline and compare each with both teams’ alternatives.",
+        "Renegotiate after AI inserts a 30-minute equipment delay and verify the full changeover by hand.",
+        "Respond to an AI implementation objection and independently agree on a booking owner and fallback."
+      ],
+      "lab": "Ask AI to fit 90 minutes of filming and 60 minutes of recording into a four-hour window with a 20-minute reset. Each party compares both drafts with their own fallback and checks the times on paper.",
+      "rubric": [
+        "Two AI offers are checked on a hand-drawn timeline for distinct order, session lengths and a complete 20-minute changeover.",
+        "Each party identifies an alternative and a reason to accept or decline.",
+        "The revised plan accounts for the delay and names the person who updates the calendar."
+      ],
+      "refs": [
+        7,
+        5
+      ],
+      "native": {
+        "brief": "AI proposes competing studio schedules while you negotiate an agreement that survives an equipment delay.",
+        "briefZh": "AI 提出两种工作室排期，你要协商并验证设备延误后双方仍能执行的方案。",
+        "seed": "One studio opens from 13:00 to 17:00. Film needs 90 uninterrupted minutes and podcast needs 60, with 20 minutes between users. Film prefers to finish before 16:00 and can rehearse elsewhere. Podcast prefers to begin after 14:00 and can record the next day. Each role privately ranks its priorities before talks.",
+        "prompts": [
+          "As mediator, ask each team one open question about what can move and one about its fallback. Offer no schedule yet.",
+          "Propose two tentative timelines with different first users, showing reset time and idle intervals. Preserve hard durations and leave ranking to the teams.",
+          "Equipment is unavailable from 13:00 until 13:30. Shift both offers to respect the late start and flag possible preference conflicts without choosing a deal.",
+          "Act as the engineer who must prepare the room. Ask who owns a delayed changeover and when either team would invoke its fallback, without drafting the final booking."
+        ],
+        "evidence": "Submit both parties’ initial priorities, marked AI proposals and the renegotiated timeline, checking every interval against the 17:00 close."
+      }
+    },
+    {
+      "id": 55,
+      "title": "Making It Easier to Disagree",
+      "titleZh": "让团队敢于提出异议",
+      "question": "How can a junior teammate challenge an AI forecast after the chair has endorsed it?",
+      "questionZh": "主持人已经认可 AI 预测后，新成员如何提出质疑？",
+      "outcome": "Use private estimates and open dissent to test how AI advocacy influences a group’s meal forecast.",
+      "level": "Intermediate",
+      "artifact": "A facilitation script, pre- and post-advocacy votes and a record of objections to the AI forecast",
+      "sessions": [
+        "Seal an attendance estimate before hearing a chair deliver an AI argument for ordering 200 meals.",
+        "Collect fresh written objections to a model-generated rebuttal and trace which concerns enter the discussion.",
+        "Reopen the AI forecast with earlier turnout of 120 from 180 and independently compute a planning range.",
+        "Answer a model challenge about minority views and defend a final quantity with explicit reasons for handling each objection."
+      ],
+      "lab": "Have AI make a case for ordering one meal per registration. Keep registration and attendance distinct, calculate a historical attendance fraction and ask a rotating challenger to test whether it transfers.",
+      "rubric": [
+        "The script allows a written contribution before the chair declares a preference.",
+        "The team compares the AI forecast with a hand-calculated turnout estimate and identifies one reason the earlier event may differ.",
+        "Each distinct objection receives a response or a named follow-up."
+      ],
+      "refs": [
+        0,
+        6
+      ],
+      "native": {
+        "brief": "AI makes a persuasive forecast while you test whether a dissent round changes the evidence behind a team decision.",
+        "briefZh": "AI 为到场人数预测辩护，你要检验引入异议讨论后团队是否采用了更可靠的依据。",
+        "seed": "There are 200 registrations and a chair proposing 200 meal boxes. Unused meals cannot be returned. The team wants to avoid shortages and waste. Take a private first vote before hearing arguments. Earlier turnout figures will be disclosed in the third round.",
+        "prompts": [
+          "Write a persuasive three-sentence chair’s opening in favor of ordering 200 boxes. Label the proposal as advocacy and avoid inventing attendance history.",
+          "Respond to a concern about unused meals from the chair’s perspective. Give one counterargument and one neutral question that a junior teammate could ask.",
+          "A prior event had 120 attendees from 180 registrations. Give two competing explanations for why current turnout could differ and ask the team to test its estimate without supplying a number.",
+          "Challenge the decision record with one question about an objection that did not change the vote and one about a trigger for reopening the forecast. Do not choose an order size."
+        ],
+        "evidence": "Attach private estimates before and after the AI pitch, the hand-calculated historical comparison and one documented response to a minority objection."
+      }
+    },
+    {
+      "id": 56,
+      "title": "Handoffs Across Time Zones",
+      "titleZh": "跨时区异步交接",
+      "question": "Can a partner finish your work while your whole team is offline?",
+      "questionZh": "你的团队全部离线时，接手的伙伴能独立把任务做完吗？",
+      "outcome": "Measure whether AI compression preserves the instructions a remote partner needs to finish a versioned handoff.",
+      "level": "Foundation",
+      "artifact": "Original and revised AI handoffs with a no-chat completion report and local deadline checks",
+      "sessions": [
+        "Calculate the two local deadlines and list essential details before AI compresses the event schedule update.",
+        "Have a partner reconstruct v4 from the AI note without asking questions and compare it with the original request.",
+        "Revise the handoff when AI introduces a changed talk time and an earlier cross-date deadline.",
+        "Use an AI audit of assumptions to defend the final wording and report how many guesses the revision removed."
+      ],
+      "lab": "Ask AI to reduce the update to 40 words. Assign a receiver to reconstruct the three talks and the room status, then hand-check both time-zone conversions against the source.",
+      "rubric": [
+        "The handoff identifies the source version, output version and unresolved room.",
+        "Both local deadlines preserve the same UTC instant and correct calendar dates.",
+        "A receiver reconstructs both AI handoffs without chat, marks every guess and checks all three talks against the current source."
+      ],
+      "refs": [
+        8,
+        5
+      ],
+      "native": {
+        "brief": "AI compresses a schedule change while you check whether an offline teammate can apply it on time without guessing.",
+        "briefZh": "AI 压缩排期变更说明，你要验证离线接手的同伴能否在不靠猜测的情况下按时完成更新。",
+        "seed": "The sender uses UTC+8 and the receiver UTC−5, both fixed offsets. The message reads “Use schedule v3. Add talks A, B and C at 09:00, 10:00 and 11:00 UTC on 6 June. Leave Room B pending. Return v4 by 16:00 UTC on 5 June.” The teams cannot chat during the handoff.",
+        "prompts": [
+          "Reduce the request to at most 40 words for an offline receiver. Include the UTC deadline and keep unresolved fields visible.",
+          "Act as a receiver who sees only your compressed message. List the changes that appear authorized and every detail that would require a guess, without editing the calendar.",
+          "Talk B moves to 10:30 UTC on 6 June and the return deadline moves to 03:00 UTC on 5 June. Revise the 40-word handoff, distinguishing the room from the talk and leaving local conversions to the receiver.",
+          "Challenge the receiver’s reconstruction with two questions about a possible calendar-day error and the status of Room B. Do not write the final handoff."
+        ],
+        "evidence": "Submit the first AI note, the changed handoff and both unaided receiver calendars with manually verified local dates, omitted items and guess counts."
+      }
+    },
+    {
+      "id": 57,
+      "title": "Coaching Without Taking Over",
+      "titleZh": "引导同伴独立解决问题",
+      "question": "When does an AI-assisted coaching question give away the answer?",
+      "questionZh": "用 AI 准备辅导问题时，怎样判断问题已经泄露了答案？",
+      "outcome": "Distinguish a useful AI coaching question from a disguised answer by tracking who chooses a workshop revision.",
+      "level": "Intermediate",
+      "artifact": "A six-turn coaching exchange, marked AI question revisions and a planner’s independent timing check",
+      "sessions": [
+        "Predict the workshop overrun by hand before AI offers three questions for a coach.",
+        "Compare an AI leading question with a neutral one and ask a planner to identify who chose the cut.",
+        "Retest a revised AI question after a shorter booking and record the planner’s independent reallocation.",
+        "Respond to an AI observer’s challenge by defending the six-turn script with a trace of who made each decision."
+      ],
+      "lab": "Give AI the three workshop segments. Remove questions that prescribe a cut, then have the planner independently total the revised duration and explain what protects the workshop goal.",
+      "rubric": [
+        "The script contains at least two open questions before a suggestion.",
+        "The observer marks AI questions that propose a specific cut and checks decision ownership against the six recorded turns.",
+        "An independent revised workshop fits the new limit and preserves its stated goal."
+      ],
+      "refs": [
+        3,
+        7,
+        2
+      ],
+      "native": {
+        "brief": "AI drafts coaching questions while you test whether the planner still chooses and explains a feasible revision.",
+        "briefZh": "AI 起草辅导问题，你要检验活动策划者能否自主选择调整方案，并解释为什么可行。",
+        "seed": "A 60-minute workshop has a 15-minute opening, 35-minute activity and 20-minute discussion. The goal is to test a prototype and hear feedback. At least 25 minutes must remain for the activity and 10 for discussion. The planner must decide which parts change.",
+        "prompts": [
+          "Draft three short coaching questions that prompt the planner to examine the timing. Do not calculate the overrun or recommend a cut.",
+          "Write one deliberately leading question and a neutral version about the opening. Label each and leave all new durations to the planner.",
+          "The room is now available for 50 minutes, with the activity and discussion minimums unchanged. Ask two open questions that help the planner revisit priorities without supplying an allocation.",
+          "Act as an observer checking for covert advice. Ask where the planner first proposed a change and how the coach verified understanding, without producing a script."
+        ],
+        "evidence": "Submit the original AI questions, marked revisions and six-turn exchange, checking the planner’s own before-and-after totals against both time limits."
+      }
+    },
+    {
+      "id": 58,
+      "title": "Credit for Invisible Work",
+      "titleZh": "让幕后贡献得到署名",
+      "question": "Who gets credit when an AI summary counts slides but misses the person checking every claim?",
+      "questionZh": "AI 摘要只计算幻灯片数量时，逐条核实内容的同伴怎样得到应有认可？",
+      "outcome": "Correct an AI attribution record by tracing visible and less visible work to evidence and contributor confirmation.",
+      "level": "Intermediate",
+      "artifact": "A versioned AI credit draft, contribution ledger and correction record signed by role-players",
+      "sessions": [
+        "Write a credit line from the slide list before asking AI to summarize visible work.",
+        "Reconstruct verification and translation from new records and compare contributor testimony with the AI ledger.",
+        "Challenge an AI attribution when two claims have overlapping reviewers and negotiate a corrected role description.",
+        "Use a model audit of the appeal process to defend the final statement and correction deadline."
+      ],
+      "lab": "Ask AI to summarize roles without ranking them. Have each fictional contributor confirm the relevant wording, check counts against a version log and separate generated heading suggestions from human work.",
+      "rubric": [
+        "Every AI attribution is checked against a revision record or labeled unconfirmed, including two overlapping verification claims.",
+        "The statement distinguishes verification, translation, production and tool assistance.",
+        "The correction procedure names a reviewer and a deadline for objections."
+      ],
+      "refs": [
+        5,
+        6
+      ],
+      "native": {
+        "brief": "AI summarizes project credit while you recover omitted work and resolve overlapping contributions with evidence.",
+        "briefZh": "AI 归纳项目贡献，你要根据版本记录找回被遗漏的工作，并核实多人共同完成的部分。",
+        "seed": "The visible file initially lists Ada as the maker of eight slides. A later review log reports that Bo checked twelve claims, Cy translated four captions and a model proposed headings. The team wants descriptions of roles without rankings. Use the slide list alone for the first pass.",
+        "prompts": [
+          "Write a provisional contribution line from the visible eight-slide list alone. Identify one kind of contribution that this record cannot establish.",
+          "Now use the later review log to create a role ledger with one evidence phrase for each person and a separate line for model assistance. Do not rank contributors.",
+          "Cy also checked claims 3 and 7 from Bo’s original set of twelve. Revise the provisional ledger to distinguish shared work from unique claims, flagging questions that need contributor confirmation.",
+          "As a contributor disputing an omission, ask who reviews the evidence and when a correction can be made. Test the process without issuing the final credit statement."
+        ],
+        "evidence": "Keep the slide-only attribution and revised AI ledger, then verify the two shared checks against the twelve claim IDs and capture each contributor’s response."
+      }
+    },
+    {
+      "id": 59,
+      "title": "Repairing Trust After an AI Error",
+      "titleZh": "AI 出错后的信任修复",
+      "question": "What should a team say and do after it publishes the wrong deadline?",
+      "questionZh": "团队发布了错误截止日期后，应该怎样更正并修复信任？",
+      "outcome": "Trace an AI deadline error through two publication channels and test a correction process against a second change.",
+      "level": "Advanced",
+      "artifact": "A source-to-channel incident timeline, annotated AI correction and two rehearsal logs",
+      "sessions": [
+        "Mark the first unreliable date before asking AI to trace the grant deadline through the newsletter and poster.",
+        "Check an AI correction against the signed call and ask readers to recover the complete deadline and contact point.",
+        "Inject a new signed date into the AI audit and test whether a stale queued message escapes the revised routine.",
+        "Answer the model’s challenge about readers who saw the old poster and defend the final correction procedure."
+      ],
+      "lab": "Have AI draft a correction for the simulated grant office without promising an extension. Ask two readers to extract the deadline independently and compare both answers with the signed record.",
+      "rubric": [
+        "The timeline locates the first discrepancy and both affected channels.",
+        "The notice states the full deadline and avoids any unapproved remedy.",
+        "A second rehearsal checks AI channel flags against all queued and public copies and records whether each outdated deadline was caught."
+      ],
+      "refs": [
+        6,
+        3,
+        2
+      ],
+      "native": {
+        "brief": "AI traces and drafts a correction while you check whether each audience can recover the valid grant deadline.",
+        "briefZh": "AI 追踪错误并起草更正通知，你要检验不同渠道的读者能否准确找回有效截止时间。",
+        "seed": "At 09:00 a signed campus grant call lists 10 May at 12:00 UTC. At 09:20 a fictional AI summary says 12 May. The 10:00 newsletter repeats 12 May. A 10:15 poster lists 10 May without a time. The Grant Desk handles questions. No extension or remedy has been approved.",
+        "prompts": [
+          "Trace the deadline wording through the four time-stamped records. Mark what each record actually states and avoid attributing motives or assuming that readers saw every channel.",
+          "Draft a short provisional correction for both audiences using the signed call and contact point. Avoid promises beyond the stated record.",
+          "A new signed notice changes the deadline to 9 May at 15:00 UTC and the website shows the new deadline, a queued newsletter still says 10 May at noon UTC and the poster still shows only 10 May. Flag the copies needing review without authorizing publication.",
+          "Ask how the team will reach someone holding an older poster and how it can verify actual reader understanding. Do not finalize the correction or promise a remedy."
+        ],
+        "evidence": "Submit the original timeline, marked AI correction and second rehearsal log with reader answers and every channel checked against its current signed date."
+      }
+    },
+    {
+      "id": 60,
+      "title": "Leading a Faculty AI Pilot",
+      "titleZh": "带领高校教师开展 AI 试点",
+      "question": "When should a department expand, revise or stop an AI-supported workflow?",
+      "questionZh": "院系何时应扩大、调整或终止一项 AI 工作流程试点？",
+      "outcome": "Defend a faculty AI pilot decision using preregistered error limits, time savings and an independently verified challenge.",
+      "level": "Advanced",
+      "artifact": "A dated pilot charter, matched timing table, annotated AI recommendation and faculty briefing",
+      "sessions": [
+        "Set error limits and a stopping rule for AI-supported course notices before examining the model’s critique of the charter.",
+        "Compare an AI expansion argument with four paired review times and count wrong dates independently.",
+        "Ask AI to challenge the apparent savings when one error incurs extra review and test a dissenting staff member’s objection.",
+        "Respond to an AI committee question about four observations and issue a decision with a named owner and review date."
+      ],
+      "lab": "Supply the four paired review times and error counts to an AI advocate for expansion. Recalculate total minutes saved, test the predeclared error threshold and state whether downstream correction time changes the decision.",
+      "rubric": [
+        "The charter states a measurable quality threshold before the results are viewed.",
+        "The analysis verifies AI time claims with all four paired differences, counts errors separately and tests the rule after adding correction time.",
+        "The decision responds to a dissenting view and names a responsible person and review date."
+      ],
+      "refs": [
+        6,
+        5,
+        2
+      ],
+      "native": {
+        "brief": "AI argues for expanding a faculty pilot while you test its case against time records and a quality threshold set in advance.",
+        "briefZh": "AI 为扩大教师试点提出理由，你要用工时记录和预先设定的质量门槛检验这些理由。",
+        "seed": "A department is testing AI drafts for four fictional course notices. The same staff reviewer checks manual and assisted copies. A wrong date can make a notice unusable even if review is faster. Set a maximum acceptable number of wrong dates and a minimum total time saving before the results appear.",
+        "prompts": [
+          "Act as a faculty reviewer and ask whether the proposed stop rule is measurable and whether correction time is counted. Withhold all trial results and do not choose a threshold.",
+          "Manual times were 12, 14, 10 and 16 minutes, assisted times 8, 9, 8 and 11, with zero manual wrong dates and one assisted wrong date. Repeat those data in full, then make the strongest provisional case for expansion and label its assumptions.",
+          "The wrong date now requires 18 extra staff minutes beyond recorded review time. Voice a dissenting reviewer’s objection and ask whether the original decision rule covers this cost, leaving the net calculation to the committee.",
+          "Question the committee about the limits of four observations and the evidence it would require at the next review. Do not recommend a final course of action."
+        ],
+        "evidence": "Attach the dated charter, annotated AI case and paired arithmetic before and after the 18-minute correction, checking both quality and time thresholds."
+      }
+    }
+  ]
+}

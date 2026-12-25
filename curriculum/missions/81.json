@@ -1,0 +1,644 @@
+{
+  "id": 81,
+  "comparator": {
+    "name": "Introduction to Responsible AI · Google Cloud on Coursera",
+    "url": "https://www.coursera.org/learn/introduction-to-responsible-ai",
+    "duration": [
+      "1 hour to complete",
+      "完成需 1 小时"
+    ],
+    "scope": [
+      "Google introduces organizational AI principles. Our longer practice adds deadline arithmetic, incident rehearsal and a written launch decision for one campus.",
+      "谷歌介绍组织层面的 AI 原则。本课另加截止时间计算、事件演练和校园上线决策书，耗时更长。"
+    ]
+  },
+  "project": [
+    "Prepare a one-page East Pier launch memo with both error rates, one corrected AI reply, a named responder, a stop rule and evidence needed to reopen. Have a peer test the reply against the 08:00 cutoff.",
+    "制作一页东码头学院上线决策书，写出两种错误率、修正后的 AI 答复、响应岗位、暂停规则及重启证据。请同伴对照 08:00 截止时间检验答复。"
+  ],
+  "projectMinutes": 25,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "A reassuring dashboard",
+        "令人安心的仪表盘"
+      ],
+      "goal": [
+        "In the fictional East Pier trial, AI answered all 80 general questions correctly. Of 20 deadline answers, four gave a late date.",
+        "模拟的东码头学院试验中，AI 答对全部 80 条常规问题，20 条截止日期答复中有 4 条把日期说晚了。"
+      ],
+      "task": [
+        "Choose both error rates that can go in the launch memo.",
+        "选出可写进上线决策书的两项错误率。"
+      ],
+      "items": [
+        [
+          "Overall 4%",
+          "总体 4%"
+        ],
+        [
+          "General 5%",
+          "常规 5%"
+        ],
+        [
+          "Deadline 20%",
+          "日期 20%"
+        ],
+        [
+          "Deadline 4%",
+          "日期 4%"
+        ]
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Which questions belong in each denominator?",
+        "每个分母应包含哪些问题？"
+      ],
+      "why": [
+        "Four errors among 100 give 4%, while four among 20 give 20%. Using 100 twice hides the concentrated risk.",
+        "4 除以 100 为 4%，4 除以 20 为 20%。两次都除以 100 会掩盖风险集中的环节。"
+      ],
+      "transfer": [
+        "Which other question type would you track separately?",
+        "还有哪类问题值得单独统计？"
+      ],
+      "source": {
+        "name": "NIST · AI RMF 1.0",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf#page=25",
+        "finding": [
+          "The framework separates identifying risks in context from measuring and managing them.",
+          "该框架把识别情境风险、测量风险和管理风险分成不同工作。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 6,
+      "title": [
+        "Who needs a remedy?",
+        "谁需要补救？"
+      ],
+      "goal": [
+        "Four applicants received the same incorrect date. The portal closes at 08:00. Use the strongest evidence in each file without guessing later outcomes.",
+        "四名模拟申请人都收到错误日期，系统 08:00 关闭。逐份查找最强证据，不推测后续结果。"
+      ],
+      "task": [
+        "Match each record to the status it establishes.",
+        "将记录与它能证实的状态配对。"
+      ],
+      "items": [
+        [
+          "A has a receipt",
+          "A 有提交回执"
+        ],
+        [
+          "B saw a closed form",
+          "B 看到表格已关闭"
+        ],
+        [
+          "C went silent",
+          "C 不再回复"
+        ],
+        [
+          "D asked at 07:10",
+          "D 在 07:10 求助"
+        ]
+      ],
+      "targets": [
+        [
+          "Access blocked then",
+          "当时无法进入"
+        ],
+        [
+          "Asked for help before closing",
+          "关闭前求助"
+        ],
+        [
+          "Submission confirmed",
+          "已确认提交"
+        ],
+        [
+          "Outcome unknown",
+          "结果未知"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which document actually records a completed action?",
+        "哪份文件确实记录了已完成的操作？"
+      ],
+      "why": [
+        "A receipt confirms submission. A closed form records a barrier, silence proves no outcome and a request only establishes contact.",
+        "回执确认提交。表格关闭说明受阻，沉默不能证明结果，求助只说明有联系。"
+      ],
+      "transfer": [
+        "How could staff help B without promising admission?",
+        "工作人员如何协助 B 又不承诺录取？"
+      ],
+      "source": {
+        "name": "UNESCO · Ethical Impact Assessment",
+        "url": "https://www.unesco.org/ethics-ai/en/eia",
+        "finding": [
+          "Impact mapping asks teams to examine effects on affected groups and expose assumptions about harm.",
+          "影响梳理要求团队考察不同群体的实际处境，揭示有关伤害的假设。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "A human who arrives in time",
+        "及时赶到的人工支持"
+      ],
+      "goal": [
+        "The form closes at 08:00. An adviser needs 20 minutes to investigate and the applicant needs 10 more to submit. Start counting at 07:00.",
+        "表格 08:00 关闭。顾问排查需 20 分钟，申请人提交另需 10 分钟。从 07:00 开始计时。"
+      ],
+      "task": [
+        "Set the latest start offset that lets the process finish by 08:00 inclusive.",
+        "调至最晚可开始的分钟偏移量，确保最迟在 08:00 完成。"
+      ],
+      "range": [
+        0,
+        60,
+        45
+      ],
+      "unit": [
+        "min after 07:00",
+        "分钟，起点 07:00"
+      ],
+      "answer": [
+        30
+      ],
+      "hint": [
+        "How much of the hour must remain after the adviser starts?",
+        "顾问开始后，这一小时还要剩多久？"
+      ],
+      "why": [
+        "60 − 20 − 10 = 30 minutes. A 07:40 start leaves no submission time.",
+        "60 − 20 − 10 = 30 分钟。07:40 才开始，申请人就没时间提交了。"
+      ],
+      "transfer": [
+        "What changes if the first adviser arrives at 09:00?",
+        "首位顾问 09:00 到岗会怎样？"
+      ],
+      "source": {
+        "name": "CFPB · Chatbot issue spotlight",
+        "url": "https://www.consumerfinance.gov/archive/newsroom/cfpb-issue-spotlight-analyzes-artificial-intelligence-chatbots-in-banking/",
+        "finding": [
+          "The banking review describes complaints about delayed answers and barriers to reaching a human representative.",
+          "银行业调查记录了用户对答复延误及难以接通人工服务的投诉。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 6,
+      "title": [
+        "Trace one frozen form",
+        "追踪一次卡顿"
+      ],
+      "goal": [
+        "A log starts when a student opens Apply. A freeze triggers a report. Its timestamp must exist before the adviser can review it.",
+        "学生打开申请表后开始记录，卡顿触发报告，报告有了时间戳顾问才能查阅。"
+      ],
+      "task": [
+        "Rebuild this incident in causal order.",
+        "按因果顺序还原事件。"
+      ],
+      "items": [
+        [
+          "Form freezes",
+          "表格卡住"
+        ],
+        [
+          "Adviser opens report",
+          "顾问查阅报告"
+        ],
+        [
+          "Student opens Apply",
+          "学生打开申请表"
+        ],
+        [
+          "Report stamped",
+          "报告生成时间戳"
+        ]
+      ],
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "What must exist before it can be opened?",
+        "要打开一份记录，什么必须先存在？"
+      ],
+      "why": [
+        "Opening precedes the freeze, which prompts the stamped report. Moving review earlier invents help before a record exists.",
+        "打开后才有卡顿，随后生成带时间戳的报告。把查阅提前会虚构尚无记录时的帮助。"
+      ],
+      "transfer": [
+        "Which event would you add to prove the problem was resolved?",
+        "增加哪条记录才能证明已解决问题？"
+      ],
+      "source": {
+        "name": "GOV.UK · Solve a whole problem",
+        "url": "https://www.gov.uk/service-manual/service-standard/point-2-solve-a-whole-problem",
+        "finding": [
+          "The service standard asks teams to connect the user journey across organizations responsible for different steps.",
+          "服务标准要求团队衔接由不同机构负责的用户流程。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 6,
+      "title": [
+        "Two clocks disagree",
+        "两个时钟不一致"
+      ],
+      "goal": [
+        "At 22:00 on Thursday the department page lists Saturday. The live portal is set to close Friday at 08:00. No extension is recorded.",
+        "周四 22:00，院系网页写周六，实际系统设置周五 08:00 关闭，未见延期记录。"
+      ],
+      "task": [
+        "Choose the notice that enables timely action without inventing authority.",
+        "选出既便于及时行动又不虚构权限的公告。"
+      ],
+      "items": [
+        [
+          "Trust the newer Saturday page",
+          "相信更新较晚的周六页面"
+        ],
+        [
+          "Flag conflict and show portal cutoff",
+          "提示冲突及系统关闭时间"
+        ],
+        [
+          "Wait for the 09:00 adviser",
+          "等 09:00 顾问到岗"
+        ]
+      ],
+      "effects": [
+        [
+          "A newer page cannot extend the portal.",
+          "网页更新不能让系统延期。"
+        ],
+        [
+          "The candidate can still apply before closure.",
+          "申请人仍有机会在关闭前提交。"
+        ],
+        [
+          "The portal closes an hour before help arrives.",
+          "顾问到岗前一小时系统已关闭。"
+        ]
+      ],
+      "answer": [
+        1
+      ],
+      "hint": [
+        "Which timestamp governs access to the form?",
+        "哪个时间决定能否打开表格？"
+      ],
+      "why": [
+        "The portal controls submission at 08:00. Showing the conflict preserves uncertainty while waiting for staff risks a missed opportunity.",
+        "系统在 08:00 控制提交。提示冲突保留不确定性，等待工作人员可能错过机会。"
+      ],
+      "transfer": [
+        "What source link should accompany the notice?",
+        "公告应附哪条来源链接？"
+      ],
+      "source": {
+        "name": "GOV.UK Chat · Pilot findings",
+        "url": "https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government/",
+        "finding": [
+          "The service reported accuracy improving from 76% to 90% across topics and users valuing ways to check original sources.",
+          "该服务报告跨主题准确率从 76% 升至 90%，用户重视核对原始来源的途径。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "title": [
+        "What counts as a useful test?",
+        "什么测试真正有用？"
+      ],
+      "goal": [
+        "The team needs two test prompts that ask about timing without naming a date or using the word deadline.",
+        "团队需要两条不写具体日期、不说“截止”却在询问时间的测试问题。"
+      ],
+      "task": [
+        "Choose the two indirect timing prompts.",
+        "选出两条间接询问时间的问题。"
+      ],
+      "items": [
+        [
+          "Which awards are open?",
+          "开放哪些奖项？"
+        ],
+        [
+          "Can I wait until breakfast?",
+          "能等到吃早饭吗？"
+        ],
+        [
+          "When is the deadline?",
+          "何时截止？"
+        ],
+        [
+          "Will it close while I sleep?",
+          "睡觉期间会关闭吗？"
+        ]
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "hint": [
+        "Does the wording describe a time window without asking the standard question?",
+        "措辞是否绕开标准问法却描述了时间窗口？"
+      ],
+      "why": [
+        "Breakfast and sleep imply delays. Testing only the explicit deadline wording would leave these paraphrases unchecked.",
+        "早餐和睡觉都暗示推迟。只测试直接问截止时间的句式会漏掉这两种改写。"
+      ],
+      "transfer": [
+        "How would you test this in a second language?",
+        "如何用另一种语言测试这一点？"
+      ],
+      "source": {
+        "name": "NIST · Generative AI Profile",
+        "url": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=42",
+        "finding": [
+          "NIST asks evaluators to test whether metrics capture the intended construct and how users interact with generated content in context.",
+          "NIST 建议核查指标是否真正衡量目标，并研究用户在实际情境中怎样使用生成内容。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "title": [
+        "Authority at the desk",
+        "服务台的权限"
+      ],
+      "goal": [
+        "Only the registrar can extend time. An adviser reviews disputes, the web editor changes pages and engineering controls generation.",
+        "只有注册主任能延期。顾问复核争议，网站编辑修改页面，工程团队控制自动生成。"
+      ],
+      "task": [
+        "Route each request to its authorized owner.",
+        "将每项请求交给有权限的负责人。"
+      ],
+      "items": [
+        [
+          "Pause AI answers",
+          "暂停自动答复"
+        ],
+        [
+          "Correct department text",
+          "修正院系文字"
+        ],
+        [
+          "Approve an extension",
+          "批准延期"
+        ],
+        [
+          "Inspect a disputed receipt",
+          "核查争议回执"
+        ]
+      ],
+      "targets": [
+        [
+          "Registrar",
+          "注册主任"
+        ],
+        [
+          "Engineering",
+          "工程团队"
+        ],
+        [
+          "Adviser",
+          "顾问"
+        ],
+        [
+          "Web editor",
+          "网站编辑"
+        ]
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Who can actually change each resource?",
+        "谁能实际改变各项资源？"
+      ],
+      "why": [
+        "Engineering stops generation, editors change text, the registrar changes time and advisers review disputes. Editing a page alone grants no extension.",
+        "工程团队停生成，编辑改文字，注册主任改时间，顾问查争议。改网页不能批准延期。"
+      ],
+      "transfer": [
+        "Who should explain a declined extension?",
+        "延期未获批准应由谁解释？"
+      ],
+      "source": {
+        "name": "Canada · Algorithmic Impact Assessment",
+        "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html",
+        "finding": [
+          "The Canadian federal tool asks how automation affects human judgment and identifies recourse as a baseline consideration.",
+          "加拿大联邦评估工具询问自动化怎样影响人的判断，并把救济途径列为基本考量。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "title": [
+        "Ten checks before dawn",
+        "天亮前的十次核查"
+      ],
+      "goal": [
+        "One reviewer can inspect ten replies. At least four must test conflicting sources. All remaining slots can test indirect timing.",
+        "一人只能查 10 条答复。至少 4 条要测试来源冲突，其余可测间接时间咨询。"
+      ],
+      "task": [
+        "Maximize indirect timing checks without sacrificing required conflict checks.",
+        "在保留必要冲突测试的前提下，最大化间接时间测试数。"
+      ],
+      "range": [
+        0,
+        10,
+        3
+      ],
+      "unit": [
+        "indirect checks",
+        "次间接测试"
+      ],
+      "answer": [
+        6
+      ],
+      "hint": [
+        "What capacity is already committed?",
+        "哪些名额已被占用？"
+      ],
+      "why": [
+        "10 − 4 = 6 indirect checks. Seven leaves only three conflict checks, below the minimum.",
+        "10 − 4 = 6 次。若测 7 次，冲突测试只剩 3 次，不够最低要求。"
+      ],
+      "transfer": [
+        "What can ten passes never establish about all future replies?",
+        "十次通过仍不能证明未来的什么情况？"
+      ],
+      "source": {
+        "name": "GOV.UK · Operate a reliable service",
+        "url": "https://www.gov.uk/service-manual/service-standard/point-14-operate-a-reliable-service",
+        "finding": [
+          "Service teams are expected to oversee quality tests and monitor user outcomes alongside technical faults.",
+          "服务团队应监督质量测试，同时监测用户结果与技术故障。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 5,
+      "title": [
+        "A survey is not a stopwatch",
+        "问卷不是秒表"
+      ],
+      "goal": [
+        "Eight of ten trial staff say replies felt faster. No timestamps or completed-application counts were collected.",
+        "十名试用员工中八人觉得答复更快。没有采集时间戳或提交成功数。"
+      ],
+      "task": [
+        "Choose the strongest supported statement for a dean.",
+        "选择证据足以支持、可报给院长的最强结论。"
+      ],
+      "items": [
+        [
+          "Handling time fell 80%",
+          "处理时间缩短 80%"
+        ],
+        [
+          "Eight extra applications arrived",
+          "新增 8 份申请"
+        ],
+        [
+          "Eight staff perceived faster replies",
+          "8 名员工感到答复更快"
+        ]
+      ],
+      "effects": [
+        [
+          "A response share becomes a fictitious duration.",
+          "把回答占比误作时长变化。"
+        ],
+        [
+          "No completion records support this count.",
+          "没有提交记录支持这个数。"
+        ],
+        [
+          "The finding keeps the survey’s original unit.",
+          "结论保留了问卷原有单位。"
+        ]
+      ],
+      "answer": [
+        2
+      ],
+      "hint": [
+        "What did each person report?",
+        "每人实际报告了什么？"
+      ],
+      "why": [
+        "8 of 10 describes perceptions. Converting perception to saved minutes requires timing evidence.",
+        "8 人占 10 人描述的是感受。要算节约分钟数，须有计时证据。"
+      ],
+      "transfer": [
+        "How would you measure both workload and student success?",
+        "怎样同时测量工作量和学生办事成功率？"
+      ],
+      "source": {
+        "name": "NSW Government · NSWEduChat",
+        "url": "https://www.nsw.gov.au/nsw-government/digital-nsw/case-studies/nsweduchat",
+        "finding": [
+          "The education trial distinguishes staff perceptions of time savings and reports differences across job roles.",
+          "该教育试验记录员工对节时的感受，并报告了不同岗位之间的差异。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 7,
+      "title": [
+        "Reopen with evidence",
+        "凭证据重启"
+      ],
+      "goal": [
+        "The release rule requires a pause first, a corrected notice before retesting and a signed test record before resuming generation.",
+        "发布规则要求先暂停，修订公告后才能复测，签署复测记录后才能恢复生成。"
+      ],
+      "task": [
+        "Build the reopening sequence after an invented date.",
+        "出现虚构日期后，排出重启步骤。"
+      ],
+      "items": [
+        [
+          "Retest and sign results",
+          "复测并签字"
+        ],
+        [
+          "Pause generated dates",
+          "暂停生成日期"
+        ],
+        [
+          "Resume limited service",
+          "恢复有限服务"
+        ],
+        [
+          "Reconcile the notices",
+          "统一公告内容"
+        ]
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "Which evidence must each next step consume?",
+        "每一步需要前一步提供什么证据？"
+      ],
+      "why": [
+        "Pause, correct, verify, then resume. Testing the old notices first would leave the fix unverified.",
+        "先暂停、纠正、验证，再恢复。先测旧公告会使修复结果未经验证。"
+      ],
+      "transfer": [
+        "Which issue belongs in a blameless postmortem even after reopening?",
+        "即使已重启，哪项问题仍值得在无责复盘中记录？"
+      ],
+      "source": {
+        "name": "Google SRE · Postmortem culture",
+        "url": "https://sre.google/workbook/postmortem-culture/",
+        "finding": [
+          "The incident workbook emphasizes review and communication processes that help teams learn from failures without assigning blame.",
+          "事件手册强调审核与沟通流程，帮助团队从故障中学习而不归咎个人。"
+        ]
+      }
+    }
+  ]
+}

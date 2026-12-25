@@ -1,0 +1,127 @@
+{
+  "id": 84,
+  "hook": [
+    "Thirty minutes to appeal",
+    "只剩半小时申诉"
+  ],
+  "scene": [
+    "Verified credits get priority. On Monday, T’s 09:00 file showed missing credits despite Friday’s approval. U’s 09:10 file showed verified credits. What needs review?",
+    "学分已核实者优先。周一 09:00 收到 T 的档案，学分上周五已获批却被标为缺失。09:10 收到 U 的档案，学分已核实。应复核什么？"
+  ],
+  "claim": [
+    "T submitted late and must accept the rejection.",
+    "T 提交晚了，只能接受拒绝。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Arrival order",
+        "到达顺序"
+      ],
+      "text": [
+        "T arrived ten minutes before U.",
+        "T 比 U 早到 10 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The recorded times are 09:00 and 09:10 in that order.",
+        "两份记录依次写着 09:00 和 09:10。"
+      ]
+    },
+    {
+      "name": [
+        "Credit flag",
+        "学分标记"
+      ],
+      "text": [
+        "The queue flag conflicts with Friday’s approval.",
+        "队列标记与周五的批准记录冲突。"
+      ],
+      "valid": true,
+      "why": [
+        "One record says credit is missing while the other shows approval.",
+        "一份记录说缺少学分，另一份显示已经批准。"
+      ]
+    },
+    {
+      "name": [
+        "Admission",
+        "录取结果"
+      ],
+      "text": [
+        "Earlier arrival guarantees T a seat.",
+        "先到就能保证 T 获得名额。"
+      ],
+      "valid": false,
+      "why": [
+        "Eligibility depends on verification and the conflicting records are still unresolved.",
+        "资格要经过核实，记录冲突尚未解决。"
+      ]
+    }
+  ],
+  "twist": [
+    "It is now Tuesday at 08:30. The seat expires at 09:00 today. The adviser returns at noon. Only the registrar can hold the seat via the review form. What now?",
+    "次日周二 08:30，名额将在当天 09:00 失效，顾问中午才回来。只有注册主任能通过复核表保留名额。怎么办？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Request a temporary hold through the review form now.",
+        "立即通过复核表申请暂时保留。"
+      ],
+      "why": [
+        "This reaches the authorized role within the window while leaving the outcome open.",
+        "这能在截止前联系有权限的岗位，结果仍待核实。"
+      ]
+    },
+    {
+      "text": [
+        "Wait until noon for a correction.",
+        "等到中午再让顾问纠正。"
+      ],
+      "why": [
+        "The adviser will return three hours after expiry.",
+        "顾问回来时名额已经过期 3 小时。"
+      ]
+    },
+    {
+      "text": [
+        "Submit a new file at 09:05.",
+        "09:05 再递交一份新档案。"
+      ],
+      "why": [
+        "The replacement arrives after expiry and leaves the earlier flag unresolved.",
+        "新档案来得太迟，原先的错误标记也没有得到处理。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How would you test whether someone reading your notice can find the hold request unaided?",
+    "如何检验读者看完通知后能否独自找到保留名额的申请入口？"
+  ],
+  "zh": {
+    "seed": "模拟选课队列按时间顺序接纳先修学分已核实者。T 档案于周一 09:00 到达，标为缺学分，但转学分台账显示周五已获批。U 档案于周一 09:10 到达且已核实。最后一个名额周二 09:00 失效。顾问负责纠错，注册主任可在失效前通过复核表暂时保留名额。暂时保留不保证录取。",
+    "sessions": [
+      "先独立排列两份档案，再用时间戳与学分台账核查 AI 的排序说明。",
+      "标出 AI 通知中有争议的输入及凭空作出的承诺，请同伴找出纠错途径。",
+      "在顾问缺席、只剩 30 分钟的情形下测试 AI 读者的操作，再计时观察同伴使用修订通知。",
+      "回答模型关于暂时保留名额的问题，用计时观察结果独立论证申诉流程。"
+    ],
+    "prompts": [
+      "只根据给定规则与已有标记，用 70 词解释队列目前如何处理 T 和 U。指出与台账冲突之处。",
+      "为 T 写一份通俗通知，引用有争议的标记并说明复核路径，不承诺录取。",
+      "顾问要到周二中午才回来。扮演周二 08:30 看到通知的学生，说明名额失效前你首先会做哪两件事。",
+      "质疑修订后的申诉路径，询问学生在 30 分钟内能核实什么、哪一步确实需要注册主任授权。不要重写通知。"
+    ],
+    "outcome": "纠正 AI 的候补说明，验证读者能否及时申请人工复核。",
+    "artifact": "标注后的 AI 通知、修订申诉流程和读者计时记录。",
+    "evidence": "提交最初的排序判断、AI 通知和修订措辞，附计时测试，验证错误标记、保留权限和失效时间。",
+    "rubric": [
+      "区分系统记录的输入和应用的规则。",
+      "提供便于使用的申诉渠道并说明谁有权纠错。",
+      "对比 AI 读者预测的步骤和同伴在 09:00 失效前的实际操作。"
+    ],
+    "cases": []
+  }
+}

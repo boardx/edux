@@ -1,0 +1,21 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "结课要求三条纠正和一张表。空白框中容易混入未经确认的聊天内容，也可能只列动作却漏写责任人。",
+  "source": "https://www.atlassian.com/software/confluence/templates/meeting-notes/",
+  "finding": "会议模板把行动、责任人和截止时间放在一起。本课另外区分原话渠道、模拟回复和未决分歧。",
+  "change": "加入两稿差异和三人逐句复核的提纲。",
+  "check": "包含两个草稿、三位发言人、责任时间和待答异议。",
+  "next": "缺少一位发言人的回复时，能否避免虚构共识？",
+  "patch": {
+    "template": [
+      "Voice draft V ___ · voice + chat VC ___ · difference ___\nFor each speaker, log channel → paraphrase → reply (real / simulated / pending) → correction\nNoor ___\nBen ___\nMei ___\nDecision / owner / deadline / evidence ___\nCaptions check and recording status ___\nOpen proposals ___ · awaiting reply from ___ · next review ___",
+      "语音稿 V ___ · 含聊天稿 VC ___ · 差异 ___\n逐人记录渠道 → 转述 → 回复（实测、模拟或待答）→ 修订\nNoor ___\nBen ___\nMei ___\n决定 / 负责人 / 截止时间 / 依据 ___\n字幕测试与录制状态 ___\n未决提议 ___ · 尚待谁回复 ___ · 复核时间 ___"
+    ]
+  }
+}

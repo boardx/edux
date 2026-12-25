@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8,
+    7.5,
+    8,
+    7.5
+  ],
+  "problem": "第四项第三根柱随百分比动，但柱上数字是人次。第七项又从人数切为分钟。",
+  "source": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+  "finding": "英国统计局说明坐标刻度与参考线决定图表数值的解读，柱状图要让长度可比较。",
+  "change": "解释预测柱如何回推总数及下方时间条的尺度。",
+  "check": "图下注释提示120为基数及90为分钟满量程。",
+  "next": "如何用反例判断 AI 报告是否扩大了覆盖人数？",
+  "patch": {
+    "lens": [
+      [
+        "Bars are visits. The last bar applies your percentage to 120. Match it to 132 and verify with exact arithmetic because labels round.",
+        "柱高用人次。末柱按你设置的百分比从120推算。与132比较，标签四舍五入，须再手算。"
+      ],
+      [
+        "Drafting is zero. The bottom strip spans 0–90 minutes. Slide to the sum of the three remaining blocks.",
+        "起草已归零。底条为0至90分钟。把滑块调到其余三段时间之和。"
+      ]
+    ]
+  }
+}

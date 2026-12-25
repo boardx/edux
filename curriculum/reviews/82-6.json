@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8,
+    8,
+    8.5,
+    7,
+    7.5
+  ],
+  "problem": "第8题合并后南校领先，作业未要求试一次同权重比较，容易将构成差异当成校区效应。",
+  "source": "https://fairlearn.org/main/user_guide/assessment/common_fairness_metrics.html",
+  "finding": "Fairlearn 提醒合并数据可能逆转分组趋势。用同一份模拟数字进行等权重比较。",
+  "change": "加入方向构成相同的对照。",
+  "check": "按两方向各半算出57.5%与50%。",
+  "next": "重分类失误怎样引导学生找回错格？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "AI treats the pooled ranking as permanent. Give both tracks equal weight at each campus. North rates are 90% and 25%, South 80% and 20%. Which campus leads now?",
+        "AI 认为合并排名不会改变。把两地的两个方向各按一半计。北校90%和25%，南校80%和20%。此时谁领先？"
+      ],
+      "choices": [
+        [
+          "North by 7.5 percentage points.",
+          "北校领先7.5个百分点。"
+        ],
+        [
+          "South because it admitted more people.",
+          "南校，因其录取人数更多。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "(90+25)/2 = 57.5 and (80+20)/2 = 50. Standardising weights changes the comparison, not the actual admissions.",
+        "(90+25)/2=57.5，(80+20)/2=50。统一权重改变比较口径，不改实际录取。"
+      ]
+    }
+  }
+}

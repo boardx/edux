@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    7.5,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "日期已标待核。第 5 题初值 3 正好是同键总行数，容易把首稿一起扣住。",
+  "source": "https://support.google.com/docs/answer/3256550?hl=en",
+  "finding": "Google 表格 COUNTIFS 可按多个条件同时统计。模拟中要三个字段都一致，并仅看先到的行。",
+  "change": "用逐行回看法解释下方滑块和批准口径。",
+  "check": "能说明 D 有哪条先行匹配，G 为何另算。",
+  "next": "更正稿和重复稿怎样分开？",
+  "patch": {
+    "lens": [
+      [
+        "For each row look back for the same title, date and room, ignoring case. Count one hold per row with any earlier match. The slider shows holds, even if several matches exist.",
+        "每行向前查标题、日期和场地是否同时匹配，忽略大小写。只要有先到的匹配，该行就暂缓一次。滑块统计暂缓行数。"
+      ],
+      [
+        "Each filled block counts a distinct approved event. Check the signer and decision on the current version before adding a block.",
+        "每个实心格代表一项获批的独立活动。添一格前，核对当前版本上的署名和决定。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 5,
+        "hint": [
+          "E may match two earlier rows. How many incoming rows does E itself represent?",
+          "E 可能匹配早先的两行。E 本身占几行来稿？"
+        ]
+      }
+    ]
+  }
+}

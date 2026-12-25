@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Add weekly counts, calculate a percentage change and record task times in minutes.",
+    "能汇总每周人次、计算变化百分比，并按分钟记录工时。"
+  ],
+  "outcomes": [
+    [
+      "Rank three campus customers using evidence of data permission and a buyer with spending authority.",
+      "依据数据使用许可和预算决定权，排列三类校园客户的优先级。"
+    ],
+    [
+      "Correct the second report’s units and growth rate. Compare manual and assisted time through the last correction.",
+      "修订第二份报告的单位和增长率，比较人工与辅助流程直至最后一次纠错的耗时。"
+    ],
+    [
+      "Apply the director’s two weekly tests to both pilot cards and distinguish a quote request from an approved order.",
+      "按主任的工时和差错标准逐周判断两张试点卡，区分索取报价与批准订单。"
+    ]
+  ],
+  "standard": [
+    "Attach both report versions to a one-page brief. Verify 120 to 132 visits and 10 versus 8 minutes. Advance A to quotation only. Stop B over the error despite both weeks meeting the 75-minute ceiling.",
+    "一页简报附原稿和修订稿。核实人次从 120 到 132、工时从 10 到 8 分钟。A 仅进入报价环节。B 两周均未超 75 分钟，仍因差错停止。"
+  ],
+  "boundary": [
+    "AI may draft from approved aggregate totals. You check the counts, time each step and decide on the simulated offer. Keep practice outcomes separate from sales.",
+    "AI 可使用获准的汇总数起草。你须核算、分步计时并决定是否模拟报价。演练结果与销售记录分开。"
+  ],
+  "transfer": [
+    "In a week, a club says its AI summaries save half the drafting time. Which steps would you time and which buyer action would support a paid pilot?",
+    "一周后，社团称 AI 将起草时间减半。你会计时哪些环节？买方采取什么行动才能支持付费试点？"
+  ],
+  "evidence": {
+    "url": "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+    "title": "Harvard Business School · Navigating the Jagged Technological Frontier",
+    "finding": [
+      "The consultants’ results varied by task. Compare the time and accuracy of each reporting step before estimating total savings.",
+      "研究中咨询人员使用 AI 的表现随任务而异。估计总节省前，可逐步比较报告流程的用时和准确性。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "Harbor wants a weekly reporting pilot with usable inputs and an authorized sponsor. AI ranks teams by time alone. Choose the team meeting both conditions now.",
+        "Harbor 想试点周报工具，需要可用输入和有批准权的负责人。AI 只按耗时排序。 选出已同时满足两个条件的团队。"
+      ],
+      "options": [
+        [
+          "Mentoring, 150 minutes, restricted notes",
+          "导师组，150分钟，笔记受限"
+        ],
+        [
+          "Events, 90 minutes, public counts and director approval",
+          "活动组，90分钟，公开统计且主任同意"
+        ],
+        [
+          "Chess, 20 minutes, public totals without budget authority",
+          "棋社，20分钟，有公开数据但无预算权限"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Events has both permission and sponsorship. Ranking solely by time would start with unavailable inputs.",
+        "活动组既有使用许可又有负责人支持。只看时间会选到无权使用的材料。"
+      ]
+    },
+    {
+      "stem": [
+        "The director praised a demo but signed nothing. You need observed evidence of the slowest reporting step. Choose the discovery question that produces a measurable baseline.",
+        "主任夸了演示却没签约。你需要关于报告最慢环节的实际证据。 选能得到可测量基线的调研问题。"
+      ],
+      "options": [
+        [
+          "Would you pay for instant writing?",
+          "你会为即时写作付费吗？"
+        ],
+        [
+          "Was our demonstration convincing?",
+          "演示有说服力吗？"
+        ],
+        [
+          "Walk through Friday’s report with minutes per step.",
+          "请按步骤回顾周五报告及各步耗时。"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "A dated walkthrough can reveal the bottleneck. A compliment alone provides no timing evidence.",
+        "回顾具体日期的操作可揭示瓶颈，赞美不能证明耗时。"
+      ]
+    },
+    {
+      "stem": [
+        "A lecture has 55 distinct attendees and a workshop has 65. Ten attended both. AI claims 120 people.",
+        "讲座有55名不同参加者，工作坊65名，两场重合10人。AI 报告覆盖120人。"
+      ],
+      "options": [
+        [
+          "Keep 120 distinct people.",
+          "保留120名不同参加者。"
+        ],
+        [
+          "Report 110 distinct people.",
+          "改为110名不同参加者。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "The ten appear twice. Subtract the overlap once. The original visit totals did not supply this information.",
+        "十人各计两次，交集只减一次。原人次表并未提供这些条件。"
+      ]
+    },
+    {
+      "stem": [
+        "Every run must take at most 60 minutes with no errors. Times: 58, 61, 55. All correct. Request pricing?",
+        "每次最多60分钟且不能出错。三次用时58、61、55分钟，均无误。可以索报价吗？"
+      ],
+      "options": [
+        [
+          "No. Check the second run.",
+          "暂缓，查第二次。"
+        ],
+        [
+          "Yes. Mean time is 58.",
+          "可以，平均58。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "The limit applies to each report. A single 61-minute run fails.",
+        "逐份限时。即使数字全对，61分钟的那份仍超时。"
+      ]
+    }
+  ]
+}

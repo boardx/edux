@@ -1,0 +1,288 @@
+{
+  "base": "https://edux.us",
+  "checked": "2026-12-25T11:42:48.096Z",
+  "courses": [
+    {
+      "id": 1,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "c95afea826d8b936"
+    },
+    {
+      "id": 2,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "83297c4dac78e81b"
+    },
+    {
+      "id": 11,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "a7e2cfca729f0623"
+    },
+    {
+      "id": 12,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "bb00236ceaf9726b"
+    },
+    {
+      "id": 21,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "8a38ead39f30b29d"
+    },
+    {
+      "id": 22,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "8077fe32b79b88d8"
+    },
+    {
+      "id": 31,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "03216d055aa89b6a"
+    },
+    {
+      "id": 32,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "c975f2aed947d679"
+    },
+    {
+      "id": 41,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "367dd5410644255f"
+    },
+    {
+      "id": 42,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "a58551a19a3f4528"
+    },
+    {
+      "id": 51,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "fee408f75ad6b336"
+    },
+    {
+      "id": 52,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "c67debb5db956d85"
+    },
+    {
+      "id": 61,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "c00c5b36fbf80d0d"
+    },
+    {
+      "id": 62,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "535576098dd45f35"
+    },
+    {
+      "id": 71,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "347f3358a21ef3cb"
+    },
+    {
+      "id": 72,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "ee7ceb4ea0bbd1e7"
+    },
+    {
+      "id": 81,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "fb2acef45c44f466"
+    },
+    {
+      "id": 82,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "a595881e625576f8"
+    },
+    {
+      "id": 91,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "420d5a80a9229ebe"
+    },
+    {
+      "id": 92,
+      "lang": "zh",
+      "width": 375,
+      "status": "pending",
+      "revision": "503d07f80b1a644e"
+    },
+    {
+      "id": 1,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "c95afea826d8b936"
+    },
+    {
+      "id": 2,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "83297c4dac78e81b"
+    },
+    {
+      "id": 11,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "a7e2cfca729f0623"
+    },
+    {
+      "id": 12,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "bb00236ceaf9726b"
+    },
+    {
+      "id": 21,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "8a38ead39f30b29d"
+    },
+    {
+      "id": 22,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "8077fe32b79b88d8"
+    },
+    {
+      "id": 31,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "03216d055aa89b6a"
+    },
+    {
+      "id": 32,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "c975f2aed947d679"
+    },
+    {
+      "id": 41,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "367dd5410644255f"
+    },
+    {
+      "id": 42,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "a58551a19a3f4528"
+    },
+    {
+      "id": 51,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "fee408f75ad6b336"
+    },
+    {
+      "id": 52,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "c67debb5db956d85"
+    },
+    {
+      "id": 61,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "c00c5b36fbf80d0d"
+    },
+    {
+      "id": 62,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "535576098dd45f35"
+    },
+    {
+      "id": 71,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "347f3358a21ef3cb"
+    },
+    {
+      "id": 72,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "ee7ceb4ea0bbd1e7"
+    },
+    {
+      "id": 81,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "fb2acef45c44f466"
+    },
+    {
+      "id": 82,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "a595881e625576f8"
+    },
+    {
+      "id": 91,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "420d5a80a9229ebe"
+    },
+    {
+      "id": 92,
+      "lang": "en",
+      "width": 1280,
+      "status": "pending",
+      "revision": "503d07f80b1a644e"
+    }
+  ],
+  "posts": [],
+  "errors": []
+}

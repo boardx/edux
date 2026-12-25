@@ -1,0 +1,40 @@
+{
+  "scores": [
+    9,
+    9,
+    8.5,
+    9,
+    9
+  ],
+  "problem": "按字段评分已能判定遗漏，但第 4 项区分向导和访客时没有具体情境，易写成同一行动。",
+  "source": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/",
+  "finding": "英国政府用户需求指南从读者要完成的任务着手设计内容。本课以两类学生的不同时间和行动检验提示。",
+  "change": "补回角色简报及读者复述验证，让提示修订进入结课作品。",
+  "check": "第 4 项给出两种到场时间；中途及结尾能核对角色、行动和复测依据。",
+  "next": "下一批未曝光活动的读者能否正确复述时间与行动？",
+  "patch": {
+    "edits": [
+      {
+        "step": 4,
+        "goal": [
+          "The walk starts Tuesday 09:00 at East gate. Visitors bring a pencil. Guides collect maps there at 08:45. Identify each role’s task, fill a role-specific template, generate notices, then ask readers to repeat the action.",
+          "地图漫步周二 09:00 在东门开始。访客带铅笔，向导 08:45 到东门领地图。先区分任务，再填角色模板、生成通知，最后让读者复述行动。"
+        ],
+        "transfer": [
+          "Write the first line for each reader. Which person needs to arrive before 09:00?",
+          "分别写两类读者的首句。谁必须在 09:00 前到？"
+        ]
+      }
+    ],
+    "bridge": [
+      [
+        "Ask each reader to repeat where, when and what to do. If roles blur, change the reader instruction before cutting more words.",
+        "让两类读者各自复述地点、时间和行动。若角色混淆，先改读者指令再压缩字数。"
+      ],
+      [
+        "Return to your first prompt. For each change, pair one field that failed with the new result and name what you held constant.",
+        "回到首版提示。为每次改动配上一个失败字段和复测结果，并注明固定了什么。"
+      ]
+    ]
+  }
+}

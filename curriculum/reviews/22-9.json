@@ -1,0 +1,47 @@
+{
+  "scores": [
+    9,
+    9,
+    8,
+    8.5,
+    8.5
+  ],
+  "problem": "清单写了五次未知，仍易把同一事件的补充说明算作新事件。移动端英文最长约1.88屏。",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+  "finding": "Roediger 和 Karpicke 发现延迟测验中的检索优势。新问题供之后重答，未测本站学生表现。",
+  "change": "加入更正模拟，精简第二项材料。",
+  "check": "识别重复说明不增加事件数。",
+  "next": "如何示范精简可追溯的报告？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "Three of nine missed meetings have explanations. A speaker corrects the same incident. How many remain unexplained?",
+        "九次爽约已有三次说明。同一人更正其中一次的细节。还有几次原因未知？"
+      ],
+      "choices": [
+        [
+          "Six.",
+          "六次。"
+        ],
+        [
+          "Five.",
+          "五次。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "Count incidents. Correcting an account adds no new incident.",
+        "按事件计数。已有陈述的更正没有新增可解释的事件。"
+      ]
+    },
+    "edits": [
+      {
+        "step": 2,
+        "goal": [
+          "A expected a full draft. B missed the last bus after work. C solved the issue but could not find cancellation. Nobody mentioned anxiety.",
+          "A 以为要写完初稿。B 下班已过末班车。C 已解决问题却找不到取消入口。无人提到焦虑。"
+        ]
+      }
+    ]
+  }
+}

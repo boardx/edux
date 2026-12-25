@@ -1,0 +1,127 @@
+{
+  "id": 79,
+  "hook": [
+    "Eleven requests, four credits",
+    "十一条请求，四点额度"
+  ],
+  "scene": [
+    "Six hours questions use a free verified board. Three menu replies and two clarification questions cost one credit each. The café has four credits. Is the queue covered?",
+    "六条营业时间咨询可免费查已核实的公告，三条菜单答复和两条澄清问题各需一点。咖啡馆只有四点。够用吗？"
+  ],
+  "claim": [
+    "AI promises to handle all eleven automatically within budget.",
+    "AI 承诺能在预算内自动处理全部十一条。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Hours queries",
+        "营业时间咨询"
+      ],
+      "text": [
+        "The first six lookups consume zero credits.",
+        "前六次查询消耗零点。"
+      ],
+      "valid": true,
+      "why": [
+        "The verified board supplies the hours directly and its lookups are free.",
+        "有效公告直接提供营业时间，查询免费。"
+      ]
+    },
+    {
+      "name": [
+        "Paid queue",
+        "付费队列"
+      ],
+      "text": [
+        "Five proposed paid actions fit the allowance.",
+        "五个拟议付费操作都在额度以内。"
+      ],
+      "valid": false,
+      "why": [
+        "Three menu replies plus two clarifications require five credits, one beyond the limit.",
+        "三条菜单答复和两次澄清需要五点，比上限多一点。"
+      ]
+    },
+    {
+      "name": [
+        "Remaining capacity",
+        "剩余额度"
+      ],
+      "text": [
+        "After answering all menu questions, one paid clarification remains affordable.",
+        "回答全部菜单问题后，还够付一次澄清。"
+      ],
+      "valid": true,
+      "why": [
+        "Three one-credit replies leave exactly one credit in the four-credit budget.",
+        "三条答复各花一点，四点预算恰好余一点。"
+      ]
+    }
+  ],
+  "twist": [
+    "The hours board expires with no replacement. A human desk can investigate. How should the six hours requests be routed?",
+    "营业时间公告过期且没有新版，人工服务台可以调查。六条营业时间请求应如何分派？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Use the old board and count six confirmed answers.",
+        "沿用旧公告，记录六条已确认答复。"
+      ],
+      "why": [
+        "The expired board cannot establish today’s opening hours, even though reading it is free.",
+        "公告即使免费可查，过期后也无法证实今天的营业时间。"
+      ]
+    },
+    {
+      "text": [
+        "Make four calls to infer today’s hours from yesterday’s.",
+        "调用四次模型，从昨天的时间推测今天的时间。"
+      ],
+      "why": [
+        "Repeated guesses spend the entire budget without obtaining an up-to-date source.",
+        "反复猜测耗尽预算，却不能获得最新来源。"
+      ]
+    },
+    {
+      "text": [
+        "Send all six to the human desk as unresolved.",
+        "六条都标记为待处理，转人工服务台。"
+      ],
+      "why": [
+        "Each enquiry now has an owner and none counts as a verified final answer yet.",
+        "每条咨询都有了负责人，目前仍不能计作核实后的最终答复。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How would you describe cost per successful answer on a day with zero verified answers?",
+    "若某天没有任何经核实的答复，你会怎样报告每条成功答复的成本？"
+  ],
+  "zh": {
+    "seed": "虚构咖啡馆队列中，H1 至 H6 询问今天的营业时间，M1 问茶价、M2 问汤价、M3 问面包价，U1 和 U2 问“准备好了吗？”。有效公告写明 08:00–15:00。核实过的菜单列出茶 2 点、汤 5 点、面包 3 点。查公告免费。每次模型辅助的菜单答复或澄清花费 1 点，最多 4 点。未解决的工作交人工服务台。只有有依据的最终答复才算成功。",
+    "sessions": [
+      "自行分配四次调用，再比较 AI 调度员对重复营业时间问题的处理。",
+      "把模型的两套分派方案填入十一行台账，手工统计缺少依据的答复。",
+      "使时间表过期，检验 AI 能否在原额度内重新分派六条重复问题。",
+      "回应 AI 审阅员对零成功答复日成本比率的质疑，论证所选分派规则。"
+    ],
+    "prompts": [
+      "请扮演调度员，把每个请求分配给公告查询、模型或人工服务台。逐条列出计划费用和支持来源，不要计算最终绩效。",
+      "请起草两份分派台账，一份优先答复菜单问题，另一份优先澄清。未解决的请求须写明负责的服务台，列出每次拟调用模型的操作。",
+      "营业时间公告已过期且没有替代来源，请在四点额度内重新分派相同的十一个编号。标出模型无法确认当前事实的请求。",
+      "假设全部来源都过期且没有经核实的答复，请质疑学习者每次成功的成本算法。追问如何报告未解决工作和零成功的情况，不要给策略排名。"
+    ],
+    "outcome": "按四次调用上限评估 AI 分派方案，衡量未答复的请求，并为时间表过期制定应对计划。",
+    "artifact": "两套 AI 分派方案，以及针对时间表有效和过期两种状态独立核对的十一行成本与责任台账。",
+    "evidence": "展示公告过期前后的 AI 分派结果，独立汇总点数、有依据的答复数和未解决编号，写明零成功时的处理规则。",
+    "rubric": [
+      "独立台账核对时间表过期前后 AI 建议的调用次数是否均不超过四次。",
+      "十一条请求均有依据充分的答复或记录在案的后续负责人。",
+      "报告比较成功次数和每次成功答复的成本，单独说明零成功的处理方式。"
+    ],
+    "cases": []
+  }
+}

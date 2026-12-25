@@ -1,0 +1,21 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8.5,
+    8.5,
+    8
+  ],
+  "problem": "归档页虽有材料，空白编辑框仍容易让人看完回忆分再挑评估指标，演练和实际观察可能混写。",
+  "source": "https://www.cos.io/initiatives/prereg",
+  "finding": "开放科学中心区分事先记录的计划与事后探索。练习模板将主要结果和撤回规则放在观察前，练习本身不属于正式预注册。",
+  "change": "加入可插入的模拟实验记录，先定规则再填结果。",
+  "check": "提纲含双提示、顺序、延迟、四字段以及与总分分开的期限记录。",
+  "next": "学生能否自行识别样本很小时的过度推论？",
+  "patch": {
+    "template": [
+      "Session ___ · simulation / peer run ___\nBefore testing · predicted effect ___ · stop rule ___\nCue A ___\nCue B ___\nCard and cue order ___ · exposure ___ · recall delay ___\nCue coverage A ___ B ___\nRecall (room, start, item and format, deadline) A ___ B ___\nDeadline omissions / attempts by order ___\nRevised reminder and interruption routine ___ · uncertainty ___",
+      "场次 ___ · 模拟或同伴实测 ___\n测试前预测 ___ · 撤回规则 ___\n提示 A ___\n提示 B ___\n材料及提示顺序 ___ · 阅读与提示时长 ___ · 回忆延迟 ___\n提示覆盖 A ___ B ___\n闭卷回忆（地点、开始、物品及形式、期限）A ___ B ___\n按顺序列期限漏记数与尝试数 ___\n修订提醒和中断规程 ___ · 尚存疑问 ___"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6.5,
+    7,
+    7,
+    7,
+    5
+  ],
+  "problem": "第八项只给顺序，交作业时却要交四人走查和两张平面图。没有记录也没有画板，只能自己编数据。",
+  "source": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+  "finding": "GOV.UK 用指定任务观察用户操作。图书馆布局与走查均为本站模拟，记录行为不填动机。",
+  "change": "补充文字地图和有顺序的走查，允许以文本图交付。",
+  "check": "学生能数出两名先看甲和两名先看乙，直接转绘两图。",
+  "next": "能否区分两个原型与标牌因果效应？",
+  "patch": {
+    "resources": [
+      "Fictional walkthrough. Text maps are accepted. Entry at south, printer west, alcove east. A moves the table east. B keeps it west and posts the bag rule at entry. AI predicts fewer exits with A and fewer questions with B. Task: find a seat. 1 and 2 try A then B: ask→sit, leave→ask. 3 and 4 try B then A: sit→ask, leave→leave.",
+      "模拟走查，可提交文字地图。南门进，西边打印机，东边壁龛。甲把桌移向东，乙保留西侧桌，入口贴放包规则。AI 预测甲减少离场，乙减少询问。任务是找座位。1、2号先甲后乙，分别是询问→入座、离开→询问。3、4号先乙后甲，分别是入座→询问、离开→离开。"
+    ]
+  }
+}

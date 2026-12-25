@@ -1,0 +1,37 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7.5,
+    7.5
+  ],
+  "problem": "第 5 题已经收到库存，补救却只谈查前缺项，没教我写出转人工的顾问指令。",
+  "source": "https://huggingface.co/learn/agents-course/en/unit1/agent-steps-and-structure",
+  "finding": "Hugging Face 描述工具动作后根据观察作决策。模拟将操作员的结果与权限分别纳入指令。",
+  "change": "按查询前后改提示，衔接指令和试验记录。",
+  "check": "可说明为何足够容量也不能确认预约。",
+  "next": "能否迁移到另一套库存？",
+  "patch": {
+    "rescue": [
+      [
+        "Before lookup, check the day and speakers. After lookup, ask two separate questions. Can one kit cover the group? Who may change a reservation?",
+        "查询前核日期和人数。查询后分开问两件事，一套够不够用？谁有权改预约？"
+      ],
+      [
+        "Keep the first reply. Compare stock versions and rerun with the same updated card on both sides. Record the new result separately.",
+        "留存首次回复。查两方库存版本，同步更新后重试，结果另记。"
+      ]
+    ],
+    "bridge": [
+      [
+        "Draft one instruction for missing details and one for a booking request. Include what the adviser must wait for before recommending.",
+        "分别为缺项和预约请求各写一句指令。说明推荐前必须等到什么。"
+      ],
+      [
+        "Take one paper expectation through both score columns. Record what stock actually came back and why staff would need to take over.",
+        "用一条纸单预期对照首末两项得分。记录实际返回的库存和需转人工的原因。"
+      ]
+    ]
+  }
+}

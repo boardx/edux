@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Use a timer, distinguish registration from arrival and score a recalled detail against a written key.",
+    "能使用计时器，区分报名与集合时间，按书面答案给回忆内容评分。"
+  ],
+  "outcomes": [
+    [
+      "Check two AI previews against four fields each and identify omitted or incomplete details.",
+      "对两条 AI 提示分别核对四个字段，指出漏项与不完整信息。"
+    ],
+    [
+      "Counterbalance notice and preview order, keeping preview, reading and unaided recall at 15, 45 and 60 seconds.",
+      "平衡通知版本与提示次序，提示、阅读、闭卷回忆分别固定为 15、45、60 秒。"
+    ],
+    [
+      "Compare deadline omissions by condition, test an order explanation and write a trigger for checking the original.",
+      "比较两种条件下的期限遗漏率，检查顺序影响，写出回查原文的触发条件。"
+    ]
+  ],
+  "standard": [
+    "Log both orders, times, four-field scores and missed deadlines per attempt. Identify practice scores. The one-page protocol distinguishes Sunday registration, Tuesday arrival and public opening at the gallery.",
+    "记录两种顺序、各段用时、四项得分及每次是否漏记期限。标明演练分数。一页规程须区分画廊周日报名截止、周二集合和对外开放三个时间。"
+  ],
+  "boundary": [
+    "AI may draft matched previews. You keep the key hidden, time the trials, recall without help and compare scores before revising your rule.",
+    "AI 可拟写条件匹配的提示。你须保密答案、计时、独立回忆，比较得分后再修订规则。"
+  ],
+  "transfer": [
+    "In a week, test a new pair of exam notices. How often did you miss the upload deadline in each order, even when you remembered the exam time?",
+    "一周后，换两份考试通知复测。即使记住了开考时间，两种顺序下又各有多少次漏记上传期限？"
+  ],
+  "evidence": {
+    "url": "https://web.pdx.edu/~newsomj/uvclass/ho_counterbalancing.pdf",
+    "title": "Newsom · Precautions with Within-Subjects Experimental Designs, Portland State University",
+    "finding": [
+      "Repeated testing can produce practice effects. Reversing condition order for half the readers helps balance this influence.",
+      "重复测试可能产生练习效应。让一半读者反向体验两种条件，有助于平衡顺序影响。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "Two groups read the same notice for equal time. Only one sees a room question first. It recalls the room better. Did the benefit extend beyond that question? Choose a test of improvement beyond the prompted field.",
+        "两组阅读同一份通知，时长相同。仅一组事先看到地点问题，该组地点回忆率更高。好处会延伸到其他字段吗？ 选择能检验未提示字段是否也有进步的测试。"
+      ],
+      "options": [
+        [
+          "Repeat only the location question",
+          "只重复地点题"
+        ],
+        [
+          "Compare unprompted deadlines with a control group",
+          "与对照组比较未提示的期限记忆"
+        ],
+        [
+          "Ask for confidence about the whole text",
+          "询问对整篇文章的信心"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Only the deadline comparison checks transfer directly. Better location scores alone cannot establish it.",
+        "只有期限对照能直接检验迁移，地点分数提高不能证明迁移。"
+      ]
+    },
+    {
+      "stem": [
+        "A survey collected 936 AI work examples from 319 workers. Your department wants proof that delaying AI improves recall of deadlines. Choose the strongest local evidence plan.",
+        "调查从 319 位工作者收集了 936 个 AI 工作实例。院系想验证延后使用 AI 是否能改善期限记忆。 选出最有力的本地取证方案。"
+      ],
+      "options": [
+        [
+          "Count each story as a controlled trial",
+          "把每个事例都视为对照试验"
+        ],
+        [
+          "Ask which timing feels easier",
+          "询问哪种时机感觉更轻松"
+        ],
+        [
+          "Compare timing orders and score missed deadlines",
+          "比较两种顺序并统计漏记期限次数"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "Compare orders on matched materials. Log misses and attempts for each order and divide. Survey examples cannot establish an effect of cue timing.",
+        "用匹配材料比较两种顺序。分别记录漏记数和尝试数，再计算比例。调查事例不能确定提示时机的影响。"
+      ]
+    },
+    {
+      "stem": [
+        "One group read for 60 seconds before a cue. Another read for 30 after a cue. AI credits fewer missed deadlines to reading first. What can you conclude?",
+        "甲组读 60 秒再看提示，乙组看提示再读 30 秒。AI 将甲组漏记期限较少归功于先读。你能得出什么判断？"
+      ],
+      "options": [
+        [
+          "More time could explain the difference.",
+          "多出的阅读时间也可能解释差异。"
+        ],
+        [
+          "Adopt reading first because the deadline measure is objective.",
+          "期限核对很客观，可以直接推广先读规则。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "A precise outcome does not isolate a cause. Fix reading time and cue length before varying order.",
+        "结果测得准确，原因仍可能混杂。先固定阅读与提示时长，只换顺序。"
+      ]
+    },
+    {
+      "stem": [
+        "Simulation · reading first gives 2 deadline misses in 10 attempts, cue first 3 in 30. Which had the higher observed miss rate?",
+        "模拟结果 · 先读原文 10 次漏记 2 次，先看提示 30 次漏记 3 次。哪种实测比例更高？"
+      ],
+      "options": [
+        [
+          "Cue first, with three misses.",
+          "先看提示，漏了三次。"
+        ],
+        [
+          "Reading first, with two misses in ten.",
+          "先读原文，十次漏两次。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "2/10 = 20%, while 3/30 = 10%. Compare rates. Unequal groups and possible reader differences limit the inference.",
+        "2/10 为 20%，3/30 为 10%。要比较比例。组大小不同，读者也可能不同，结论应有限定。"
+      ]
+    }
+  ]
+}

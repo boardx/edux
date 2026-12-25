@@ -1,0 +1,40 @@
+{
+  "scores": [
+    9,
+    8.5,
+    8,
+    8.5,
+    8
+  ],
+  "problem": "报价者可以复算保本，但第九项只给正安全边际的结果，复核变为六分钟后是按精确值还是整段计算不明确。",
+  "source": "https://openstax.org/books/principles-managerial-accounting/pages/3-5-calculate-and-interpret-a-companys-margin-of-safety-and-operating-leverage",
+  "finding": "OpenStax 用当前或预计销售额减保本销售额得到安全边际。课程另标明按整段最低销量衡量可交付能力。",
+  "change": "定义整段口径，增加负值含义与超时审核的纠错方法。",
+  "check": "反馈明确分母为何为120，迁移题指定158段门槛。",
+  "next": "怎样把亏损阈值写成买方能执行的决策？",
+  "patch": {
+    "edits": [
+      {
+        "step": 9,
+        "why": [
+          "At $3.30 the threshold is 100 clips. A loss of 20 out of 120 planned sales leaves you exactly at break-even, so the cushion is 16.7%. A negative result means additional orders are needed.",
+          "每段贡献3.30美元时保本100段。计划120段可少接20段，比例为16.7%。若结果为负，表示还需接单。"
+        ],
+        "transfer": [
+          "At six minutes use the whole-clip threshold of 158. How many clips are missing, as a share of 120 planned orders?",
+          "复核6分钟时按整段门槛158计。还缺多少段，占计划120段的几成？"
+        ]
+      }
+    ],
+    "rescue": [
+      [
+        "Label every amount per clip, per hour or per month before adding costs.",
+        "加总前写上每段、每小时或每月。"
+      ],
+      [
+        "Price a minute of review first. A longer check changes cost even with the same audio length.",
+        "先算复核一分钟的人工费。音频没变长，复核延长仍增加成本。"
+      ]
+    ]
+  }
+}

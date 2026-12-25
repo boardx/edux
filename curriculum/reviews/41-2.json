@@ -1,0 +1,30 @@
+{
+  "scores": [
+    6.5,
+    7,
+    7,
+    7,
+    7
+  ],
+  "problem": "补齐两份通知后能试算，开场仍像找关键词，直到末题才知道要比较 AI 对未提示期限的影响。",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/37640836/",
+  "finding": "该元分析分开检验预问题对已问和未问内容的效果，不能把一项改善直接当作另一项改善。",
+  "change": "用错失报名引入研究问题，重写第 3 项的比较条件。",
+  "check": "入门能说明目的，第 3 项能指出两组要保持一致的材料与时长。",
+  "next": "没有变量对照经验者能否安排两种顺序？",
+  "patch": {
+    "brief": [
+      "Your students remember the room but miss registration. Test whether seeing an AI cue first changes recall of the unprompted deadline. Deliver a check routine that still works after a phone call.",
+      "学生记得教室却错过报名。检验先看 AI 提示是否影响未提示的期限记忆，交付一套即使被电话打断也能继续的核查规程。"
+    ],
+    "edits": [
+      {
+        "step": 3,
+        "goal": [
+          "Two groups read the same notice for equal time. Only one sees a room question first. It recalls the room better. Did the benefit extend beyond that question?",
+          "两组阅读同一份通知，时长相同。仅一组事先看到地点问题，该组地点回忆率更高。好处会延伸到其他字段吗？"
+        ]
+      }
+    ]
+  }
+}

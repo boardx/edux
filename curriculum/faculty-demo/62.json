@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read a ticket ID and convert kilograms to grams using 1 kg = 1,000 g.",
+    "能识别票号，并按 1 千克等于 1,000 克换算。"
+  ],
+  "outcomes": [
+    [
+      "Preserve all seven source rows. Map them to six tickets and use L3 to explain why the second B import is excluded.",
+      "保留七行原件，逐行关联至六张票，用 L3 说明为何不重复计入 B。"
+    ],
+    [
+      "Challenge the AI treatment of C, D and E by distinguishing measured zero, missing unit and missing reading.",
+      "区分实测零、缺单位和缺读数，据此审查 AI 对 C、D、E 的处理。"
+    ],
+    [
+      "Replay the rules and independently subtotal the measured tickets before and after the S5 correction to D.",
+      "重放清洗规则，独立复算用 S5 更正 D 前后的实测票数和克数小计。"
+    ]
+  ],
+  "standard": [
+    "Submit raw, ticket and change sheets. With E still blank, a reviewer must reproduce 2,500 g across four tickets, then 2,950 g across five after S5. Keep later E and G updates separate.",
+    "提交原件、逐票表和变更日志。以 E 仍空白为准，复核者须能重算出四票 2,500 克，经 S5 补 D 后五票 2,950 克。后续 E、G 更新另列。"
+  ],
+  "boundary": [
+    "AI may propose row edits. You decide which tickets count, preserve overrides and seek staff evidence for missing values or units.",
+    "AI 可提出逐行修改建议。你负责确定计入哪些票、记录改判，并向员工核实缺失的单位或数值。"
+  ],
+  "transfer": [
+    "Next week a recycler imports K twice, once as 0.6 kg and once as 610 g. What do you retain, what enters the subtotal and whose evidence could resolve the conflict?",
+    "一周后，回收站两次导入 K，分别为 0.6 千克和 610 克。保留哪些记录？哪些能进入小计？找谁取证解决冲突？"
+  ],
+  "evidence": {
+    "url": "https://openrefine.org/docs/manual/running",
+    "title": "OpenRefine · Running OpenRefine",
+    "finding": [
+      "OpenRefine’s reusable operation history omits some actions, including a single-cell edit. A separate correction log makes manual updates recoverable.",
+      "OpenRefine 可重用的操作历史无法重放某些操作，包括单个单元格的手动修改。另记更正日志才便于复原人工补录。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "Each pickup has a unique ticket. The import log confirms the second B is a retry of the first 800 g row. The raw import must survive review. Pick the AI deduplication rule that preserves evidence and counts B once.",
+        "每次收集有唯一票号。导入日志证实第二个 B 是首行 800 克的重传。审核时必须保留原始记录。 选择既保留证据又只计一次 B 的 AI 去重规则。"
+      ],
+      "options": [
+        [
+          "Erase the repeated raw row",
+          "删除重传的原始行"
+        ],
+        [
+          "Flag the retry and exclude it from sums",
+          "标记重传行，小计时排除"
+        ],
+        [
+          "Exclude every row with a repeated ID",
+          "重复票号的行一律排除"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Two raw rows and one counted row preserve both facts. Counting both inflates the subtotal by 800 g.",
+        "原表两行、入账一行，两个事实都保留。两行都入账会多算 800 克。"
+      ]
+    },
+    {
+      "stem": [
+        "A separate test scan reads 8OO g with two capital letters O. A numeric parser marks invalid input missing. No staff confirmation has arrived. Choose a response that keeps the suspicious text recoverable and avoids inventing mass.",
+        "另一张测试扫描件显示 8OO 克，后两位是大写字母 O。数值解析器会将无效输入标为缺失，员工尚未确认。 选择能找回可疑原文、又不会虚构重量的处理。"
+      ],
+      "options": [
+        [
+          "Let AI substitute zeros for the letters",
+          "让 AI 把字母替换成数字零"
+        ],
+        [
+          "Keep only the missing marker",
+          "仅保留缺失标记"
+        ],
+        [
+          "Retain the scan and flag a failed parse for staff",
+          "留存扫描件并把解析失败交员工核查"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "Coercion can conflate a failed read with genuine absence. Retaining both scan and status lets staff adjudicate without guessing 800 g.",
+        "强制转换可能混淆识别失败与真实缺失。保留原件和状态，员工就能核查，无须猜成 800 克。"
+      ]
+    },
+    {
+      "stem": [
+        "AI groups a blank ticket and a scan reading 7O g under “never measured” because both show NaN.",
+        "空票与写着 7O 克的扫描件都显示 NaN，AI 将两者归为“从未测量”。"
+      ],
+      "options": [
+        [
+          "Separate missing readings from failed number parsing.",
+          "把缺读数和数字解析失败分开。"
+        ],
+        [
+          "Accept the shared cause because both values are missing.",
+          "两者都缺值，接受相同原因。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "The letter O blocked conversion. Check the scan with staff. Ask about the blank separately. Neither belongs in the measured count yet.",
+        "字母 O 使转换失败，须请员工查扫描件。空白另行询问。两者暂时都不能计入实测票数。"
+      ]
+    },
+    {
+      "stem": [
+        "New log. P 600 g, Q 600 g, retry of P 600 g confirmed. What belongs in the measured subtotal?",
+        "新日志依次为 P 600 克、Q 600 克、确认重传的 P 600 克。实测小计是多少？"
+      ],
+      "options": [
+        [
+          "Two pickups, 1,200 g.",
+          "两次收集，1,200 克。"
+        ],
+        [
+          "One pickup, 600 g.",
+          "一次收集，600 克。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "P and Q are independent tickets. Match by ticket ID and check retry evidence. Preserve all three source rows.",
+        "P、Q 是不同票。按票号匹配再查重传依据，保留三行原件。"
+      ]
+    }
+  ]
+}

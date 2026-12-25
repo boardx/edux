@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    7.5,
+    8,
+    7,
+    7.5
+  ],
+  "problem": "第 3 项问替补本人起草时怎么办，却没有展开如何辨别有权但不独立的复核者。",
+  "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=63",
+  "finding": "NIST AC-5 描述职责分离。借用其分工思路，案例另设授权与独立两个门槛。",
+  "change": "给出编辑部平行情境，并将授权冲突后的停发动作写回反馈。",
+  "check": "能说明 Inez 自己起草时为何不能独自签署。",
+  "next": "若核验无误却发送旧版，问题出在哪里？",
+  "patch": {
+    "worked": [
+      [
+        "Only Jo and Rai can approve a bulletin. Jo wrote the draft and Rai is away. Can the publisher release it?",
+        "只有 Jo 和 Rai 可签核。Jo 起草，Rai 缺席。发布人可以放行吗？"
+      ],
+      [
+        "No. Jo has authority but cannot independently check this draft. Pause until another authorised checker reviews it.",
+        "不能。Jo 有授权，却无法独立审核自己的稿件。先停发，等另一名有权人员审核。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 3,
+        "why": [
+          "Inez is authorised and did not draft this version. If she wrote it herself while Lou was away, hold release. Approval after sending cannot protect recipients.",
+          "Inez 获授权且没有起草本稿。若她亲自起草而 Lou 仍缺席，应停发。事后补签保护不了已收到错误信息的人。"
+        ]
+      }
+    ]
+  }
+}

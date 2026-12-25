@@ -1,0 +1,14 @@
+.queue72{display:grid;gap:10px;overflow-wrap:anywhere;grid-template-columns:minmax(0,1fr)}
+.q72-list{display:grid;gap:4px}
+.q72-list button{display:grid;grid-template-columns:1.4em 1fr minmax(25%,8.5rem);gap:6px;align-items:center;text-align:left;background:var(--wash);padding:8px;border:1px solid transparent;border-radius:9px}
+.q72-list button[aria-pressed=true]{border-color:var(--blue);background:#ebf1ff}
+.queue72 small{display:block;font-size:13px;color:var(--soft)}
+.q72-list strong{font-size:13px}
+.q72-panel{background:#eff5ff;border-radius:12px;padding:12px;display:grid;gap:7px}
+.q72-actions{display:flex;gap:7px;flex-wrap:wrap}
+#body .queue72 .btn{font-size:14px;min-height:42px;padding:8px 12px;white-space:normal}
+.queue72 [role=status]:not(:empty){font-weight:650;color:#17399a;padding:10px;border-left:3px solid var(--blue)}
+@media(max-width:540px){
+ .q72-list button{grid-template-columns:1.1em 1fr}
+ .q72-list strong{grid-column:2}
+}

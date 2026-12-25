@@ -1,0 +1,21 @@
+{
+  "scores": [
+    6,
+    6.5,
+    7,
+    6,
+    4.5
+  ],
+  "problem": "第十题只排序，作品却需盲评 F、G、H。仅凭 G 地点未知无法操作。",
+  "source": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+  "finding": "Anthropic 区分评测输入、执行记录和最终结果。以模拟活动简报为基准留存原稿供复评。",
+  "change": "提供三场留出测试简报和记录要求。",
+  "check": "可核对三场的时间、行动和地点。",
+  "next": "缺模型或双评审时如何演练？",
+  "patch": {
+    "resources": [
+      "Freeze two prompts before opening these fictional briefs for first-year students. F · Repair café, Monday 14:00, Atrium, bring a broken toy. G · Sound workshop, Wednesday 09:30, room pending, bring headphones. H · Translation clinic, Tuesday 16:00, Room 4, apply via portal by Monday 12:00. Save English outputs, prompt IDs and model. Prior exposure makes this a rehearsal.",
+      "锁定两版提示后再看新生模拟测试包。F 维修咖啡馆，周一 14:00，中庭，带损坏的玩具。G 声音工作坊，周三 09:30，地点待定，带耳机。H 翻译辅导，周二 16:00，4 号室，周一 12:00 前到门户申请。保存英文原稿、提示编号和模型名。事先看过则标为演练。"
+    ]
+  }
+}

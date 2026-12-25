@@ -1,0 +1,127 @@
+{
+  "id": 33,
+  "hook": [
+    "Interest is not attendance",
+    "谁真的来试用了？"
+  ],
+  "scene": [
+    "Of 40 invited lecturers, 16 replied with interest, five booked and three attended a free trial. What can the invitation team claim?",
+    "40位受邀教师中，16位回复有兴趣，5位预约，3位参加免费试用。邀请团队能据此说什么？"
+  ],
+  "claim": [
+    "The prototype converted 40% of invitees into active trial users.",
+    "原型把40%的受邀教师转化成了实际试用者。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Replies",
+        "回复"
+      ],
+      "text": [
+        "Interested replies represent 40% of the invitations.",
+        "有兴趣的回复占邀请数的40%。"
+      ],
+      "valid": true,
+      "why": [
+        "Sixteen divided by forty measures replies expressing interest.",
+        "16除以40衡量的是表示兴趣的回复比例。"
+      ]
+    },
+    {
+      "name": [
+        "Attendance",
+        "出席"
+      ],
+      "text": [
+        "Three attendees represent 60% of all invitees.",
+        "3名出席者占全体受邀者的60%。"
+      ],
+      "valid": false,
+      "why": [
+        "Three divided by five is the booking attendance rate, while 40 people were invited.",
+        "3除以5是预约者的出席率，全部受邀者有40人。"
+      ]
+    },
+    {
+      "name": [
+        "Commitment",
+        "承诺"
+      ],
+      "text": [
+        "The five bookings establish five paid customers.",
+        "5次预约证明已有5名付费客户。"
+      ],
+      "valid": false,
+      "why": [
+        "Booking a free trial does not record a payment or a purchase commitment.",
+        "预约免费试用没有产生付款或购买承诺记录。"
+      ]
+    }
+  ],
+  "twist": [
+    "A facilitator was mistakenly counted among attendees. All five bookings are genuine. The threshold was 5% of invitees attending. What is the result?",
+    "出席者中误计了1位主持人，5个预约都真实有效。预设门槛为受邀者的5%到场。结果如何？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Exactly meets the threshold at two of forty.",
+        "2人到场，除以40恰达门槛。"
+      ],
+      "why": [
+        "Removing the facilitator leaves two attendees, exactly 5% of the 40 invitations.",
+        "扣掉主持人剩2人，正好占40位受邀者的5%。"
+      ]
+    },
+    {
+      "text": [
+        "Exceeds the threshold with two of five.",
+        "2人除以5，超过门槛。"
+      ],
+      "why": [
+        "That uses bookings rather than the precommitted invitation denominator.",
+        "这个算法使用预约人数，偏离了预先约定的受邀人数分母。"
+      ]
+    },
+    {
+      "text": [
+        "Falls below the threshold with one of forty.",
+        "1人除以40，低于门槛。"
+      ],
+      "why": [
+        "Only one of the three attendance entries was invalid, leaving two valid entries.",
+        "3条出席记录中只有1条无效，仍有2条有效。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "Which behavior would tell you whether lecturers value the tool enough to pay?",
+    "观察什么行为才能判断教师是否愿意为这个工具付费？"
+  ],
+  "zh": {
+    "seed": "虚构的书单原型帮助教师整理重复书名，尚未开发完成。免费试用20分钟，需预约，仅用示例书名。尚未证实节省时间或已有客户。初始台账记载40人受邀、16人表示有兴趣、5人预约、3人到场。",
+    "sessions": [
+      "先选定行为门槛，再请 AI 为书单原型写试用邀请。",
+      "与两名同伴核查 AI 邀请中的承诺，要求透明改写并保留相同时间投入。",
+      "出席人数更正后质疑 AI 需求估算，用两个分母分别重算。",
+      "回应 AI 关于免费出席难以预测付费的质疑，为下一轮试验辩护。"
+    ],
+    "prompts": [
+      "按已有约束写一封少于60词的试用邀请。不要写入回复台账。",
+      "根据备注里的措辞问题修订邀请。列出新文本明确承诺的每项结果及其依据。",
+      "记录的3名出席者中有1名是误录的主持人，5个预约都真实。分别按受邀和预约人数计算并对比更正前后出席率。",
+      "询问付费试用或选择偏差会怎样影响结果，质疑拟议决策。让调查者自己决定。"
+    ],
+    "outcome": "通过更正 AI 邀请并用出席数据检验需求主张，区分口头兴趣与实际行动。",
+    "artifact": "两版邀请、加注的 AI 转化漏斗、行动计数及继续或修订备忘录",
+    "evidence": "提交 AI 初版和修订版邀请、同伴批注及独立核对的出席表，说明更正如何影响门槛判断。",
+    "rubric": [
+      "预先约定可观察的行动和数值门槛。",
+      "根据简报核查 AI 邀请的承诺，用两个分母核算出席率。",
+      "说明付费试用时行为可能改变的一个原因。"
+    ],
+    "cases": []
+  }
+}

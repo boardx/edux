@@ -1,0 +1,127 @@
+{
+  "id": 16,
+  "hook": [
+    "Does the library have a majority?",
+    "图书馆提案过半了吗？"
+  ],
+  "scene": [
+    "Of 120 invited patrons, 48 replied and 36 support longer hours. The board needs more than half of all invitees. Can it declare approval?",
+    "120 名受邀读者中 48 人回复，36 人支持延长开放。委员会要求全体受邀者中超过半数支持，能宣布通过吗？"
+  ],
+  "claim": [
+    "AI announces 75% support across the invitation list.",
+    "AI 宣布全部受邀读者中有 75% 支持。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Response share",
+        "回复比例"
+      ],
+      "text": [
+        "Forty percent of invitees responded.",
+        "受邀者中有 40% 回复。"
+      ],
+      "valid": true,
+      "why": [
+        "There were 48 replies from 120 invitations, so the response rate is 40%.",
+        "120 份邀请收到 48 份回复，回复率为 40%。"
+      ]
+    },
+    {
+      "name": [
+        "Current support",
+        "已知支持"
+      ],
+      "text": [
+        "Three quarters of all invitees are confirmed supporters.",
+        "全部受邀者中已有四分之三确认支持。"
+      ],
+      "valid": false,
+      "why": [
+        "The 75% figure divides 36 by 48 and describes only respondents.",
+        "75% 来自 36 除以 48，只描述回复者。"
+      ]
+    },
+    {
+      "name": [
+        "Upper bound",
+        "支持上限"
+      ],
+      "text": [
+        "Support could reach 90% if all missing patrons agree.",
+        "若所有未回复者都赞成，支持率可达 90%。"
+      ],
+      "valid": true,
+      "why": [
+        "Adding 72 possible supporters to 36 known supporters yields 108 out of 120.",
+        "把 72 名可能支持者加到已知的 36 人中，得 108 人，占 120 人的 90%。"
+      ]
+    }
+  ],
+  "twist": [
+    "Only additional yes votes will be counted toward approval. What is the minimum number still needed?",
+    "后续只将新增赞成票计入通过门槛。最少还需要多少票？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Collect 25 additional yes votes.",
+        "再取得 25 张赞成票。"
+      ],
+      "why": [
+        "A strict majority of 120 starts at 61, which is 25 above 36.",
+        "120 人中严格过半从 61 票起，比现有 36 票多 25 票。"
+      ]
+    },
+    {
+      "text": [
+        "Collect 24 additional yes votes.",
+        "再取得 24 张赞成票。"
+      ],
+      "why": [
+        "That reaches exactly half, short of the stated majority rule.",
+        "这样恰到半数，未达到严格过半的要求。"
+      ]
+    },
+    {
+      "text": [
+        "Collect 36 additional yes votes.",
+        "再取得 36 张赞成票。"
+      ],
+      "why": [
+        "That clears the threshold but exceeds the required minimum by eleven votes.",
+        "这样虽可通过，但比最低所需票数多了 11 张。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "Which outreach channel might reach readers missed by an evening survey?",
+    "哪种联系渠道可能触达晚间调查漏掉的读者？"
+  ],
+  "zh": {
+    "seed": "一家虚构图书馆在晚间向 120 名读者发出邀请。48 名回复者中 36 人赞成延长开放时间，其余回复者都反对。未回复者的意向没有记录。委员会要求全部受邀者中严格过半支持。",
+    "sessions": [
+      "预判晚间邀请的盲点，给 AI 标题中提到的人群作批注。",
+      "统计票数，区分 48 名回复者与 120 名受邀者，核验 AI 给出的两个百分比。",
+      "让模型将缺失选票设为无人、一半或全部支持，独立计算支持率上下界。",
+      "回应 AI 对抽样的质疑，说明追访渠道的选择及为何标题不能预设多数支持。"
+    ],
+    "prompts": [
+      "依据回复写一条调查标题，提出晚间邀请可能漏掉的人群并标为假设。",
+      "计算回复比例和回复者中的支持比例，分别说明分母代表的人群。",
+      "若未回复者中无人、一半或全部赞成延长开放，分别重算全体受邀者支持率，标出依赖假设的数值。",
+      "质疑联系晚间未回复者的追访方案，追问不推定缺失意向时，什么证据能确立严格多数。"
+    ],
+    "outcome": "在三种缺失选票假设下确定支持率范围，修正把回复者意见推广到全体的模型标题。",
+    "artifact": "问卷审查表，附 AI 标题批注、三种核实过的情形及追访建议。",
+    "evidence": "把最初的 AI 标题和修订版与手算核验的敏感性分析表并列，展示不同假设对多数判断的影响。",
+    "rubric": [
+      "审查区分 40% 的回复率和回复者中的 75% 支持率。",
+      "三种 AI 情形均以同一批 120 名受邀者为基准，独立复现 30% 和 90% 的极值。",
+      "追访方案注明可能遗漏的人群及可触达他们的渠道。"
+    ],
+    "cases": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    7
+  ],
+  "problem": "有扫描错误的反例，作品却可能只抄第 10 题小计。填零和待核会得到相同总克数。",
+  "source": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sum.html",
+  "finding": "pandas 支持用 min_count 决定有效值不足时返回缺失。模拟中同时看票数和小计。",
+  "change": "给交班摘要加双重验算和未知量栏。",
+  "check": "可以分别对比补 D 前后票数与克数。",
+  "next": "如何查出误导出的两行表？",
+  "patch": {
+    "template": [
+      "Lime Street audit ___\nRaw rows ___, distinct tickets ___\nB retry evidence ___, retained row ___\nC status ___, E status ___\nBefore D ___ tickets / ___ g\nStaff evidence ___, AI rule rejected ___\nAfter D ___ tickets / ___ g\nIndependent check from kg rows ___ + g rows ___\nUnknown because of E ___\nIf measured count is zero show ___",
+      "青柠街审核版 ___\n原始行数 ___，独立票数 ___\nB 重传依据 ___，计入行 ___\nC 状态 ___，E 状态 ___\n补 D 前 ___ 票／___ 克\n员工依据 ___，否决 AI 规则 ___\n补 D 后 ___ 票／___ 克\n独立复核，千克票折合 ___ 克加克票 ___ 克\nE 缺失使 ___ 未知\n实测票数为零时显示 ___"
+    ]
+  }
+}

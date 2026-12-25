@@ -1,0 +1,127 @@
+{
+  "id": 99,
+  "hook": [
+    "Faster now, stronger later?",
+    "练得快，学得牢吗？"
+  ],
+  "scene": [
+    "Two groups start with 20 learners each. AI practice averages 12 minutes, paper 18. Delayed scores average 7/10 for 15 AI respondents and 8/10 for all paper learners.",
+    "两组各 20 人。AI 组练习平均 12 分钟，纸面组 18 分钟。延迟测验中 AI 组 15 人平均 7 分，纸面组全员平均 8 分，满分 10 分。"
+  ],
+  "claim": [
+    "The faster AI group learned more.",
+    "AI 组速度更快，学到的也更多。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Time",
+        "时间"
+      ],
+      "text": [
+        "AI practice averaged six minutes less.",
+        "AI 组平均练习时间少 6 分钟。"
+      ],
+      "valid": true,
+      "why": [
+        "The difference between the observed averages is 18 minus 12 minutes.",
+        "两个观察均值之差是 18 减 12 分钟。"
+      ]
+    },
+    {
+      "name": [
+        "Follow-up",
+        "随访"
+      ],
+      "text": [
+        "One quarter of AI learners lack delayed results.",
+        "AI 组有四分之一的学习者缺少延迟成绩。"
+      ],
+      "valid": true,
+      "why": [
+        "Five missing results out of 20 amount to 25%.",
+        "20 人中 5 人缺成绩，比例为 25%。"
+      ]
+    },
+    {
+      "name": [
+        "Learning",
+        "学习效果"
+      ],
+      "text": [
+        "Shorter practice establishes stronger delayed performance.",
+        "练习时间缩短证明延迟表现更好。"
+      ],
+      "valid": false,
+      "why": [
+        "Speed and later scores measure different outcomes, and the observed AI score is lower.",
+        "速度与后续分数衡量不同结果，AI 组已观察到的分数更低。"
+      ]
+    }
+  ],
+  "twist": [
+    "Suppose all five missing learners scored ten. What is the highest possible full AI group mean?",
+    "假定缺少成绩的 5 人都得 10 分。AI 全组平均分最高可能是多少？"
+  ],
+  "options": [
+    {
+      "text": [
+        "7.75 out of ten.",
+        "满分 10 分，平均 7.75 分。"
+      ],
+      "why": [
+        "The known 105 points plus 50 yield 155/20 = 7.75.",
+        "已知的 105 分加 50 分，155/20 = 7.75。"
+      ]
+    },
+    {
+      "text": [
+        "8.5 out of ten.",
+        "满分 10 分，平均 8.5 分。"
+      ],
+      "why": [
+        "Averaging 7 and 10 equally ignores the different group sizes of 15 and five.",
+        "直接平均 7 和 10 忽略了两组分别有 15 和 5 人。"
+      ]
+    },
+    {
+      "text": [
+        "Seven out of ten.",
+        "满分 10 分，平均 7 分。"
+      ],
+      "why": [
+        "Seven describes respondents alone and ignores the five additional perfect scores.",
+        "7 分只是原回复者的均值，没有计入新增的 5 个满分。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "What would you need to know about group assignment before attributing the score difference to the hints?",
+    "把分数差归因于提示方式之前，你需要知道哪些分组信息？"
+  ],
+  "zh": {
+    "seed": "模拟统计辅导课教授百分比变化，练习为从 40 增到 50。一组获得生成的提示，另一组拿到固定纸质提示“找出起始值”。延迟测验独立完成从 80 增至 100 的题目。每组起初各 20 人。没有学生记录。请在查看模拟结果前规划评估。",
+    "sessions": [
+      "先选择迁移表现指标，再对照纸质提示评价 AI 练习提示。",
+      "设定决策门槛，借助 AI 的设计问题核对练习时间是否等效、参与选择和随访报告。",
+      "对 15 人和 20 人参加延迟测验的情况重算 AI 估值，检验缺少的 5 个分数取极值时的情形。",
+      "回应模型异议，独立论证试点决定，列出收集任何真实数据前的本地审核步骤。"
+    ],
+    "prompts": [
+      "给出一个与纸质提示相当的练习引导问题，说明两种辅助可能存在的一处差异。不要解答两道百分比题。",
+      "检查评估方案中的练习条件差异、拒绝实时互动的参与者及缺失随访情况。结果出来前先询问决策门槛。",
+      "模拟中 AI 组平均用时 12 分钟，延迟测验 15 人平均 7/10，纸面组 18 分钟、20 人平均 8/10。比较观察结果，并检验 AI 组缺失的 5 个分数全为零或全为十分时的均值。",
+      "就初始组间差异、分配方法和缺失答复质疑试点建议。不要决定是否扩大试点。"
+    ],
+    "outcome": "用时长、延迟成绩和预先指定的缺失数据敏感性检验评价 AI 提示干预。",
+    "artifact": "预先声明的方案、核查过的 AI 提示和结果分析以及修订后的教师决定。",
+    "evidence": "提交预先声明的规则、AI 提示和试验解读，再用手工计算的缺失成绩上下界支持修订决定。",
+    "rubric": [
+      "独立核查 AI 对用时和延迟成绩的比较，包括缺失结果的两种极端情形。",
+      "规定决策规则以及如何报告缺失答复。",
+      "指出至少两项影响解读的因素及各自的缓解措施。"
+    ],
+    "cases": []
+  }
+}

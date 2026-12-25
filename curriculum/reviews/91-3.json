@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7.5,
+    8,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "第1题要求预测，第5题依次揭示四栏，第6题再给15分钟，起步时不知道课上谁负责计算。",
+  "source": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+  "finding": "IES 建议交替阅读示例与自主解题。把教师备课和学生无提示计算区分开。",
+  "change": "开场明确设计者任务、问题和独立证据。",
+  "check": "备课时能列出两次独立判断和一道迁移题。",
+  "next": "怎样用另一组数字演练不透答案的提问？",
+  "patch": {
+    "brief": [
+      "Teach a 15-minute class on an AI claim about workshop impact. Design two private votes around a peer discussion. Keep the arithmetic with your students, then check one new case without hints. Solo learners can rehearse both roles.",
+      "设计一节15分钟微课，审查 AI 对工作坊效果的断言。安排讨论前后两次独立投票，把计算留给学生，再用一道无提示新题检查理解。独学时可分角色演练。"
+    ]
+  }
+}

@@ -1,0 +1,644 @@
+{
+  "id": 48,
+  "comparator": {
+    "name": "Improving your statistical inferences · Coursera",
+    "url": "https://www.coursera.org/learn/statistical-inferences",
+    "duration": [
+      "3 weeks at 10 hours a week",
+      "3 周，每周 10 小时"
+    ],
+    "scope": [
+      "The comparator spans formal statistical inference and exams. This shorter exercise checks ten timetable claims using arithmetic and confidence bands.",
+      "对照课程涵盖统计推断理论及考试。本课只用手算和信心分档核验十条时刻表判断，用时较短。"
+    ]
+  },
+  "project": [
+    "Save ten train judgments with confidence before and after AI advocacy. Hand-check arrivals, chart accuracy and mean confidence in two bands and defend a verification rule.",
+    "记录十条列车判断及听取 AI 辩护前后的信心，手算到达时间，绘制两档准确率与平均信心图，说明核验规则。"
+  ],
+  "projectMinutes": 30,
+  "rounds": [
+    {
+      "kind": "select",
+      "minutes": 4,
+      "answer": [
+        1,
+        2
+      ],
+      "title": [
+        "The faster journey",
+        "更短的车程"
+      ],
+      "goal": [
+        "A leaves at 08:10 and travels 35 minutes. B leaves at 08:35 and travels 20. AI predicts B arrives first.",
+        "A 车 08:10 出发，车程 35 分钟。B 车 08:35 出发，车程 20 分钟。AI 预测 B 车先到。"
+      ],
+      "task": [
+        "Select every claim supported by the schedule.",
+        "选出时刻表支持的所有说法。"
+      ],
+      "items": [
+        [
+          "B arrives first",
+          "B 车先到"
+        ],
+        [
+          "A arrives at 08:45",
+          "A 车 08:45 到"
+        ],
+        [
+          "B arrives ten minutes later than A",
+          "B 车晚到十分钟"
+        ],
+        [
+          "Both arrive before 08:50",
+          "两车都在 08:50 前到达"
+        ]
+      ],
+      "hint": [
+        "Which train has a head start?",
+        "哪班车更早出发？"
+      ],
+      "why": [
+        "08:10 + 35 minutes gives 08:45 and 08:35 + 20 gives 08:55. Comparing trip duration alone reverses the result.",
+        "08:10 加 35 分钟为 08:45，08:35 加 20 分钟为 08:55。只比车程会把结果弄反。"
+      ],
+      "transfer": [
+        "How would a trip crossing 09:00 change the arithmetic?",
+        "跨过 09:00 时怎样进位？"
+      ],
+      "source": {
+        "name": "OpenStax · Uniform motion applications",
+        "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-8-solve-uniform-motion-and-work-applications",
+        "finding": [
+          "The worked travel examples convert fractions of an hour to minutes using 60 minutes per hour.",
+          "交通计算例题按一小时 60 分钟把小时的小数部分换算成分钟。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 4,
+      "answer": [
+        10
+      ],
+      "title": [
+        "Force a tie",
+        "调到同时到达"
+      ],
+      "goal": [
+        "A departs at 08:10 for 35 minutes. B arrives at 08:55. Only A’s departure may be delayed, with travel time fixed.",
+        "A 车 08:10 出发，行驶 35 分钟，B 车 08:55 到达。只能延迟 A 车出发，车程不变。"
+      ],
+      "task": [
+        "Set the delay that makes both arrivals simultaneous.",
+        "调出让两班车同时到达的延迟时长。"
+      ],
+      "range": [
+        0,
+        14,
+        5
+      ],
+      "unit": [
+        "minutes",
+        "分钟"
+      ],
+      "hint": [
+        "How far apart were the original arrivals?",
+        "原本相差几分钟到达？"
+      ],
+      "why": [
+        "08:55 minus 08:45 is ten minutes. A five-minute delay still leaves A five minutes ahead.",
+        "08:55 与 08:45 相差十分钟。只延迟五分钟，A 车仍早到五分钟。"
+      ],
+      "transfer": [
+        "Which published time would you recheck after a service update?",
+        "运营更新后你会重新核对哪项已发布时刻？"
+      ],
+      "source": {
+        "name": "National Rail · Train timetables",
+        "url": "https://www.nationalrail.co.uk/travel-information/timetables/",
+        "finding": [
+          "National Rail explains that its timetables incorporate changes supplied by train companies to previously published times.",
+          "英国国家铁路说明其时刻表会纳入运营商对已公布时间的更新。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 5,
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "title": [
+        "Freeze the ratings",
+        "锁定评分"
+      ],
+      "goal": [
+        "Record an independent probability before AI advocacy and a revised probability afterward. Keep the official key hidden until both are saved.",
+        "在 AI 辩护前记录独立概率，之后再评一次，两次均保存后才能展示标准答案。"
+      ],
+      "task": [
+        "Order the steps to protect the comparison.",
+        "按保护比较有效性的顺序排列。"
+      ],
+      "items": [
+        [
+          "Read AI argument",
+          "阅读 AI 理由"
+        ],
+        [
+          "Reveal verified answer",
+          "揭晓核实的答案"
+        ],
+        [
+          "Save initial rating",
+          "保存初始评分"
+        ],
+        [
+          "Save revised rating",
+          "保存修订评分"
+        ]
+      ],
+      "hint": [
+        "Which judgment must precede any advice?",
+        "哪次判断必须早于任何建议？"
+      ],
+      "why": [
+        "The initial rating precedes advice, and the second precedes the key. Showing answers early would contaminate confidence estimates.",
+        "先评分再看建议，第二次评分早于答案。提前揭晓会干扰信心估计。"
+      ],
+      "transfer": [
+        "How would you distinguish changing your answer from changing confidence?",
+        "怎样区分改变答案与改变信心？"
+      ],
+      "source": {
+        "name": "Metacognition and Confidence · Review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37722748/",
+        "finding": [
+          "The review examines beliefs about one’s own decisions and why those judgments may be imperfect.",
+          "综述研究人们如何评估自己的决定，以及这种自我判断为何可能不准确。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "title": [
+        "The 75% boundary",
+        "75% 的分界线"
+      ],
+      "goal": [
+        "Place a 50–74% prediction in the lower band and a 75–100% prediction in the upper band. Keep observed correctness separate.",
+        "50% 至 74% 为低档，75% 至 100% 为高档，另记实际对错。"
+      ],
+      "task": [
+        "Match each prediction with its band and outcome.",
+        "把预测与所属区间及结果配对。"
+      ],
+      "items": [
+        [
+          "74%, correct",
+          "74%，答对"
+        ],
+        [
+          "75%, wrong",
+          "75%，答错"
+        ],
+        [
+          "90%, correct",
+          "90%，答对"
+        ],
+        [
+          "60%, wrong",
+          "60%，答错"
+        ]
+      ],
+      "targets": [
+        [
+          "Upper correct",
+          "高档答对"
+        ],
+        [
+          "Lower correct",
+          "低档答对"
+        ],
+        [
+          "Lower wrong",
+          "低档答错"
+        ],
+        [
+          "Upper wrong",
+          "高档答错"
+        ]
+      ],
+      "hint": [
+        "Which side includes exactly 75%?",
+        "75% 恰好落在哪边？"
+      ],
+      "why": [
+        "74% falls below the split and 75% enters the upper band. A wrong answer stays in its original confidence band.",
+        "74% 属低档，75% 进入高档。答错也不能改变原信心分档。"
+      ],
+      "transfer": [
+        "Why might ten judgments be too few for five confidence bands?",
+        "十条判断分五档为什么可能太少？"
+      ],
+      "source": {
+        "name": "scikit-learn · Probability calibration",
+        "url": "https://scikit-learn.org/stable/modules/calibration",
+        "finding": [
+          "Calibration plots compare predicted probabilities with observed frequencies. Finer bins need more observations for stable estimates.",
+          "校准图比较预测概率与实际频率。划分越细，每档越需要足够观测来稳定估计。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        1
+      ],
+      "title": [
+        "The false warning",
+        "误报晚点"
+      ],
+      "goal": [
+        "A warning predicts a late arrival. The verified timetable and arrival log both show 08:45. Define a positive as “late”.",
+        "预警称列车晚点，核实的时刻表和到达记录均为 08:45。将“晚点”定义为阳性。"
+      ],
+      "task": [
+        "Classify the warning.",
+        "判断这条预警属于哪一类。"
+      ],
+      "items": [
+        [
+          "Missed delay",
+          "漏报晚点"
+        ],
+        [
+          "False alarm",
+          "误报晚点"
+        ],
+        [
+          "Correct delay alert",
+          "正确晚点预警"
+        ]
+      ],
+      "effects": [
+        [
+          "A missed delay requires an actual delay.",
+          "漏报的前提是确有晚点。"
+        ],
+        [
+          "The predicted delay did not occur.",
+          "预测的晚点并未发生。"
+        ],
+        [
+          "This would require a later actual arrival.",
+          "实际到达须晚于计划才成立。"
+        ]
+      ],
+      "hint": [
+        "Which event did the alert predict?",
+        "预警预测了什么事件？"
+      ],
+      "why": [
+        "The alert was positive while the verified outcome was negative, a false positive. A miss reverses these roles.",
+        "预警为阳性、实况为阴性，属于假阳性，漏报的情况正好相反。"
+      ],
+      "transfer": [
+        "Which error would make a passenger miss a connection?",
+        "哪类错误可能让旅客错过换乘？"
+      ],
+      "source": {
+        "name": "Microsoft Learn · Classification evaluation",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/concepts/evaluation-metrics",
+        "finding": [
+          "The documentation distinguishes false positives and false negatives and relates metric choice to the cost of each mistake.",
+          "文档区分假阳性和假阴性，并说明应根据不同错误的代价选择指标。"
+        ]
+      }
+    },
+    {
+      "kind": "tune",
+      "minutes": 5,
+      "answer": [
+        75
+      ],
+      "title": [
+        "How many warnings held up?",
+        "预警有多准？"
+      ],
+      "goal": [
+        "Four of ten trips received late warnings. Three of the four actually arrived late. Report the share of warnings that proved correct.",
+        "十趟中四趟收到晚点预警，其中三趟确实晚到。要报告预警中实际正确的比例。"
+      ],
+      "task": [
+        "Set the precision percentage.",
+        "设置查准率百分比。"
+      ],
+      "range": [
+        0,
+        100,
+        30
+      ],
+      "unit": [
+        "%",
+        "%"
+      ],
+      "hint": [
+        "Which trips enter the denominator when evaluating warnings?",
+        "评估预警时，分母包含哪些车次？"
+      ],
+      "why": [
+        "3 ÷ 4 × 100 = 75%. Dividing by all ten gives 30%, the share of all trips correctly flagged as late.",
+        "3 除以 4 再乘 100 等于 75%。除以全部十趟所得 30% 是所有车次中被正确报晚的比例。"
+      ],
+      "transfer": [
+        "What other count would you need to measure recall?",
+        "衡量查全率还要知道什么数量？"
+      ],
+      "source": {
+        "name": "Google · Classification metrics",
+        "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+        "finding": [
+          "Precision evaluates correct positives among predicted positives. Overall accuracy includes true negatives as well.",
+          "查准率考察所有预测阳性中真正阳性的比例，整体准确率还计入真阴性。"
+        ]
+      }
+    },
+    {
+      "kind": "select",
+      "minutes": 5,
+      "answer": [
+        0,
+        2
+      ],
+      "title": [
+        "One answer matters",
+        "一条答案的分量"
+      ],
+      "goal": [
+        "The upper band contains four ratings of 90%. Three answers are correct. Define the gap as mean confidence minus accuracy.",
+        "高档有四个 90% 评分，答对三个。差距定义为平均信心减去正确率。"
+      ],
+      "task": [
+        "Keep every correct numerical conclusion.",
+        "选择全部数值正确的结论。"
+      ],
+      "items": [
+        [
+          "Accuracy is 75%",
+          "正确率为 75%"
+        ],
+        [
+          "The gap is 25 points",
+          "差距为 25 个百分点"
+        ],
+        [
+          "The gap is 15 points",
+          "差距为 15 个百分点"
+        ],
+        [
+          "One correction moves accuracy by 10 points",
+          "改对一题会让正确率提高 10 个百分点"
+        ]
+      ],
+      "hint": [
+        "What fraction of this band does one case represent?",
+        "一条记录占本档的几分之几？"
+      ],
+      "why": [
+        "3/4 gives 75%, so 90 − 75 = 15 points. Changing one of four outcomes shifts accuracy by 25 points.",
+        "四题答对三题是 75%，90 减 75 为 15 个百分点。四题中改变一题会移动 25 个百分点。"
+      ],
+      "transfer": [
+        "How would you report uncertainty with only four observations?",
+        "只有四次观察时怎样报告不确定性？"
+      ],
+      "source": {
+        "name": "NIST · Exact binomial confidence limits",
+        "url": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbici.htm",
+        "finding": [
+          "NIST cautions that a normal approximation may be inaccurate with small samples or few failures.",
+          "NIST 提醒，小样本或失败次数很少时，正态近似可能不够准确。"
+        ]
+      }
+    },
+    {
+      "kind": "branch",
+      "minutes": 4,
+      "answer": [
+        2
+      ],
+      "title": [
+        "One loss at 80%",
+        "八成把握也会错"
+      ],
+      "goal": [
+        "A learner reports 80% confidence and gets one claim wrong. A model critic calls this proof of bad calibration.",
+        "学习者报 80% 信心却答错了一题，模型据此断言其校准差。"
+      ],
+      "task": [
+        "Choose the strongest test of the critic’s claim.",
+        "选择最能检验该断言的办法。"
+      ],
+      "items": [
+        [
+          "Treat 80% as a guarantee",
+          "把 80% 当成保证"
+        ],
+        [
+          "Discard the wrong judgment",
+          "删掉答错的判断"
+        ],
+        [
+          "Compare many 80% ratings with their observed accuracy",
+          "汇总多次 80% 评分并比较实际正确率"
+        ]
+      ],
+      "effects": [
+        [
+          "A probabilistic judgment allows errors.",
+          "概率判断允许出现错误。"
+        ],
+        [
+          "This removes adverse evidence.",
+          "这样会删掉不利证据。"
+        ],
+        [
+          "Repeated observations let you assess the claimed frequency.",
+          "重复观察才能评估所预测的频率。"
+        ]
+      ],
+      "hint": [
+        "How frequently could a well-calibrated 80% prediction fail?",
+        "校准良好的 80% 预测可能以多高频率失败？"
+      ],
+      "why": [
+        "A calibrated group of 80% forecasts can fail around one fifth of the time. A single error cannot settle the rate.",
+        "校准良好的 80% 预测组约有五分之一出错，单次错误无法确定频率。"
+      ],
+      "transfer": [
+        "What makes two timetable claims sufficiently comparable?",
+        "什么条件能让两条时刻判断具有可比性？"
+      ],
+      "source": {
+        "name": "Met Office · Interpreting outlook probabilities",
+        "url": "https://www.metoffice.gov.uk/services/government/contingency-planners/user-guidance/user-guidance",
+        "finding": [
+          "The guidance illustrates a 20% event with roughly 20 occurrences across 100 comparable trials.",
+          "指南用一百次类似试验中约发生二十次来说明概率为 20% 的事件。"
+        ]
+      }
+    },
+    {
+      "kind": "pair",
+      "minutes": 5,
+      "answer": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "title": [
+        "Advice under pressure",
+        "压力下的建议"
+      ],
+      "goal": [
+        "A switch is helpful if it turns a wrong answer into a correct one. Keeping a correct answer rejects a misleading challenge.",
+        "从答错改为答对是有益改动。保留正确答案可以抵御误导性挑战。"
+      ],
+      "task": [
+        "Match the verdict before and after AI advice with its effect.",
+        "将听取 AI 建议前后的判断与影响配对。"
+      ],
+      "items": [
+        [
+          "Wrong to correct",
+          "错改对"
+        ],
+        [
+          "Correct to wrong",
+          "对改错"
+        ],
+        [
+          "Correct both times",
+          "两次都对"
+        ],
+        [
+          "Wrong both times",
+          "两次都错"
+        ]
+      ],
+      "targets": [
+        [
+          "Unresolved error",
+          "错误未纠正"
+        ],
+        [
+          "Retained accuracy",
+          "保持正确"
+        ],
+        [
+          "Helpful switch",
+          "有益改动"
+        ],
+        [
+          "Harmful switch",
+          "有害改动"
+        ]
+      ],
+      "hint": [
+        "Was the final verdict better than the initial one?",
+        "最终判断比最初更准确吗？"
+      ],
+      "why": [
+        "Only wrong-to-correct adds a point. Counting all changes as improvements would reward harmful switches.",
+        "只有错改对会多得一分，把所有变化都算进步会奖励有害改动。"
+      ],
+      "transfer": [
+        "Which explanation persuaded you to make a harmful switch?",
+        "哪种解释会让你把正确答案改错？"
+      ],
+      "source": {
+        "name": "AI, Take the Wheel · Research preprint",
+        "url": "https://arxiv.org/abs/2605.28255",
+        "finding": [
+          "The preprint reports both missed opportunities to use correct suggestions and cases where people followed misleading AI advice.",
+          "这篇预印本同时报告了错过正确建议，以及跟随 AI 误导性建议的情况。"
+        ]
+      }
+    },
+    {
+      "kind": "order",
+      "minutes": 4,
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "title": [
+        "A fresh route",
+        "换一条新线路"
+      ],
+      "goal": [
+        "Reserve an unseen timetable before designing a rule on the first route. Record predictions for the new route before checking them.",
+        "制定首条线路的规则前，先留出一份未见时刻表。核查前先记录新线路预测。"
+      ],
+      "task": [
+        "Arrange the independent transfer test.",
+        "排列独立迁移测试。"
+      ],
+      "items": [
+        [
+          "Save new predictions",
+          "保存新预测"
+        ],
+        [
+          "Freeze the rule from route one",
+          "锁定首条线路的规则"
+        ],
+        [
+          "Check against new arrivals",
+          "对照新线路到达记录"
+        ],
+        [
+          "Reserve unseen timetable",
+          "留出未见时刻表"
+        ]
+      ],
+      "hint": [
+        "When must the rule stop changing?",
+        "规则何时必须停止修改？"
+      ],
+      "why": [
+        "Reserve the new route first and freeze the rule before predicting. Revising it after seeing the test results would leak evidence.",
+        "先留出新线路，在预测前锁定规则。看过测试结果再调整会泄露测试信息。"
+      ],
+      "transfer": [
+        "What feature of a new timetable would most challenge your rule?",
+        "新时刻表的什么特征最能挑战你的规则？"
+      ],
+      "source": {
+        "name": "Forecasting: Principles and Practice · The forecaster’s toolbox",
+        "url": "https://otexts.com/fpp2/toolbox.html",
+        "finding": [
+          "The textbook evaluates forecasts on data held out from model fitting to obtain evidence on new cases.",
+          "该教材用未参与模型拟合的数据评估预测，观察新样本上的表现。"
+        ]
+      }
+    }
+  ]
+}

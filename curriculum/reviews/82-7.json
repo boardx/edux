@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    7,
+    8
+  ],
+  "problem": "表格题出错后不易靠行列守恒自行恢复。",
+  "source": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+  "finding": "Google 分类指南强调实际正例包含漏报。分开录取与资格标签。",
+  "change": "增加双向校验。",
+  "check": "复判后能查出误改录取数。",
+  "next": "如何整理两组独立模拟？",
+  "patch": {
+    "rescue": [
+      [
+        "Draw rows for qualified and unqualified, columns for admitted and rejected. Check column totals first.",
+        "画两行合格与不合格，两列录取与落选。先核各列合计。"
+      ],
+      [
+        "Circle the invariant. Appeals move labels within the rejected column. Repeat reads take time without adding files.",
+        "圈出不变量。改判在落选列内移动标签，复审耗时但不增加档案数。"
+      ]
+    ]
+  }
+}

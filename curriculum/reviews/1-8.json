@@ -1,0 +1,48 @@
+{
+  "scores": [
+    8.5,
+    9,
+    8.5,
+    8,
+    8.5
+  ],
+  "problem": "我学会了冻结 Q8，但还没检验遇到新来源时是否会反向一律拒绝。",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/21252317/",
+  "finding": "Karpicke 与 Blunt 的研究检验提取练习和推理。本课用新签署情境复习条件是否满足，不声称测出了真实迁移。",
+  "change": "结业页增加签署补录后的判断及两版答复对照。",
+  "check": "能在授权已变时修改 Q8 决定，同时保持路线待核。",
+  "next": "如何用交班标准验证四份答复都可追溯？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "New rehearsal. At 14:48 the coordinator verifies a signed Q8 invitation. Facilities has no update on C. What changes?",
+        "新演练。14:48 协调员核验了 Q8 的书面邀请，设施部未更新 C 的路线。现在能改什么？"
+      ],
+      "choices": [
+        [
+          "Keep refusing Q8 because the 14:40 list was final.",
+          "14:40 名单已定，仍拒绝 Q8。"
+        ],
+        [
+          "Confirm the invitation and keep the route pending.",
+          "确认邀请，路线仍待查。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "A new authorized invitation changes entry only. Facilities still needs to verify access.",
+        "新的授权改变了入场资格。通行路线仍需设施部核实。"
+      ]
+    },
+    "exemplar": [
+      [
+        "‘A place has opened, so you can come.’",
+        "“有空位了，你可以来。”"
+      ],
+      [
+        "‘The coordinator assigns returned places. Please wait for written confirmation.’ This explains W1 without promising a place.",
+        "“退回的名额由协调员分配，请等书面确认。”这说明 W1 的处理方式，避免擅自许诺。"
+      ]
+    ]
+  }
+}

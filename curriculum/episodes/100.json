@@ -1,0 +1,127 @@
+{
+  "id": 100,
+  "hook": [
+    "Who defended the decision?",
+    "谁亲自论证了判断？"
+  ],
+  "scene": [
+    "Three courses each enroll 30 students. Writing asks for summaries, Methods for an AI plan critique, Capstone for a team presentation. Where is individual judgment visible?",
+    "三门课各 30 人。写作课要摘要，方法课要点评 AI 方案，毕业项目要求团队展示。哪里能看到个人判断？"
+  ],
+  "claim": [
+    "The team presentation proves every graduate can spot a flawed AI claim.",
+    "团队展示证明每名毕业生都能识别错误的 AI 论断。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Methods",
+        "方法课"
+      ],
+      "text": [
+        "Only Methods explicitly requests critique of AI work.",
+        "只有方法课明确要求点评 AI 作品。"
+      ],
+      "valid": true,
+      "why": [
+        "The writing and capstone descriptions request other products without specifying an AI critique.",
+        "写作与毕业项目要求其他作品，没有明说要点评 AI。"
+      ]
+    },
+    {
+      "name": [
+        "Individual work",
+        "个人作业"
+      ],
+      "text": [
+        "Every presenter must independently defend a claim.",
+        "每个展示者都必须独立为论断辩护。"
+      ],
+      "valid": false,
+      "why": [
+        "A team presentation can distribute roles without requiring each member to defend a claim.",
+        "团队展示可以分工，未必每人都须为论断辩护。"
+      ]
+    },
+    {
+      "name": [
+        "Enrollment",
+        "修课人次"
+      ],
+      "text": [
+        "The three courses have 90 enrollments altogether.",
+        "三门课共有 90 修课人次。"
+      ],
+      "valid": true,
+      "why": [
+        "Three times 30 gives 90 enrollments, which may include students taking several courses.",
+        "3 乘 30 等于 90 人次，同一人可能修了多门课。"
+      ]
+    }
+  ],
+  "twist": [
+    "Extra marking falls to 120 minutes. Which plan fits and collects individual evidence in every course?",
+    "额外评分时间降至 120 分钟。哪个方案既符合预算，又能在每门课收集个人证据？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Spend two minutes per enrollment on individual annotations.",
+        "每人次花 2 分钟评阅个人标注。"
+      ],
+      "why": [
+        "Ninety annotations would require 180 minutes, exceeding the revised budget by an hour.",
+        "90 份标注需要 180 分钟，超出新预算 1 小时。"
+      ]
+    },
+    {
+      "text": [
+        "Use all 120 minutes for team presentations.",
+        "把 120 分钟全部用于团队展示。"
+      ],
+      "why": [
+        "The other two courses lose their checks and team scores obscure individual reasoning.",
+        "另外两门课失去核查机会，团队分数也掩盖个人推理。"
+      ]
+    },
+    {
+      "text": [
+        "Mark one-minute individual critiques per enrollment and reserve 30 minutes for review.",
+        "每人次用 1 分钟评阅个人点评，另留 30 分钟复核。"
+      ],
+      "why": [
+        "Ninety individual marks plus 30 review minutes fit the limit exactly.",
+        "90 次个人评分加 30 分钟复核，恰好符合上限。"
+      ]
+    }
+  ],
+  "answer": 2,
+  "next": [
+    "How could a one-minute check reveal increasingly demanding judgments across all three courses?",
+    "如何让每次一分钟的核查体现三门课逐步提高的判断要求？"
+  ],
+  "zh": {
+    "seed": "模拟专业有三门课，每门 30 人。写作课要求“概括两篇文章”。方法课要求“用 AI 提出抽样方案并标注一个缺陷”。毕业项目要求“展示团队项目”。教师共有 180 分钟额外评分时间。用同一论断设计课程：“12 名志愿者有 9 名喜欢新课表，所以人人都喜欢。”",
+    "sessions": [
+      "先标出独立判断出现在哪里，再对照三门课原说明核查 AI 课程审查结果。",
+      "用同一个志愿者论断检验模型逐步加难的任务，指出每阶段可观察的个人作业。",
+      "把可用评分时间降到 120 分钟，用全部 90 修课人次核查 AI 的工作量质疑。",
+      "回应 AI 委员会的问题，独立论证一学期的教学顺序，指定教师岗位及成功证据。"
+    ],
+    "prompts": [
+      "审查三门课的说明，查找练习和独立判断的证据。引用支持性原话，否则标记证据缺失。",
+      "针对志愿者论断，为写作课、方法课和毕业项目提出三项递进的批判任务。指出哪项任务可能让团队作业掩盖个人判断。",
+      "相同修课人数下，评分时间从 180 分钟降至 120 分钟。压力测试拟议的考核顺序，指出工作量冲突以及谁可能不必展示决策。",
+      "就个人证据、共享模型输出的获取路径及谁复核首学期结果质疑委员会方案。把课程决定留给教师。"
+    ],
+    "outcome": "核实 AI 课程审查结果，在教师工时缩减时设计三个可观察的判断阶段。",
+    "artifact": "初始与修订课程图、标注过的 AI 缺口审查及一学期工作量计划。",
+    "evidence": "提交初始课程图、标注过的 AI 缺口审查和修订顺序，附课程原文及独立核算的评分分钟数。",
+    "rubric": [
+      "逐项对照课程措辞核查 AI 所称的缺口，指出三门课中各自不同的个人行动。",
+      "在整个序列中公平提供独立证据提交和有支持的练习机会。",
+      "明确负责教师、工作量估计以及决定下一轮改进的时间点。"
+    ],
+    "cases": []
+  }
+}

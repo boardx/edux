@@ -1,0 +1,127 @@
+{
+  "id": 67,
+  "hook": [
+    "Where should the alarm trip?",
+    "警报阈值设在哪？"
+  ],
+  "scene": [
+    "Contaminated bins score A 0.9, C 0.6, E 0.4 and clean bins B 0.8, D 0.5, F 0.1. Should you flag scores of 0.5 or higher?",
+    "混入杂物的回收箱为 A 0.9、C 0.6、E 0.4，干净的为 B 0.8、D 0.5、F 0.1。该标记分数大于等于 0.5 的箱子吗？"
+  ],
+  "claim": [
+    "AI predicts one false alarm and one missed bin at the inclusive 0.5 threshold.",
+    "AI 预测，采用含边界值的 0.5 阈值会产生一次误报和一次漏报。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Boundary bin",
+        "边界箱"
+      ],
+      "text": [
+        "D triggers an alarm despite being clean.",
+        "D 箱虽干净却会触发警报。"
+      ],
+      "valid": true,
+      "why": [
+        "The rule includes scores equal to 0.5, so D counts as a false alarm.",
+        "规则包含等于 0.5 的分数，所以 D 是一次误报。"
+      ]
+    },
+    {
+      "name": [
+        "Missed bin",
+        "漏报箱"
+      ],
+      "text": [
+        "E is the only contaminated bin below 0.5.",
+        "E 是唯一低于 0.5 的污染箱。"
+      ],
+      "valid": true,
+      "why": [
+        "A and C exceed the threshold, while E’s score is 0.4.",
+        "A、C 均超过阈值，只有 E 为 0.4。"
+      ]
+    },
+    {
+      "name": [
+        "Clean bins",
+        "干净箱"
+      ],
+      "text": [
+        "B and F both avoid inspection.",
+        "B 和 F 都免于检查。"
+      ],
+      "valid": false,
+      "why": [
+        "B scores 0.8 and triggers a second false alarm, while F stays below the threshold.",
+        "B 得分 0.8，触发第二次误报，F 的分数则低于阈值。"
+      ]
+    }
+  ],
+  "twist": [
+    "A false alarm now costs five minutes and a miss costs one. Comparing inclusive 0.5 and 0.8, which decision minimises lost time?",
+    "现在每次误报损失五分钟，每次漏报损失一分钟。比较含边界值的 0.5 与 0.8，怎样选择最省时？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Keep 0.5 because it misses only E.",
+        "保留 0.5，因为仅漏报 E。"
+      ],
+      "why": [
+        "The two false alarms cost ten minutes, so total loss reaches eleven.",
+        "两次误报耗费十分钟，合计损失十一分钟。"
+      ]
+    },
+    {
+      "text": [
+        "Choose 0.8 with seven minutes lost.",
+        "选 0.8，损失七分钟。"
+      ],
+      "why": [
+        "B costs five minutes and missing C and E costs two more.",
+        "B 的误报损失五分钟，漏报 C 和 E 再损失两分钟。"
+      ]
+    },
+    {
+      "text": [
+        "Treat both rules as tied on three errors.",
+        "两者都错三次，因此视为平局。"
+      ],
+      "why": [
+        "Equal numbers of errors have different time costs because the mix of errors changes.",
+        "错误数量相同，但误报和漏报占比不同，耗费时间不同。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "How would you check the chosen rule on a new batch with fewer contaminated bins?",
+    "新一批回收箱中污染更少，你会如何检验选好的规则？"
+  ],
+  "zh": {
+    "seed": "六个回收箱的污染评分及实检标签分别为 A 0.9 是、B 0.8 否、C 0.6 是、D 0.5 否、E 0.4 是、F 0.1 否。分别按分数大于等于 0.5 或 0.8 进行标记。漏报一次损失五分钟，误报一次损失一分钟。",
+    "sessions": [
+      "先自行分类六张箱卡，再检查 AI 检查员如何处理恰好等于各阈值的分数。",
+      "手工重建模型的两张混淆矩阵，为每次误报和漏报标注时间代价。",
+      "对调两类错误的代价，核查 AI 的损失估计，在查看下一批数据前锁定阈值。",
+      "用锁定的规则检验四个新箱子，回应 AI 质疑者关于污染发生率较低的问题。"
+    ],
+    "prompts": [
+      "请列出两种规则各自标记的箱号并指出恰好等于阈值的样本。不要选择阈值。",
+      "请为每个阈值列出命中、漏报、误报和正确排除的箱号，展示每项错误造成的时间损失。",
+      "请把误报代价改为五分钟、漏报改为一分钟，逐行重算两种阈值的错误代价，不要替我选择。",
+      "请原样展示预留批次：G 0.8 yes、H 0.5 no、I 0.3 no、J 0.7 no。追问污染发生率较低如何影响对已锁定规则的信心，不要给这批数据评分。"
+    ],
+    "outcome": "核验 AI 的错误统计表，在检查成本变化时分别核算两种错误的代价并选择回收箱检查阈值。",
+    "artifact": "阈值决策备忘录，附模型原始及修正矩阵、两组损失对比和锁定规则后的测试。",
+    "evidence": "提交 AI 计数和逐行复核结果，记录代价对调情况及对四个新箱子评分前签字确认的阈值。",
+    "rubric": [
+      "两张 AI 矩阵都与六个箱子的人工判定对得上，并明确包含分数等于 0.5 和 0.8 的情形。",
+      "备忘录计算两种代价比例下两种规则的总损失分钟数。",
+      "使用事先选定的阈值测试未见样本，过程中不改阈值。"
+    ],
+    "cases": []
+  }
+}

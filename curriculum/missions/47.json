@@ -1,0 +1,644 @@
+{
+  "id": 47,
+  "comparator": {
+    "name": "Career Options: Exploring a New Career • Kennesaw State University, Coursera",
+    "url": "https://www.coursera.org/learn/career-exploration",
+    "duration": [
+      "3 weeks at 10 hours a week",
+      "3周，每周10小时"
+    ],
+    "scope": [
+      "Kennesaw covers a multiweek career plan. This focused trial compares two campus tasks and drafts a follow-up plan. The next four weeks of practice are outside today’s workload.",
+      "肯尼索州立大学用多周探索职业规划。本课只比较两项校园任务并起草跟进计划，之后4周的实践不计入今天的课时。"
+    ]
+  },
+  "project": [
+    "Independently write a 40-word fair notice and draw a roster in 12 minutes each. Compare them with AI advice and one peer observation, then set four weekly milestones and a switch rule.",
+    "分别用12分钟独立写一份40词的活动通知和一张排班表。与 AI 建议和一条同伴观察比较，再列4个周目标和转换方向的规则。"
+  ],
+  "projectMinutes": 40,
+  "rounds": [
+    {
+      "title": [
+        "Before the career verdict",
+        "先别决定职业"
+      ],
+      "minutes": 3,
+      "goal": [
+        "AI predicts that the faster task is your favorite. You want direct evidence of interest in writing a notice or scheduling volunteers.",
+        "AI 认为做得更快的任务就是你最喜欢的任务。你想直接了解对写通知或志愿者排班的兴趣。"
+      ],
+      "task": [
+        "Choose measures of personal interest rather than performance.",
+        "选出衡量个人兴趣的指标，区别于表现指标。"
+      ],
+      "kind": "select",
+      "answer": [
+        1,
+        2
+      ],
+      "hint": [
+        "Which measures could stay high even if you decide never to repeat the task?",
+        "即使决定不再做这项任务，哪些表现指标仍可能很高？"
+      ],
+      "why": [
+        "Enjoyment and willingness to repeat address preference directly. Speed and mistakes describe performance.",
+        "愉悦感和重复意愿直接反映偏好，速度与错误反映表现。"
+      ],
+      "transfer": [
+        "Write your own preferred task before reading any model suggestion.",
+        "看模型建议前写下你偏好的任务。"
+      ],
+      "source": {
+        "name": "O*NET • Interest Profiler",
+        "url": "https://www.onetcenter.org/IP.html",
+        "finding": [
+          "The profiler helps people identify work activities and occupations they find appealing through self-assessment.",
+          "这项工具通过自我评估帮助人们找出感兴趣的工作活动与职业。"
+        ]
+      },
+      "items": [
+        [
+          "Minutes to finish",
+          "完成用时"
+        ],
+        [
+          "Desire to repeat",
+          "是否想再做一次"
+        ],
+        [
+          "Enjoyment rating",
+          "愉悦程度评分"
+        ],
+        [
+          "Number of errors",
+          "错误数量"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "A notice for whom?",
+        "通知写给谁？"
+      ],
+      "minutes": 4,
+      "goal": [
+        "The campus fair runs from 10:00 to 12:00 with Art, Food and Books. The public notice must stay separate from the private staffing grid.",
+        "校园集市10点到12点开放，有艺术、美食和图书三个摊位。公开通知与内部排班表须分开。"
+      ],
+      "task": [
+        "Match each detail to its role in the two work samples.",
+        "将细节与在两份工作样本中的用途配对。"
+      ],
+      "kind": "pair",
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "hint": [
+        "Which detail would guide a volunteer but distract a visitor?",
+        "哪个细节对志愿者有用，却会分散访客注意力？"
+      ],
+      "why": [
+        "Activities and opening hours orient visitors. F’s assignment belongs in the grid, while word count guides the editor.",
+        "活动和开放时间帮助访客，F 的安排应进班表，词数限制指导编辑。"
+      ],
+      "transfer": [
+        "What detail would a first-time visitor still need?",
+        "首次到访者还需要什么信息？"
+      ],
+      "source": {
+        "name": "O*NET • Public Relations Specialists",
+        "url": "https://www.onetonline.org/link/summary/27-3031.00",
+        "finding": [
+          "Public relations work includes preparing communications and editing publications for different audiences.",
+          "公共关系工作包括面向不同受众准备传播材料、编辑出版物。"
+        ]
+      },
+      "items": [
+        [
+          "Art, Food and Books",
+          "艺术、美食、图书"
+        ],
+        [
+          "10:00 to noon",
+          "10点到中午"
+        ],
+        [
+          "F fixed to second shift",
+          "F 只能值第二班"
+        ],
+        [
+          "40 words",
+          "40词"
+        ]
+      ],
+      "targets": [
+        [
+          "Staffing constraint",
+          "排班约束"
+        ],
+        [
+          "Editorial limit",
+          "编辑限制"
+        ],
+        [
+          "Visitor activities",
+          "访客活动"
+        ],
+        [
+          "Opening window",
+          "开放时段"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Protect the work sample",
+        "保留独立试做"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Record your preference before AI sets task criteria. Produce the two unaided samples after criteria are fixed, then request an AI interpretation.",
+        "AI 设定任务标准前先记录偏好。标准确定后独立完成两个样本，再请 AI 解读。"
+      ],
+      "task": [
+        "Order the trial so the model cannot write your samples.",
+        "排列流程，保证模型不代做样本。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "What should you record before seeing the AI framing, and what work must exist before you can audit it?",
+        "看 AI 如何描述任务之前应记录什么？审核之前必须先有哪份作品？"
+      ],
+      "why": [
+        "Predict first, fix criteria, perform independently and audit afterward. Accepting an AI draft changes whose performance is measured.",
+        "先预测、定标准、独立做、再审核。接收 AI 草稿就会改变实际被测对象。"
+      ],
+      "transfer": [
+        "How would you disclose an accidental hint during the test?",
+        "试做中意外得到提示，你会如何记录？"
+      ],
+      "source": {
+        "name": "US OPM • Work Samples and Simulations",
+        "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/work-samples-and-simulations/",
+        "finding": [
+          "Work samples reproduce job scenarios and can be evaluated through observed behavior or task outcomes.",
+          "工作样本复现岗位情境，可通过实际行为或任务结果评估。"
+        ]
+      },
+      "items": [
+        [
+          "Ask AI for criteria only",
+          "只向 AI 索取标准"
+        ],
+        [
+          "Compare AI interpretation with evidence",
+          "用证据核对 AI 解读"
+        ],
+        [
+          "Seal your prediction",
+          "封存个人预测"
+        ],
+        [
+          "Complete timed samples alone",
+          "独立计时完成样本"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Cover every booth",
+        "每个摊位都有人"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Three booths each need one person from 10:00 to 12:00. Each volunteer can work one hour at one booth. F is available only at 11:00.",
+        "3个摊位从10点到12点每摊需1人。每位志愿者只能在一个摊位工作1小时，F 只能11点上岗。"
+      ],
+      "task": [
+        "Set the minimum number of volunteers needed with no gaps.",
+        "设定确保无空岗的最少志愿者人数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        6
+      ],
+      "hint": [
+        "How many one-hour assignments does each of the three booths need?",
+        "每个摊位需要多少个一小时的班次？一共有三个摊位。"
+      ],
+      "why": [
+        "3 booths × 2 hours = 6 one-hour assignments. Using three people would require each to work twice.",
+        "3摊乘2小时等于6个一小时班次。只用3人就要每人值两次班。"
+      ],
+      "transfer": [
+        "Where would you put F in the real grid?",
+        "实际班表中，你会把 F 放在哪里？"
+      ],
+      "source": {
+        "name": "O*NET • Meeting, Convention, and Event Planners",
+        "url": "https://www.onetonline.org/link/summary/13-1121.00",
+        "finding": [
+          "Coordinating staff activity for events is part of the occupation described by O*NET.",
+          "O*NET 把协调活动人员工作列为该职业的任务之一。"
+        ]
+      },
+      "range": [
+        3,
+        10,
+        4
+      ],
+      "unit": [
+        "volunteers",
+        "位志愿者"
+      ]
+    },
+    {
+      "title": [
+        "An 11 o’clock disruption",
+        "十一点突发变动"
+      ],
+      "minutes": 4,
+      "goal": [
+        "F withdraws from Books at 11:00. Reserve G can take that hour. All booths and opening times remain unchanged. AI proposes announcing a closure.",
+        "F 无法值11点的图书摊，替补 G 可接这班。所有摊位和时间不变。AI 提议发布闭摊公告。"
+      ],
+      "task": [
+        "Choose the accurate response for both audiences.",
+        "选出能准确告知两类受众的做法。"
+      ],
+      "kind": "branch",
+      "answer": [
+        0
+      ],
+      "hint": [
+        "Check whether replacing a staff member actually changes public opening hours.",
+        "核对替换值班人员是否真的改变了公开营业时间。"
+      ],
+      "why": [
+        "G covers the same slot. Announcing closure would wrongly discourage visitors from an open booth.",
+        "G 顶同一个班。公布闭摊会让访客错过仍开放的摊位。"
+      ],
+      "transfer": [
+        "How would the notice change if no reserve arrived?",
+        "若替补没来，通知要怎样改？"
+      ],
+      "source": {
+        "name": "CDC • Clear Communication Index",
+        "url": "https://www.cdc.gov/ccindex/tool/page-1.html",
+        "finding": [
+          "The index asks whether the audience has one main message and explains how to connect it to action.",
+          "该指数检查受众能否抓住一条主信息，并说明如何将其与行动联系起来。"
+        ]
+      },
+      "items": [
+        [
+          "Assign G and keep public hours",
+          "改派 G，保持公开时间"
+        ],
+        [
+          "Announce Books closes at 11:00",
+          "宣布图书摊11点关闭"
+        ],
+        [
+          "Retain F on the grid and list G publicly",
+          "班表保留 F，在通知列出 G"
+        ]
+      ],
+      "effects": [
+        [
+          "Visitors see accurate hours and staff see the replacement.",
+          "访客看到正确时间，工作人员知道替补。"
+        ],
+        [
+          "Visitors lose a valid option.",
+          "访客以为少了一个选择。"
+        ],
+        [
+          "The internal roster points to the wrong volunteer.",
+          "内部班表仍指向错误人选。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Four different measures",
+        "四个不同的指标"
+      ],
+      "minutes": 4,
+      "goal": [
+        "In a simulation, the author took 8 minutes, omitted 2 details and rated enjoyment 4/5. A peer could not find the Books opening time and asked for it.",
+        "模拟中，作者用8分钟，漏2项信息，自评愉悦度4分（满分5分）。同伴找不到图书摊开放时间，主动询问。"
+      ],
+      "task": [
+        "Match each observation to what it directly measures.",
+        "配对各观察直接衡量的内容。"
+      ],
+      "kind": "pair",
+      "answer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "hint": [
+        "Separate author measures from reader feedback. Is a count of omissions a measure of speed?",
+        "先区分作者指标与读者反馈。漏项数衡量的是速度吗？"
+      ],
+      "why": [
+        "Time measures pace, omissions measure completeness and the rating captures enjoyment. A reader question reveals friction a timer misses.",
+        "时间衡量速度，漏项衡量完整度，评分衡量体验。同伴追问能揭示计时器看不到的障碍。"
+      ],
+      "transfer": [
+        "Which additional measure would test whether the reader can act?",
+        "还可用什么指标测试读者能否采取行动？"
+      ],
+      "source": {
+        "name": "GOV.UK • Usability benchmarking",
+        "url": "https://www.gov.uk/service-manual/measuring-success/usability-benchmarking-a-website-or-whole-service",
+        "finding": [
+          "Benchmarking combines task completion and time measures with users’ reported experience of the task.",
+          "可用性基准测试将任务完成、用时与使用者对任务的体验反馈结合。"
+        ]
+      },
+      "items": [
+        [
+          "8 minutes",
+          "8分钟"
+        ],
+        [
+          "2 omissions",
+          "漏2项"
+        ],
+        [
+          "4 of 5",
+          "4分（满分5分）"
+        ],
+        [
+          "Peer asks for opening time",
+          "同伴追问时间"
+        ]
+      ],
+      "targets": [
+        [
+          "Author enjoyment",
+          "作者愉悦度"
+        ],
+        [
+          "Reader difficulty",
+          "读者困难"
+        ],
+        [
+          "Completeness",
+          "完整度"
+        ],
+        [
+          "Speed",
+          "速度"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Keep the retest fair",
+        "让复测可比"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A peer will try the revised notice and roster. Both original tasks allowed 12 minutes without AI drafting. The same new staffing change applies to both.",
+        "同伴要试做修订后的通知和班表。原任务各限12分钟，不允许 AI 代写。两项都适用相同人员变动。"
+      ],
+      "task": [
+        "Select the procedures that preserve independent, comparable performance.",
+        "选出能保留独立性和可比性的做法。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        3
+      ],
+      "hint": [
+        "Compare each rule with the original time limit and the requirement to work unaided.",
+        "逐项核对原始时限和不得接受帮助的要求。"
+      ],
+      "why": [
+        "Equal time and neutral observation protect the comparison. Coaching one sample would make errors harder to compare.",
+        "相同时限与中性观察保护可比性。只给一个样本提示会让错误数难以比较。"
+      ],
+      "transfer": [
+        "How would you note a peer’s spontaneous request for help?",
+        "同伴主动求助，你会怎样记录？"
+      ],
+      "source": {
+        "name": "GOV.UK • Moderated usability testing",
+        "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+        "finding": [
+          "The guide advises neutral instructions while observing people work through specific tasks.",
+          "指南建议用中性指令，观察人们怎样完成具体任务。"
+        ]
+      },
+      "items": [
+        [
+          "Give each task 12 minutes",
+          "两项各给12分钟"
+        ],
+        [
+          "Provide an AI-written roster only",
+          "只提供 AI 写好的班表"
+        ],
+        [
+          "Point to the missing time during writing",
+          "写作中提醒缺了时间"
+        ],
+        [
+          "Observe without coaching",
+          "观察但不指导"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Ask a professional",
+        "请教从业者"
+      ],
+      "minutes": 4,
+      "goal": [
+        "The roster took 7 minutes and the notice 11, but you preferred writing. AI recommends operations based on speed alone.",
+        "班表用7分钟、通知用11分钟，你却更喜欢写作。AI 只按速度推荐运营。"
+      ],
+      "task": [
+        "Choose the interview question most likely to reveal whether the roster resembles actual work.",
+        "选择最能核实排班是否接近真实岗位的问题。"
+      ],
+      "kind": "branch",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Which question asks the professional to reconstruct a real incident instead of rating you?",
+        "哪句请从业者还原真实事件，而非评价你？"
+      ],
+      "why": [
+        "A recent incident can reveal coordination and communication beyond a grid. Praise for speed misses those duties.",
+        "近期事件能揭示表格之外的协调与沟通。称赞速度会漏掉这些职责。"
+      ],
+      "transfer": [
+        "What would you ask a communications specialist for comparison?",
+        "为了对照，你会问传播专员什么？"
+      ],
+      "source": {
+        "name": "UC Berkeley • Informational Interviews",
+        "url": "https://www.career.berkeley.edu/start-exploring/informational-interviews/",
+        "finding": [
+          "Berkeley describes a typical 20–30 minute conversation with a practitioner to understand a career field.",
+          "伯克利介绍了通常持续20至30分钟的从业者交流，以了解职业领域。"
+        ]
+      },
+      "items": [
+        [
+          "Should I take an operations job?",
+          "我该去做运营吗？"
+        ],
+        [
+          "Is seven minutes impressive?",
+          "7分钟厉害吗？"
+        ],
+        [
+          "How did you handle your last absent volunteer?",
+          "上次志愿者缺席时你怎么处理？"
+        ]
+      ],
+      "effects": [
+        [
+          "You delegate the career choice.",
+          "你把择业决定交给别人。"
+        ],
+        [
+          "You collect a rating without context.",
+          "只得到缺乏背景的评价。"
+        ],
+        [
+          "You can compare actual steps with the simulation.",
+          "可将真实步骤和模拟对照。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Budget a second experiment",
+        "预算下一轮试做"
+      ],
+      "minutes": 3,
+      "goal": [
+        "For four weeks you will repeat one 12-minute notice and one 12-minute roster every week. Reflection time is separate.",
+        "未来4周，每周各重复一次12分钟通知和12分钟排班练习。反思时间另计。"
+      ],
+      "task": [
+        "Set total hands-on practice minutes for the four weeks.",
+        "设置4周纯练习总分钟数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        96
+      ],
+      "hint": [
+        "Calculate one week of practice with both tasks first. How often will that week repeat?",
+        "先计算一周两项练习合计用时。同样的安排要重复几周？"
+      ],
+      "why": [
+        "4 × 2 × 12 = 96 minutes. Budgeting 48 would cover just one task each week.",
+        "4乘2乘12等于96分钟。48分钟只够每周做一项。"
+      ],
+      "transfer": [
+        "What small experience outside class would complement the samples?",
+        "课堂外哪种小体验可以补充这些试做？"
+      ],
+      "source": {
+        "name": "Tufts Career Center • Experiment",
+        "url": "https://careers.tufts.edu/resources/experiment/",
+        "finding": [
+          "Tufts recommends low-risk prototypes such as side projects, conversations and job shadowing to test career assumptions.",
+          "塔夫茨大学建议通过小项目、职业交流和跟岗等低风险体验检验职业假设。"
+        ]
+      },
+      "range": [
+        0,
+        120,
+        48
+      ],
+      "unit": [
+        "minutes",
+        "分钟"
+      ]
+    },
+    {
+      "title": [
+        "Four weeks, one decision",
+        "四周后再决定"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Week one sets a baseline. The disrupted retest uses that baseline. Peer review requires the retest. The decision uses all three records.",
+        "首周建立基线，变动复测依赖基线，同伴评审需要复测结果，最终决策利用三份记录。"
+      ],
+      "task": [
+        "Arrange one milestone for each week.",
+        "按每周一个目标排列。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Which record must the peer see to review a change, and when can you use that review in a decision?",
+        "同伴要看到哪份记录才能评审改动？什么时候才能用评审结果做决定？"
+      ],
+      "why": [
+        "Baseline, retest and peer feedback precede the choice. Deciding first would prevent evidence from challenging the AI suggestion.",
+        "建立基线、复测和收集同伴反馈后再决定。先决定会让证据无法挑战 AI 建议。"
+      ],
+      "transfer": [
+        "What combination of accuracy and willingness to repeat would change your direction?",
+        "准确性和重复意愿达到什么组合会让你转换方向？"
+      ],
+      "source": {
+        "name": "MIT CAPD • Make a Career Plan",
+        "url": "https://capd.mit.edu/resources/make-a-career-plan/",
+        "finding": [
+          "MIT connects career goals to concrete actions and recommends considering interests, skills and values when narrowing options.",
+          "MIT 将职业目标与具体行动连接，建议筛选方向时考虑兴趣、技能和价值观。"
+        ]
+      },
+      "items": [
+        [
+          "Repeat after staffing change",
+          "人员变动后复测"
+        ],
+        [
+          "Apply your switch criterion",
+          "应用转换方向的标准"
+        ],
+        [
+          "Time both original samples",
+          "给两项原始试做计时"
+        ],
+        [
+          "Obtain peer review of revisions",
+          "请同伴审阅修订稿"
+        ]
+      ]
+    }
+  ]
+}

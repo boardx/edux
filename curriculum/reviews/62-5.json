@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8,
+    7.5,
+    8,
+    7,
+    7
+  ],
+  "problem": "已分清导入器和原票，但第 6 题扫描错误变成缺失标记后容易与 E 一起处理。",
+  "source": "https://pandas.pydata.org/docs/reference/api/pandas.to_numeric.html",
+  "finding": "pandas 数值强制转换可把无法解析的值记为 NaN。两种来源应分开追查。",
+  "change": "让学生裁决合并待核原因的 AI 提案。",
+  "check": "同一缺失标记下仍区分复核扫描与补测读数。",
+  "next": "如何找回漏记的 D？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "AI groups a blank ticket and a scan reading 7O g under “never measured” because both show NaN.",
+        "空票与写着 7O 克的扫描件都显示 NaN，AI 将两者归为“从未测量”。"
+      ],
+      "choices": [
+        [
+          "Separate missing readings from failed number parsing.",
+          "把缺读数和数字解析失败分开。"
+        ],
+        [
+          "Accept the shared cause because both values are missing.",
+          "两者都缺值，接受相同原因。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "The letter O blocked conversion. Check the scan with staff. Ask about the blank separately. Neither belongs in the measured count yet.",
+        "字母 O 使转换失败，须请员工查扫描件。空白另行询问。两者暂时都不能计入实测票数。"
+      ]
+    }
+  }
+}

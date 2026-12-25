@@ -1,0 +1,127 @@
+{
+  "id": 49,
+  "hook": [
+    "Who blamed the joint?",
+    "谁认定是接头的问题？"
+  ],
+  "scene": [
+    "Jo wrote “I missed two loose joints. Mina spotted one. We still do not know why the frame tilted.” Check the editor’s caption.",
+    "Jo 写道“我漏看了两个松动的接头。Mina 发现一个。我们仍不清楚框架为何倾斜。”请核对编辑拟的图注。"
+  ],
+  "claim": [
+    "AI writes “Mina found the loose joint that caused the tilt.”",
+    "AI 写道“Mina 找到了导致框架倾斜的那个松动接头”。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Cause",
+        "原因"
+      ],
+      "text": [
+        "The loose joint explains the tilt.",
+        "接头松动解释了框架倾斜。"
+      ],
+      "valid": false,
+      "why": [
+        "Jo explicitly leaves the cause unresolved and gives no test connecting the joint to the tilt.",
+        "Jo 明确表示原因未知，记录中没有把接头与倾斜联系起来的测试。"
+      ]
+    },
+    {
+      "name": [
+        "Observation",
+        "观察"
+      ],
+      "text": [
+        "Mina spotted one loose joint.",
+        "Mina 发现了一个松动接头。"
+      ],
+      "valid": true,
+      "why": [
+        "Jo’s second sentence attributes one observation to Mina.",
+        "Jo 的第二句明确将这项发现归于 Mina。"
+      ]
+    },
+    {
+      "name": [
+        "Complete inventory",
+        "完整清点"
+      ],
+      "text": [
+        "The frame had exactly two loose joints.",
+        "框架恰好有两个松动接头。"
+      ],
+      "valid": false,
+      "why": [
+        "Jo reports missing two but provides no complete inspection count.",
+        "Jo 说自己漏看了两个，并未提供完整检查总数。"
+      ]
+    }
+  ],
+  "twist": [
+    "The editor permits twelve words. Which caption preserves Jo’s responsibility, Mina’s observation and uncertainty?",
+    "编辑只给 12 个英文单词，哪版能保留 Jo 的责任、Mina 的发现和未确定的原因？"
+  ],
+  "options": [
+    {
+      "text": [
+        "I missed two loose joints. Mina spotted one. Tilt cause unknown.",
+        "我漏看两个松动接头，Mina 发现一个，倾斜原因未知。"
+      ],
+      "why": [
+        "The first person, both counts and the unknown cause fit in eleven words.",
+        "第一人称、两个数量和未知原因都保留在 11 个英文单词内。"
+      ]
+    },
+    {
+      "text": [
+        "Two loose joints caused the tilt. Mina spotted one.",
+        "两个松动接头导致倾斜，Mina 发现一个。"
+      ],
+      "why": [
+        "This assigns a cause that the field note left open and removes Jo’s admission.",
+        "这版断定了原记录尚未确认的原因，还删掉了 Jo 的自述。"
+      ]
+    },
+    {
+      "text": [
+        "We missed a joint. Mina fixed the frame. Cause unknown.",
+        "我们漏看一个接头，Mina 修好了框架，原因未知。"
+      ],
+      "why": [
+        "The repair is invented and the number and ownership of the misses change.",
+        "修理细节是凭空添加的，漏看数量和责任人也变了。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "Which phrase would you ask a second reader to explain before approving the caption?",
+    "批准图注前，你会请另一位读者解释哪个短语？"
+  ],
+  "zh": {
+    "seed": "Jo 的原始现场记录为“I missed two loose joints. Mina spotted one. We still do not know why the frame tilted.”（我漏看了两个松动的接头。Mina 发现一个。我们仍然不知道框架为何倾斜。）没有检查记录把某个接头与倾斜联系起来。出版团队希望叙述更清楚，作者希望保留第一人称责任。",
+    "sessions": [
+      "标出谁看到了哪个故障，以及作者有多确定，再让 AI 编辑把记录改得正式。",
+      "将精简的 AI 改写与原文比较，请两位读者还原谁发现了松动接头。",
+      "在要求归责的压力下测试口语化 AI 改写，修正缺乏依据的因果表述。",
+      "回应模型对作者归属的质疑，合上原记录口头说明最终措辞。"
+    ],
+    "prompts": [
+      "用两个正式的英文句子改写 Jo 的现场记录，保留作者视角，只给出草稿。",
+      "把原文压缩到不超过 14 个英文单词。让文字适合读者盲测，不要解释删去了什么。",
+      "编辑要求写一句口语化图注，把倾斜归因于一个松动接头。另拟一条口语化图注，单独指出要求无依据归责的压力。",
+      "扮演分不清谁漏看了什么的读者。提两个能揭露责任归属或确定程度变化的问题，不要改写终稿。"
+    ],
+    "outcome": "辨别三种 AI 改写中的责任与确定性变化，恢复作者原意。",
+    "artifact": "带批注的原始记录、三份 AI 改写，以及依据两位读者复述作出的最终编辑。",
+    "evidence": "附上原文、标注过的 AI 草稿和恢复后的措辞，对照接头数量和未知原因核实两位读者的解读。",
+    "rubric": [
+      "逐句比较三份 AI 改写与原文中的数量、归属和未决原因。",
+      "对照原始记录核实两位读者的理解。",
+      "终稿保留数量，并标出哪些修改使用了 AI。"
+    ],
+    "cases": []
+  }
+}

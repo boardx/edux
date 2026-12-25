@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Add counts from a table and convert a fraction to a percentage.",
+    "能合计表格中的次数，并把分数换算成百分比。"
+  ],
+  "outcomes": [
+    [
+      "Rebuild both five-morning failure rates from all attempts and report the gap in percentage points.",
+      "用全部尝试人次重算两条线路五个早晨的未上车率，以百分点报告差距。"
+    ],
+    [
+      "Check two AI headlines against a count table and zero-based bars. Use a reader’s words to revise one label.",
+      "对照次数表和从零起的条形图核查两条 AI 标题，根据读者的复述修改一处标注。"
+    ],
+    [
+      "Set thresholds for Dock improvement and Hill deterioration before reviewing the trial and apply both to the result.",
+      "在查看试车结果前，写下 Dock 最低改善幅度和 Hill 可容许的最大恶化幅度，再据此判断。"
+    ]
+  ],
+  "standard": [
+    "Submit a one-page brief with the source, 08:00 period, both fractions and a matching text description. Include a reader’s exact words, a trial decision and one reason the data cannot establish cause.",
+    "一页建议书须标明来源、早八时段、两条线路的分数算式和与图表一致的文字说明，附读者原话、试车决定及一条无法断定因果的理由。"
+  ],
+  "boundary": [
+    "AI suggests headlines. You calculate rates, collect the reader’s response and decide whether to keep the extra shuttle. Do not invent reader feedback.",
+    "AI 可拟标题。你负责计算比率、收集读者回应并决定是否保留加班车。不可虚构读者反馈。"
+  ],
+  "transfer": [
+    "Next week a library records 72 successful room requests and 18 refusals. Another branch reports 10 refusals from 40 attempts. Which branch leads on count and which on rate? Sketch a comparison.",
+    "一周后，甲馆订房成功 72 次、被拒 18 次，乙馆 40 次申请中 10 次被拒。拒绝次数和拒绝率分别哪家更高？请画图比较。"
+  ],
+  "evidence": {
+    "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+    "title": "Office for National Statistics · Axes and gridlines",
+    "finding": [
+      "ONS specifies a zero baseline for bar charts because bar length encodes value. A common zero makes the two route rates visually comparable.",
+      "英国国家统计局要求条形图数轴从零起，因为条长表示数值。使用共同零点便于比较两条线路的比率。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "Dock had 90 failed attempts, Hill 50, across five 08:00 checks. Neither waits nor causes were recorded. Publish the caption that preserves unit, window and comparison.",
+        "五次早八调查，Dock 失败 90 人次、Hill 50 人次。没有等候时长和原因。 选出保留单位、时间范围和对比的图注。"
+      ],
+      "options": [
+        [
+          "Dock riders wait 80% longer",
+          "Dock 乘客多等 80%"
+        ],
+        [
+          "Five 08:00 checks, Dock 90 failed attempts vs Hill 50",
+          "五次早八调查，Dock 未上车 90 人次，Hill 50 人次"
+        ],
+        [
+          "Crowding drove away 40 extra students",
+          "拥挤额外赶走 40 名学生"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "The observed difference is 40 attempts. Converting that difference to time or people changes the metric.",
+        "实测差值是 40 人次。换成时间或人数就改变了指标。"
+      ]
+    },
+    {
+      "stem": [
+        "The simulated daily Dock log counts 13, 15, 17, 26 and 19 failed attempts. It reports rain on day four. No cause is recorded. Choose a concise annotation tied to that point.",
+        "模拟日志中，Dock 五天未上车人次为 13、15、17、26、19，第四天记录到降雨，未说明因果关系。 选择贴近峰值的简洁注释。"
+      ],
+      "options": [
+        [
+          "Rain caused every miss",
+          "雨导致全部失败"
+        ],
+        [
+          "Label the entire series as storm days",
+          "全系列标暴雨"
+        ],
+        [
+          "Day 4 peak · Rain recorded",
+          "第四天峰值 · 有降雨记录"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "An adjacent note links two observations. A causal claim would need a counterfactual.",
+        "邻近注释把两个观察联系起来，因果主张还需反事实依据。"
+      ]
+    },
+    {
+      "stem": [
+        "AI predicts “Dock must have more failures tomorrow.” Hill could have 9–15 and Dock 13–20, in any combination.",
+        "AI 称“明天 Dock 失败次数必定更多”。Hill 可能 9 至 15 次，Dock 13 至 20 次，允许任意组合。"
+      ],
+      "options": [
+        [
+          "Agree because Dock has a higher maximum.",
+          "同意，Dock 的上限较高。"
+        ],
+        [
+          "Test Hill 14 and Dock 13.",
+          "试试 Hill 14、Dock 13。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Both counts fit. Hill can exceed Dock, and the ranges give no odds for that outcome.",
+        "两数均在范围内。Hill 也可能更高，范围无法告诉我们发生概率。"
+      ]
+    },
+    {
+      "stem": [
+        "New site. North has 12 failures in 200 attempts. South has 9 in 90. Which route should a trial targeting the higher failure proportion prioritize?",
+        "新校区。北线 200 次尝试失败 12 次，南线 90 次失败 9 次。按失败比例优先试车，应选哪条？"
+      ],
+      "options": [
+        [
+          "North, with 12 failures.",
+          "北线，失败 12 次。"
+        ],
+        [
+          "South, with a 10% failure rate.",
+          "南线，失败率 10%。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "North had more failures but only 12/200 = 6%. South had 9/90 = 10%. A different goal could change the choice.",
+        "北线失败次数更多，比例为 12/200 = 6%。南线为 9/90 = 10%。目标变动时选择也可能变。"
+      ]
+    }
+  ]
+}

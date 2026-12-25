@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8.5,
+    7,
+    7
+  ],
+  "problem": "第8题说8人有信心、3人会算，没告诉学生只有逐人配对才能定位错觉。",
+  "source": "https://www.pnas.org/doi/10.1073/pnas.1821936116",
+  "finding": "主动学习研究观察到主观感受与实际表现不一致。新情境另设匿名未配对总数，避免从汇总反推个人。",
+  "change": "加入无对应名单的班级汇总判断。",
+  "check": "能拒绝把两项总数直接相减当个体错判。",
+  "next": "学生只会看末分时需要什么提示？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "Of 12 learners, eight report confidence and three solve a new item. The two anonymous lists cannot be linked. AI says exactly five confident learners failed.",
+        "12人中8人自信，3人做对新题。两张匿名表无法配对。AI 称恰有5名自信者答错。"
+      ],
+      "choices": [
+        [
+          "Exactly five is certain.",
+          "一定恰好5人。"
+        ],
+        [
+          "At least five, possibly eight.",
+          "至少5人，可能8人。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "If all three successes are confident, five confident learners failed. If all are outside that group, eight failed. The overlap is unknown.",
+        "若3名答对者全在自信组，组内错5人。若全在组外，组内错8人。交集未知。"
+      ]
+    }
+  }
+}

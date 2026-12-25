@@ -1,0 +1,41 @@
+{
+  "scores": [
+    9,
+    8.5,
+    9,
+    8.5,
+    8.5
+  ],
+  "problem": "两校表填写后仍可写出“总体相等即公平”，重分类和工作样本没成为检查标准。",
+  "source": "https://developers.google.com/machine-learning/crash-course/fairness/equality-of-opportunity",
+  "finding": "Google 的机会均等定义依赖各群体合格者中的录取率。限定标题能够支持的推断。",
+  "change": "加入限定标题的对照写法和量规。",
+  "check": "检查资格口径、复判分母与人分钟。",
+  "next": "资格标签再有变化时如何改标题？",
+  "patch": {
+    "criteria": [
+      [
+        "I compare both populations and recalculate after relabelling.",
+        "分别比较全体和合格者，并重算复判结果。"
+      ],
+      [
+        "My work sample tests routing rather than local vocabulary.",
+        "工作样本核查转交操作，排除本地术语优势。"
+      ],
+      [
+        "My review fits 120 person-minutes and flags sampling limits.",
+        "复核不超过120人分钟并说明抽样限制。"
+      ]
+    ],
+    "exemplar": [
+      [
+        "Both admit 60%. Equal opportunity proved.",
+        "两校都录取60%，机会均等。"
+      ],
+      [
+        "Overall rates coincide. Among currently labelled qualified applicants the rates diverge. Audit those labels before interpreting the gap.",
+        "总体录取率一致。按现有资格标签，合格者的录取率不同，解释差距前先核查标签。"
+      ]
+    ]
+  }
+}

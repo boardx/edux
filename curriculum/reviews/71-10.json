@@ -1,0 +1,41 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8,
+    8,
+    7.5
+  ],
+  "problem": "迁移练习能处理发言人数变化，但作品仍可能把六次训练脚本写成实测或掩盖首步错误。",
+  "source": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+  "finding": "Anthropic 强调依据最终环境状态核验任务结果。模拟要求核对返回行，并分列过程与结论。",
+  "change": "加入独立运行证据、分项评分和同步复测标准。",
+  "check": "单条失败可追溯至原话与库存。无实测时不勾独立运行。",
+  "next": "待独立运行六段对话后复核实际表现。",
+  "patch": {
+    "criteria": [
+      [
+        "My instructions define two required inputs, the smallest suitable kit rule and the booking handoff to staff.",
+        "指令明确两项必要输入、最小合适单套规则和预约交接。"
+      ],
+      [
+        "I saved six independent AI runs with openings, first actions, returned rows and final replies. A rehearsal alone leaves this unchecked.",
+        "已保存六段独立 AI 运行的开场、首步、返回行和最终回复。仅有演练时此项留空。"
+      ],
+      [
+        "I scored first and final moves against paper separately and kept the stale test and synchronized replay outside the six.",
+        "我分别对照纸单评首步和终步，过期测试与同步重测均在六次之外。"
+      ]
+    ],
+    "exemplar": [
+      [
+        "“Reed was right, so this run passed.”",
+        "“选对了 Reed，本次通过。”"
+      ],
+      [
+        "“Simulated Wednesday request. The adviser queried before asking how many speakers. First 0. After clarification and a fresh Reed 1 reply, one speaker got Reed. Final 1.” Recovery leaves the first score intact.",
+        "“模拟周三请求。顾问没问人数就查库存，首步 0。澄清为一人并重查得到 Reed 1 后推荐 Reed，终步 1。”后续补救保留首步原分。"
+      ]
+    ]
+  }
+}

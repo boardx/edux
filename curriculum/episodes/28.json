@@ -1,0 +1,127 @@
+{
+  "id": 28,
+  "hook": [
+    "Can the critic see the poster?",
+    "评论者看过海报吗？"
+  ],
+  "scene": [
+    "A poster description mentions a blue title, six unlabeled arrows and no legend. No image is provided. Which critique can an assistant justify?",
+    "海报描述只有蓝色标题、6支未标注的箭头和缺少图例，没有图片。助手能提出哪些有依据的点评？"
+  ],
+  "claim": [
+    "The arrows point clockwise and clearly need numbered steps.",
+    "箭头顺时针排列，显然应该标明步骤编号。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Color",
+        "颜色"
+      ],
+      "text": [
+        "The title is blue according to the written description.",
+        "文字描述说明标题是蓝色的。"
+      ],
+      "valid": true,
+      "why": [
+        "The description explicitly identifies the title color without giving its shade or contrast.",
+        "原文明确说明标题颜色，但没有交代色调或对比度。"
+      ]
+    },
+    {
+      "name": [
+        "Direction",
+        "方向"
+      ],
+      "text": [
+        "All six arrows form a clockwise loop.",
+        "6支箭头围成了顺时针循环。"
+      ],
+      "valid": false,
+      "why": [
+        "The description counts the arrows but gives no orientation or geometry.",
+        "描述给出了箭头数量，没有交代朝向或几何布局。"
+      ]
+    },
+    {
+      "name": [
+        "Sequence",
+        "顺序"
+      ],
+      "text": [
+        "The intended reading order requires a numbered sequence.",
+        "预期阅读顺序要求标出编号。"
+      ],
+      "valid": false,
+      "why": [
+        "The brief says nothing about whether the arrows form steps or choices.",
+        "任务说明没有说箭头表示步骤还是不同选择。"
+      ]
+    }
+  ],
+  "twist": [
+    "The arrows are alternative routes for new visitors with no fixed order. Which revision tests whether readers understand the choices?",
+    "箭头代表新访客可任选的路线，没有固定顺序。哪种修改能检验读者是否理解这些选择？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Number the arrows and ask which step comes first.",
+        "给箭头编号，询问哪一步最先走。"
+      ],
+      "why": [
+        "This imposes an order on alternatives and tests a sequence the designer never intended.",
+        "这人为给备选路线加了顺序，测的是设计者无意表达的步骤。"
+      ]
+    },
+    {
+      "text": [
+        "Label destinations and ask a volunteer to pick a route.",
+        "标注目的地，请志愿者选一条路线。"
+      ],
+      "why": [
+        "A visible choice can show whether the labels make alternatives understandable to an actual reader.",
+        "观察读者如何选择，能检验这些标签是否让人看懂不同路线。"
+      ]
+    },
+    {
+      "text": [
+        "Ask AI to rank the six routes without seeing their destinations.",
+        "请 AI 在不知道目的地的情况下给6条路线排序。"
+      ],
+      "why": [
+        "Ranking imagined routes provides no observation of a reader’s choices.",
+        "给想象中的路线排名，得不到实际读者的选择记录。"
+      ]
+    }
+  ],
+  "answer": 1,
+  "next": [
+    "What might a volunteer say that would make you keep some critique decisions with a human?",
+    "志愿者怎样的反馈会让你决定把部分讲评工作保留给真人？"
+  ],
+  "zh": {
+    "seed": "虚构的艺术学院任务。海报有蓝色标题、6支没有标注的箭头，没有图例。未提供图片、受众或预期阅读顺序。真人操作员可提问、建议修改或拒绝推断缺失信息。每次回应限30秒。",
+    "sessions": [
+      "预测哪类讲评需要人的判断，写3张操作卡，并收集 AI 对虚构海报的讲评。",
+      "向志愿者说明模拟过程，在相同时限下比较真人回应和 AI 卡片。",
+      "向 AI 补充海报受众信息后，分别开展先问问题和先提修改建议的两轮测试。",
+      "审视 AI 对分工的质疑，论证一项应由真人评论者保留的决定。"
+    ],
+    "prompts": [
+      "用不到45个词点评描述。区分直接观察和不确定推断，不要假称看过图片。",
+      "为同一海报写两张回应卡，一张从问题开始，一张从修改建议开始，每张少于30个词。",
+      "现在得知受众为初次到访的新生，箭头表示可选路线，没有固定顺序。更新两张卡，并指出一项值得复查的早期推断。",
+      "假设一位志愿者拒绝修改建议，质疑自动化边界。询问有什么证据表明反馈改善了设计。"
+    ],
+    "outcome": "比较模拟讲评助手的真人回应和真实 AI 输出，论证自动化反馈的边界。",
+    "artifact": "操作卡、真人和 AI 的配对讲评、观察到的修改及自动化决策",
+    "evidence": "提交初始真人卡、受众变化前后的 AI 讲评，以及一处用文字说明核查过的海报修改。",
+    "rubric": [
+      "向参与者说明模拟方式和 AI 的使用。",
+      "对照描述核查 AI 主张，在每种回应后记录一处可见修改。",
+      "用一次未预设的交流论证自动化边界。"
+    ],
+    "cases": []
+  }
+}

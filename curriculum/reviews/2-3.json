@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7.5,
+    6.5,
+    6,
+    7
+  ],
+  "problem": "场地编造与遗漏行动都可能被其他项的高分掩盖，读者仍会走错教室。",
+  "source": "https://aclanthology.org/2020.acl-main.173/",
+  "finding": "Maynez 等人的人工评测发现生成摘要会含原文不支持的内容，流畅性不能确保忠实。课堂四项和撤回条件为本课设计。",
+  "change": "把四项记分和关键差错拦截写入任务，并修第十项追问。",
+  "check": "读者能识别 G 的 4 号室即使过线仍不可发送。",
+  "next": "如何在不泄题时示范第一条可试提示？",
+  "patch": {
+    "brief": [
+      "Prepare notices students can act on. Give one point each for facts, action, handling unknowns and at most 35 English words. An invented venue or wrong deadline blocks publication at any score. Freeze two prompts before opening the test pack.",
+      "写能照着行动的通知。事实、行动、妥善处理未知项、英文不超 35 词各一分。编造地点或写错期限一律停发。先锁定两版提示，再打开测试包。"
+    ],
+    "edits": [
+      {
+        "step": 10,
+        "transfer": [
+          "If one notice sends students to the wrong room, what will you record before a fresh test?",
+          "若有一份通知把学生引错房间，下一次测试前应记录什么？"
+        ]
+      }
+    ]
+  }
+}

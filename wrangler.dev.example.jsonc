@@ -1,0 +1,38 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "education-x-local",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-12-10",
+  "assets": {
+    "directory": "./dist/site",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "education-x-ops",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "ROOM_LIMIT",
+      "namespace_id": "1",
+      "simple": {
+        "limit": 600,
+        "period": 60
+      }
+    },
+    {
+      "name": "LIMIT",
+      "namespace_id": "2",
+      "simple": {
+        "limit": 6,
+        "period": 60
+      }
+    }
+  ]
+}

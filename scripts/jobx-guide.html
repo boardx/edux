@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>AI 原生岗位选课指南 · Education X × JobX</title>
+<style>
+:root{--hero:url(data:image/webp;base64,HERO_BYTES);--ink:#111e38;--soft:#52617a;--blue:#194cca;--line:#dce2ed;--pale:#f2f6ff;--teal:#016c5a;--warm:#9b431f;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:15px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd{margin:0}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+button,select,input{font:inherit;color:inherit;background:transparent;border:0;padding:0}
+button,select{cursor:pointer}
+button:hover{color:var(--blue)}
+:focus-visible{outline:3px solid #729eff;outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:min(1220px,92%);margin:auto}
+.top,.brand,.print,.controls,.filters,.search,.tabs,.links,.title,.meta,.count,.footer,.actions,.entry{display:flex;align-items:center}
+.top,.controls,.count,.footer,.entry{justify-content:space-between}
+.top{height:66px}
+.brand{font-size:20px;font-weight:750;letter-spacing:-.8px}
+.brand svg{width:29px;height:28px;margin-left:2px}
+.brand i{font:400 18px system-ui;margin:0 12px;color:#8591a8}
+.print{color:var(--ink);border:1px solid #cdd6e4;border-radius:8px;gap:7px;padding:6px 12px;font-size:14px;font-weight:600}
+.print:disabled{opacity:.45;cursor:default}
+.ico{width:18px;height:18px;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7;fill:none}
+.cover{background:linear-gradient(90deg,#fff7e8,#ffebd4);position:relative;isolation:isolate}
+.cover::before{content:"";position:absolute;inset:0 0 0 auto;width:min(70%,740px);background:var(--hero) right 36% / cover no-repeat;mask-image:linear-gradient(90deg,transparent,#000 50%);z-index:-1}
+.cover .wrap{padding:32px 0 35px}
+.kicker{font:600 11px/1.5 var(--mono);letter-spacing:2px;color:var(--blue)}
+h1{font-size:clamp(34px,3.2vw,46px);line-height:1.24;letter-spacing:-.045em;margin:8px 0}
+.cover p{max-width:46%;color:#243655;font-weight:500;text-wrap:pretty}
+.controls{gap:16px;flex-wrap:wrap;padding:19px 0;border-bottom:1px solid var(--line)}
+.filters,.tabs{gap:6px}
+.tabs button{border-radius:8px;font-weight:600;padding:8px 13px}
+.tabs button[aria-pressed=true]{background:var(--blue);color:white}
+.tabs small{font:600 13px var(--mono);margin-left:6px;opacity:.84}
+.search,.filters select{border:1px solid #c9d2e1;border-radius:8px;height:41px;background:white;font-size:14px}
+.search{gap:8px;padding-inline:12px;width:264px;color:var(--soft)}
+.search:focus-within{border-color:var(--blue);box-shadow:0 0 0 2px #dae6fc}
+.search input{width:100%;min-width:0;outline:none;color:var(--ink)}
+.search input::placeholder{color:#68748b}
+.filters select{display:none;padding:0 8px;min-width:0}
+.count{gap:16px;margin:16px 0 18px;font-size:14px}
+.count strong{white-space:nowrap}
+.count span,.note,.footer{color:var(--soft)}
+.count button,.empty button{color:var(--blue);font-weight:600}
+.count button{white-space:nowrap}
+.count span{flex:1}
+.layout{display:grid;grid-template-columns:226px minmax(0,1fr);gap:clamp(22px,3.2vw,52px)}
+aside{align-self:start;position:sticky;top:14px}
+aside h2{font-size:13px;padding:0 10px;color:var(--soft);letter-spacing:.05em;margin-bottom:10px}
+.entry{padding:10px;border-radius:8px;text-align:left;font-weight:550;width:100%;margin:2px 0;font-size:14px}
+.entry small{font:13px var(--mono);opacity:.82}
+.entry:hover,.entry[aria-pressed=true]{background:var(--pale);color:var(--blue)}
+.entry[aria-pressed=true]{font-weight:700}
+.note{border-top:1px solid var(--line);font-size:13px;padding:14px 8px;margin-top:18px;line-height:1.8}
+section{margin:0 0 40px;overflow-wrap:anywhere}
+.route{background:var(--pale);padding:20px 22px;border-radius:13px;border-top:3px solid #2752cd;break-inside:avoid}
+.title{gap:10px;flex-wrap:wrap;line-height:1.3}
+.title b{font:600 16px var(--mono);color:var(--blue)}
+.title h2{font-size:23px;letter-spacing:-.035em}
+.title span{color:var(--soft);font-size:14px}
+.from{font-size:14px;color:#3d4e69;margin-top:6px}
+.mission{display:grid;grid-template-columns:1fr 1.4fr;gap:20px;margin-top:14px;border-top:1px solid #cfddf4;padding-top:12px;font-size:14px}
+.mission h3{font-size:13px;color:var(--blue);margin-bottom:3px}
+.gap{font-size:13px;margin-top:11px;color:#455674}
+.gap strong{margin-right:10px;color:var(--warm)}
+.links,.actions{gap:14px;flex-wrap:wrap;font-size:13px;font-weight:600}
+.links{margin-top:9px}
+.actions{margin-top:7px}
+article{display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:22px;padding:20px 2px;border-bottom:1px solid var(--line);break-inside:avoid}
+article h3{font-size:18px;letter-spacing:-.02em;line-height:1.4;margin:7px 0}
+article h3 a{color:var(--ink)}
+article h3 a:hover{color:var(--blue)}
+.meta{flex-wrap:wrap;gap:6px 10px;color:var(--soft);font-size:12px}
+.meta b{font:600 13px var(--mono);color:var(--blue)}
+.direct{color:var(--teal)}
+.transfer{color:var(--warm)}
+.step{color:var(--blue);font-size:13px;font-weight:600;margin-bottom:6px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;align-content:start;font-size:14px}
+dt{color:var(--soft);font-size:13px;padding-top:1px}
+dt.work,dt.plus{color:var(--ink);font-weight:600}
+dd.work{font-weight:600}
+dd.plus{color:#183d85}
+.drill{grid-column:1/-1;background:#f4f7fc;border-radius:9px;padding:12px 16px;line-height:1.75;font-size:14px}
+.drill summary{cursor:pointer;color:var(--blue);font-weight:650}
+.drill p{color:var(--soft);margin-top:10px}
+.drill ol{padding-left:24px}
+.drill li{margin-bottom:10px;break-inside:avoid}
+article:has(details[open]){break-inside:auto}
+.empty{padding:46px 8px;text-align:center;border:1px dashed var(--line);border-radius:12px}
+.empty h2{font-size:19px}
+.empty button{margin:12px}
+.footer{border-top:1px solid var(--line);gap:24px;font-size:13px;padding:20px 0 40px}
+.footer a{white-space:nowrap}
+.onlyprint{display:none}
+noscript p{padding:35px 0}
+@media(max-width:1040px){
+ .layout{display:block}
+ aside{display:none}
+ .filters select{display:block;width:184px}
+ .search{width:210px}
+ .tabs button{padding:8px 9px}
+}
+@media(max-width:990px){
+ .controls{gap:12px;padding:14px 0}
+ .tabs,.filters{width:100%}
+ .tabs button,.search{flex:1}
+ .filters select{width:auto;max-width:48%}
+ .cover p{font-size:14px;max-width:55%}
+}
+@media(max-width:680px){
+ .wrap{width:92%}
+ .top{height:54px}
+ .brand{font-size:17px}
+ .brand svg{width:24px}
+ .brand i{margin:0 7px}
+ .print{font-size:13px;padding:5px 8px}
+ .cover::before{width:100%;background-position:58% center;mask-image:linear-gradient(90deg,transparent 30%,#0005 56%,#000 76%)}
+ .cover .wrap{padding:23px 0}
+ .cover p{max-width:62%;font-size:13px;line-height:1.55}
+ h1{font-size:clamp(23px,5.8vw,33px);letter-spacing:-.05em}
+ .kicker{font-size:10px;letter-spacing:1px}
+ .tabs{gap:3px}
+ .tabs button{font-size:14px;padding:8px 3px;white-space:nowrap}
+ .tabs small{font-size:12px;margin-left:3px}
+ .filters select{width:42%;font-size:13px;padding:0 4px}
+ .search{width:auto;min-width:0;gap:5px;padding:0 8px;font-size:13px}
+ .count{flex-wrap:wrap;gap:5px 8px;margin:12px 0 14px;font-size:13px}
+ .count span{flex-basis:100%;order:3}
+ .route{padding:14px;border-radius:10px}
+ .title{gap:2px 8px}
+ .title h2{font-size:19px}
+ .title span{flex-basis:100%;font-size:13px}
+ .from{font-size:13px}
+ .mission{grid-template-columns:1fr;gap:9px;margin-top:10px;padding-top:10px}
+ .mission h3{display:inline;margin-right:8px}
+ .links{gap:6px 14px}
+ article{grid-template-columns:1fr;gap:10px;padding-block:17px}
+ article h3{margin:4px 0;font-size:17px}
+ dl{column-gap:10px}
+ section{margin-bottom:28px}
+ .footer{align-items:flex-start;gap:12px}
+}
+@media(max-width:364px){
+ .tabs button{font-size:13px}
+ .tabs small{font-size:11px}
+ .print .ico{display:none}
+}
+@page{size:A4;margin:13mm 14mm}
+@media print{
+ body{font:9.5pt/1.5 system-ui,sans-serif}
+ body,.wrap{width:100%;margin:0}
+ .print,.controls,aside,.count button,.footer a,.actions,.links{display:none}
+ .onlyprint{display:block}
+ .top{height:auto}
+ .brand{font-size:13pt}
+ .brand svg{width:19px}
+ .cover,.cover::before{background:none}
+ .cover .wrap{padding:4pt 0}
+ h1{font-size:18pt;margin:2pt 0}
+ .kicker,.cover p{display:none}
+ .count,.footer{font-size:8pt;margin:5pt 0;padding:3pt 0}
+ .layout,.count{display:block}
+ .count strong{margin-right:10pt}
+ section{margin-bottom:12pt}
+ .route{margin-top:7pt;background:white;border-radius:0;border-top:1.5pt solid #1b3964;padding:6pt 0;break-after:avoid}
+ .title h2{font-size:13pt}
+ .title span,.from,.mission,.gap,.mission h3,.step{font-size:9pt}
+ .mission{margin-top:4pt;padding-top:4pt;display:grid;grid-template-columns:1fr 1.45fr;gap:9pt}
+ .gap,.from{margin-top:3pt}
+ article{padding:7pt 0;grid-template-columns:31% 1fr;gap:8pt}
+ article h3{font-size:11pt;margin:3pt 0}
+ .meta,.meta b,dt{font-size:8pt}
+ dl{font-size:9pt;gap:1pt 7pt}
+ a,a:visited{color:#1d2c4a}
+}
+</style>
+</head>
+<body id="top">
+<header class="wrap top">
+ <div class="brand">Education<!--MARK--><i>×</i>JobX</div>
+ <button class="print" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></svg>打印清单</button>
+</header>
+<div class="cover"><div class="wrap">
+ <div class="kicker">JOBX / CAREER GUIDE</div>
+ <h1>AI 原生岗位选课指南</h1>
+ <p>按目标岗位挑选作品练习，或为课堂寻找配有教案的试教课。</p>
+</div></div>
+<main class="wrap">
+ <noscript><p>请在浏览器中启用 JavaScript 后重新打开此文件，即可离线筛选课程。</p></noscript>
+ <div class="controls">
+  <div class="tabs" role="group" aria-label="课程清单">
+   <button data-set="job">岗位精选<small>20</small></button>
+   <button data-set="top">Top<small>30</small></button>
+   <button data-set="pilot">试教课<small>20</small></button>
+   <button data-set="all">全部<small>100</small></button>
+  </div>
+  <div class="filters">
+   <select aria-label="主要岗位" id="role"></select>
+   <label class="search">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+    <input type="search" aria-label="搜索课号、岗位、作品或任务" placeholder="搜索课号、岗位、作品" autocomplete="off">
+   </label>
+  </div>
+ </div>
+ <div class="count">
+  <strong role="status" aria-live="polite"></strong><span></span><button id="reset" hidden>清除筛选</button>
+ </div>
+ <div class="layout">
+  <aside>
+   <h2>按主要岗位筛选</h2>
+   <nav aria-label="主要岗位"></nav>
+   <p class="note">每门课按一个主要岗位归类。直接练习表示课上会执行一项岗位操作。能力迁移需要换到岗位情境再练一次。<br><br>研讨课均为 4 次，每次 90 分钟。自学估时单列，岗位加练另计。</p>
+  </aside>
+  <div id="results"></div>
+ </div>
+</main>
+<footer class="wrap footer">
+ <p>所有验收数字均为教学练习设定。请使用虚构材料，区分模拟输出与实测记录。练习结果无法证明录用资格或客户业绩。课程、JobX 和雇主网页需联网打开。</p>
+ <a href="#top">回到顶部 ↑</a>
+</footer>
+<script>
+const {roles,list,jobIds,topIds}=/*GUIDE_DATA*/
+const $=s=>document.querySelector(s)
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const link=(url,label)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>'
+const code=id=>'EX'+String(id).padStart(3,'0')
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'')
+const byId=new Map(list.map(c=>[c.id,c]))
+const picks=jobIds.map(id=>byId.get(id))
+const sets={job:picks,top:topIds.map(id=>byId.get(id)),pilot:list.filter(c=>c.pilot),all:list}
+const shared=picks.filter(c=>c.pilot).length
+const info={
+ job:'按作品步骤选出 20 门，其中 '+shared+' 门配有试教包。岗位加练在课外完成。',
+ top:'在岗位精选 20 门之外，补充 10 门课程。按主要岗位分组，岗位加练在课外完成。',
+ pilot:'每门均含教师教案、学生任务和十项互动自学。每门可安排 4 次 90 分钟研讨。',
+ all:'每门只按主要岗位归类。直接练习覆盖一项岗位操作，能力迁移需换到岗位情境再练。'
+}
+const levels={Foundation:'入门',Intermediate:'中级',Advanced:'高级'}
+const options=[{key:'',title:'全部岗位'},...roles]
+const tabs=[...document.querySelectorAll('[data-set]')]
+const role=$('#role'),query=$('input'),results=$('#results')
+const countKey=(key,items)=>key?items.filter(c=>c.role===key).length:items.length
+let mode='job'
+for(const r of options){
+ role.add(new Option(r.title,r.key))
+ const button=document.createElement('button')
+ button.className='entry'
+ button.innerHTML='<span>'+esc(r.title)+'</span><small></small>'
+ button.onclick=()=>{
+  const scrolled=$('.controls').getBoundingClientRect().top<0
+  role.value=r.key;render()
+  if(scrolled)$('.controls').scrollIntoView()
+ }
+ $('nav').append(button)
+ r.button=button
+}
+function course(c,r){
+ const target='https://edux.us/?lang=zh#'
+ const step=r.steps.findIndex(s=>s.id===c.id)
+ const label=step<0?(mode==='top'?'<div class="step">拓展练习</div>':''):'<div class="step">'+(['job','top'].includes(mode)?'第 '+(step+1)+' 步':'岗位精选')+' · '+esc(r.steps[step].task)+'</div>'
+ return '<article data-course="'+c.id+'"><div>'+label+
+  '<div class="meta"><b>'+code(c.id)+'</b><span>'+levels[c.level]+'</span><span class="'+esc(c.fit)+'">'+(c.fit==='direct'?'直接练习':'能力迁移')+'</span><span>'+(c.pilot?'试教包':'课程设计')+'</span></div>'+
+  '<h3>'+link(target+'course-'+c.id,c.titleZh)+'</h3>'+
+  '<div class="meta">'+esc(c.trackZh)+' · 自学'+(c.minutes?'约 '+c.minutes+' 分钟':'估时待测')+'</div>'+
+  '<div class="actions">'+(c.minutes?link(target+'learn-'+c.id,'互动自学'):'')+link(target+'lab-'+c.id,'AI 实验室')+(c.pilot?link(target+'teach-'+c.id,'创建课堂'):'')+'</div></div>'+
+  '<dl><dt>工作难题</dt><dd>'+esc(c.need)+'</dd><dt>建议起点</dt><dd>'+esc(c.ready)+'</dd>'+
+  '<dt class="work">课内作品</dt><dd class="work">'+esc(c.output)+'</dd><dt class="plus">岗位加练</dt><dd class="plus">'+esc(c.apply)+'</dd></dl>'+
+  (c.drill?'<details class="drill"><summary>'+esc(c.drill.skill)+'</summary><p><b>生活练习</b>　'+esc(c.drill.situation+c.drill.task)+'</p><details><summary>完成后核对</summary>'+esc(c.drill.pass)+'</details><p><b>岗位实战　'+esc(c.drill.name)+'</b>　<a href="JobX-Top30.html#'+c.id+'">十维评审与 100 轮修改 ↗</a></p><p>通读十步后再开始。使用虚构材料，先写初判，保存模型输入、原始回复和人工裁决。模拟结果另列，课时另计。</p><ol>'+
+    c.drill.steps.map(([axis,task,url])=>'<li><b>'+esc(axis)+'</b>　'+esc(task)+' '+link(url,'依据')+'</li>').join('')+'</ol></details>':'')+'</article>'
+}
+function group(r,items,index){
+ const selected=items.filter(c=>c.role===r.key)
+ if(!selected.length)return ''
+ return '<section><div class="route"><div class="title"><b>'+String(index+1).padStart(2,'0')+'</b><h2>'+esc(r.title)+'</h2><span lang="en">'+esc(r.en)+'</span></div>'+
+  '<p class="from">适合'+esc(r.from)+'</p>'+
+  '<div class="mission"><div><h3>JobX 七天作品</h3>'+esc(r.sample)+'</div><div><h3>练习验收</h3>'+esc(r.check)+'</div></div>'+
+  '<p class="gap"><strong>能力边界</strong>'+esc(r.gap)+'</p>'+
+  '<div class="links">'+link(r.project,'查看七天任务')+link(r.source[1],'岗位原文 · '+r.source[0].split(' · ')[0])+'</div>'+
+  '<p class="onlyprint">'+esc(r.project)+'</p></div>'+selected.map(c=>course(c,r)).join('')+'</section>'
+}
+function render(){
+ const words=query.value.trim().split(/\s+/).map(norm)
+ const key=role.value
+ const matches=sets[mode].filter(c=>{
+  const r=roles.find(p=>p.key===c.role)
+  const text=norm([code(c.id),c.title,c.titleZh,c.trackZh,c.questionZh,c.need,c.ready,c.output,c.apply,r.title,r.en,r.aliases,r.sample,c.drill?.skill,c.drill?.situation,r.steps.find(s=>s.id===c.id)?.task].join(' · '))
+  return words.every(w=>text.includes(w))
+ })
+ const items=matches.filter(c=>!key||c.role===key)
+ for(const button of tabs)button.setAttribute('aria-pressed',String(button.dataset.set===mode))
+ for(const [i,r] of options.entries()){
+  const n=countKey(r.key,matches)
+  r.button.setAttribute('aria-pressed',String(r.key===key))
+  r.button.lastElementChild.textContent=n
+  role.options[i].text=r.title+' · '+n
+ }
+ $('.count strong').textContent=({job:'岗位精选',top:'Top 30',pilot:'试教课',all:'全部课程'})[mode]+' · '+items.length+' 门'
+ $('.count span').textContent=info[mode]
+ $('#reset').hidden=!key&&!query.value
+ $('.print').disabled=!items.length
+ results.innerHTML=roles.map((r,i)=>group(r,items,i)).join('')||
+  '<div class="empty"><h2>当前清单没有匹配课程</h2><p>试试其他关键词或岗位。</p><button id="clear">清除筛选</button>'+
+  (mode!=='all'?'<button id="expand">在 100 门中查找</button>':'')+'</div>'
+}
+function clearFilters(){role.value='';query.value='';render();query.focus()}
+for(const button of tabs)button.onclick=()=>{mode=button.dataset.set;render()}
+$('.print').onclick=()=>window.print()
+$('#reset').onclick=clearFilters
+role.onchange=render
+query.oninput=render
+results.onclick=e=>{
+ if(e.target.id==='clear')clearFilters()
+ if(e.target.id==='expand'){mode='all';render();query.focus()}
+}
+render()
+</script>
+</body>
+</html>

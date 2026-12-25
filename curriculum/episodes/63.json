@@ -1,0 +1,127 @@
+{
+  "id": 63,
+  "hook": [
+    "The twenty-fifth passenger",
+    "第 25 位乘客"
+  ],
+  "scene": [
+    "Each 24-seat coach costs 180 credits and admission costs four per passenger. What happens to the trip quote when passenger 25 joins?",
+    "每辆 24 座大巴租金 180 点，每人门票 4 点。第 25 人加入后，考察报价怎么变？"
+  ],
+  "claim": [
+    "AI adds four credits because only one extra ticket is needed.",
+    "AI 认为只多一张门票，增加 4 点就够。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Full coach",
+        "满座"
+      ],
+      "text": [
+        "Twenty-four passengers cost 276 credits in total.",
+        "24 人总费用为 276 点。"
+      ],
+      "valid": true,
+      "why": [
+        "One hire costs 180 and twenty-four admissions cost another 96.",
+        "租车 180 点，24 张门票另需 96 点。"
+      ]
+    },
+    {
+      "name": [
+        "Extra seat",
+        "新增座位"
+      ],
+      "text": [
+        "The additional passenger raises the quote by 184 credits.",
+        "增加这位乘客后报价提高了 184 点。"
+      ],
+      "valid": true,
+      "why": [
+        "A second coach costs 180 even with one occupant, plus four for admission.",
+        "第二辆车即使只坐一人也要 180 点，另加 4 点门票。"
+      ]
+    },
+    {
+      "name": [
+        "Fractional hire",
+        "按座折算"
+      ],
+      "text": [
+        "The operator charges 7.5 credits for each occupied seat.",
+        "运营方按实际占用的座位收费，每座 7.5 点。"
+      ],
+      "valid": false,
+      "why": [
+        "Dividing the full price by capacity gives a full-load average, not a contractual seat price.",
+        "整车租金除以座位数得到满座人均成本，无法证明可按座付费。"
+      ]
+    }
+  ],
+  "twist": [
+    "Capacity falls to 20 seats and admission rises to six credits. Which test most directly exposes a formula still using 24 seats?",
+    "容量降到 20 座，门票提高到 6 点。哪项测试最能暴露仍按 24 座计算的公式？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Test 21 passengers and expect 486 credits.",
+        "用 21 人测试，预期费用 486 点。"
+      ],
+      "why": [
+        "Two coaches plus 126 credits expose the old formula, which still hires one coach.",
+        "两辆车加 126 点门票，能暴露仍只租一辆车的旧公式。"
+      ]
+    },
+    {
+      "text": [
+        "Test 20 passengers and expect 300 credits.",
+        "用 20 人测试，预期费用 300 点。"
+      ],
+      "why": [
+        "Both capacity settings still allocate one coach, so this correct total cannot distinguish them.",
+        "两种容量都会安排一辆车，正确的总价也无法区分两种设置。"
+      ]
+    },
+    {
+      "text": [
+        "Test 25 passengers and expect 510 credits.",
+        "用 25 人测试，预期费用 510 点。"
+      ],
+      "why": [
+        "Both capacities require two coaches at 25 passengers and yield the same quote.",
+        "25 人在两种容量下都需要两辆车，报价相同。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How should the sheet distinguish an unknown headcount from a trip nobody is taking?",
+    "表格应怎样区分人数未知与无人参加的行程？"
+  ],
+  "zh": {
+    "seed": "一次实地考察租用 24 座大巴，每辆租金 180 点，每人门票 4 点。A2 为乘客人数，B1 为座位数，C1 为租金，D1 为门票。有效人数为正整数。测试输入为 23、24、25 和空白。",
+    "sessions": [
+      "画出 23、24、25 人所需大巴，指出 AI 解读报价时所作的假设。",
+      "逐格跟踪模型给出的表格公式，将各人数的总价与手绘方案对照。",
+      "将门票从 4 点调到 6 点，检查 AI 重算结果并测试空白输入是否触发警告。",
+      "回应 AI 审计员对容量的质疑，用 20 座重新测试并说明最终公式的依据。"
+    ],
+    "prompts": [
+      "请把报价转化为变量名、单位和未满座车辆的收费假设。标出一个计算前应验证的输入。",
+      "请用指定单元格起草电子表格公式，逐步展示如何处理 24 和 25 名乘客。人数留空或无效时返回警告。",
+      "请只将 D1 改为 6，预测所拟公式在输入 23、24、25 和空白时分别显示什么。单列车辆数。",
+      "请在容量降为 20 座、门票仍为 6 点时审查学习者的推理。要求举出一个能揭示座位数写死的边界测试，不要给出修正公式。"
+    ],
+    "outcome": "把 AI 编写的表格公式改造成行程组织者可在座位上限处核实的大巴费用估算表。",
+    "artifact": "带注释的 AI 公式、修订后的估算表，以及附手算车辆费用图的四组测试记录。",
+    "evidence": "展示修改前后的 AI 公式，附四个手动核验案例以及容量调整后的单独测试。",
+    "rubric": [
+      "容量、租金和门票各自只需在一处修改。",
+      "调价前后均独立计算租车和门票费用，核对 AI 公式对 23、24、25 人的输出。",
+      "空白输入显示警告，不会被误认为免费行程。"
+    ],
+    "cases": []
+  }
+}

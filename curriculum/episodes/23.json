@@ -1,0 +1,127 @@
+{
+  "id": 23,
+  "hook": [
+    "The extra two days",
+    "多出来的两天"
+  ],
+  "scene": [
+    "The outline is due 3 May and the final 10 May. Evening students have two extra days on the final only. Which dates should the assistant save?",
+    "提纲5月3日交，终稿5月10日交。晚班只有终稿多两天。助手该保存哪些日期？"
+  ],
+  "claim": [
+    "Shift both evening assignments by two days to keep the calendar consistent.",
+    "把晚班的两项作业都顺延两天，让日历保持一致。"
+  ],
+  "cards": [
+    {
+      "name": [
+        "Outline",
+        "提纲"
+      ],
+      "text": [
+        "The evening outline stays due on 3 May.",
+        "晚班提纲仍在5月3日截止。"
+      ],
+      "valid": true,
+      "why": [
+        "The extension explicitly applies only to the final, leaving the outline deadline intact.",
+        "延期明确只适用于终稿，提纲日期不受影响。"
+      ]
+    },
+    {
+      "name": [
+        "Final",
+        "终稿"
+      ],
+      "text": [
+        "The evening final is due on 12 May.",
+        "晚班终稿5月12日截止。"
+      ],
+      "valid": true,
+      "why": [
+        "Adding two days to the original 10 May final yields 12 May.",
+        "在原终稿日期5月10日上加两天是5月12日。"
+      ]
+    },
+    {
+      "name": [
+        "Spacing",
+        "日期间隔"
+      ],
+      "text": [
+        "The two evening deadlines must stay exactly seven days apart.",
+        "晚班的两项截止日期必须始终相隔7天。"
+      ],
+      "valid": false,
+      "why": [
+        "The original dates happen to be seven days apart, but there is no spacing rule.",
+        "原日期恰好相隔7天，题中并无固定间隔要求。"
+      ]
+    }
+  ],
+  "twist": [
+    "After saving 12 May, the evening extension becomes three days in total. Which update avoids double counting?",
+    "已存5月12日后，晚班延期改为总计3天。怎样更新才不会重复计算？"
+  ],
+  "options": [
+    {
+      "text": [
+        "Replace the evening final with 13 May and show the source.",
+        "把晚班终稿改为5月13日，并展示依据。"
+      ],
+      "why": [
+        "Three days from the original 10 May deadline gives 13 May and preserves the other events.",
+        "以原截止日5月10日为基准加3天得到13日，其余事件保持不变。"
+      ]
+    },
+    {
+      "text": [
+        "Add three days to the saved 12 May event.",
+        "在已存的5月12日上再加3天。"
+      ],
+      "why": [
+        "That would grant five extra days in total because the saved event already includes two.",
+        "已存日期已延后两天，再加3天就总共延后5天了。"
+      ]
+    },
+    {
+      "text": [
+        "Keep 12 May and create another final on 13 May.",
+        "保留5月12日，再新增5月13日终稿。"
+      ],
+      "why": [
+        "Two active final events leave students with conflicting reminders for one assignment.",
+        "同一作业有两个有效截止日，学生会收到相互矛盾的提醒。"
+      ]
+    }
+  ],
+  "answer": 0,
+  "next": [
+    "How would you test whether students notice an exception before accepting an AI calendar update?",
+    "怎样测试学生在接受 AI 日历更新前是否注意到例外条款？"
+  ],
+  "zh": {
+    "seed": "虚构的 Fen 学院规定提纲5月3日交，终稿5月10日交。晚班只有终稿可延后两天。助手可以提议日期、显示出处并在保存前请求确认。",
+    "sessions": [
+      "先在纸质日历上标出3个截止日期，再与 AI 从课程通知提取的结果比较。",
+      "要求 AI 生成带原文依据的日期卡，分别制作显示和隐藏出处的确认界面。",
+      "AI 更新引入晚班例外后，请4位同伴测试两个版本。",
+      "重演一条已保存的错误，质疑 AI 的补救建议，并说明该上线哪些控制功能。"
+    ],
+    "prompts": [
+      "分别提取两个班两项任务的日期。为每个日期引用依据，注明需要的计算。",
+      "为晚班终稿写两个简短的确认文案，一个附依据原文，一个不附。日期保持一致。",
+      "原事件已保存，晚班延期改为3天。请给出一条正确更新和一张明确标注为漏掉更新的测试卡，其他日期不动。",
+      "假设用户已保存旧日期，质疑拟议的纠错流程。指出一项未解决风险，并询问测试记录能证明什么。"
+    ],
+    "outcome": "衡量显示出处如何影响用户发现并撤销 AI 排期错误的能力。",
+    "artifact": "两套日历流程、AI 提取的原始与更正结果及4人纠错记录",
+    "evidence": "附上手写日历、两次 AI 输出和纠错前后的操作记录，用变更后的延期规则核查。",
+    "rubric": [
+      "在基准日历中区分提纲与两个班的终稿截止日期。",
+      "用自己的日历核查 AI 提取结果，区分实际发现的错误和人为植入的错误。",
+      "报告尝试次数、发现的错误及保存前后成功纠正的次数。"
+    ],
+    "cases": []
+  }
+}

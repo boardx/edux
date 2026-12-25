@@ -1,0 +1,21 @@
+{
+  "scores": [
+    7,
+    7,
+    7,
+    6,
+    6
+  ],
+  "problem": "写简报时要在第 1、7、9 题间找原数，容易把未来一天情境当成五天合计。",
+  "source": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+  "finding": "CDC 提醒比较不同规模数据时，对应分母应来自同一观察范围。校车数据为模拟。",
+  "change": "并列原数、日志与单日情境，明确决策限制。",
+  "check": "能从同一材料核算两线比率，逐日数可相加校验。",
+  "next": "为何关注未上车而非上车量？",
+  "patch": {
+    "resources": [
+      "Simulated Bay log, five mornings at 08:00. Boarded / failed attempts by route — Hill 450 / 50, Dock 270 / 90. Daily Dock failures 13, 15, 17, 26, 19. Rain noted on day four. No names or wait times. Separate scenario for one future morning — Hill 9–15 failures, Dock 13–20. Audit the AI draft “Dock lost 40 more students because of rain.”",
+      "模拟 Bay 观察表，五天早八。上车／未上车人次分别为 Hill 450／50、Dock 270／90。Dock 逐日未上车 13、15、17、26、19，第四天记有降雨。无姓名和候车时间。另有未来一个早晨的未上车情境，Hill 9 至 15，Dock 13 至 20。请核查 AI 草稿“雨使 Dock 多流失了 40 名学生”。"
+    ]
+  }
+}

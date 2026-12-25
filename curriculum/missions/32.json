@@ -1,0 +1,644 @@
+{
+  "id": 32,
+  "comparator": {
+    "name": "Managerial Accounting Fundamentals • University of Virginia, Coursera",
+    "url": "https://www.coursera.org/learn/uva-darden-managerial-accounting/",
+    "duration": [
+      "1 week at 10 hours a week",
+      "1周，每周10小时"
+    ],
+    "scope": [
+      "Darden teaches several accounting systems and decisions. We focus on one caption service, its review workflow and one quote, so practice takes less time.",
+      "达顿商学院涉及多种核算体系与管理决策。本课只演练字幕服务的复核流程和一份报价，用时较短。"
+    ]
+  },
+  "project": [
+    "Deliver a worked quote showing unit costs, two checked break-even thresholds, a capped package, an overage rule and a seven-minute downside test.",
+    "提交可复算的报价，列明单位成本、两个已核验的保本点、限量套餐、超额规则和7分钟复核的不利情境。"
+  ],
+  "projectMinutes": 30,
+  "rounds": [
+    {
+      "title": [
+        "Define a finished clip",
+        "什么才算成片"
+      ],
+      "minutes": 3,
+      "goal": [
+        "Echo Desk promises synchronized, accurate captions. AI has transcribed the words but skipped a meaningful alarm and placed a line too early.",
+        "Echo Desk 承诺字幕准确同步。AI 已转写说话内容，却漏掉关键信号声，还有一行出现过早。"
+      ],
+      "task": [
+        "Select the repairs required for these two defects.",
+        "选出解决这两项缺陷所需的操作。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Which repair communicates the sound to someone watching on mute? Which changes the moment the line appears?",
+        "哪种修改让静音观看的人知道有声音？哪种能改变字幕出现的时刻？"
+      ],
+      "why": [
+        "A sound cue conveys the alarm and retiming restores synchronization. Louder audio leaves the text incomplete.",
+        "补上声音提示、校正时间才能兼顾信息和同步。调高音量仍会漏字。"
+      ],
+      "transfer": [
+        "What work should your price cover beyond transcription?",
+        "转写之外还有哪些工作要计价？"
+      ],
+      "source": {
+        "name": "W3C WAI • Captions and subtitles",
+        "url": "https://www.w3.org/WAI/media/av/captions/",
+        "finding": [
+          "Captions synchronize text with media and cover important non-speech sound as well as dialogue.",
+          "字幕要与媒体同步，覆盖对话和重要的非语言声音。"
+        ]
+      },
+      "items": [
+        [
+          "Add the alarm cue",
+          "补上信号声提示"
+        ],
+        [
+          "Increase video volume",
+          "调高视频音量"
+        ],
+        [
+          "Correct the timestamp",
+          "修正时间戳"
+        ],
+        [
+          "Change the transcript title",
+          "修改转写标题"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "A noisy classroom",
+        "嘈杂的课堂"
+      ],
+      "minutes": 4,
+      "goal": [
+        "The team must generate a draft before comparing it to the recording. Edits require a logged discrepancy and approval checks the edited result.",
+        "团队先生成草稿，再与录音比较。须记下差异后才能改，审批以改后结果为准。"
+      ],
+      "task": [
+        "Order the caption quality check.",
+        "排列字幕质检步骤。"
+      ],
+      "kind": "order",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "A correction needs a specific error. Which comparison provides that record?",
+        "修改需要针对具体错误，哪一步比较会留下这个记录？"
+      ],
+      "why": [
+        "The draft enables comparison, then repair and approval. Releasing the draft could preserve errors from background noise.",
+        "先有草稿才可比较，之后修正、审批。直接发布会留下背景噪声造成的错误。"
+      ],
+      "transfer": [
+        "Which clip type should you sample before quoting a fixed fee?",
+        "报固定价格前，你会先抽测哪类片段？"
+      ],
+      "source": {
+        "name": "YouTube Help • Automatic captioning",
+        "url": "https://support.google.com/youtube/answer/6373554",
+        "finding": [
+          "YouTube warns that accents and background noise can distort automatic captions and recommends review.",
+          "YouTube 提醒口音和背景噪声可能造成自动字幕错误，建议人工核对。"
+        ]
+      },
+      "items": [
+        [
+          "Correct documented words",
+          "纠正已记录的错词"
+        ],
+        [
+          "Generate transcript",
+          "生成转写"
+        ],
+        [
+          "Approve edited clip",
+          "批准修改后的片段"
+        ],
+        [
+          "Replay and log differences",
+          "重放并记录差异"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "What varies?",
+        "什么成本会变？"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A three-minute clip sells for USD 5. Transcription costs USD 0.50 per clip, labor USD 24 hourly and software plus coordination USD 330 per month.",
+        "3分钟视频每段售价5美元，转写每段0.50美元，人工每小时24美元，软件与协调每月330美元。"
+      ],
+      "task": [
+        "Match each number to its billing basis.",
+        "把数字与各自的计费依据配对。"
+      ],
+      "kind": "pair",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "Separate monthly, hourly and per-clip amounts. Which of the two per-clip amounts is income?",
+        "区分月费、时薪和逐段金额。两笔逐段金额中哪笔属于收入？"
+      ],
+      "why": [
+        "The monthly 330 stays fixed. Confusing hourly wages with per-clip costs would severely overprice a short review.",
+        "每月330美元固定。把时薪当成每段费用会严重高估短片复核成本。"
+      ],
+      "transfer": [
+        "What change could turn a fixed fee into a volume-based fee?",
+        "怎样的条款会使固定费变成按量费？"
+      ],
+      "source": {
+        "name": "OpenStax • Cost behavior",
+        "url": "https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns",
+        "finding": [
+          "Within a relevant activity range, total fixed costs stay stable while total variable costs move with activity.",
+          "在相关业务量范围内，固定成本总额保持稳定，变动成本总额随业务量变化。"
+        ]
+      },
+      "items": [
+        [
+          "USD 330",
+          "330美元"
+        ],
+        [
+          "USD 5",
+          "5美元"
+        ],
+        [
+          "USD 0.50",
+          "0.50美元"
+        ],
+        [
+          "USD 24",
+          "24美元"
+        ]
+      ],
+      "targets": [
+        [
+          "Sale per clip",
+          "每段售价"
+        ],
+        [
+          "Review per hour",
+          "每小时复核费"
+        ],
+        [
+          "Fixed per month",
+          "每月固定成本"
+        ],
+        [
+          "Transcription per clip",
+          "每段转写费"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Count the audio",
+        "按音频长度计量"
+      ],
+      "minutes": 4,
+      "goal": [
+        "A buyer requests 120 three-minute clips. One supplier meters audio duration. Human review may take six minutes per clip.",
+        "客户要求120段，每段3分钟。一家供应商按音频时长计量，每段人工复核可能用6分钟。"
+      ],
+      "task": [
+        "Set total audio minutes for one processing pass.",
+        "设置处理一遍时的音频总分钟数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        360
+      ],
+      "hint": [
+        "Multiply the number of clips by what the listener hears once, regardless of replay time.",
+        "用段数乘单次播放长度，不要把重放用时计入。"
+      ],
+      "why": [
+        "120 × 3 = 360 audio minutes. Using 720 would mistake labor time for audio input.",
+        "120乘3得360分钟。填720会把复核工时当成音频输入。"
+      ],
+      "transfer": [
+        "How would a second transcription pass affect the metered amount?",
+        "重新转写一次会怎样影响计量？"
+      ],
+      "source": {
+        "name": "AWS • Amazon Transcribe pricing",
+        "url": "https://aws.amazon.com/transcribe/pricing/",
+        "finding": [
+          "Amazon Transcribe describes usage based on seconds of audio transcribed, with pricing that varies by region.",
+          "Amazon Transcribe 按转写的音频秒数计量，不同地区价格有差异。"
+        ]
+      },
+      "range": [
+        0,
+        720,
+        120
+      ],
+      "unit": [
+        "audio minutes",
+        "分钟音频"
+      ]
+    },
+    {
+      "title": [
+        "One clip’s contribution",
+        "每段能贡献多少"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Each clip earns USD 5, costs USD 0.50 to transcribe and takes three minutes of review at USD 24 per hour.",
+        "每段收入5美元、转写0.50美元，复核用3分钟，时薪24美元。"
+      ],
+      "task": [
+        "Choose the amount left toward monthly overhead per clip.",
+        "选出每段可用于抵扣月固定成本的金额。"
+      ],
+      "kind": "branch",
+      "answer": [
+        2
+      ],
+      "hint": [
+        "Convert three minutes into a fraction of an hour before adding transcription cost.",
+        "把3分钟换成小时的分数，再计入转写费用。"
+      ],
+      "why": [
+        "5 − 0.50 − 24 × 3/60 = 3.30. Omitting either variable expense overstates contribution.",
+        "5减0.50再减24乘3除60，得3.30美元。遗漏任一变动费用都会高估贡献。"
+      ],
+      "transfer": [
+        "What happens if the reviewer needs a second three-minute pass?",
+        "如果复核还要再花3分钟会怎样？"
+      ],
+      "source": {
+        "name": "OpenStax • Contribution margin",
+        "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin",
+        "finding": [
+          "Unit contribution deducts variable cost per item from the selling price before covering fixed costs.",
+          "单位贡献是售价减单位变动成本，之后才用于覆盖固定成本。"
+        ]
+      },
+      "items": [
+        [
+          "USD 4.50",
+          "4.50美元"
+        ],
+        [
+          "USD 3.80",
+          "3.80美元"
+        ],
+        [
+          "USD 3.30",
+          "3.30美元"
+        ]
+      ],
+      "effects": [
+        [
+          "Review labor is missing.",
+          "漏算复核人工。"
+        ],
+        [
+          "Transcription is missing.",
+          "漏算转写。"
+        ],
+        [
+          "Both recurring costs are covered.",
+          "两项变动成本均已扣除。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Challenge the rounding",
+        "临界点怎样取整"
+      ],
+      "minutes": 5,
+      "goal": [
+        "At six review minutes, unit contribution falls to USD 2.10. AI rounds the break-even result down to 157. Monthly overhead is USD 330.",
+        "复核6分钟时，单位贡献降为2.10美元。AI 把保本数量向下取整到157。月固定成本330美元。"
+      ],
+      "task": [
+        "Set the smallest whole clip count covering overhead.",
+        "设置能覆盖固定成本的最小整数段数。"
+      ],
+      "kind": "tune",
+      "answer": [
+        158
+      ],
+      "hint": [
+        "Compare the contribution at two adjacent clip counts with the full USD 330 overhead.",
+        "将相邻两个段数对应的总贡献分别与330美元固定成本比较。"
+      ],
+      "why": [
+        "330 ÷ 2.10 is about 157.14. At 157 the gap is USD 0.30, at 158 the surplus is USD 1.80.",
+        "330除以2.10约157.14。157段差0.30美元，158段剩1.80美元。"
+      ],
+      "transfer": [
+        "How many clips would cover the same overhead at USD 3.30 contribution?",
+        "单位贡献3.30美元时，同样的固定成本需做几段？"
+      ],
+      "source": {
+        "name": "US Small Business Administration • Break-even calculator",
+        "url": "https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/",
+        "finding": [
+          "The calculator divides fixed costs by price less variable cost to obtain break-even units.",
+          "计算器用固定成本除以售价与单位变动成本之差，得到保本数量。"
+        ]
+      },
+      "range": [
+        100,
+        200,
+        157
+      ],
+      "unit": [
+        "clips",
+        "段"
+      ]
+    },
+    {
+      "title": [
+        "One extra clip",
+        "多出一段"
+      ],
+      "minutes": 5,
+      "goal": [
+        "A package costs USD 520 for up to 100 clips plus USD 4 per additional clip. There is no rollover.",
+        "套餐520美元含100段，超出后每段4美元。剩余额度不结转。"
+      ],
+      "task": [
+        "Match monthly quantities to bills.",
+        "匹配月用量和账单。"
+      ],
+      "kind": "pair",
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "hint": [
+        "First find the number above 100 in each row. Can unused capacity reduce the base fee?",
+        "先找每行超过100的部分。没用完额度能让月费下降吗？"
+      ],
+      "why": [
+        "Bill = 520 + 4 × max(0, clips − 100). Billing all 101 clips as extras would charge for included work twice.",
+        "账单为520加4乘超过100的段数，不足100按零超额。把101段全计超额会重复收费。"
+      ],
+      "transfer": [
+        "Where does this bill equal USD 5 per clip above 100 clips?",
+        "超过100段后，在哪个数量账单等于每段5美元？"
+      ],
+      "source": {
+        "name": "Stripe • Pricing models",
+        "url": "https://docs.stripe.com/products-prices/pricing-models",
+        "finding": [
+          "Stripe lists a fixed fee plus overage as a usage-based option alongside pay-as-you-go pricing.",
+          "Stripe 在按量计价模式中列出固定费加超额费用和按使用量付费两种方式。"
+        ]
+      },
+      "items": [
+        [
+          "99 clips",
+          "99段"
+        ],
+        [
+          "101 clips",
+          "101段"
+        ],
+        [
+          "120 clips",
+          "120段"
+        ],
+        [
+          "180 clips",
+          "180段"
+        ]
+      ],
+      "targets": [
+        [
+          "USD 600",
+          "600美元"
+        ],
+        [
+          "USD 520",
+          "520美元"
+        ],
+        [
+          "USD 840",
+          "840美元"
+        ],
+        [
+          "USD 524",
+          "524美元"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "When volume cannot help",
+        "订单越多越亏"
+      ],
+      "minutes": 4,
+      "goal": [
+        "Review slows to twelve minutes at USD 24 per hour. Transcription costs USD 0.50, price remains USD 5 and monthly overhead is USD 330.",
+        "复核延长至12分钟，时薪24美元，转写0.50美元，售价仍为5美元，月固定成本330美元。"
+      ],
+      "task": [
+        "Choose a correct interpretation of the AI break-even formula.",
+        "选择对 AI 保本公式的正确解读。"
+      ],
+      "kind": "branch",
+      "answer": [
+        0
+      ],
+      "hint": [
+        "Convert twelve minutes to labor cost. After transcription, does each new sale add money toward overhead?",
+        "把12分钟换算成人工费。扣除转写后，每新增一单还能分摊固定成本吗？"
+      ],
+      "why": [
+        "Labor costs 4.80 and transcription 0.50, so each clip loses 0.30 before overhead. Taking an absolute value hides that loss.",
+        "人工4.80加转写0.50，每段扣固定成本前已亏0.30美元。取绝对值会掩盖亏损。"
+      ],
+      "transfer": [
+        "Which single assumption could you change to restore a positive contribution?",
+        "改变哪一个假设可以恢复正的单位贡献？"
+      ],
+      "source": {
+        "name": "OpenStax • Break-even sensitivity",
+        "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-3-perform-break-even-sensitivity-analysis-for-a-single-product-under-changing-business-situations",
+        "finding": [
+          "Changes in selling price or variable cost shift unit contribution and the volume needed to break even.",
+          "售价或变动成本的变化会改变单位贡献和保本业务量。"
+        ]
+      },
+      "items": [
+        [
+          "No positive volume breaks even",
+          "任何正业务量都不能保本"
+        ],
+        [
+          "Break-even at 1,100 clips",
+          "1100段保本"
+        ],
+        [
+          "Break-even at 66 clips",
+          "66段保本"
+        ]
+      ],
+      "effects": [
+        [
+          "Each extra order widens the loss.",
+          "新增订单使亏损扩大。"
+        ],
+        [
+          "The negative sign was discarded.",
+          "忽略了负号。"
+        ],
+        [
+          "This divides overhead by revenue alone.",
+          "只用固定成本除以收入。"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "How much room remains?",
+        "还能少接多少单"
+      ],
+      "minutes": 4,
+      "goal": [
+        "At USD 3.30 contribution and USD 330 overhead the team expects 120 orders. It wants the margin of safety as a share of expected orders.",
+        "单位贡献3.30美元、固定成本330美元，预计120单。团队想算安全边际占预计单量的比例。"
+      ],
+      "task": [
+        "Order the calculation from the cost inputs to the percentage.",
+        "按从成本输入到百分比的顺序排列。"
+      ],
+      "kind": "order",
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "hint": [
+        "What must you subtract before dividing by expected sales, and when is a ratio converted into a percent?",
+        "除以预计销量前要先做哪次减法？在哪一步把比值转为百分比？"
+      ],
+      "why": [
+        "Break-even is 100, leaving 20 of 120 orders, about 16.7%. Dividing by 100 instead would overstate the cushion.",
+        "保本100单，120单中富余20单，约16.7%。改用100作分母会夸大缓冲空间。"
+      ],
+      "transfer": [
+        "What becomes of this margin at six review minutes?",
+        "复核延长到6分钟后边际如何变化？"
+      ],
+      "source": {
+        "name": "OpenStax • Margin of safety",
+        "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-5-calculate-and-interpret-a-companys-margin-of-safety-and-operating-leverage",
+        "finding": [
+          "The margin of safety compares current or expected sales with the break-even level.",
+          "安全边际将实际或预计销售与保本水平进行比较。"
+        ]
+      },
+      "items": [
+        [
+          "Subtract threshold from 120",
+          "用120减去门槛"
+        ],
+        [
+          "Express ratio as a percentage",
+          "把比值化为百分比"
+        ],
+        [
+          "Divide 330 by 3.30",
+          "330除以3.30"
+        ],
+        [
+          "Divide spare orders by 120",
+          "用富余单数除以120"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Defend the quote",
+        "为报价辩护"
+      ],
+      "minutes": 5,
+      "goal": [
+        "The buyer caps a 120-clip bill at USD 700 and requires human review. At six minutes cost is USD 678, at seven it is USD 726. The offer is USD 690.",
+        "买方要求人工复核，120段预算上限700美元。复核6分钟总成本678美元，7分钟726美元。报价690美元。"
+      ],
+      "task": [
+        "Select every defensible statement for the buyer.",
+        "选出可以向买方说明的全部可靠判断。"
+      ],
+      "kind": "select",
+      "answer": [
+        0,
+        2
+      ],
+      "hint": [
+        "Compare 690 separately with 678, 726 and 700. Would omitting a required service change the agreement?",
+        "把690分别与678、726和700比较。取消必需的服务会改变约定吗？"
+      ],
+      "why": [
+        "690 − 678 = 12 and 690 is below 700. Seven minutes loses 36, and removing review changes the product.",
+        "690减678得12，690低于700。7分钟亏36美元，取消复核会改变服务内容。"
+      ],
+      "transfer": [
+        "What would you time in a paid trial before promising renewal?",
+        "承诺续约前，你会在付费试点中为哪些工作计时？"
+      ],
+      "source": {
+        "name": "Harvard Digital Accessibility Services • Captions",
+        "url": "https://accessibility.huit.harvard.edu/captions",
+        "finding": [
+          "Harvard calls for editing automatic captions and highlights punctuation, speakers and meaningful non-speech sounds.",
+          "哈佛要求编辑自动字幕，并关注标点、说话者及重要非语言声音。"
+        ]
+      },
+      "items": [
+        [
+          "Six-minute surplus is USD 12",
+          "6分钟结余12美元"
+        ],
+        [
+          "Seven-minute work breaks even",
+          "7分钟工作能保本"
+        ],
+        [
+          "The offer fits the ceiling",
+          "报价未超预算"
+        ],
+        [
+          "Dropping review preserves scope",
+          "去掉人工复核不改变范围"
+        ]
+      ]
+    }
+  ]
+}

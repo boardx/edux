@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Identify the speaker, the action and any condition in a short meeting exchange.",
+    "能从简短的会议对话中找出发言人、行动和附加条件。"
+  ],
+  "outcomes": [
+    [
+      "Compare voice-only and chat-inclusive AI minutes and locate one claim changed by the chat.",
+      "对照纯语音和含聊天的两版 AI 纪要，找出一条受聊天内容影响的说法。"
+    ],
+    [
+      "Check one paraphrase each with Noor, Ben and Mei. Keep the channel, wording and reply status for all three.",
+      "分别向 Noor、Ben 和 Mei 核对一句转述，保留三人的发言渠道、原意与回复状态。"
+    ],
+    [
+      "Separate the room decision, live caption test and recording decision, then name who will revisit the fallback and when.",
+      "分列会场决定、实时字幕测试与录制决定，写明谁将在何时复议后备方案。"
+    ]
+  ],
+  "standard": [
+    "Submit both summaries and three source-linked corrections. The final table must show the room confirmation, the decision against recording, the 16:50 caption test and both unresolved alternatives if it fails.",
+    "提交两版摘要和三条附原话出处的修订。决策表须列明订房确认、不录制、16:50 字幕测试，以及测试失败时仍未定夺的两种方案。"
+  ],
+  "boundary": [
+    "AI may summarize the supplied dialogue. You check the speakers’ words, label simulated and pending replies and leave unconfirmed consent open.",
+    "AI 可概括给定对话。你负责核对发言原话，标明模拟回复和待答项，缺少依据时不得推定同意。"
+  ],
+  "transfer": [
+    "Next week a lab member accepts a shift aloud but limits it to one hour in chat. What will you read back, and who still needs to confirm coverage?",
+    "一周后，实验室成员口头答应值班，却在聊天里说只能值一小时。你会如何复述？余下时段还要向谁确认？"
+  ],
+  "evidence": {
+    "url": "https://www.microsoft.com/en-us/research/publication/the-promise-and-peril-of-parallel-chat-in-video-meetings-for-work/",
+    "title": "Sarkar et al. · The Promise and Peril of Parallel Chat in Video Meetings for Work",
+    "finding": [
+      "In a study of remote meetings at Microsoft, chat helped people contribute alongside speech but left some participants with different information. Comparing the two records exposes omissions.",
+      "一项对微软员工远程会议的研究发现，聊天有助于补充发言，也可能使参会者掌握的信息不一致。核对两种记录能发现遗漏。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "In chat Ben writes “Please do not record me.” The room audio contains no mention of recording. The AI has only audio. Choose an accurate update for the combined minutes.",
+        "Ben 在聊天中写“请不要录我”。现场语音没有提到录制，AI 只有语音。 选择合并纪要的准确更新。"
+      ],
+      "options": [
+        [
+          "Attribute the written objection to Ben",
+          "标明 Ben 的书面异议"
+        ],
+        [
+          "Treat silence in audio as permission",
+          "把语音中的沉默视为同意"
+        ],
+        [
+          "Replace the objection with a technical fault",
+          "把异议改写成技术故障"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "The chat supplies direct evidence. An audio-only summary cannot establish agreement on recording.",
+        "聊天提供直接依据，纯语音摘要不能证明大家同意录制。"
+      ]
+    },
+    {
+      "stem": [
+        "Mei confirmed the room. Ben declined recording. Team policy requires everyone’s consent before any recording starts. Choose the action consistent with both records.",
+        "Mei 已确认房间。Ben 拒绝录制。团队规定录制前须全员同意。 选择同时符合两份记录的做法。"
+      ],
+      "options": [
+        [
+          "Start recording with microphones muted",
+          "静音后开始录制"
+        ],
+        [
+          "Keep the room and leave recording off",
+          "保留订房并关闭录制"
+        ],
+        [
+          "Treat the booking as blanket consent",
+          "把预订当作全员授权"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Room booking covers space only. Under this team’s rule, recording requires everyone’s assent. Ben objected. Keep it off and separately agree how to share notes.",
+        "订房只确认场地。团队约定录制须全员同意，Ben 已反对。保持关闭，另行商定文字纪要的分享范围。"
+      ]
+    },
+    {
+      "stem": [
+        "AI writes “Mei declined recording, so Noor agreed to it.” The only recording comment is Ben’s chat objection. What belongs in the minutes?",
+        "AI 写“Mei 拒绝录制，因此 Noor 已同意”。关于录制只有 Ben 的聊天异议。纪要应写什么？"
+      ],
+      "options": [
+        [
+          "Ben objects in chat. Noor’s position is unknown.",
+          "Ben 在聊天中反对。Noor 的立场未知。"
+        ],
+        [
+          "Replace Mei with Ben and keep the rest.",
+          "把 Mei 改成 Ben，其他内容保留。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Correcting the name still leaves an invented agreement. Locate the speaker and separately test whether every claimed decision has support.",
+        "只改名字仍留下虚构的同意。先定位发言人，再单独核对每个决定是否有依据。"
+      ]
+    },
+    {
+      "stem": [
+        "Everyone approves the written minutes for the class. Ben has not withdrawn his objection to audio recording. What is authorised by the team?",
+        "所有人同意在班内分享文字纪要。Ben 没有撤回对录音的反对。团队已批准什么？"
+      ],
+      "options": [
+        [
+          "Share the agreed text in class. Leave recording off.",
+          "班内分享核准的文字稿，录音仍关闭。"
+        ],
+        [
+          "Record audio as long as it stays in class.",
+          "只要音频留在班内就能录制。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "Scope matters. A reply about one medium does not resolve a different request. Keep separate entries for the audience, medium and decision.",
+        "同意有范围。一种媒介的答复不能处理另一项请求。分列受众、媒介和决定。"
+      ]
+    }
+  ]
+}

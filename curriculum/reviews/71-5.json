@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8,
+    7,
+    8,
+    7,
+    6.5
+  ],
+  "problem": "第 6 题能选出格式有效值，却可能把合法输出直接记为终步正确。",
+  "source": "https://json-schema.org/understanding-json-schema/reference/enum",
+  "finding": "JSON Schema 的 enum 限制允许值集合。模拟推荐还需对照当日容量。",
+  "change": "加入同一名词通过格式却违反库存要求的反例。",
+  "check": "能指出错误在库存核验阶段。",
+  "next": "首步、终步与补救如何分别评分？",
+  "patch": {
+    "challenge": {
+      "claim": [
+        "The form allows Reed, Wave or Staff. Wednesday has only Reed with one microphone. AI outputs Wave for two speakers and claims success.",
+        "表单允许 Reed、Wave 或 Staff。周三仅有一支麦克风的 Reed。AI 给两人选 Wave，自称通过。"
+      ],
+      "choices": [
+        [
+          "Pass because Wave is allowed.",
+          "通过，Wave 在允许列表。"
+        ],
+        [
+          "Fail the recommendation and refer to staff.",
+          "推荐不合格，应转工作人员。"
+        ]
+      ],
+      "correct": 1,
+      "reason": [
+        "Wave passes the name check but is unavailable. Reed cannot cover two speakers. Log a capacity shortfall.",
+        "Wave 名称合法但当天不可借。Reed 无法供两人使用，记录单套容量不足。"
+      ]
+    }
+  }
+}

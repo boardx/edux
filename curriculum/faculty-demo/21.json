@@ -1,0 +1,142 @@
+{
+  "prerequisite": [
+    "Read a small floor plan and tally actions separately from visitors’ remarks.",
+    "能读简易平面图，并将访客动作和原话分开记录。"
+  ],
+  "outcomes": [
+    [
+      "Use a seat count and a visitor remark to propose two explanations for leaving, each with a testable prediction.",
+      "结合座位清点与访客原话提出两种离场解释，各写一个可检验的预测。"
+    ],
+    [
+      "Compare sign and table plans across four paired walkthroughs, noting order and one prediction that failed.",
+      "对照标牌与移桌两种方案的四组配对走查，记录次序和一项落空的预测。"
+    ],
+    [
+      "Revise one feature and set measurable criteria for pausing or extending the two-lunch trial.",
+      "修改一处设计，为两次午间试验设定可观察的暂停和延长条件。"
+    ]
+  ],
+  "standard": [
+    "Submit two annotated plans, four paired logs and a one-page decision. Label practice data. Pause at any seat dispute. Extend only with no disputes and at most nine departures among 20 visitors.",
+    "提交两张批注平面图、四人配对日志和一页决策书，标明演练数据。出现占座争议即暂停。20 人中至多 9 人离场且无争议才能延长。"
+  ],
+  "boundary": [
+    "AI may propose explanations and predictions. You record first actions, preserve contrary cases and decide whether the trial continues.",
+    "AI 可提出解释和预测。你须记录首个动作、保留反例，并判断试验是否继续。"
+  ],
+  "transfer": [
+    "In a week, a café moves a table and adds a sign. How would you test the sign alone while accounting for lunch crowds?",
+    "一周后，咖啡馆又移桌又加标牌。怎样单独检验标牌效果，并考虑午间客流？"
+  ],
+  "evidence": {
+    "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+    "title": "GOV.UK Service Manual · Using moderated usability testing",
+    "finding": [
+      "The guide recommends a clear goal without clues to the solution. Give visitors a reading task and watch what they do first.",
+      "指南建议给出明确目标，避免暗示解法。给访客阅读任务，观察他们首先做什么。"
+    ]
+  },
+  "tests": [
+    {
+      "stem": [
+        "AI predicts that visitors dislike printer noise. The alcove is quieter but also less crowded. Which test best isolates noise? Choose the strongest comparison.",
+        "AI 预测访客嫌打印机吵。壁龛更安静，也更少人。哪项测试最能单独考察噪声？ 选择最有说服力的对比。"
+      ],
+      "options": [
+        [
+          "Compare alcove and printer tables",
+          "比较壁龛桌和打印机旁桌子"
+        ],
+        [
+          "Vary printer sound at the same table with identical crowding",
+          "保持桌子和拥挤度相同，改变打印机声音"
+        ],
+        [
+          "Interview only alcove users",
+          "只访谈壁龛使用者"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "A fixed location and crowd level help isolate sound. A seat move changes several factors at once.",
+        "固定地点和拥挤度便于单独检验声音，移桌会同时改变多个因素。"
+      ]
+    },
+    {
+      "stem": [
+        "Moving the table and posting a sign differed in the walkthrough. Now isolate the sign. Use the same table and printer setting. Monday is quiet, Tuesday is exam rush. Both conditions can run each day. Choose the design that separates day from signage.",
+        "走查同时改变了桌位和标牌。现在只验证标牌，固定桌位和打印机设置。周一清静，周二考试高峰，两天均可试有牌和无牌。 选择能把日期与标牌影响分开的设计。"
+      ],
+      "options": [
+        [
+          "Keep one condition per day",
+          "每天只试一种"
+        ],
+        [
+          "Add more visitors on Tuesday only",
+          "只增加周二样本"
+        ],
+        [
+          "Randomize both conditions within each day",
+          "每天内部随机安排两种条件"
+        ]
+      ],
+      "correct": 2,
+      "why": [
+        "Compare sign versus no sign within each day, with random assignment. A Monday–Tuesday contrast also changes crowding. The walkthrough suggested a question but did not isolate the sign.",
+        "每天内部随机安排有牌和无牌并在日内比较。跨日对比还改变了拥挤度。走查提出了问题，未隔离标牌效应。"
+      ]
+    },
+    {
+      "stem": [
+        "AI counts two exits with A and one with B. “The sign prevented one exit.”",
+        "AI 数出甲离场两次、乙一次，断言“标牌阻止了一人离开”。"
+      ],
+      "options": [
+        [
+          "Adopt the sign as proven.",
+          "认定标牌有效并采用。"
+        ],
+        [
+          "Compare signs at a fixed table first.",
+          "先固定桌位再比有无标牌。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "The counts match. A also moved the table. Hold location constant and vary the sign within each day.",
+        "次数没错，甲还移了桌子。须固定位置，每日内部比较有牌和无牌。"
+      ]
+    },
+    {
+      "stem": [
+        "A café extends a trial only with at most six exits and zero disputes. Five leave. One disputes a seat.",
+        "食堂试点要求最多六人离场且零争议才能延长。五人离场，一人对座位有争议。"
+      ],
+      "options": [
+        [
+          "Extend because exits are low.",
+          "离场少，延长。"
+        ],
+        [
+          "Pause to review the dispute.",
+          "暂停并查清争议。"
+        ],
+        [
+          "I am unsure.",
+          "暂时无法判断。"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "Five passes the exit limit. One dispute fails the other condition. Both must pass.",
+        "五人符合离场上限，一次争议违反另一条件，两项必须同时通过。"
+      ]
+    }
+  ]
+}

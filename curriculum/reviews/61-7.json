@@ -1,0 +1,36 @@
+{
+  "scores": [
+    8,
+    8,
+    8,
+    7,
+    8
+  ],
+  "problem": "模板能起草简报，第 6 题错后提示“复印件”仍不足以判断纹理和线路如何对应。",
+  "source": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+  "finding": "W3C 要求颜色以外有可识别的视觉线索。模拟图中可用文字或带名称的纹理。",
+  "change": "增加按单位和灰度定位错误的两段提示。",
+  "check": "只看纹理时能追溯线路名。",
+  "next": "怎样把趋势与现场观察连贯地表述？",
+  "patch": {
+    "rescue": [
+      [
+        "Write “attempts” beside both totals. Divide failures by all attempts on that route. Only then compare two percentages.",
+        "给两个总数都写上“尝试人次”。各线先用未上车人次除以该线全部尝试，最后比较两个百分比。"
+      ],
+      [
+        "Cover the colors and point to Dock. Can you trace a name or a labeled pattern to the mark? Read its unit aloud before describing a difference.",
+        "遮住颜色，指出 Dock。能从标记找到名称或有名称的纹理图例吗？说出单位再描述差异。"
+      ]
+    ],
+    "edits": [
+      {
+        "step": 6,
+        "transfer": [
+          "If your text export loses fills, what would still identify each bar?",
+          "如果文字导出后纹理消失，如何让人认出每一条？"
+        ]
+      }
+    ]
+  }
+}

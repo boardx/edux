@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Faculty review · Education X</title>
+  <meta name="description" content="Read the bilingual course outlines. Verified university instructors can review a course and organize a classroom pilot.">
+  <link rel="icon" href="/mark.svg?v=3" type="image/svg+xml">
+  <link rel="preload" href="/dm.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/faculty.css">
+  <script type="module" src="/faculty.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap line">
+      <a class="brand" href="/" aria-label="Education X">Education<img src="/mark.svg?v=3" width="38" height="34" alt="X"></a>
+      <span class="section-name" data-zh="高校教师评审">Faculty review</span>
+      <a id="library" href="/#courses" data-zh="课程库">Course library</a>
+      <a id="language" aria-label="Switch language · 切换语言" href="?lang=zh">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>
+        <span data-zh="English">中文</span>
+      </a>
+    </div>
+  </header>
+  <main>
+    <div id="loading" class="wrap" role="status">
+      <span data-zh="正在载入课程大纲…">Loading course outlines…</span>
+      <noscript>Enable JavaScript to read the outlines. 请开启 JavaScript 浏览大纲。</noscript>
+    </div>
+    <div id="catalog" hidden>
+      <div class="wrap line">
+        <div class="picker line">
+          <label for="course" id="position"></label>
+          <select id="course"></select>
+          <button id="previous" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+          <button id="next" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+        <div class="line tools">
+          <button type="button" id="copy-outline">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 13 4-4m-2 8-2 2a5 5 0 0 1-7-7l4-4m5-1 2-2a5 5 0 0 1 7 7l-4 4"/></svg>
+            <span data-zh="复制大纲链接">Copy outline link</span>
+          </button>
+          <button type="button" id="print-outline">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5h.5"/></svg>
+            <span data-zh="打印">Print</span>
+          </button>
+          <a class="mobile-access" href="#desk" data-zh="教师入口 ↓">Faculty ↓</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap layout">
+      <article id="outline" tabindex="-1"></article>
+      <aside id="desk" tabindex="-1" hidden></aside>
+      <div id="workspace" hidden></div>
+    </div>
+  </main>
+  <footer class="wrap line">
+    <span>© 2026 Education X</span>
+    <a id="back" href="#catalog" data-zh="返回课程目录 ↑">Back to outlines ↑</a>
+  </footer>
+  <div id="notice" role="status"></div>
+</body>
+</html>

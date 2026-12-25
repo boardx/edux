@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    8,
+    7,
+    7.5,
+    7.5
+  ],
+  "problem": "第六项只有舍入后的反馈，没有先演示为什么须先扣变动成本再除。",
+  "source": "https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin",
+  "finding": "OpenStax 将单位贡献定义为单位收入扣除单位变动成本后可覆盖固定成本及利润的部分。",
+  "change": "补打印店从单价到最小整数保本量的示范。",
+  "check": "学生能看到相邻两个整数代回后盈亏变号。",
+  "next": "计费滑块的上下限各代表什么？",
+  "patch": {
+    "worked": [
+      [
+        "A print shop charges $8 per poster. Materials cost $3 each and monthly rent is $42. What is the minimum sale count?",
+        "海报每张收8美元，材料3美元，月租42美元。最少要卖几张？"
+      ],
+      [
+        "Each poster covers $5 of rent. 42 ÷ 5 = 8.4. Eight leave $2 unpaid. Nine leave $3 after rent. Check the two neighbours before quoting.",
+        "每张抵扣5美元。42÷5=8.4，卖8张还差2美元，9张结余3美元。报价前代回相邻整数。"
+      ]
+    ]
+  }
+}

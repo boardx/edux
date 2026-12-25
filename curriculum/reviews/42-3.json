@@ -1,0 +1,27 @@
+{
+  "scores": [
+    8,
+    7.5,
+    7,
+    7,
+    7.5
+  ],
+  "problem": "第 6 项右侧显示总人数，滑块却调新增数。第 8 项又在基础价和总价间切换，小屏容易把目标抄到输入框。",
+  "source": "https://design-system.service.gov.uk/get-started/labels-legends-headings/",
+  "finding": "英国政府设计系统建议让标题和输入标签清楚表明当前问题。数量输入应先交代要改变哪一个值。",
+  "change": "分别标清可动项、固定项与判定上限。",
+  "check": "可解释为何人数滑块没有 70，报价输入不能直接填 180。",
+  "next": "怎样学会把合格边界与不合格边界成对核查？",
+  "patch": {
+    "lens": [
+      [
+        "Change new admissions only. Watch the display add them to 68. Find the last whole-person setting with a total no greater than 70.",
+        "只调新增人数，看面板怎样加到原来的 68 人上。找出总人数仍不超过 70 的最后一格。"
+      ],
+      [
+        "Enter the base quote. The display adds $5 once. Raise the base by $1 to test whether the next total breaks the cap.",
+        "调整基础价，面板另加一次 5 美元。试升 1 美元，检查下一档总价是否突破上限。"
+      ]
+    ]
+  }
+}

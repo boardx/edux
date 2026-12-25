@@ -1,0 +1,38 @@
+{
+  "scores": [
+    8.5,
+    8,
+    8,
+    8,
+    8
+  ],
+  "problem": "已会按票号保留首条 B，但同重不同票的情形尚未练过。",
+  "source": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.duplicated.html",
+  "finding": "pandas 的 duplicated 允许选择判重字段并保留首条。用模拟票号验证分组规则。",
+  "change": "加入相同克数不同票号的复测。",
+  "check": "两个零值或同重票仍能按票号独立计数。",
+  "next": "能否从作品定位每笔修订？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "New log. P 600 g, Q 600 g, retry of P 600 g confirmed. What belongs in the measured subtotal?",
+        "新日志依次为 P 600 克、Q 600 克、确认重传的 P 600 克。实测小计是多少？"
+      ],
+      "choices": [
+        [
+          "Two pickups, 1,200 g.",
+          "两次收集，1,200 克。"
+        ],
+        [
+          "One pickup, 600 g.",
+          "一次收集，600 克。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "P and Q are independent tickets. Match by ticket ID and check retry evidence. Preserve all three source rows.",
+        "P、Q 是不同票。按票号匹配再查重传依据，保留三行原件。"
+      ]
+    }
+  }
+}

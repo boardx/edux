@@ -1,0 +1,48 @@
+{
+  "scores": [
+    8.5,
+    8.5,
+    8.5,
+    8.5,
+    8.5
+  ],
+  "problem": "模板有四项得分，但同一稿出现“都可接受”时，学员没有判平依据，容易硬选一版。",
+  "source": "https://aclanthology.org/2022.findings-emnlp.76.pdf#page=15",
+  "finding": "ACL 论文附录的事实性评审使用随机成对比较，并允许事实性相同。课堂将判平限制在所核字段。",
+  "change": "增加不同措辞但事实相同的盲评争议与对照稿。",
+  "check": "两种同义时间表达可在事实维度判平，其他维度仍需独立比较。",
+  "next": "出现不可接受的编造时怎样阻止高分过关？",
+  "patch": {
+    "recall": {
+      "claim": [
+        "The brief says Friday 18:00. One notice uses ‘Friday 6 pm’, another ‘Friday 18:00’. Judge only time accuracy.",
+        "简报写周五 18:00。两稿分别写周五下午六点和周五 18:00。只评时间准确性。"
+      ],
+      "choices": [
+        [
+          "Tie on this field. Compare the rest separately.",
+          "本项并列，其余另评。"
+        ],
+        [
+          "Fail the first because its wording differs.",
+          "第一份措辞不同，扣分。"
+        ]
+      ],
+      "correct": 0,
+      "reason": [
+        "Both encode the same time. Require a specific format only when it was part of your rubric.",
+        "两者是同一时刻。只有预先规定格式时才按格式另评。"
+      ]
+    },
+    "exemplar": [
+      [
+        "‘Apply on Friday.’",
+        "“周五申请。”"
+      ],
+      [
+        "‘Apply through the portal by Wednesday noon. The screening starts Friday at 18:00.’ Separate action cutoff and event time.",
+        "“周三中午前通过门户申请。放映周五 18:00 开始。”分别写清申请截止和活动开始。"
+      ]
+    ]
+  }
+}

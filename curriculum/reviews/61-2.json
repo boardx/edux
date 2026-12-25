@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "补齐记录后，开场的 450 人次仍会让我按上车量调车，题目未说明优先降低什么。",
+  "source": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/choosing-a-chart-type",
+  "finding": "ONS 建议按数据和要呈现的关系选图。本模拟比较乘车尝试失败的比例。",
+  "change": "定义调度目标，第一题引导记录分母。",
+  "check": "学生能说明哪两类尝试应合并。",
+  "next": "百分点和倍数能否区分？",
+  "patch": {
+    "brief": [
+      "Dispatch can test one extra 08:00 bus on one route. Use five mornings to identify where an attempt most often failed. Show the dispatcher both the proportion and the scale of the queue, with one reason to revisit your choice.",
+      "早八只能给一条线试加一班车。根据五天记录，判断哪条线每次尝试未能上车的比例更高。让调度员同时看到比例和队伍规模，说明何时要复查选择。"
+    ],
+    "edits": [
+      {
+        "step": 1,
+        "transfer": [
+          "Which two counts make up the denominator for each route? Write the two sums.",
+          "每条线的分母由哪两类次数构成？写出两条加法算式。"
+        ]
+      }
+    ]
+  }
+}

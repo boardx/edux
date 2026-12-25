@@ -1,0 +1,41 @@
+{
+  "scores": [
+    9,
+    8.5,
+    9,
+    8.5,
+    8.5
+  ],
+  "problem": "老师校准时可能优待口头表达流畅的学生，旧样本又无法验证量规改动。",
+  "source": "https://www.cmu.edu/teaching/assessment/basics/alignment.html",
+  "finding": "卡内基梅隆要求测评直接采集目标表现。计算证据与表达风格分离。",
+  "change": "加入双评争议对照与三项标准。",
+  "check": "两种作答形式采用同一算式和决策标准。",
+  "next": "改变费用结构后能否拒绝错误满分？",
+  "patch": {
+    "criteria": [
+      [
+        "I separate annotated AI text from an unseen solo problem.",
+        "区分AI批注和未见过的独立题。"
+      ],
+      [
+        "Written and audio work use the same two calculations and reasoning criteria.",
+        "书面与录音按同样的两道计算及理由评分。"
+      ],
+      [
+        "The 300 minutes cover 60 learners and an independent calibration check.",
+        "300分钟含60人评分及独立校准复核。"
+      ]
+    ],
+    "exemplar": [
+      [
+        "The answer sounds convincing. Full credit.",
+        "听着有说服力，给满分。"
+      ],
+      [
+        "The speaker compares both correct rates but omits the divisions. Award only reasoning credit and test that wording on a new response.",
+        "口述正确比较单价但缺两道除法，只给论证分，再拿新回答验证这条描述。"
+      ]
+    ]
+  }
+}

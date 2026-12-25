@@ -1,0 +1,30 @@
+{
+  "scores": [
+    7,
+    7.5,
+    7,
+    6.5,
+    7
+  ],
+  "problem": "第3题的截止时间表述允许在08:00提交，第5题却称08:00关闭。按07:30转交的公告可能误导学生。",
+  "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-issue-spotlight-analyzes-artificial-intelligence-chatbots-in-banking/",
+  "finding": "CFPB 在银行聊天机器人案例中记录转人工困难。此处把转交时间与成功完成分开，分钟是模拟约束。",
+  "change": "区分理论极限与安全提前量。",
+  "check": "答案30仍成立，解释不再承诺08:00可提交。",
+  "next": "缺乏记录时如何拒绝虚假确定性？",
+  "patch": {
+    "edits": [
+      {
+        "step": 3,
+        "task": [
+          "For capacity planning only, set the last start offset that finishes by 08:00 inclusive. This is not a safe submission promise.",
+          "仅计算排班理论上限，假定恰在08:00完成也算。调出最晚开始偏移量。这个数不能用作安全提交承诺。"
+        ],
+        "why": [
+          "60 − 20 − 10 = 30. Starting 07:30 reaches exactly 08:00 with no margin. If the portal rejects at 08:00, start strictly earlier. At 07:40 ten minutes are missing.",
+          "60 − 20 − 10 = 30，07:30开工恰到08:00，没有余量。若系统在08:00拒收，就必须提前。07:40才开始会少十分钟。"
+        ]
+      }
+    ]
+  }
+}

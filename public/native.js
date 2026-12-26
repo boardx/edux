@@ -25,11 +25,11 @@ function render(){
  el('list').innerHTML=visible.map(r=>{
  const s=state[r.id]||{},heading=last!==r.group?'<h2>'+r.group+'</h2>':''
  last=r.group
- return heading+`<details id="${r.id}"><summary><b></b><span>${esc(r.title)}</span><em>${r.tag} · ${r.hours} h</em></summary>
- <article><b>学习目标</b><div>${esc(r.goal)}</div><b>实战任务</b><div>${esc(r.task)}</div><b>交付成果</b><div>${esc(r.out)}</div>
+ return heading+`<details id="${r.id}"><summary><b></b><span>${esc(r.title)}</span><em>互动自学 · ${r.tag} · ${r.hours} h</em></summary>
+ <article><b>自学课堂</b><div><a href="/studio#${r.id}">进入课堂 →</a>　从一道情境题开始，完成练习和作品。</div><b>学习目标</b><div>${esc(r.goal)}</div><b>实战任务</b><div>${esc(r.task)}</div><b>交付成果</b><div>${esc(r.out)}</div>
  <b>量化验收</b><div>${['a','b'].map(k=>`<label><input type="checkbox" name="${k}" ${s[k]?'checked':''}> ${esc(r[k])}</label>`).join('')}</div>
  <b>证据索引</b><div><textarea aria-label="证据索引 ${r.id}" name="note" placeholder="作品编号、实测值与未通过项。仅存本机。">${esc(s.note||'')}</textarea></div>
- <b>学习入口</b><div>${r.old?`<a href="/skills#${r.old}">原课与岗位练习 · ${esc(r.job)} ↗</a>　`:''}<a href="#${r.id}">定位本课</a></div></article></details>`
+ <b>学习入口</b><div><a href="/studio#${r.id}">开始互动自学 →</a>　${r.old?`<a href="/skills?classic=1#${r.old}">原课与岗位练习 · ${esc(r.job)} ↗</a>　`:''}<a href="#${r.id}">定位本课</a></div></article></details>`
  }).join('')||'没有匹配项，请更换关键词。'
  update()
 }

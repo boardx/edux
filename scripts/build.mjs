@@ -74,3 +74,4 @@ execFileSync('zip',['-q','-X',join(box,'kit.zip'),...files],{cwd:box,env:{...pro
 copyFileSync(box+'/kit.zip',resolve(site,'Education-X.zip'))
 rmSync(box,{recursive:true,force:true})
 console.log(courses.length+' courses, '+lite.filter(c=>c.pilot).length+' teaching kits, '+urls.size+' distinct sources')
+await import('./studio45.mjs')

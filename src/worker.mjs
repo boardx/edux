@@ -1,3 +1,5 @@
+import {assess} from "./studio-eval.mjs"
+import rubrics from "../dist/studio-rubrics.json" with {type:"json"}
 import {curriculumAssets} from "./native-links.mjs"
 import {publicOutlines,pilotRequest,pilotDaily} from './pilot.mjs'
 import courses from '../dist/courses.json' with {type:'json'}
@@ -129,6 +131,7 @@ export default {
    url.hostname='edux.us'
    return Response.redirect(url.href,308)
   }
+  if(url.pathname==="/api/studio-review")return assess(req,env,rubrics)
   if(!url.pathname.startsWith('/api/'))return curriculumAssets(req,env)
   try{
    if(url.pathname==='/api/health'&&req.method==='GET'){

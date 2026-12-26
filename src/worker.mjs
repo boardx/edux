@@ -1,3 +1,4 @@
+import {curriculumAssets} from "./native-links.mjs"
 import {publicOutlines,pilotRequest,pilotDaily} from './pilot.mjs'
 import courses from '../dist/courses.json' with {type:'json'}
 import {shortlist} from './agent.mjs'
@@ -128,7 +129,7 @@ export default {
    url.hostname='edux.us'
    return Response.redirect(url.href,308)
   }
-  if(!url.pathname.startsWith('/api/'))return env.ASSETS.fetch(req)
+  if(!url.pathname.startsWith('/api/'))return curriculumAssets(req,env)
   try{
    if(url.pathname==='/api/health'&&req.method==='GET'){
     await env.DB.prepare('SELECT day FROM daily LIMIT 1').first()

@@ -63,7 +63,9 @@ export function roomReport(rows){
 
 function report(){
   const query=readFileSync(new URL('./report.sql',import.meta.url),'utf8')+roomSQL
-  const cmd=['d1','execute','education-x-ops',process.argv.includes('--local')?'--local':'--remote','--command',query,'--json']
+  const local=process.argv.includes('--local')
+  const cmd=['d1','execute','education-x-ops',local?'--local':'--remote',
+    ...local?['--config','wrangler.dev.jsonc']:[], '--command',query,'--json']
   const out=execFileSync('node_modules/.bin/wrangler',cmd,{
     encoding:'utf8',maxBuffer:8*1024*1024,
     env:{...process.env,WRANGLER_HIDE_BANNER:'true',WRANGLER_SEND_METRICS:'false'}
